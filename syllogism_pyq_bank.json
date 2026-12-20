@@ -1,0 +1,1701 @@
+{
+"topic": "Syllogism (न्याय निगमन)",
+"source_pdf": "09_Syllogism.pdf",
+"sets": [
+{
+"set_number": 1,
+"set_title": "Set 1 - Basic Syllogism (Two Conclusions)",
+"difficulty": "Basic",
+"questions": [
+{
+"id": "SYL_001",
+"question_en": "Statements:\nAll Desk are Jungle.\nAll Jungle are Mountain.\n\nConclusions:\nI. No Jungle is Mountain.\nII. Some Mountain are Desk.",
+"question_hi": "कथन:\nसभी डेस्क जंगल हैं।\nसभी जंगल पहाड़ हैं।\n\nनिष्कर्ष:\nI. कोई जंगल पहाड़ नहीं है।\nII. कुछ पहाड़ डेस्क हैं।",
+"options": {
+"A": {
+"en": "Both I and II follow",
+"hi": "I और II दोनों अनुसरण करते हैं"
+},
+"B": {
+"en": "Only I follows",
+"hi": "केवल I अनुसरण करता है"
+},
+"C": {
+"en": "Only II follows",
+"hi": "केवल II अनुसरण करता है"
+},
+"D": {
+"en": "Either I or II follows",
+"hi": "या तो I या II अनुसरण करता है"
+}
+},
+"correct_option": "C",
+"explanation_en": "Step 1: All Desk are inside Jungle, and all Jungle are inside Mountain.\nStep 2: Conclusion I ('No Jungle is Mountain') is False because all Jungle are Mountain.\nStep 3: Conclusion II ('Some Mountain are Desk') is True because Desk lies completely inside Mountain.\nTherefore, only conclusion II follows.",
+"explanation_hi": "Step 1: सभी डेस्क 'जंगल' के अंदर हैं और सभी जंगल 'पहाड़' के अंदर हैं।\nStep 2: निष्कर्ष I (कोई जंगल पहाड़ नहीं है) गलत है क्योंकि सभी जंगल पहाड़ हैं।\nStep 3: निष्कर्ष II (कुछ पहाड़ डेस्क हैं) सही है क्योंकि पूरा डेस्क पहाड़ के अंदर आता है।\nअतः केवल निष्कर्ष II अनुसरण करता है।",
+"exam_name": "SBI Clerk Prelims",
+"exam_year": "2021",
+"exam_date": "Not mentioned",
+"shift": "Not mentioned",
+"question_type": "Type-1: Based on Two Conclusions",
+"difficulty": "Basic",
+"source_page": 3
+},
+{
+"id": "SYL_002",
+"question_en": "Statements:\nAll suns are moons.\nSome suns are planets.\n\nConclusions:\nI. All moons are suns.\nII. Atleast some moons are planets.",
+"question_hi": "कथन:\nसभी सूर्य चन्द्रमाएं हैं।\nकुछ सूर्य ग्रह हैं।\n\nनिष्कर्ष:\nI. सभी चन्द्रमाएं सूर्य हैं।\nII. कम-से-कम कुछ चन्द्रमाएं ग्रह हैं।",
+"options": {
+"A": {
+"en": "Only conclusion I follows",
+"hi": "केवल निष्कर्ष I अनुसरण करता है"
+},
+"B": {
+"en": "Only conclusion II follows",
+"hi": "केवल निष्कर्ष II अनुसरण करता है"
+},
+"C": {
+"en": "Either conclusion I or II follows",
+"hi": "या तो निष्कर्ष I या II अनुसरण करता है"
+},
+"D": {
+"en": "Neither conclusion I nor II follows",
+"hi": "न तो निष्कर्ष I न ही II अनुसरण करता है"
+}
+},
+"correct_option": "B",
+"explanation_en": "Step 1: All suns are inside moons, and some part of suns overlaps with planets.\nStep 2: Conclusion I ('All moons are suns') is False because the reverse of 'All' is not definitely true.\nStep 3: Conclusion II ('At least some moons are planets') is True because the part of suns that are planets is also inside moons.\nTherefore, only conclusion II follows.",
+"explanation_hi": "Step 1: सभी सूर्य चन्द्रमा के अंदर हैं और सूर्य का कुछ हिस्सा ग्रह से जुड़ा है।\nStep 2: निष्कर्ष I (सभी चन्द्रमाएं सूर्य हैं) गलत है क्योंकि 'सभी सूर्य चन्द्रमा हैं' से इसका उल्टा निश्चित नहीं होता।\nStep 3: निष्कर्ष II (कम-से-कम कुछ चन्द्रमाएं ग्रह हैं) सही है क्योंकि जो सूर्य ग्रह हैं, वे चन्द्रमा भी हैं।\nअतः केवल निष्कर्ष II अनुसरण करता है।",
+"exam_name": "SBI Associate Clerk (Assistant) Online Exam",
+"exam_year": "2015",
+"exam_date": "25.01.2015",
+"shift": "Not mentioned",
+"question_type": "Type-1: Based on Two Conclusions",
+"difficulty": "Basic",
+"source_page": 31
+},
+{
+"id": "SYL_003",
+"question_en": "Statements:\nAll dancers are artists.\nNo artist is a racer.\n\nConclusions:\nI. No dancer is a racer.\nII. Atleast some dancers are racers.",
+"question_hi": "कथन:\nसभी नर्तक कलाकार हैं।\nकोई कलाकार धावक नहीं है।\n\nनिष्कर्ष:\nI. कोई नर्तक धावक नहीं है।\nII. कम से कम कुछ नर्तक धावक हैं।",
+"options": {
+"A": {
+"en": "Only conclusion I follows",
+"hi": "केवल निष्कर्ष I अनुसरण करता है"
+},
+"B": {
+"en": "Only conclusion II follows",
+"hi": "केवल निष्कर्ष II अनुसरण करता है"
+},
+"C": {
+"en": "Either conclusion I or II follows",
+"hi": "या तो निष्कर्ष I या II अनुसरण करता है"
+},
+"D": {
+"en": "Neither conclusion I nor II follows",
+"hi": "न तो निष्कर्ष I न ही II अनुसरण करता है"
+}
+},
+"correct_option": "A",
+"explanation_en": "Step 1: All dancers are inside artists, and artists have zero relation with racers.\nStep 2: Since no artist is a racer, no dancer (being inside artist) can be a racer. Thus, Conclusion I is True.\nStep 3: Conclusion II directly contradicts Conclusion I, so it is False.\nTherefore, only conclusion I follows.",
+"explanation_hi": "Step 1: सभी नर्तक कलाकार के अंदर हैं और कलाकार का धावक से कोई संबंध नहीं है।\nStep 2: चूँकि कोई भी कलाकार धावक नहीं है, इसलिए कोई नर्तक भी धावक नहीं हो सकता। निष्कर्ष I सही है।\nStep 3: निष्कर्ष II गलत है क्योंकि नर्तक और धावक में कोई मेल नहीं है।\nअतः केवल निष्कर्ष I अनुसरण करता है।",
+"exam_name": "SBI Associate Clerk (Assistant) Online Exam",
+"exam_year": "2015",
+"exam_date": "25.01.2015",
+"shift": "Not mentioned",
+"question_type": "Type-1: Based on Two Conclusions",
+"difficulty": "Basic",
+"source_page": 31
+},
+{
+"id": "SYL_004",
+"question_en": "Statements:\nAll solutions are problems.\nAll questions are solutions.\n\nConclusions:\nI. No question is a problem.\nII. All questions are problems.",
+"question_hi": "कथन:\nसभी हल समस्याएं हैं।\nसभी प्रश्न हल हैं।\n\nनिष्कर्ष:\nI. कोई प्रश्न समस्या नहीं है।\nII. सभी प्रश्न समस्याएं हैं।",
+"options": {
+"A": {
+"en": "Only conclusion I follows",
+"hi": "केवल निष्कर्ष I अनुसरण करता है"
+},
+"B": {
+"en": "Only conclusion II follows",
+"hi": "केवल निष्कर्ष II अनुसरण करता है"
+},
+"C": {
+"en": "Both conclusions I and II follow",
+"hi": "दोनों निष्कर्ष I व II अनुसरण करते हैं"
+},
+"D": {
+"en": "Neither conclusion I nor II follows",
+"hi": "न तो निष्कर्ष I न ही II अनुसरण करता है"
+}
+},
+"correct_option": "B",
+"explanation_en": "Step 1: Questions are completely inside solutions, and solutions are completely inside problems.\nStep 2: Therefore, all questions are definitely problems (Conclusion II is True).\nStep 3: Conclusion I ('No question is a problem') is False.\nHence, only conclusion II follows.",
+"explanation_hi": "Step 1: सभी प्रश्न 'हल' के अंदर हैं और सभी हल 'समस्याओं' के अंदर हैं।\nStep 2: इसका सीधा मतलब है कि सभी प्रश्न समस्याएं हैं। निष्कर्ष II सही है।\nStep 3: निष्कर्ष I गलत है।\nअतः केवल निष्कर्ष II अनुसरण करता है।",
+"exam_name": "SBI Associate Clerk (Assistant) Online Exam",
+"exam_year": "2015",
+"exam_date": "25.01.2015",
+"shift": "Not mentioned",
+"question_type": "Type-1: Based on Two Conclusions",
+"difficulty": "Basic",
+"source_page": 32
+},
+{
+"id": "SYL_005",
+"question_en": "Statements:\nAll harmoniums are instruments.\nAll instruments are flutes.\n\nConclusions:\nI. All flutes are instruments.\nII. All harmoniums are flutes.",
+"question_hi": "कथन:\nसभी हार्मोनियम यंत्र हैं।\nसभी यंत्र बाँसुरियां हैं।\n\nनिष्कर्ष:\nI. सभी बाँसुरियां यंत्र हैं।\nII. सभी हार्मोनियम बाँसुरियां हैं।",
+"options": {
+"A": {
+"en": "Only conclusion I follows",
+"hi": "केवल निष्कर्ष I अनुसरण करता है"
+},
+"B": {
+"en": "Only conclusion II follows",
+"hi": "केवल निष्कर्ष II अनुसरण करता है"
+},
+"C": {
+"en": "Either conclusion I or II follows",
+"hi": "या तो निष्कर्ष I या II अनुसरण करता है"
+},
+"D": {
+"en": "Neither conclusion I nor II follows",
+"hi": "न तो निष्कर्ष I न ही II अनुसरण करता है"
+}
+},
+"correct_option": "B",
+"explanation_en": "Step 1: Harmoniums are inside instruments, and instruments are inside flutes.\nStep 2: Conclusion I ('All flutes are instruments') is False because moving from outer circle to inner circle only supports 'Some', not 'All'.\nStep 3: Conclusion II ('All harmoniums are flutes') is True.\nTherefore, only conclusion II follows.",
+"explanation_hi": "Step 1: हार्मोनियम का गोला यंत्र के अंदर है और यंत्र का गोला बाँसुरी के अंदर है।\nStep 2: निष्कर्ष I (सभी बाँसुरियां यंत्र हैं) गलत है क्योंकि बाहर से अंदर जाने पर 'सभी' सही नहीं होता।\nStep 3: निष्कर्ष II (सभी हार्मोनियम बाँसुरियां हैं) बिल्कुल सही है।\nअतः केवल निष्कर्ष II अनुसरण करता है।",
+"exam_name": "SBI Clerk (Assistant) Online Exam",
+"exam_year": "2015",
+"exam_date": "08.02.2015",
+"shift": "Not mentioned",
+"question_type": "Type-1: Based on Two Conclusions",
+"difficulty": "Basic",
+"source_page": 32
+},
+{
+"id": "SYL_006",
+"question_en": "Statements:\nAll cups are books.\nAll books are shirts.\n\nConclusions:\nI. Some cups are not shirts.\nII. Some shirts are cups.",
+"question_hi": "कथन:\nसभी कप पुस्तकें हैं।\nसभी पुस्तकें कमीज हैं।\n\nनिष्कर्ष:\nI. कुछ कप कमीज नहीं हैं।\nII. कुछ कमीज कप हैं।",
+"options": {
+"A": {
+"en": "Only conclusion I follows",
+"hi": "केवल निष्कर्ष I अनुसरण करता है"
+},
+"B": {
+"en": "Only conclusion II follows",
+"hi": "केवल निष्कर्ष II अनुसरण करता है"
+},
+"C": {
+"en": "Both conclusions I and II follow",
+"hi": "दोनों निष्कर्ष I व II अनुसरण करते हैं"
+},
+"D": {
+"en": "Neither conclusion I nor II follows",
+"hi": "न तो निष्कर्ष I न ही II अनुसरण करता है"
+}
+},
+"correct_option": "B",
+"explanation_en": "Step 1: Cups are inside books, and books are inside shirts, meaning all cups are shirts.\nStep 2: Conclusion I ('Some cups are not shirts') is False because all statements are positive and all cups are shirts.\nStep 3: Conclusion II ('Some shirts are cups') is True because all cups are inside shirts.\nTherefore, only conclusion II follows.",
+"explanation_hi": "Step 1: सभी कप पुस्तकें हैं और सभी पुस्तकें कमीज हैं, यानी सभी कप कमीज हैं।\nStep 2: निष्कर्ष I (कुछ कप कमीज नहीं हैं) गलत है क्योंकि सभी कप कमीज के अंदर हैं।\nStep 3: निष्कर्ष II (कुछ कमीज कप हैं) सही है।\nअतः केवल निष्कर्ष II अनुसरण करता है।",
+"exam_name": "SBI Clerk (Assistant) Online Exam",
+"exam_year": "2015",
+"exam_date": "08.02.2015",
+"shift": "Not mentioned",
+"question_type": "Type-1: Based on Two Conclusions",
+"difficulty": "Basic",
+"source_page": 33
+},
+{
+"id": "SYL_007",
+"question_en": "Statements:\nAll computers are calculators.\nAll calculators are machines.\n\nConclusions:\nI. All computers are machines.\nII. Some calculators are not machines.",
+"question_hi": "कथन:\nसभी कम्प्यूटर कैलक्यूलेटर हैं।\nसभी कैलक्यूलेटर मशीनें हैं।\n\nनिष्कर्ष:\nI. सभी कम्प्यूटर मशीनें हैं।\nII. कुछ कैलक्यूलेटर मशीनें नहीं हैं।",
+"options": {
+"A": {
+"en": "If only conclusion I follows",
+"hi": "यदि केवल निष्कर्ष I अनुसरण करता है"
+},
+"B": {
+"en": "If only conclusion II follows",
+"hi": "यदि केवल निष्कर्ष II अनुसरण करता है"
+},
+"C": {
+"en": "If either conclusion I or II follows",
+"hi": "यदि या तो निष्कर्ष I या II अनुसरण करता है"
+},
+"D": {
+"en": "If neither conclusion I nor II follows",
+"hi": "यदि न तो निष्कर्ष I न ही II अनुसरण करता है"
+}
+},
+"correct_option": "A",
+"explanation_en": "Step 1: Computers are inside calculators, and calculators are inside machines.\nStep 2: Conclusion I ('All computers are machines') is True.\nStep 3: Conclusion II ('Some calculators are not machines') is False because all calculators are machines.\nTherefore, only conclusion I follows.",
+"explanation_hi": "Step 1: सभी कम्प्यूटर कैलक्यूलेटर के अंदर हैं और सभी कैलक्यूलेटर मशीन के अंदर हैं।\nStep 2: निष्कर्ष I (सभी कम्प्यूटर मशीनें हैं) बिल्कुल सही है।\nStep 3: निष्कर्ष II (कुछ कैलक्यूलेटर मशीनें नहीं हैं) गलत है क्योंकि सभी कैलक्यूलेटर मशीनें हैं।\nअतः केवल निष्कर्ष I अनुसरण करता है।",
+"exam_name": "RBI Asstt. Online Exam",
+"exam_year": "2014",
+"exam_date": "23.09.2014",
+"shift": "Not mentioned",
+"question_type": "Type-1: Based on Two Conclusions",
+"difficulty": "Basic",
+"source_page": 44
+},
+{
+"id": "SYL_008",
+"question_en": "Statements:\nNo office is a palace.\nAll colleges are palaces.\n\nConclusions:\nI. All palaces are colleges.\nII. No college is an office.",
+"question_hi": "कथन:\nकोई कार्यालय महल नहीं है।\nसभी कॉलेज महल हैं।\n\nनिष्कर्ष:\nI. सभी महल कॉलेज हैं।\nII. कोई कॉलेज कार्यालय नहीं है।",
+"options": {
+"A": {
+"en": "If only conclusion I follows",
+"hi": "यदि केवल निष्कर्ष I अनुसरण करता है"
+},
+"B": {
+"en": "If only conclusion II follows",
+"hi": "यदि केवल निष्कर्ष II अनुसरण करता है"
+},
+"C": {
+"en": "If either conclusion I or II follows",
+"hi": "यदि या तो निष्कर्ष I या II अनुसरण करता है"
+},
+"D": {
+"en": "If neither conclusion I nor II follows",
+"hi": "यदि न तो निष्कर्ष I न ही II अनुसरण करता है"
+}
+},
+"correct_option": "B",
+"explanation_en": "Step 1: All colleges are inside palaces, and palaces have no relation with offices.\nStep 2: Conclusion I ('All palaces are colleges') is False because we cannot reverse 'All colleges are palaces'.\nStep 3: Conclusion II ('No college is an office') is True because colleges are completely inside palaces, which cannot touch offices.\nTherefore, only conclusion II follows.",
+"explanation_hi": "Step 1: सभी कॉलेज महल के अंदर हैं और महल का कार्यालय से कोई संबंध नहीं है।\nStep 2: निष्कर्ष I (सभी महल कॉलेज हैं) गलत है।\nStep 3: निष्कर्ष II (कोई कॉलेज कार्यालय नहीं है) सही है क्योंकि कॉलेज महल के अंदर है और कोई महल कार्यालय नहीं है।\nअतः केवल निष्कर्ष II अनुसरण करता है।",
+"exam_name": "IBPS Bank Clerk CWE",
+"exam_year": "2013",
+"exam_date": "14.12.2013",
+"shift": "Not mentioned",
+"question_type": "Type-1: Based on Two Conclusions",
+"difficulty": "Basic",
+"source_page": 48
+},
+{
+"id": "SYL_009",
+"question_en": "Statements:\nAll exams are tests.\nNo test is a question.\n\nConclusions:\nI. Atleast some exams are questions.\nII. No exam is a question.",
+"question_hi": "कथन:\nसभी एक्जाम टेस्ट हैं।\nकोई टेस्ट प्रश्न नहीं है।\n\nनिष्कर्ष:\nI. कम से कम कुछ एक्जाम प्रश्न हैं।\nII. कोई एक्जाम प्रश्न नहीं है।",
+"options": {
+"A": {
+"en": "If only conclusion I follows",
+"hi": "यदि केवल निष्कर्ष I अनुसरण करता है"
+},
+"B": {
+"en": "If only conclusion II follows",
+"hi": "यदि केवल निष्कर्ष II अनुसरण करता है"
+},
+"C": {
+"en": "If either conclusion I or II follows",
+"hi": "यदि या तो निष्कर्ष I या II अनुसरण करता है"
+},
+"D": {
+"en": "If neither conclusion I nor II follows",
+"hi": "यदि न तो निष्कर्ष I न ही II अनुसरण करता है"
+}
+},
+"correct_option": "B",
+"explanation_en": "Step 1: All exams are inside tests, and no test is a question.\nStep 2: Therefore, no exam can be a question (Conclusion II is True).\nStep 3: Conclusion I ('At least some exams are questions') is False.\nHence, only conclusion II follows.",
+"explanation_hi": "Step 1: सभी एक्जाम टेस्ट के अंदर हैं और कोई भी टेस्ट प्रश्न नहीं है।\nStep 2: इसलिए कोई भी एक्जाम प्रश्न नहीं हो सकता। निष्कर्ष II सही है।\nStep 3: निष्कर्ष I गलत है।\nअतः केवल निष्कर्ष II अनुसरण करता है।",
+"exam_name": "RBI Assistant Exam",
+"exam_year": "2012",
+"exam_date": "29.04.2012",
+"shift": "Not mentioned",
+"question_type": "Type-1: Based on Two Conclusions",
+"difficulty": "Basic",
+"source_page": 51
+},
+{
+"id": "SYL_010",
+"question_en": "Statements:\nAll sparrows are birds.\nNo bird is a reptile.\n\nConclusions:\nI. No sparrow is a reptile.\nII. Some reptiles are sparrows.",
+"question_hi": "कथन:\nसभी गौरैयाएं पक्षी हैं।\nकोई पक्षी सरीसृप नहीं है।\n\nनिष्कर्ष:\nI. कोई गौरैया सरीसृप नहीं है।\nII. कुछ सरीसृप गौरैयाएं हैं।",
+"options": {
+"A": {
+"en": "If only conclusion I follows",
+"hi": "यदि केवल निष्कर्ष I अनुसरण करता है"
+},
+"B": {
+"en": "If only conclusion II follows",
+"hi": "यदि केवल निष्कर्ष II अनुसरण करता है"
+},
+"C": {
+"en": "If either conclusion I or II follows",
+"hi": "यदि या तो निष्कर्ष I या II अनुसरण करता है"
+},
+"D": {
+"en": "If neither conclusion I nor II follows",
+"hi": "यदि न तो निष्कर्ष I न ही II अनुसरण करता है"
+}
+},
+"correct_option": "A",
+"explanation_en": "Step 1: All sparrows are inside birds, and birds have no overlap with reptiles.\nStep 2: Thus, no sparrow is a reptile (Conclusion I is True).\nStep 3: Conclusion II ('Some reptiles are sparrows') is False.\nTherefore, only conclusion I follows.",
+"explanation_hi": "Step 1: सभी गौरैया पक्षी के अंदर हैं और कोई पक्षी सरीसृप नहीं है।\nStep 2: इसका मतलब कोई गौरैया सरीसृप नहीं है। निष्कर्ष I सही है।\nStep 3: निष्कर्ष II गलत है।\nअतः केवल निष्कर्ष I अनुसरण करता है।",
+"exam_name": "SBI Associates Clerk Exam",
+"exam_year": "2012",
+"exam_date": "14.10.2012",
+"shift": "IInd Sitting",
+"question_type": "Type-1: Based on Two Conclusions",
+"difficulty": "Basic",
+"source_page": 55
+}
+]
+},
+{
+"set_number": 2,
+"set_title": "Set 2 - Either-Or, Neither-Nor & 3-Statement Syllogism",
+"difficulty": "Basic",
+"questions": [
+{
+"id": "SYL_011",
+"question_en": "Statements:\nSome flowers are plants.\nNo plant is a tree.\n\nConclusions:\nI. Some flowers are trees.\nII. No flower is a tree.",
+"question_hi": "कथन:\nकुछ फूल पौधे हैं।\nकोई पौधा पेड़ नहीं है।\n\nनिष्कर्ष:\nI. कुछ फूल पेड़ हैं।\nII. कोई फूल पेड़ नहीं है।",
+"options": {
+"A": {
+"en": "If only conclusion I follows",
+"hi": "यदि केवल निष्कर्ष I अनुसरण करता है"
+},
+"B": {
+"en": "If only conclusion II follows",
+"hi": "यदि केवल निष्कर्ष II अनुसरण करता है"
+},
+"C": {
+"en": "If either conclusion I or II follows",
+"hi": "यदि या तो निष्कर्ष I या II अनुसरण करता है"
+},
+"D": {
+"en": "If neither conclusion I nor II follows",
+"hi": "यदि न तो निष्कर्ष I न ही II अनुसरण करता है"
+}
+},
+"correct_option": "C",
+"explanation_en": "Step 1: Some flowers overlap with plants, and no plant is a tree.\nStep 2: While the common part of flowers and plants cannot be trees, the remaining part of flowers may or may not be trees. So both Conclusion I and II are individually False.\nStep 3: Both conclusions have the same elements (flowers, trees) and form a 'Some + No' complementary pair.\nTherefore, either conclusion I or II follows.",
+"explanation_hi": "Step 1: कुछ फूल पौधे हैं और कोई पौधा पेड़ नहीं है।\nStep 2: फूल और पेड़ के बीच कोई पक्का संबंध नहीं दिया है, इसलिए निष्कर्ष I और II अलग-अलग गलत हैं।\nStep 3: दोनों निष्कर्षों में एक ही शब्द (फूल, पेड़) हैं और यह 'कुछ + कोई नहीं' का पूरक जोड़ा (complementary pair) बनाते हैं।\nअतः या तो निष्कर्ष I या II अनुसरण करता है।",
+"exam_name": "LIC Apprentice Development Officer (ADO) Online Exam",
+"exam_year": "2015",
+"exam_date": "25.07.2015",
+"shift": "Not mentioned",
+"question_type": "Type-1: Based on Two Conclusions",
+"difficulty": "Basic",
+"source_page": 31
+},
+{
+"id": "SYL_012",
+"question_en": "Statements:\nSome rails are trains.\nSome rails are locals.\n\nConclusions:\nI. Atleast some trains are locals.\nII. No train is a local.",
+"question_hi": "कथन:\nकुछ रेल ट्रेन हैं।\nकुछ रेल स्थानीय हैं।\n\nनिष्कर्ष:\nI. कम से कम कुछ ट्रेन स्थानीय हैं।\nII. कोई ट्रेन स्थानीय नहीं है।",
+"options": {
+"A": {
+"en": "Either conclusion I or II follows",
+"hi": "या तो निष्कर्ष I या II अनुसरण करता है"
+},
+"B": {
+"en": "Neither conclusion I nor II follows",
+"hi": "न तो निष्कर्ष I न ही निष्कर्ष II अनुसरण करता है"
+},
+"C": {
+"en": "Only conclusion I follows",
+"hi": "केवल निष्कर्ष I अनुसरण करता है"
+},
+"D": {
+"en": "Only conclusion II follows",
+"hi": "केवल निष्कर्ष II अनुसरण करता है"
+}
+},
+"correct_option": "A",
+"explanation_en": "Step 1: Rails overlap with trains, and rails overlap with locals. No direct link is given between trains and locals.\nStep 2: Thus, individually both Conclusion I and Conclusion II are False.\nStep 3: Together they form a 'Some + No' complementary pair with the same elements (trains, locals).\nTherefore, either conclusion I or II follows.",
+"explanation_hi": "Step 1: रेल का कुछ भाग ट्रेन है और कुछ भाग स्थानीय है, लेकिन ट्रेन और स्थानीय में कोई सीधा संबंध नहीं है।\nStep 2: इसलिए दोनों निष्कर्ष अलग-अलग गलत हैं।\nStep 3: दोनों में एक ही तत्व (ट्रेन, स्थानीय) हैं और वे 'कुछ + कोई नहीं' का पूरक युग्म बनाते हैं।\nअतः या तो निष्कर्ष I या II अनुसरण करता है।",
+"exam_name": "SBI Associate Clerk (Assistant) Online Exam",
+"exam_year": "2015",
+"exam_date": "25.01.2015",
+"shift": "Not mentioned",
+"question_type": "Type-1: Based on Two Conclusions",
+"difficulty": "Basic",
+"source_page": 31
+},
+{
+"id": "SYL_013",
+"question_en": "Statements:\nSome jars are cans.\nNo can is a box.\n\nConclusions:\nI. No jar is a box.\nII. Some jars are boxes.",
+"question_hi": "कथन:\nकुछ जार कैन हैं।\nकोई कैन बक्सा नहीं है।\n\nनिष्कर्ष:\nI. कोई जार बक्सा नहीं है।\nII. कुछ जार बक्से हैं।",
+"options": {
+"A": {
+"en": "Either conclusion I or II follows",
+"hi": "या तो निष्कर्ष I या II अनुसरण करता है"
+},
+"B": {
+"en": "Neither conclusion I nor II follows",
+"hi": "न तो निष्कर्ष I न ही II अनुसरण करता है"
+},
+"C": {
+"en": "Only conclusion I follows",
+"hi": "केवल निष्कर्ष I अनुसरण करता है"
+},
+"D": {
+"en": "Only conclusion II follows",
+"hi": "केवल निष्कर्ष II अनुसरण करता है"
+}
+},
+"correct_option": "A",
+"explanation_en": "Step 1: Some jars are cans, and no can is a box.\nStep 2: We know some jars are not boxes, but we cannot definitely say whether 'No jar is a box' or 'Some jars are boxes'. Both are individually False.\nStep 3: Since both form a 'No + Some' complementary pair with the same subject and predicate, either conclusion I or II follows.",
+"explanation_hi": "Step 1: कुछ जार कैन हैं और कोई कैन बक्सा नहीं है।\nStep 2: जार और बक्से के बीच पक्का संबंध तय नहीं है, इसलिए दोनों निष्कर्ष अलग-अलग गलत हैं।\nStep 3: दोनों निष्कर्ष 'कोई नहीं + कुछ' का पूरक जोड़ा बनाते हैं।\nअतः या तो निष्कर्ष I या II अनुसरण करता है।",
+"exam_name": "SBI Associate Clerk (Assistant) Online Exam",
+"exam_year": "2015",
+"exam_date": "25.01.2015",
+"shift": "Not mentioned",
+"question_type": "Type-1: Based on Two Conclusions",
+"difficulty": "Basic",
+"source_page": 32
+},
+{
+"id": "SYL_014",
+"question_en": "Statements:\nSome bottles are waters.\nNo water is salt.\n\nConclusions:\nI. At least some bottles are not salt.\nII. At least some waters are bottles.",
+"question_hi": "कथन:\nकुछ बोतलें पानी हैं।\nकोई पानी नमक नहीं है।\n\nनिष्कर्ष:\nI. कम-से-कम कुछ बोतलें नमक नहीं हैं।\nII. कम-से-कम कुछ पानी बोतलें हैं।",
+"options": {
+"A": {
+"en": "If only conclusion I follows",
+"hi": "यदि केवल निष्कर्ष I अनुसरण करता है"
+},
+"B": {
+"en": "If only conclusion II follows",
+"hi": "यदि केवल निष्कर्ष II अनुसरण करता है"
+},
+"C": {
+"en": "If neither conclusion I nor II follows",
+"hi": "यदि न तो निष्कर्ष I न ही II अनुसरण करता है"
+},
+"D": {
+"en": "If both conclusion I and II follow",
+"hi": "यदि निष्कर्ष I और II दोनों अनुसरण करते हैं"
+}
+},
+"correct_option": "D",
+"explanation_en": "Step 1: Some bottles are waters, and no water is salt.\nStep 2: The part of bottles that is water can never be salt. Therefore, 'At least some bottles are not salt' (Conclusion I) is True.\nStep 3: From 'Some bottles are waters', it directly follows that 'At least some waters are bottles' (Conclusion II is True).\nHence, both conclusions I and II follow.",
+"explanation_hi": "Step 1: कुछ बोतलें पानी हैं और कोई पानी नमक नहीं है।\nStep 2: बोतल का जो हिस्सा पानी है, वह कभी नमक नहीं हो सकता। इसलिए निष्कर्ष I (कुछ बोतलें नमक नहीं हैं) सही है।\nStep 3: 'कुछ बोतलें पानी हैं' से यह भी सीधा सिद्ध होता है कि कुछ पानी बोतलें हैं। निष्कर्ष II भी सही है।\nअतः निष्कर्ष I और II दोनों अनुसरण करते हैं।",
+"exam_name": "RBI Asstt. Online Exam",
+"exam_year": "2014",
+"exam_date": "23.09.2014",
+"shift": "Not mentioned",
+"question_type": "Type-1: Based on Two Conclusions",
+"difficulty": "Basic",
+"source_page": 44
+},
+{
+"id": "SYL_015",
+"question_en": "Statements:\nAll planets are stars.\nAll meteors are planets.\nNo orbit is a star.\n\nConclusions:\nI. All meteors are stars.\nII. No planet is an orbit.",
+"question_hi": "कथन:\nसभी ग्रह तारे हैं।\nसभी उल्कापिंड ग्रह हैं।\nकोई कक्ष तारा नहीं है।\n\nनिष्कर्ष:\nI. सभी उल्कापिंड तारे हैं।\nII. कोई ग्रह कक्ष नहीं है।",
+"options": {
+"A": {
+"en": "If only conclusion I follows",
+"hi": "यदि केवल निष्कर्ष I अनुसरण करता है"
+},
+"B": {
+"en": "If only conclusion II follows",
+"hi": "यदि केवल निष्कर्ष II अनुसरण करता है"
+},
+"C": {
+"en": "If neither conclusion I nor II follows",
+"hi": "यदि न तो निष्कर्ष I न ही II अनुसरण करता है"
+},
+"D": {
+"en": "If both conclusion I and II follow",
+"hi": "यदि निष्कर्ष I और II दोनों अनुसरण करते हैं"
+}
+},
+"correct_option": "D",
+"explanation_en": "Step 1: Meteors are inside planets, planets are inside stars, and no star is an orbit.\nStep 2: Since meteors lie inside planets which lie inside stars, all meteors are stars (Conclusion I is True).\nStep 3: Since planets lie inside stars and no star is an orbit, no planet is an orbit (Conclusion II is True).\nTherefore, both conclusions I and II follow.",
+"explanation_hi": "Step 1: सभी उल्कापिंड ग्रह के अंदर हैं, सभी ग्रह तारे के अंदर हैं, और कोई कक्ष तारा नहीं है।\nStep 2: उल्कापिंड ग्रह के अंदर और ग्रह तारे के अंदर होने के कारण सभी उल्कापिंड तारे हैं (निष्कर्ष I सही है)।\nStep 3: चूँकि कोई तारा कक्ष नहीं है, इसलिए तारे के अंदर आने वाला कोई ग्रह भी कक्ष नहीं हो सकता (निष्कर्ष II सही है)।\nअतः दोनों निष्कर्ष I और II अनुसरण करते हैं।",
+"exam_name": "IBPS RRBs Office Assistant Online Exam",
+"exam_year": "2013",
+"exam_date": "29.09.2013",
+"shift": "Not mentioned",
+"question_type": "Type-1: Based on Two Conclusions",
+"difficulty": "Basic",
+"source_page": 47
+},
+{
+"id": "SYL_016",
+"question_en": "Statements:\nAll kites are birds.\nAll aeroplanes are kites.\nNo bird is a fish.\n\nConclusions:\nI. No fish is a kite.\nII. All aeroplanes are birds.",
+"question_hi": "कथन:\nसभी काइट्स पक्षी हैं।\nसभी वायुयान काइट हैं।\nकोई पक्षी मछली नहीं है।\n\nनिष्कर्ष:\nI. कोई मछली काइट नहीं है।\nII. सभी वायुयान पक्षी हैं।",
+"options": {
+"A": {
+"en": "If only conclusion I follows",
+"hi": "यदि केवल निष्कर्ष I अनुसरण करता है"
+},
+"B": {
+"en": "If only conclusion II follows",
+"hi": "यदि केवल निष्कर्ष II अनुसरण करता है"
+},
+"C": {
+"en": "If neither conclusion I nor II follows",
+"hi": "यदि न तो निष्कर्ष I न ही II अनुसरण करता है"
+},
+"D": {
+"en": "If both conclusion I and II follow",
+"hi": "यदि निष्कर्ष I और II दोनों अनुसरण करते हैं"
+}
+},
+"correct_option": "D",
+"explanation_en": "Step 1: Aeroplanes are inside kites, kites are inside birds, and no bird is a fish.\nStep 2: Since no bird is a fish and all kites are birds, no fish can be a kite (Conclusion I is True).\nStep 3: Since aeroplanes are inside kites and kites are inside birds, all aeroplanes are birds (Conclusion II is True).\nTherefore, both conclusions I and II follow.",
+"explanation_hi": "Step 1: सभी वायुयान काइट के अंदर हैं, सभी काइट पक्षी के अंदर हैं, और कोई पक्षी मछली नहीं है।\nStep 2: जब कोई पक्षी मछली नहीं है, तो पक्षी के अंदर आने वाले काइट भी मछली नहीं हो सकते (निष्कर्ष I सही है)।\nStep 3: सभी वायुयान काइट हैं और सभी काइट पक्षी हैं, इसलिए सभी वायुयान पक्षी हैं (निष्कर्ष II सही है)।\nअतः निष्कर्ष I और II दोनों अनुसरण करते हैं।",
+"exam_name": "SBI Assistant & Stenographer Clerk Exam",
+"exam_year": "2012",
+"exam_date": "03.06.2012",
+"shift": "Ist Sitting",
+"question_type": "Type-1: Based on Two Conclusions",
+"difficulty": "Basic",
+"source_page": 52
+},
+{
+"id": "SYL_017",
+"question_en": "Statements:\nNo corner is a side.\nAll sides are ends.\n\nConclusions:\nI. No end is a corner.\nII. All ends are sides.",
+"question_hi": "कथन:\nकोई कॉर्नर साइड नहीं है।\nसभी साइड्स एंड्स हैं।\n\nनिष्कर्ष:\nI. कोई एंड कॉर्नर नहीं है।\nII. सभी एंड्स साइड हैं।",
+"options": {
+"A": {
+"en": "If only conclusion I follows",
+"hi": "यदि केवल निष्कर्ष I अनुसरण करता है"
+},
+"B": {
+"en": "If only conclusion II follows",
+"hi": "यदि केवल निष्कर्ष II अनुसरण करता है"
+},
+"C": {
+"en": "If either conclusion I or II follows",
+"hi": "यदि या तो निष्कर्ष I या II अनुसरण करता है"
+},
+"D": {
+"en": "If neither conclusion I nor II follows",
+"hi": "यदि न तो निष्कर्ष I न ही II अनुसरण करता है"
+}
+},
+"correct_option": "D",
+"explanation_en": "Step 1: All sides are inside ends, and no corner is a side.\nStep 2: The part of ends outside sides can still overlap with corners. So 'No end is a corner' (Conclusion I) is False.\nStep 3: 'All sides are ends' does not imply 'All ends are sides' (Conclusion II is False).\nTherefore, neither conclusion I nor II follows.",
+"explanation_hi": "Step 1: सभी साइड्स 'एंड्स' के अंदर हैं और कोई कॉर्नर साइड नहीं है।\nStep 2: एंड्स का वह हिस्सा जो साइड के बाहर है, वह कॉर्नर हो सकता है। इसलिए निष्कर्ष I गलत है।\nStep 3: सभी साइड्स एंड्स हैं, लेकिन सभी एंड्स साइड हों यह ज़रूरी नहीं। इसलिए निष्कर्ष II भी गलत है।\nअतः न तो निष्कर्ष I न ही II अनुसरण करता है।",
+"exam_name": "SBI Assistant & Stenographer Clerk Exam",
+"exam_year": "2012",
+"exam_date": "03.06.2012",
+"shift": "IInd Sitting",
+"question_type": "Type-1: Based on Two Conclusions",
+"difficulty": "Medium",
+"source_page": 53
+},
+{
+"id": "SYL_018",
+"question_en": "Statements:\nSome gates are doors.\nNo gate is window.\n\nConclusions:\nI. No door is window.\nII. Some doors are definitely not window.",
+"question_hi": "कथन:\nकुछ गेट दरवाजे हैं।\nकोई गेट खिड़की नहीं है।\n\nनिष्कर्ष:\nI. कोई दरवाजा खिड़की नहीं है।\nII. कुछ दरवाजे निश्चित रूप से खिड़कियाँ नहीं हैं।",
+"options": {
+"A": {
+"en": "If only conclusion I follows",
+"hi": "यदि केवल निष्कर्ष I अनुसरण करता है"
+},
+"B": {
+"en": "If only conclusion II follows",
+"hi": "यदि केवल निष्कर्ष II अनुसरण करता है"
+},
+"C": {
+"en": "If either conclusion I or II follows",
+"hi": "यदि या तो निष्कर्ष I या II अनुसरण करता है"
+},
+"D": {
+"en": "If neither conclusion I nor II follows",
+"hi": "यदि न तो निष्कर्ष I न ही II अनुसरण करता है"
+}
+},
+"correct_option": "B",
+"explanation_en": "Step 1: Some gates are doors, and no gate is a window.\nStep 2: The remaining doors (which are not gates) may be windows, so 'No door is window' (Conclusion I) is False.\nStep 3: The part of doors that overlaps with gates can never be a window, so 'Some doors are definitely not window' (Conclusion II) is True.\nTherefore, only conclusion II follows.",
+"explanation_hi": "Step 1: कुछ गेट दरवाजे हैं और कोई गेट खिड़की नहीं है।\nStep 2: बाकी बचे दरवाजे खिड़की हो सकते हैं, इसलिए निष्कर्ष I (कोई दरवाजा खिड़की नहीं है) गलत है।\nStep 3: दरवाजों का जो हिस्सा गेट है, वह कभी खिड़की नहीं हो सकता। इसलिए निष्कर्ष II (कुछ दरवाजे निश्चित रूप से खिड़कियाँ नहीं हैं) सही है।\nअतः केवल निष्कर्ष II अनुसरण करता है।",
+"exam_name": "IBPS Bank Clerk CWE",
+"exam_year": "2012",
+"exam_date": "16.12.2012",
+"shift": "Not mentioned",
+"question_type": "Type-1: Based on Two Conclusions",
+"difficulty": "Medium",
+"source_page": 58
+},
+{
+"id": "SYL_019",
+"question_en": "Statements:\nSome glasses are metals.\nSome liquids are metals.\n\nConclusions:\nI. No liquid is glass.\nII. Atleast some glasses are liquids.",
+"question_hi": "कथन:\nकुछ शीशे धातुएं हैं।\nकुछ द्रव धातुएं हैं।\n\nनिष्कर्ष:\nI. कोई द्रव शीशा नहीं है।\nII. कम से कम कुछ शीशे द्रव हैं।",
+"options": {
+"A": {
+"en": "If only conclusion I follows",
+"hi": "यदि केवल निष्कर्ष I अनुसरण करता है"
+},
+"B": {
+"en": "If only conclusion II follows",
+"hi": "यदि केवल निष्कर्ष II अनुसरण करता है"
+},
+"C": {
+"en": "If either conclusion I or II follows",
+"hi": "यदि या तो निष्कर्ष I या II अनुसरण करता है"
+},
+"D": {
+"en": "If neither conclusion I nor II follows",
+"hi": "यदि न तो निष्कर्ष I न ही II अनुसरण करता है"
+}
+},
+"correct_option": "C",
+"explanation_en": "Step 1: Glasses overlap with metals, and liquids overlap with metals. There is no definite relation between glasses and liquids.\nStep 2: Individually, both Conclusion I and Conclusion II are False.\nStep 3: Both contain the same terms (liquid, glass) and form a 'No + Some' complementary pair.\nTherefore, either conclusion I or II follows.",
+"explanation_hi": "Step 1: कुछ शीशे धातु हैं और कुछ द्रव धातु हैं, लेकिन शीशे और द्रव में कोई सीधा संबंध नहीं दिया गया है।\nStep 2: इसलिए दोनों निष्कर्ष अलग-अलग गलत हैं।\nStep 3: दोनों निष्कर्षों में एक ही तत्व (द्रव, शीशा) हैं और वे 'कोई नहीं + कुछ' का पूरक जोड़ा बनाते हैं।\nअतः या तो निष्कर्ष I या II अनुसरण करता है।",
+"exam_name": "IBPS Bank Clerk CWE",
+"exam_year": "2011",
+"exam_date": "27.11.2011",
+"shift": "West Zone, IInd Sitting",
+"question_type": "Type-1: Based on Two Conclusions",
+"difficulty": "Medium",
+"source_page": 65
+},
+{
+"id": "SYL_020",
+"question_en": "Statements:\nNo holiday is vacations.\nSome vacations are trips.\n\nConclusions:\nI. No trip is a holiday.\nII. Some holiday are definitely not trips.",
+"question_hi": "कथन:\nकोई छुट्टी अवकाश नहीं है।\nकुछ अवकाश सैरें हैं।\n\nनिष्कर्ष:\nI. कोई सैर छुट्टी नहीं है।\nII. कुछ छुट्टियाँ निश्चित रूप से सैरें नहीं हैं।",
+"options": {
+"A": {
+"en": "If only conclusion I follows",
+"hi": "यदि केवल निष्कर्ष I अनुसरण करता है"
+},
+"B": {
+"en": "If only conclusion II follows",
+"hi": "यदि केवल निष्कर्ष II अनुसरण करता है"
+},
+"C": {
+"en": "If either conclusion I or II follows",
+"hi": "यदि या तो निष्कर्ष I या II अनुसरण करता है"
+},
+"D": {
+"en": "If neither conclusion I nor II follows",
+"hi": "यदि न तो निष्कर्ष I न ही II अनुसरण करता है"
+}
+},
+"correct_option": "D",
+"explanation_en": "Step 1: Holiday and vacations have no overlap. Some vacations are trips.\nStep 2: While some trips (those that are vacations) are not holidays, other trips can be holidays. So Conclusion I is False.\nStep 3: All holidays could completely lie inside the non-vacation part of trips. Thus, 'Some holiday are definitely not trips' (Conclusion II) is False.\nTherefore, neither conclusion I nor II follows.",
+"explanation_hi": "Step 1: कोई छुट्टी अवकाश नहीं है और कुछ अवकाश सैर हैं।\nStep 2: कुछ सैर छुट्टी हो सकती हैं, इसलिए निष्कर्ष I (कोई सैर छुट्टी नहीं है) गलत है।\nStep 3: सभी छुट्टियाँ सैर के अंदर आ सकती हैं (सिर्फ़ अवकाश से अलग रहनी चाहिए)। इसलिए निष्कर्ष II भी गलत है।\nअतः न तो निष्कर्ष I न ही II अनुसरण करता है।",
+"exam_name": "IBPS Bank Clerk CWE",
+"exam_year": "2011",
+"exam_date": "04.12.2011",
+"shift": "Eastern Zone, Ist Sitting",
+"question_type": "Type-1: Based on Two Conclusions",
+"difficulty": "Medium",
+"source_page": 69
+}
+]
+},
+{
+"set_number": 3,
+"set_title": "Set 3 - Modern Banking Syllogism ('Only a few' & Possibility)",
+"difficulty": "Medium",
+"questions": [
+{
+"id": "SYL_021",
+"question_en": "Statements:\nOnly a few pencil is pen.\nSome pen is eraser.\nNo eraser is sharpener.\n\nConclusions:\nI. All sharpener can be pencil.\nII. Some pen is sharpener.",
+"question_hi": "कथन:\nकेवल कुछ पेंसिल पेन हैं।\nकुछ पेन इरेजर हैं।\nकोई इरेजर शार्पनर नहीं है।\n\nनिष्कर्ष:\nI. सभी शार्पनर पेंसिल हो सकते हैं।\nII. कुछ पेन शार्पनर हैं।",
+"options": {
+"A": {
+"en": "Only conclusion I follows",
+"hi": "केवल निष्कर्ष I अनुसरण करता है"
+},
+"B": {
+"en": "Only conclusion II follows",
+"hi": "केवल निष्कर्ष II अनुसरण करता है"
+},
+"C": {
+"en": "Both conclusion I and II follow",
+"hi": "I और II दोनों निष्कर्ष अनुसरण करते हैं"
+},
+"D": {
+"en": "Neither conclusion I nor II follows",
+"hi": "न तो निष्कर्ष I न ही II अनुसरण करता है"
+}
+},
+"correct_option": "A",
+"explanation_en": "Step 1: 'Only a few pencil is pen' means some pencil are pen and some pencil are not pen. Some pen is eraser, and no eraser is sharpener.\nStep 2: There is no negative restriction between sharpener and pencil, so all sharpener can be inside pencil. Conclusion I (possibility) is True.\nStep 3: There is no definite overlap between pen and sharpener, so Conclusion II is False.\nTherefore, only conclusion I follows.",
+"explanation_hi": "Step 1: 'केवल कुछ पेंसिल पेन हैं' का मतलब कुछ पेंसिल पेन हैं और कुछ नहीं हैं। कुछ पेन इरेजर हैं और कोई इरेजर शार्पनर नहीं है।\nStep 2: शार्पनर और पेंसिल के बीच कोई रोक नहीं है, इसलिए सभी शार्पनर पेंसिल होने की संभावना सही है (निष्कर्ष I सही)।\nStep 3: पेन और शार्पनर के बीच कोई पक्का संबंध नहीं है, इसलिए निष्कर्ष II गलत है।\nअतः केवल निष्कर्ष I अनुसरण करता है।",
+"exam_name": "IBPS RRB PO Pre",
+"exam_year": "2021",
+"exam_date": "Not mentioned",
+"shift": "Not mentioned",
+"question_type": "Type-1: Based on Two Conclusions",
+"difficulty": "Medium",
+"source_page": 1
+},
+{
+"id": "SYL_022",
+"question_en": "Statements:\nSome liquids are juice.\nOnly few juice are shakes.\nAll shakes are smoothies.\n\nConclusions:\nI. Some liquids are smoothie.\nII. All juice being shakes is a possibility.",
+"question_hi": "कथन:\nकुछ लिक्विड जूस हैं।\nकेवल कुछ जूस शेक हैं।\nसभी शेक स्मूदी हैं।\n\nनिष्कर्ष:\nI. कुछ लिक्विड स्मूदी हैं।\nII. सभी जूस के शेक होने की संभावना है।",
+"options": {
+"A": {
+"en": "None follows",
+"hi": "कोई अनुसरण नहीं करता है"
+},
+"B": {
+"en": "Either I or II follows",
+"hi": "या तो I या II अनुसरण करता है"
+},
+"C": {
+"en": "Only II follows",
+"hi": "केवल II अनुसरण करता है"
+},
+"D": {
+"en": "Only I follows",
+"hi": "केवल I अनुसरण करता है"
+}
+},
+"correct_option": "A",
+"explanation_en": "Step 1: Some liquids are juice; 'Only a few juice are shakes' means some juice are shakes AND some juice are definitely not shakes; all shakes are smoothies.\nStep 2: There is no definite connection between liquids and smoothies, so Conclusion I is False.\nStep 3: Because some juice are definitely not shakes, all juice can never be shakes. So Conclusion II is False.\nTherefore, none follows.",
+"explanation_hi": "Step 1: कुछ लिक्विड जूस हैं। 'केवल कुछ जूस शेक हैं' का मतलब कुछ जूस शेक हैं और कुछ जूस शेक नहीं हैं। सभी शेक स्मूदी हैं।\nStep 2: लिक्विड और स्मूदी में कोई सीधा संबंध नहीं है, इसलिए निष्कर्ष I गलत है।\nStep 3: चूँकि कुछ जूस निश्चित रूप से शेक नहीं हैं, इसलिए सभी जूस के शेक होने की संभावना गलत है (निष्कर्ष II गलत)।\nअतः कोई भी निष्कर्ष अनुसरण नहीं करता है।",
+"exam_name": "SBI Clerk Prelims",
+"exam_year": "2021",
+"exam_date": "Not mentioned",
+"shift": "Not mentioned",
+"question_type": "Type-1: Based on Two Conclusions",
+"difficulty": "Medium",
+"source_page": 2
+},
+{
+"id": "SYL_023",
+"question_en": "Statements:\nOnly a few Sea are River.\nAll River are Water bodies.\n\nConclusions:\nI. Some sea are water bodies.\nII. All sea are river.",
+"question_hi": "कथन:\nकेवल कुछ समुद्र नदी हैं।\nसभी नदी जल निकाय हैं।\n\nनिष्कर्ष:\nI. कुछ समुद्र जल निकाय हैं।\nII. सभी समुद्र नदी हैं।",
+"options": {
+"A": {
+"en": "Both I and II follow",
+"hi": "I और II दोनों अनुसरण करते हैं"
+},
+"B": {
+"en": "Neither I nor II follows",
+"hi": "न तो I न ही II अनुसरण करता है"
+},
+"C": {
+"en": "Either I or II follows",
+"hi": "या तो I या II अनुसरण करता है"
+},
+"D": {
+"en": "Only I follows",
+"hi": "केवल I अनुसरण करता है"
+}
+},
+"correct_option": "D",
+"explanation_en": "Step 1: 'Only a few Sea are River' implies some Sea are River and some Sea are not River. All River are Water bodies.\nStep 2: Since some Sea are River and all River are Water bodies, some Sea are definitely Water bodies (Conclusion I is True).\nStep 3: Since some Sea are not River, 'All sea are river' (Conclusion II) is False.\nTherefore, only I follows.",
+"explanation_hi": "Step 1: केवल कुछ समुद्र नदी हैं (यानी कुछ समुद्र नदी हैं और कुछ नहीं हैं) और सभी नदी जल निकाय हैं।\nStep 2: जो समुद्र नदी हैं, वे जल निकाय भी होंगे। इसलिए निष्कर्ष I (कुछ समुद्र जल निकाय हैं) सही है।\nStep 3: चूँकि केवल कुछ ही समुद्र नदी हैं, इसलिए सभी समुद्र नदी नहीं हो सकते (निष्कर्ष II गलत)।\nअतः केवल निष्कर्ष I अनुसरण करता है।",
+"exam_name": "SBI Clerk Prelims",
+"exam_year": "2021",
+"exam_date": "Not mentioned",
+"shift": "Not mentioned",
+"question_type": "Type-1: Based on Two Conclusions",
+"difficulty": "Medium",
+"source_page": 3
+},
+{
+"id": "SYL_024",
+"question_en": "Statements:\nAll Tiles are Floors.\nOnly a few Floors are Paint.\n\nConclusions:\nI. Some Tiles are Paint.\nII. No Tiles are Paint.",
+"question_hi": "कथन:\nसभी टाइलें फ्लोर हैं।\nकेवल कुछ फ्लोर पेंट हैं।\n\nनिष्कर्ष:\nI. कुछ टाइलें पेंट हैं।\nII. कोई टाइल पेंट नहीं है।",
+"options": {
+"A": {
+"en": "Only I follows",
+"hi": "केवल I अनुसरण करता है"
+},
+"B": {
+"en": "Only II follows",
+"hi": "केवल II अनुसरण करता है"
+},
+"C": {
+"en": "Both I and II follow",
+"hi": "I और II दोनों अनुसरण करते हैं"
+},
+"D": {
+"en": "Either I or II follows",
+"hi": "या तो I या II अनुसरण करता है"
+}
+},
+"correct_option": "D",
+"explanation_en": "Step 1: All Tiles are inside Floors. Only a few Floors are Paint.\nStep 2: There is no definite relation between Tiles and Paint; Tiles may or may not overlap with Paint. So both Conclusion I and II are individually False.\nStep 3: Together they form a 'Some + No' complementary pair with the same elements (Tiles, Paint).\nTherefore, either I or II follows.",
+"explanation_hi": "Step 1: सभी टाइलें फ्लोर के अंदर हैं और केवल कुछ फ्लोर पेंट हैं।\nStep 2: टाइल और पेंट के बीच कोई पक्का संबंध नहीं दिया है, इसलिए दोनों निष्कर्ष अलग-अलग गलत हैं।\nStep 3: दोनों निष्कर्ष 'कुछ + कोई नहीं' का पूरक जोड़ा बनाते हैं।\nअतः या तो निष्कर्ष I या II अनुसरण करता है।",
+"exam_name": "IBPS RRB Clerk Pre",
+"exam_year": "2021",
+"exam_date": "Not mentioned",
+"shift": "Not mentioned",
+"question_type": "Type-1: Based on Two Conclusions",
+"difficulty": "Medium",
+"source_page": 4
+},
+{
+"id": "SYL_025",
+"question_en": "Statements:\nI. Some tables are chairs.\nII. Only a few chairs are bed.\n\nConclusions:\nI. Some chairs are bed.\nII. Some chairs are not bed.",
+"question_hi": "कथन:\nI. कुछ मेज कुर्सियाँ हैं।\nII. केवल कुछ कुर्सियाँ बेड हैं।\n\nनिष्कर्ष:\nI. कुछ कुर्सियाँ बेड हैं।\nII. कुछ कुर्सियाँ बेड नहीं हैं।",
+"options": {
+"A": {
+"en": "Only conclusion I follows",
+"hi": "केवल निष्कर्ष I अनुसरण करता है"
+},
+"B": {
+"en": "Only conclusion II follows",
+"hi": "केवल निष्कर्ष II अनुसरण करता है"
+},
+"C": {
+"en": "Either conclusion I or II follows",
+"hi": "या तो निष्कर्ष I या II अनुसरण करता है"
+},
+"D": {
+"en": "Both conclusion I and II follow",
+"hi": "निष्कर्ष I और II दोनों अनुसरण करते हैं"
+}
+},
+"correct_option": "D",
+"explanation_en": "Step 1: By definition in syllogism, 'Only a few A are B' means BOTH 'Some A are B' and 'Some A are not B'.\nStep 2: From 'Only a few chairs are bed', Conclusion I ('Some chairs are bed') is True.\nStep 3: Conclusion II ('Some chairs are not bed') is also True.\nTherefore, both conclusions I and II follow.",
+"explanation_hi": "Step 1: न्याय निगमन के नियम के अनुसार 'केवल कुछ A, B हैं' का अर्थ होता है — 'कुछ A, B हैं' और 'कुछ A, B नहीं हैं' दोनों सत्य हैं।\nStep 2: कथन 'केवल कुछ कुर्सियाँ बेड हैं' से निष्कर्ष I (कुछ कुर्सियाँ बेड हैं) सही है।\nStep 3: इसी कथन से निष्कर्ष II (कुछ कुर्सियाँ बेड नहीं हैं) भी सही है।\nअतः निष्कर्ष I और II दोनों अनुसरण करते हैं।",
+"exam_name": "IBPS RRB Clerk Pre",
+"exam_year": "2021",
+"exam_date": "Not mentioned",
+"shift": "Not mentioned",
+"question_type": "Type-1: Based on Two Conclusions",
+"difficulty": "Medium",
+"source_page": 4
+},
+{
+"id": "SYL_026",
+"question_en": "Statements:\nNo Page is Paper.\nAll Paper is Note.\nOnly a few Note is Board.\n\nConclusions:\nI. Some Note is not Page.\nII. Some Board is Paper.",
+"question_hi": "कथन:\nकोई पेज, पेपर नहीं है।\nसभी पेपर, नोट हैं।\nकेवल कुछ नोट, बोर्ड हैं।\n\nनिष्कर्ष:\nI. कुछ नोट, पेज नहीं हैं।\nII. कुछ बोर्ड, पेपर हैं।",
+"options": {
+"A": {
+"en": "Only I follows",
+"hi": "केवल I अनुसरण करता है"
+},
+"B": {
+"en": "Only II follows",
+"hi": "केवल II अनुसरण करता है"
+},
+"C": {
+"en": "Either I or II follows",
+"hi": "या तो I या II अनुसरण करता है"
+},
+"D": {
+"en": "Neither I nor II follows",
+"hi": "न तो I न ही II अनुसरण करता है"
+}
+},
+"correct_option": "A",
+"explanation_en": "Step 1: All Paper is inside Note, and no Page is Paper.\nStep 2: The part of Note that consists of Paper can never be Page. Hence, 'Some Note is not Page' (Conclusion I) is True.\nStep 3: There is no definite relation between Board and Paper, so Conclusion II is False.\nTherefore, only I follows.",
+"explanation_hi": "Step 1: सभी पेपर 'नोट' के अंदर हैं और कोई पेज पेपर नहीं है।\nStep 2: नोट का वह हिस्सा जो पेपर है, कभी पेज नहीं हो सकता। इसलिए निष्कर्ष I (कुछ नोट, पेज नहीं हैं) सही है।\nStep 3: बोर्ड और पेपर के बीच कोई पक्का संबंध नहीं है, इसलिए निष्कर्ष II गलत है।\nअतः केवल निष्कर्ष I अनुसरण करता है।",
+"exam_name": "IBPS PO Pre",
+"exam_year": "2020",
+"exam_date": "Not mentioned",
+"shift": "Not mentioned",
+"question_type": "Type-1: Based on Two Conclusions",
+"difficulty": "Medium",
+"source_page": 5
+},
+{
+"id": "SYL_027",
+"question_en": "Statements:\nNo Part is Cart.\nAll Cart is Board.\nNo Board is Gun.\n\nConclusions:\nI. Some Board is not Part.\nII. No Gun is Part.",
+"question_hi": "कथन:\nकोई पार्ट, कार्ट नहीं है।\nसभी कार्ट, बोर्ड हैं।\nकोई बोर्ड, गन नहीं है।\n\nनिष्कर्ष:\nI. कुछ बोर्ड, पार्ट नहीं हैं।\nII. कोई गन, पार्ट नहीं है।",
+"options": {
+"A": {
+"en": "Only I follows",
+"hi": "केवल I अनुसरण करता है"
+},
+"B": {
+"en": "Only II follows",
+"hi": "केवल II अनुसरण करता है"
+},
+"C": {
+"en": "Either I or II follows",
+"hi": "या तो I या II अनुसरण करता है"
+},
+"D": {
+"en": "Neither I nor II follows",
+"hi": "न तो I न ही II अनुसरण करता है"
+}
+},
+"correct_option": "A",
+"explanation_en": "Step 1: All Cart is inside Board, and no Part is Cart.\nStep 2: The part of Board that is Cart can never be Part. Therefore, 'Some Board is not Part' (Conclusion I) is True.\nStep 3: There is no direct negative relation between Gun and Part; they may overlap. So Conclusion II is False.\nHence, only I follows.",
+"explanation_hi": "Step 1: सभी कार्ट बोर्ड के अंदर हैं और कोई पार्ट कार्ट नहीं है।\nStep 2: बोर्ड का जो हिस्सा कार्ट है, वह कभी पार्ट नहीं हो सकता। इसलिए निष्कर्ष I (कुछ बोर्ड, पार्ट नहीं हैं) सही है।\nStep 3: गन और पार्ट के बीच कोई सीधा मनाही नहीं है, इसलिए निष्कर्ष II गलत है।\nअतः केवल निष्कर्ष I अनुसरण करता है।",
+"exam_name": "SBI PO Pre",
+"exam_year": "2020",
+"exam_date": "Not mentioned",
+"shift": "Not mentioned",
+"question_type": "Type-1: Based on Two Conclusions",
+"difficulty": "Medium",
+"source_page": 6
+},
+{
+"id": "SYL_028",
+"question_en": "Statements:\nAll Benches are Table.\nNo Bench is Hut.\nOnly a few Table are Chair.\n\nConclusions:\nI. Some Chair are not Table.\nII. Some Table are not Hut.",
+"question_hi": "कथन:\nसभी बेंच, मेज हैं।\nकोई बेंच, झोपड़ी नहीं है।\nकेवल कुछ मेज, कुर्सी हैं।\n\nनिष्कर्ष:\nI. कुछ कुर्सियां, मेज नहीं हैं।\nII. कुछ मेज, झोपड़ी नहीं हैं।",
+"options": {
+"A": {
+"en": "Only I follows",
+"hi": "केवल I अनुसरण करता है"
+},
+"B": {
+"en": "Only II follows",
+"hi": "केवल II अनुसरण करता है"
+},
+"C": {
+"en": "Either I or II follows",
+"hi": "या तो I या II अनुसरण करता है"
+},
+"D": {
+"en": "Both I and II follow",
+"hi": "I और II दोनों अनुसरण करते हैं"
+}
+},
+"correct_option": "B",
+"explanation_en": "Step 1: 'Only a few Table are Chair' means some Table are not Chair, NOT 'Some Chair are not Table' (all Chair can still be inside Table). So Conclusion I is False.\nStep 2: All Benches are inside Table and no Bench is Hut. Thus, the Bench portion of Table is definitely not Hut. Conclusion II is True.\nTherefore, only II follows.",
+"explanation_hi": "Step 1: 'केवल कुछ मेज कुर्सी हैं' का मतलब कुछ मेज कुर्सी नहीं हैं, लेकिन सभी कुर्सियाँ मेज के अंदर आ सकती हैं। इसलिए निष्कर्ष I गलत है।\nStep 2: सभी बेंच मेज के अंदर हैं और कोई बेंच झोपड़ी नहीं है। अतः मेज का जो हिस्सा बेंच है, वह झोपड़ी नहीं है। निष्कर्ष II सही है।\nअतः केवल निष्कर्ष II अनुसरण करता है।",
+"exam_name": "IBPS Clerk Pre",
+"exam_year": "2020",
+"exam_date": "Not mentioned",
+"shift": "Not mentioned",
+"question_type": "Type-1: Based on Two Conclusions",
+"difficulty": "Medium",
+"source_page": 8
+},
+{
+"id": "SYL_029",
+"question_en": "Statements:\nA few computers are type-writers.\nOnly a few type-writers are laptops.\n\nConclusions:\nI. All laptops being type-writers is a possibility.\nII. All computers being laptop is a possibility.",
+"question_hi": "कथन:\nकुछ कंप्यूटर, टाइप-राइटर्स हैं।\nकेवल कुछ टाइप-राइटर्स, लैपटॉप हैं।\n\nनिष्कर्ष:\nI. सभी लैपटॉप के टाइप-राइटर्स होने की संभावना है।\nII. सभी कंप्यूटर के लैपटॉप होने की संभावना है।",
+"options": {
+"A": {
+"en": "If only conclusion I follows",
+"hi": "यदि केवल निष्कर्ष I अनुसरण करता है"
+},
+"B": {
+"en": "If only conclusion II follows",
+"hi": "यदि केवल निष्कर्ष II अनुसरण करता है"
+},
+"C": {
+"en": "If neither conclusion I nor II follows",
+"hi": "यदि न तो निष्कर्ष I न ही II अनुसरण करता है"
+},
+"D": {
+"en": "If both conclusions I and II follow",
+"hi": "यदि दोनों निष्कर्ष I और II अनुसरण करते हैं"
+}
+},
+"correct_option": "D",
+"explanation_en": "Step 1: 'Only a few type-writers are laptops' restricts all type-writers from being laptops, but does NOT restrict all laptops from being inside type-writers. Thus, Conclusion I is True.\nStep 2: There is no negative relation between computers and laptops, so all computers can be inside laptops. Conclusion II is True.\nTherefore, both conclusions I and II follow.",
+"explanation_hi": "Step 1: 'केवल कुछ टाइप-राइटर्स लैपटॉप हैं' में सभी टाइप-राइटर्स लैपटॉप नहीं हो सकते, लेकिन सभी लैपटॉप टाइप-राइटर्स के अंदर हो सकते हैं। इसलिए निष्कर्ष I सही है।\nStep 2: कंप्यूटर और लैपटॉप के बीच कोई नकारात्मक संबंध नहीं है, इसलिए सभी कंप्यूटर के लैपटॉप होने की संभावना सही है (निष्कर्ष II सही)।\nअतः दोनों निष्कर्ष I और II अनुसरण करते हैं।",
+"exam_name": "IBPS Clerk Pre",
+"exam_year": "2019",
+"exam_date": "Not mentioned",
+"shift": "Not mentioned",
+"question_type": "Type-1: Based on Two Conclusions",
+"difficulty": "Medium",
+"source_page": 13
+},
+{
+"id": "SYL_030",
+"question_en": "Statements:\nAll cotton are linens.\nNo linen is a silk.\nAll silk are dresses.\n\nConclusions:\nI. All cotton can never be silk.\nII. All linens being dresses is a possibility.",
+"question_hi": "कथन:\nसभी कॉटन, लिनेन हैं।\nकोई लिनेन, सिल्क नहीं है।\nसभी सिल्क, ड्रेसेज हैं।\n\nनिष्कर्ष:\nI. सभी कॉटन कभी भी सिल्क नहीं हो सकते हैं।\nII. सभी लिनेन के ड्रेसेज होने की संभावना है।",
+"options": {
+"A": {
+"en": "If only conclusion I follows",
+"hi": "यदि केवल निष्कर्ष I अनुसरण करता है"
+},
+"B": {
+"en": "If only conclusion II follows",
+"hi": "यदि केवल निष्कर्ष II अनुसरण करता है"
+},
+"C": {
+"en": "If neither conclusion I nor II follows",
+"hi": "यदि न तो निष्कर्ष I न ही II अनुसरण करता है"
+},
+"D": {
+"en": "If both conclusions I and II follow",
+"hi": "यदि दोनों निष्कर्ष I और II अनुसरण करते हैं"
+}
+},
+"correct_option": "D",
+"explanation_en": "Step 1: All cotton are inside linens, and no linen is silk. Therefore, no cotton is silk, which means 'All cotton can never be silk' (Conclusion I is True).\nStep 2: All silk are inside dresses. Even though linen cannot touch silk, all linens can completely fit inside the remaining part of dresses. Thus, Conclusion II is True.\nTherefore, both conclusions I and II follow.",
+"explanation_hi": "Step 1: सभी कॉटन लिनेन के अंदर हैं और कोई लिनेन सिल्क नहीं है। इसलिए कोई भी कॉटन कभी सिल्क नहीं हो सकता (निष्कर्ष I सही)।\nStep 2: सभी सिल्क ड्रेसेज के अंदर हैं। लिनेन सिल्क को छुए बिना भी ड्रेसेज के बाकी हिस्से में पूरा समा सकता है। इसलिए निष्कर्ष II की संभावना भी सही है।\nअतः दोनों निष्कर्ष I और II अनुसरण करते हैं।",
+"exam_name": "IBPS PO Pre",
+"exam_year": "2019",
+"exam_date": "Not mentioned",
+"shift": "Not mentioned",
+"question_type": "Type-1: Based on Two Conclusions",
+"difficulty": "Medium",
+"source_page": 13
+}
+]
+},
+{
+"set_number": 4,
+"set_title": "Set 4 - Three or Four Conclusions Syllogism (Mains Level)",
+"difficulty": "Medium",
+"questions": [
+{
+"id": "SYL_031",
+"question_en": "Statements:\nOnly a few Stupid are Crazy.\nAll Smart are Beautiful.\nNo Crazy are Smart.\nOnly a few Beautiful are Handsome.\n\nConclusions:\nI. Some Stupid are not Smart.\nII. No Smart are Handsome.\nIII. All Handsome being Stupid is a possibility.",
+"question_hi": "कथन:\nकेवल कुछ स्टूपिड, क्रेजी हैं।\nसभी स्मार्ट, ब्यूटीफुल हैं।\nकोई क्रेजी, स्मार्ट नहीं है।\nकेवल कुछ ब्यूटीफुल, हैंडसम हैं।\n\nनिष्कर्ष:\nI. कुछ स्टूपिड, स्मार्ट नहीं हैं।\nII. कोई स्मार्ट, हैंडसम नहीं है।\nIII. सभी हैंडसम के स्टूपिड होने की संभावना है।",
+"options": {
+"A": {
+"en": "Only I follows",
+"hi": "केवल I अनुसरण करता है"
+},
+"B": {
+"en": "Only II follows",
+"hi": "केवल II अनुसरण करता है"
+},
+"C": {
+"en": "Both II and III follow",
+"hi": "दोनों II और III अनुसरण करते हैं"
+},
+"D": {
+"en": "Both I and III follow",
+"hi": "दोनों I और III अनुसरण करते हैं"
+}
+},
+"correct_option": "D",
+"explanation_en": "Step 1: Some Stupid are Crazy and No Crazy is Smart => the Crazy part of Stupid is definitely not Smart. So Conclusion I is True.\nStep 2: There is no negative restriction between Smart and Handsome, so 'No Smart are Handsome' (Conclusion II) is False.\nStep 3: There is no negative restriction between Handsome and Stupid, so all Handsome can be inside Stupid (Conclusion III is True).\nTherefore, both I and III follow.",
+"explanation_hi": "Step 1: कुछ स्टूपिड क्रेजी हैं और कोई क्रेजी स्मार्ट नहीं है। इसलिए स्टूपिड का जो भाग क्रेजी है, वह स्मार्ट नहीं होगा (निष्कर्ष I सही)।\nStep 2: स्मार्ट और हैंडसम के बीच कोई मनाही नहीं है, इसलिए निष्कर्ष II गलत है।\nStep 3: हैंडसम और स्टूपिड के बीच भी कोई रोक नहीं है, इसलिए सभी हैंडसम के स्टूपिड होने की संभावना सही है (निष्कर्ष III सही)।\nअतः दोनों निष्कर्ष I और III अनुसरण करते हैं।",
+"exam_name": "IBPS RRB PO Mains",
+"exam_year": "2020",
+"exam_date": "Not mentioned",
+"shift": "Not mentioned",
+"question_type": "Type-2: Based on Three or More Conclusions",
+"difficulty": "Advanced",
+"source_page": 72
+},
+{
+"id": "SYL_032",
+"question_en": "Statements:\nNo Perfumes are Deodorants.\nOnly a few Deodorants are Moisturizers.\nAll Moisturizers are Cold Creams.\nOnly a few Cold Creams are Sunscreen.\n\nConclusions:\nI. Some Deodorants are Sunscreen.\nII. All perfumes being Sunscreen is a possibility.\nIII. No Moisturizers are Perfumes.",
+"question_hi": "कथन:\nकोई भी परफ्यूम, डियोडरेंट नहीं है।\nकेवल कुछ डियोडरेंट, मॉइस्चराइजर हैं।\nसभी मॉइस्चराइजर, कोल्ड क्रीम हैं।\nकेवल कुछ कोल्ड क्रीम, सनस्क्रीन हैं।\n\nनिष्कर्ष:\nI. कुछ डियोडरेंट, सनस्क्रीन हैं।\nII. सभी परफ्यूम के सनस्क्रीन होने की संभावना है।\nIII. कोई भी मॉइस्चराइजर, परफ्यूम नहीं है।",
+"options": {
+"A": {
+"en": "Only I follows",
+"hi": "केवल I अनुसरण करता है"
+},
+"B": {
+"en": "Only II follows",
+"hi": "केवल II अनुसरण करता है"
+},
+"C": {
+"en": "Only III follows",
+"hi": "केवल III अनुसरण करता है"
+},
+"D": {
+"en": "Both II and III follow",
+"hi": "दोनों II और III अनुसरण करते हैं"
+}
+},
+"correct_option": "B",
+"explanation_en": "Step 1: There is no definite overlap between Deodorants and Sunscreen, so Conclusion I is False.\nStep 2: There is no negative restriction between Perfumes and Sunscreen, so all Perfumes can be Sunscreen (Conclusion II is True).\nStep 3: Only the Deodorant part of Moisturizers cannot be Perfumes; the rest can be Perfumes. So Conclusion III is False.\nTherefore, only II follows.",
+"explanation_hi": "Step 1: डियोडरेंट और सनस्क्रीन में कोई सीधा मेल नहीं है, इसलिए निष्कर्ष I गलत है।\nStep 2: परफ्यूम और सनस्क्रीन के बीच कोई रोक नहीं है, इसलिए सभी परफ्यूम के सनस्क्रीन होने की संभावना सही है (निष्कर्ष II सही)।\nStep 3: मॉइस्चराइजर का जो हिस्सा डियोडरेंट से बाहर है, वह परफ्यूम हो सकता है। इसलिए निष्कर्ष III गलत है।\nअतः केवल निष्कर्ष II अनुसरण करता है।",
+"exam_name": "IBPS RRB PO Mains",
+"exam_year": "2020",
+"exam_date": "Not mentioned",
+"shift": "Not mentioned",
+"question_type": "Type-2: Based on Three or More Conclusions",
+"difficulty": "Advanced",
+"source_page": 72
+},
+{
+"id": "SYL_033",
+"question_en": "Statements:\nAll Lamps are Lights.\nOnly a few Lights are Bulbs.\nOnly a few Bulbs are Tubelights.\nNo Tubelights are CFL.\n\nConclusions:\nI. No Lamps are Tubelights.\nII. Some CFL are not Bulbs.\nIII. Some Lights are not Bulbs.",
+"question_hi": "कथन:\nसभी लैंप, लाइट हैं।\nकेवल कुछ लाइट, बल्ब हैं।\nकेवल कुछ बल्ब, ट्यूबलाइट हैं।\nकोई ट्यूबलाइट, सीएफएल नहीं है।\n\nनिष्कर्ष:\nI. कोई लैंप, ट्यूबलाइट नहीं है।\nII. कुछ सीएफएल, बल्ब नहीं हैं।\nIII. कुछ लाइट, बल्ब नहीं हैं।",
+"options": {
+"A": {
+"en": "Only I follows",
+"hi": "केवल I अनुसरण करता है"
+},
+"B": {
+"en": "Only II follows",
+"hi": "केवल II अनुसरण करता है"
+},
+"C": {
+"en": "Only III follows",
+"hi": "केवल III अनुसरण करता है"
+},
+"D": {
+"en": "Both II and III follow",
+"hi": "दोनों II और III अनुसरण करते हैं"
+}
+},
+"correct_option": "C",
+"explanation_en": "Step 1: No negative relation exists between Lamps and Tubelights, so Conclusion I is False.\nStep 2: All CFL can fit inside the non-tubelight part of Bulbs, so 'Some CFL are not Bulbs' (Conclusion II) is False.\nStep 3: From 'Only a few Lights are Bulbs', it directly follows that 'Some Lights are not Bulbs' (Conclusion III is True).\nTherefore, only III follows.",
+"explanation_hi": "Step 1: लैंप और ट्यूबलाइट के बीच कोई मनाही नहीं है, इसलिए निष्कर्ष I गलत है।\nStep 2: सभी सीएफएल बल्ब के उस हिस्से में आ सकते हैं जो ट्यूबलाइट नहीं है। इसलिए निष्कर्ष II गलत है।\nStep 3: 'केवल कुछ लाइट, बल्ब हैं' से सीधा निष्कर्ष निकलता है कि कुछ लाइट बल्ब नहीं हैं (निष्कर्ष III सही)।\nअतः केवल निष्कर्ष III अनुसरण करता है।",
+"exam_name": "IBPS RRB PO Mains",
+"exam_year": "2020",
+"exam_date": "Not mentioned",
+"shift": "Not mentioned",
+"question_type": "Type-2: Based on Three or More Conclusions",
+"difficulty": "Advanced",
+"source_page": 72
+},
+{
+"id": "SYL_034",
+"question_en": "Statements:\nSome tube are bulb.\nAll light are tube.\nAll current are light.\n\nConclusions:\nI. Some Current are bulb.\nII. Some light being bulb is a possibility.\nIII. Some tube are not current.",
+"question_hi": "कथन:\nकुछ ट्यूब, बल्ब हैं।\nसभी लाइट, ट्यूब हैं।\nसभी करेंट, लाइट हैं।\n\nनिष्कर्ष:\nI. कुछ करेंट, बल्ब हैं।\nII. कुछ लाइट के बल्ब होने की संभावना है।\nIII. कुछ ट्यूब, करेंट नहीं हैं।",
+"options": {
+"A": {
+"en": "Both I and III follow",
+"hi": "I और III दोनों अनुसरण करते हैं"
+},
+"B": {
+"en": "Either I or II follows",
+"hi": "या तो I या II अनुसरण करता है"
+},
+"C": {
+"en": "Only II follows",
+"hi": "केवल II अनुसरण करता है"
+},
+"D": {
+"en": "None follows",
+"hi": "कोई अनुसरण नहीं करता है"
+}
+},
+"correct_option": "C",
+"explanation_en": "Step 1: Current is inside Light, Light is inside Tube, and some Tube are Bulb.\nStep 2: No definite overlap between Current and Bulb => Conclusion I is False.\nStep 3: Light and Bulb can overlap since all statements are positive => Conclusion II is True.\nStep 4: Since all statements are positive, a definite negative conclusion ('Some tube are not current') is False.\nTherefore, only II follows.",
+"explanation_hi": "Step 1: सभी करेंट लाइट के अंदर हैं, सभी लाइट ट्यूब के अंदर हैं और कुछ ट्यूब बल्ब हैं।\nStep 2: करेंट और बल्ब का कोई पक्का मेल नहीं है, इसलिए निष्कर्ष I गलत है।\nStep 3: कुछ लाइट के बल्ब होने की संभावना बिल्कुल संभव है (निष्कर्ष II सही)।\nStep 4: सभी कथन सकारात्मक हैं, इसलिए नकारात्मक निष्कर्ष III गलत है।\nअतः केवल निष्कर्ष II अनुसरण करता है।",
+"exam_name": "IBPS Clerk Mains",
+"exam_year": "2018",
+"exam_date": "Not mentioned",
+"shift": "Not mentioned",
+"question_type": "Type-2: Based on Three or More Conclusions",
+"difficulty": "Medium",
+"source_page": 73
+},
+{
+"id": "SYL_035",
+"question_en": "Statements:\nSome file are copy.\nSome copy are eraser.\nNo Pen is file.\n\nConclusions:\nI. Some file are eraser.\nII. All pen can never be copy.\nIII. No file is eraser.",
+"question_hi": "कथन:\nकुछ फाइल, कॉपी हैं।\nकुछ कॉपी, इरेजर हैं।\nकोई पेन, फाइल नहीं है।\n\nनिष्कर्ष:\nI. कुछ फाइल, इरेजर हैं।\nII. सभी पेन कभी भी कॉपी नहीं हो सकते।\nIII. कोई फाइल, इरेजर नहीं है।",
+"options": {
+"A": {
+"en": "Only I follows",
+"hi": "केवल I अनुसरण करता है"
+},
+"B": {
+"en": "Only II follows",
+"hi": "केवल II अनुसरण करता है"
+},
+"C": {
+"en": "Only III follows",
+"hi": "केवल III अनुसरण करता है"
+},
+"D": {
+"en": "Either I or III follows",
+"hi": "या तो I या III अनुसरण करता है"
+}
+},
+"correct_option": "D",
+"explanation_en": "Step 1: No definite link exists between file and eraser, so Conclusions I and III are individually False, but together they form a 'Some + No' complementary pair.\nStep 2: All pen can be inside the non-file part of copy, so 'All pen can never be copy' (Conclusion II) is False.\nTherefore, either I or III follows.",
+"explanation_hi": "Step 1: फाइल और इरेजर में कोई सीधा संबंध नहीं है, इसलिए निष्कर्ष I और III अलग-अलग गलत हैं, लेकिन मिलकर 'कुछ + कोई नहीं' का पूरक जोड़ा बनाते हैं।\nStep 2: सभी पेन कॉपी के उस भाग में आ सकते हैं जो फाइल नहीं है, इसलिए निष्कर्ष II गलत है।\nअतः या तो निष्कर्ष I या III अनुसरण करता है।",
+"exam_name": "IBPS Clerk Mains",
+"exam_year": "2018",
+"exam_date": "Not mentioned",
+"shift": "Not mentioned",
+"question_type": "Type-2: Based on Three or More Conclusions",
+"difficulty": "Medium",
+"source_page": 73
+},
+{
+"id": "SYL_036",
+"question_en": "Statements:\nSome file are copy.\nSome copy are eraser.\nNo Pen is file.\n\nConclusions:\nI. All copy can be pen.\nII. Some copy can never be pen.\nIII. Some eraser being pen is a possibility.",
+"question_hi": "कथन:\nकुछ फाइल, कॉपी हैं।\nकुछ कॉपी, इरेजर हैं।\nकोई पेन, फाइल नहीं है।\n\nनिष्कर्ष:\nI. सभी कॉपी, पेन हो सकती हैं।\nII. कुछ कॉपी कभी भी पेन नहीं हो सकतीं।\nIII. कुछ इरेजर के पेन होने की संभावना है।",
+"options": {
+"A": {
+"en": "Only I follows",
+"hi": "केवल I अनुसरण करता है"
+},
+"B": {
+"en": "Only II follows",
+"hi": "केवल II अनुसरण करता है"
+},
+"C": {
+"en": "Only III follows",
+"hi": "केवल III अनुसरण करता है"
+},
+"D": {
+"en": "Only II and III follow",
+"hi": "केवल II और III अनुसरण करते हैं"
+}
+},
+"correct_option": "D",
+"explanation_en": "Step 1: Some file are copy and No pen is file. The part of copy that is file can NEVER be pen.\nStep 2: Therefore, 'All copy can be pen' (Conclusion I) is False, and 'Some copy can never be pen' (Conclusion II) is True.\nStep 3: There is no negative restriction between eraser and pen, so 'Some eraser being pen is a possibility' (Conclusion III) is True.\nHence, only II and III follow.",
+"explanation_hi": "Step 1: कुछ फाइल कॉपी हैं और कोई पेन फाइल नहीं है। यानी कॉपी का जो भाग फाइल है, वह कभी पेन नहीं हो सकता।\nStep 2: इसलिए निष्कर्ष I गलत है और निष्कर्ष II (कुछ कॉपी कभी भी पेन नहीं हो सकतीं) सही है।\nStep 3: इरेजर और पेन के बीच कोई मनाही नहीं है, इसलिए निष्कर्ष III की संभावना भी सही है।\nअतः केवल निष्कर्ष II और III अनुसरण करते हैं।",
+"exam_name": "IBPS Clerk Mains",
+"exam_year": "2018",
+"exam_date": "Not mentioned",
+"shift": "Not mentioned",
+"question_type": "Type-2: Based on Three or More Conclusions",
+"difficulty": "Medium",
+"source_page": 73
+},
+{
+"id": "SYL_037",
+"question_en": "Statements:\nAll pigs are Zebra.\nAll Zebra are Rabbits.\nNo Ant are Pig.\n\nConclusions:\nI. Some rabbit is Ant.\nII. Some Zebra are Ant is a possibility.\nIII. Some Ant are pig.",
+"question_hi": "कथन:\nसभी पिग, जेबरा हैं।\nसभी जेबरा, रैबिट हैं।\nकोई आंट, पिग नहीं है।\n\nनिष्कर्ष:\nI. कुछ रैबिट, आंट हैं।\nII. कुछ जेबरा के आंट होने की संभावना है।\nIII. कुछ आंट, पिग हैं।",
+"options": {
+"A": {
+"en": "Only I follows",
+"hi": "केवल I अनुसरण करता है"
+},
+"B": {
+"en": "Only II follows",
+"hi": "केवल II अनुसरण करता है"
+},
+"C": {
+"en": "Only III follows",
+"hi": "केवल III अनुसरण करता है"
+},
+"D": {
+"en": "All follow",
+"hi": "सभी अनुसरण करते हैं"
+}
+},
+"correct_option": "B",
+"explanation_en": "Step 1: Pigs are inside Zebra, Zebra are inside Rabbits, and No Ant is Pig.\nStep 2: No definite overlap between Rabbit and Ant => Conclusion I is False.\nStep 3: Ant cannot touch Pig, but it can overlap with the non-pig part of Zebra => Conclusion II (possibility) is True.\nStep 4: Since No Ant is Pig, Conclusion III is False.\nTherefore, only II follows.",
+"explanation_hi": "Step 1: सभी पिग जेबरा के अंदर हैं, सभी जेबरा रैबिट के अंदर हैं और कोई आंट पिग नहीं है।\nStep 2: रैबिट और आंट में कोई पक्का संबंध नहीं है (निष्कर्ष I गलत)।\nStep 3: आंट, पिग को छोड़कर जेबरा के बाकी हिस्से से जुड़ सकता है, इसलिए संभावना वाला निष्कर्ष II सही है।\nStep 4: कोई आंट पिग नहीं है, इसलिए निष्कर्ष III गलत है।\nअतः केवल निष्कर्ष II अनुसरण करता है।",
+"exam_name": "IBPS Clerk Mains",
+"exam_year": "2017",
+"exam_date": "Not mentioned",
+"shift": "Not mentioned",
+"question_type": "Type-2: Based on Three or More Conclusions",
+"difficulty": "Medium",
+"source_page": 74
+},
+{
+"id": "SYL_038",
+"question_en": "Statements:\nAll doc are pdf.\nSome pdf are ppt.\nAll ppt are xls.\n\nConclusions:\nI. At least some xls are pdf.\nII. Some pdf are doc.\nIII. All xls are doc is a possibility.",
+"question_hi": "कथन:\nसभी डॉक, पीडीएफ हैं।\nकुछ पीडीएफ, पीपीटी हैं।\nसभी पीपीटी, एक्सएलएस हैं।\n\nनिष्कर्ष:\nI. कम से कम कुछ एक्सएलएस, पीडीएफ हैं।\nII. कुछ पीडीएफ, डॉक हैं।\nIII. सभी एक्सएलएस के डॉक होने की संभावना है।",
+"options": {
+"A": {
+"en": "I and II follow",
+"hi": "I और II अनुसरण करते हैं"
+},
+"B": {
+"en": "I and III follow",
+"hi": "I और III अनुसरण करते हैं"
+},
+"C": {
+"en": "II and III follow",
+"hi": "II और III अनुसरण करते हैं"
+},
+"D": {
+"en": "All follow",
+"hi": "सभी अनुसरण करते हैं"
+}
+},
+"correct_option": "D",
+"explanation_en": "Step 1: Since some pdf are ppt and all ppt are xls, at least some xls are pdf (Conclusion I is True).\nStep 2: Since all doc are pdf, some pdf are definitely doc (Conclusion II is True).\nStep 3: All statements are positive with no negative restrictions, so all xls being inside doc is a valid possibility (Conclusion III is True).\nTherefore, all follow.",
+"explanation_hi": "Step 1: कुछ पीडीएफ पीपीटी हैं और सभी पीपीटी एक्सएलएस हैं, इसलिए कुछ एक्सएलएस पक्का पीडीएफ हैं (निष्कर्ष I सही)।\nStep 2: सभी डॉक पीडीएफ हैं, इसलिए कुछ पीडीएफ डॉक हैं (निष्कर्ष II सही)।\nStep 3: सभी कथन सकारात्मक हैं, इसलिए सभी एक्सएलएस के डॉक होने की संभावना भी सही है (निष्कर्ष III सही)।\nअतः सभी निष्कर्ष अनुसरण करते हैं।",
+"exam_name": "IBPS RRB Clerk Mains",
+"exam_year": "2017",
+"exam_date": "Not mentioned",
+"shift": "Not mentioned",
+"question_type": "Type-2: Based on Three or More Conclusions",
+"difficulty": "Medium",
+"source_page": 75
+},
+{
+"id": "SYL_039",
+"question_en": "Statements:\nA. No Reynolds are jetters.\nB. No jetters are fingergrips.\nC. All fingergrips are pens.\n\nConclusions:\nI. No jetters are Reynolds.\nII. Some jetters are not fingergrips.\nIII. Some fingergrips are pens.\nIV. Some pens are fingergrips.",
+"question_hi": "कथन:\nA. कोई रेनोल्ड, जेटर नहीं है।\nB. कोई जेटर, फिंगरग्रिप नहीं है।\nC. सभी फिंगरग्रिप, पेन हैं।\n\nनिष्कर्ष:\nI. कोई जेटर, रेनोल्ड नहीं है।\nII. कुछ जेटर, फिंगरग्रिप नहीं हैं।\nIII. कुछ फिंगरग्रिप, पेन हैं।\nIV. कुछ पेन, फिंगरग्रिप हैं।",
+"options": {
+"A": {
+"en": "All follow",
+"hi": "सभी अनुसरण करते हैं"
+},
+"B": {
+"en": "Only I, II and III follow",
+"hi": "केवल I, II और III अनुसरण करते हैं"
+},
+"C": {
+"en": "Only II, III and IV follow",
+"hi": "केवल II, III और IV अनुसरण करते हैं"
+},
+"D": {
+"en": "Only I, II and IV follow",
+"hi": "केवल I, II और IV अनुसरण करते हैं"
+}
+},
+"correct_option": "A",
+"explanation_en": "Step 1: From 'No Reynolds are jetters', its conversion 'No jetters are Reynolds' (I) is True.\nStep 2: From 'No jetters are fingergrips', 'Some jetters are not fingergrips' (II) is definitely True.\nStep 3: From 'All fingergrips are pens', both 'Some fingergrips are pens' (III) and 'Some pens are fingergrips' (IV) are True.\nTherefore, all conclusions follow.",
+"explanation_hi": "Step 1: 'कोई रेनोल्ड जेटर नहीं है' से निष्कर्ष I (कोई जेटर रेनोल्ड नहीं है) सही है।\nStep 2: जब कोई भी जेटर फिंगरग्रिप नहीं है, तो कुछ जेटर भी फिंगरग्रिप नहीं होंगे (निष्कर्ष II सही)।\nStep 3: 'सभी फिंगरग्रिप पेन हैं' से निष्कर्ष III (कुछ फिंगरग्रिप पेन हैं) और निष्कर्ष IV (कुछ पेन फिंगरग्रिप हैं) दोनों सही हैं।\nअतः सभी निष्कर्ष अनुसरण करते हैं।",
+"exam_name": "RBI Grade-B Prelims",
+"exam_year": "2016",
+"exam_date": "Not mentioned",
+"shift": "Not mentioned",
+"question_type": "Type-2: Based on Three or More Conclusions",
+"difficulty": "Medium",
+"source_page": 77
+},
+{
+"id": "SYL_040",
+"question_en": "Statements:\nA. Some officers are gentlemen.\nB. All graduates are officers.\nC. All intelligents are graduates.\n\nConclusions:\nI. Some gentlemen are officers.\nII. All intelligents are officers.\nIII. Some officers are not intelligents.\nIV. All officers are intelligents.",
+"question_hi": "कथन:\nA. कुछ ऑफिसर, जेंटलमेन हैं।\nB. सभी ग्रेजुएट, ऑफिसर हैं।\nC. सभी इंटेलीजेंट, ग्रेजुएट हैं।\n\nनिष्कर्ष:\nI. कुछ जेंटलमेन, ऑफिसर हैं।\nII. सभी इंटेलीजेंट, ऑफिसर हैं।\nIII. कुछ ऑफिसर, इंटेलीजेंट नहीं हैं।\nIV. सभी ऑफिसर, इंटेलीजेंट हैं।",
+"options": {
+"A": {
+"en": "Only I, II and III follow",
+"hi": "केवल I, II और III अनुसरण करते हैं"
+},
+"B": {
+"en": "Only I, II and IV follow",
+"hi": "केवल I, II और IV अनुसरण करते हैं"
+},
+"C": {
+"en": "Only I and II follow",
+"hi": "केवल I और II अनुसरण करते हैं"
+},
+"D": {
+"en": "Only I and III follow",
+"hi": "केवल I और III अनुसरण करते हैं"
+}
+},
+"correct_option": "C",
+"explanation_en": "Step 1: From 'Some officers are gentlemen', Conclusion I ('Some gentlemen are officers') is True.\nStep 2: Intelligents are inside graduates, and graduates are inside officers. So 'All intelligents are officers' (Conclusion II) is True.\nStep 3: Conclusions III and IV are not definitely true from the given statements.\nTherefore, only I and II follow.",
+"explanation_hi": "Step 1: 'कुछ ऑफिसर जेंटलमेन हैं' से निष्कर्ष I (कुछ जेंटलमेन ऑफिसर हैं) सही है।\nStep 2: सभी इंटेलीजेंट ग्रेजुएट के अंदर हैं और सभी ग्रेजुएट ऑफिसर के अंदर हैं, इसलिए सभी इंटेलीजेंट ऑफिसर हैं (निष्कर्ष II सही)।\nStep 3: निष्कर्ष III और IV निश्चित रूप से सही नहीं हैं।\nअतः केवल निष्कर्ष I और II अनुसरण करते हैं।",
+"exam_name": "RBI Grade-B Prelims",
+"exam_year": "2016",
+"exam_date": "Not mentioned",
+"shift": "Not mentioned",
+"question_type": "Type-2: Based on Three or More Conclusions",
+"difficulty": "Medium",
+"source_page": 77
+}
+]
+},
+{
+"set_number": 5,
+"set_title": "Set 5 - Advanced Syllogism (Optional Conclusion & Reverse Syllogism)",
+"difficulty": "Advanced",
+"questions": [
+{
+"id": "SYL_041",
+"question_en": "Statements:\nAll Men are Rock.\nSome men are pearl.\nNo Rock is Angel.\n\nConclusions:\nI. Some men are not Angel.\nII. All Pearl can be Angel is a possibility.\nIII. Some Angel can be Pearl is a possibility.",
+"question_hi": "कथन:\nसभी मेन, रॉक हैं।\nकुछ मेन, पर्ल हैं।\nकोई रॉक, एंजेल नहीं है।\n\nनिष्कर्ष:\nI. कुछ मेन, एंजेल नहीं हैं।\nII. सभी पर्ल के एंजेल होने की संभावना है।\nIII. कुछ एंजेल के पर्ल होने की संभावना है।",
+"options": {
+"A": {
+"en": "Only I and II follow",
+"hi": "केवल I और II अनुसरण करते हैं"
+},
+"B": {
+"en": "Only I and III follow",
+"hi": "केवल I और III अनुसरण करते हैं"
+},
+"C": {
+"en": "Only II and III follow",
+"hi": "केवल II और III अनुसरण करते हैं"
+},
+"D": {
+"en": "All I, II and III follow",
+"hi": "सभी I, II और III अनुसरण करते हैं"
+}
+},
+"correct_option": "B",
+"explanation_en": "Step 1: All Men are Rock and No Rock is Angel => No Men is Angel => 'Some men are not Angel' (Conclusion I is True).\nStep 2: Since some pearl are men (which cannot be Angel), ALL pearl can never be Angel. So Conclusion II is False.\nStep 3: The remaining part of pearl (outside rock) can be Angel. So 'Some Angel can be Pearl is a possibility' (Conclusion III) is True.\nTherefore, only I and III follow.",
+"explanation_hi": "Step 1: सभी मेन रॉक हैं और कोई रॉक एंजेल नहीं है, इसलिए कोई मेन एंजेल नहीं है। अतः कुछ मेन एंजेल नहीं हैं (निष्कर्ष I सही)।\nStep 2: पर्ल का जो हिस्सा मेन है, वह एंजेल नहीं हो सकता। इसलिए सभी पर्ल एंजेल नहीं हो सकते (निष्कर्ष II गलत)।\nStep 3: पर्ल का बाकी हिस्सा एंजेल हो सकता है, इसलिए निष्कर्ष III सही है।\nअतः केवल निष्कर्ष I और III अनुसरण करते हैं।",
+"exam_name": "IBPS Clerk Mains",
+"exam_year": "2017",
+"exam_date": "Not mentioned",
+"shift": "Not mentioned",
+"question_type": "Type-2: Based on Three or More Conclusions",
+"difficulty": "Advanced",
+"source_page": 74
+},
+{
+"id": "SYL_042",
+"question_en": "Decide which of the given conclusions does NOT logically follow from the given statements:\n\nStatements:\nAll chairs are table.\nSome table are books.\nAll books are pen.\nNo pen is a copy.",
+"question_hi": "तय कीजिए कि दिए गए निष्कर्षों में से कौन-सा निष्कर्ष दिए गए कथनों का तार्किक रूप से अनुसरण नहीं करता है:\n\nकथन:\nसभी चेयर, टेबल हैं।\nकुछ टेबल, बुक हैं।\nसभी बुक, पेन हैं।\nकोई पेन, कॉपी नहीं है।",
+"options": {
+"A": {
+"en": "Some table are not copy",
+"hi": "कुछ टेबल कॉपी नहीं हैं"
+},
+"B": {
+"en": "All table being pen is a possibility",
+"hi": "सभी टेबल के पेन होने की संभावना है"
+},
+"C": {
+"en": "At least some copy are pen",
+"hi": "कम से कम कुछ कॉपी पेन हैं"
+},
+"D": {
+"en": "All books are not copy",
+"hi": "सभी बुक कॉपी नहीं हैं"
+}
+},
+"correct_option": "C",
+"explanation_en": "Step 1: Check each option: (A) The book/pen part of table is not copy -> True.\nStep 2: (B) All table can be inside pen -> True.\nStep 3: (C) 'At least some copy are pen' directly contradicts the statement 'No pen is a copy' -> False.\nStep 4: (D) Since all books are pen and no pen is copy, no book is copy -> True.\nTherefore, option C does NOT follow.",
+"explanation_hi": "Step 1: विकल्प (A) सही है क्योंकि टेबल का जो हिस्सा बुक/पेन है वह कॉपी नहीं है।\nStep 2: विकल्प (B) संभावना के रूप में सही है।\nStep 3: विकल्प (C) 'कम से कम कुछ कॉपी पेन हैं' सीधे कथन 'कोई पेन कॉपी नहीं है' के खिलाफ है, इसलिए यह गलत है।\nStep 4: विकल्प (D) सही है।\nअतः विकल्प (C) कथनों का अनुसरण नहीं करता है।",
+"exam_name": "IBPS PO Mains",
+"exam_year": "2016",
+"exam_date": "Not mentioned",
+"shift": "Not mentioned",
+"question_type": "Type-3: Based on Optional Conclusion",
+"difficulty": "Advanced",
+"source_page": 79
+},
+{
+"id": "SYL_043",
+"question_en": "Decide which of the given conclusions does NOT logically follow from the given statements:\n\nStatements:\nSome pencils are kites.\nSome kites are desks.\nAll desks are cup.\nAll cup are tea.",
+"question_hi": "तय कीजिए कि दिए गए निष्कर्षों में से कौन-सा निष्कर्ष दिए गए कथनों का तार्किक रूप से अनुसरण नहीं करता है:\n\nकथन:\nकुछ पेंसिल, काइट्स हैं।\nकुछ काइट्स, डेस्क हैं।\nसभी डेस्क, कप हैं।\nसभी कप, टी हैं।",
+"options": {
+"A": {
+"en": "All tea are cup is a possibility",
+"hi": "सभी टी के कप होने की संभावना है"
+},
+"B": {
+"en": "Some cup are definitely pencils",
+"hi": "कुछ कप निश्चित रूप से पेंसिल हैं"
+},
+"C": {
+"en": "Some tea are desks",
+"hi": "कुछ टी डेस्क हैं"
+},
+"D": {
+"en": "Some cup are kites",
+"hi": "कुछ कप काइट्स हैं"
+}
+},
+"correct_option": "B",
+"explanation_en": "Step 1: (A) All tea being cup is a valid possibility -> True.\nStep 2: (B) There is no definite relation between cup and pencils -> False.\nStep 3: (C) Since desks are inside cup and cup inside tea, some tea are desks -> True.\nStep 4: (D) Since some kites are desks and all desks are cup, some cup are kites -> True.\nTherefore, option B does NOT follow.",
+"explanation_hi": "Step 1: विकल्प (A) एक सही संभावना है।\nStep 2: विकल्प (B) 'कुछ कप निश्चित रूप से पेंसिल हैं' गलत है क्योंकि कप और पेंसिल में कोई सीधा संबंध नहीं है।\nStep 3: विकल्प (C) और (D) दोनों निश्चित रूप से सही हैं।\nअतः विकल्प (B) कथनों का अनुसरण नहीं करता है।",
+"exam_name": "IBPS PO Mains",
+"exam_year": "2016",
+"exam_date": "Not mentioned",
+"shift": "Not mentioned",
+"question_type": "Type-3: Based on Optional Conclusion",
+"difficulty": "Advanced",
+"source_page": 79
+},
+{
+"id": "SYL_044",
+"question_en": "Decide which of the given conclusions does NOT logically follow from the given statements:\n\nStatements:\nSome boards are clips.\nAll clips are papers.\nSome papers are Lanes.\nAll lanes are roads.",
+"question_hi": "तय कीजिए कि दिए गए निष्कर्षों में से कौन-सा निष्कर्ष दिए गए कथनों का तार्किक रूप से अनुसरण नहीं करता है:\n\nकथन:\nकुछ बोर्ड, क्लिप हैं।\nसभी क्लिप, पेपर हैं।\nकुछ पेपर, लेन हैं।\nसभी लेन, रोड हैं।",
+"options": {
+"A": {
+"en": "Some roads can be boards",
+"hi": "कुछ रोड बोर्ड हो सकते हैं"
+},
+"B": {
+"en": "Some lanes are papers",
+"hi": "कुछ लेन पेपर हैं"
+},
+"C": {
+"en": "Some boards are clip",
+"hi": "कुछ बोर्ड क्लिप हैं"
+},
+"D": {
+"en": "All roads are clips",
+"hi": "सभी रोड क्लिप हैं"
+}
+},
+"correct_option": "D",
+"explanation_en": "Step 1: (A) All statements are positive, so some roads can be boards -> True.\nStep 2: (B) From 'Some papers are Lanes', some lanes are papers -> True.\nStep 3: (C) Directly stated -> True.\nStep 4: (D) 'All roads are clips' has no definite basis -> False.\nTherefore, option D does NOT follow.",
+"explanation_hi": "Step 1: विकल्प (A) संभावना के रूप में सही है।\nStep 2: विकल्प (B) और (C) सीधे कथनों से सही हैं।\nStep 3: विकल्प (D) 'सभी रोड क्लिप हैं' का कथनों से कोई आधार नहीं है, इसलिए यह गलत है।\nअतः विकल्प (D) कथनों का अनुसरण नहीं करता है।",
+"exam_name": "IBPS PO Mains",
+"exam_year": "2016",
+"exam_date": "Not mentioned",
+"shift": "Not mentioned",
+"question_type": "Type-3: Based on Optional Conclusion",
+"difficulty": "Advanced",
+"source_page": 79
+},
+{
+"id": "SYL_045",
+"question_en": "Decide which of the given conclusions does NOT logically follow from the given statements:\n\nStatements:\nAll colours are brushes.\nAll paints are brushes.\nAll colours are inks.\nAll inks are dyes.",
+"question_hi": "तय कीजिए कि दिए गए निष्कर्षों में से कौन-सा निष्कर्ष दिए गए कथनों का तार्किक रूप से अनुसरण नहीं करता है:\n\nकथन:\nसभी रंग, ब्रश हैं।\nसभी पेंट, ब्रश हैं।\nसभी रंग, स्याही हैं।\nसभी स्याही, रंजक हैं।",
+"options": {
+"A": {
+"en": "At least some brushes are paints",
+"hi": "कम-से-कम कुछ ब्रश पेंट हैं"
+},
+"B": {
+"en": "All colours are dyes",
+"hi": "सभी रंग रंजक हैं"
+},
+"C": {
+"en": "Some paints are not brushes",
+"hi": "कुछ पेंट ब्रश नहीं हैं"
+},
+"D": {
+"en": "At least some inks are brushes",
+"hi": "कम-से-कम कुछ स्याही ब्रश हैं"
+}
+},
+"correct_option": "C",
+"explanation_en": "Step 1: (A) From 'All paints are brushes', some brushes are paints -> True.\nStep 2: (B) Colours are inside inks, and inks are inside dyes => All colours are dyes -> True.\nStep 3: (C) 'Some paints are not brushes' contradicts 'All paints are brushes' -> False.\nStep 4: (D) Since all colours are both inks and brushes, at least some inks are brushes -> True.\nTherefore, option C does NOT follow.",
+"explanation_hi": "Step 1: विकल्प (A) और (B) कथनों से बिल्कुल सही हैं।\nStep 2: विकल्प (C) 'कुछ पेंट ब्रश नहीं हैं' सीधे कथन 'सभी पेंट ब्रश हैं' के विपरीत है, इसलिए यह गलत है।\nStep 3: विकल्प (D) भी सही है क्योंकि सभी रंग स्याही और ब्रश दोनों हैं।\nअतः विकल्प (C) कथनों का अनुसरण नहीं करता है।",
+"exam_name": "IBPS Bank PO/MT CWE-IV",
+"exam_year": "2014",
+"exam_date": "18.10.2014",
+"shift": "Not mentioned",
+"question_type": "Type-3: Based on Optional Conclusion",
+"difficulty": "Advanced",
+"source_page": 80
+},
+{
+"id": "SYL_046",
+"question_en": "Decide which of the given conclusions does NOT logically follow from the given statements:\n\nStatements:\nNo talk is speech.\nAll lectures are talks.\nAll addresses are speeches.\nAll classes are addresses.",
+"question_hi": "तय कीजिए कि दिए गए निष्कर्षों में से कौन-सा निष्कर्ष दिए गए कथनों का तार्किक रूप से अनुसरण नहीं करता है:\n\nकथन:\nकोई वार्तालाप, भाषण नहीं है।\nसभी व्याख्यान, वार्तालाप हैं।\nसभी संबोधन, भाषण हैं।\nसभी कक्षाएं, संबोधन हैं।",
+"options": {
+"A": {
+"en": "All speeches being talks is a possibility",
+"hi": "सभी भाषणों के वार्तालाप होने की संभावना है"
+},
+"B": {
+"en": "No address is lecture",
+"hi": "कोई संबोधन व्याख्यान नहीं है"
+},
+"C": {
+"en": "At least some speeches are classes",
+"hi": "कम-से-कम कुछ भाषण कक्षाएं हैं"
+},
+"D": {
+"en": "No lecture is speech",
+"hi": "कोई व्याख्यान भाषण नहीं है"
+}
+},
+"correct_option": "A",
+"explanation_en": "Step 1: Since 'No talk is speech', speeches can NEVER be talks. Therefore, option (A) is definitely False.\nStep 2: Lectures are inside talks and addresses/classes are inside speeches. Hence (B), (C), and (D) all logically follow.\nTherefore, option A does NOT follow.",
+"explanation_hi": "Step 1: कथन में साफ दिया है कि कोई वार्तालाप भाषण नहीं है। इसलिए सभी भाषणों के वार्तालाप होने की संभावना बिल्कुल गलत है (विकल्प A असत्य)।\nStep 2: विकल्प (B), (C) और (D) तीनों कथनों से सही सिद्ध होते हैं।\nअतः विकल्प (A) कथनों का अनुसरण नहीं करता है।",
+"exam_name": "IBPS Bank PO/MT CWE-IV",
+"exam_year": "2014",
+"exam_date": "18.10.2014",
+"shift": "Not mentioned",
+"question_type": "Type-3: Based on Optional Conclusion",
+"difficulty": "Advanced",
+"source_page": 81
+},
+{
+"id": "SYL_047",
+"question_en": "Decide which of the given conclusions does NOT logically follow from the given statements:\n\nStatements:\nAll shelters are dens.\nSome dens are houses.\nAll houses are buildings.\nNo building is nest.",
+"question_hi": "तय कीजिए कि दिए गए निष्कर्षों में से कौन-सा निष्कर्ष दिए गए कथनों का तार्किक रूप से अनुसरण नहीं करता है:\n\nकथन:\nसभी आश्रय, मांद हैं।\nकुछ मांद, घर हैं।\nसभी घर, भवन हैं।\nकोई भवन, घोंसला नहीं है।",
+"options": {
+"A": {
+"en": "At least some buildings are not nests",
+"hi": "कम-से-कम कुछ भवन घोंसले नहीं हैं"
+},
+"B": {
+"en": "At least some buildings are house",
+"hi": "कम-से-कम कुछ भवन घर हैं"
+},
+"C": {
+"en": "At least some dens are buildings",
+"hi": "कम-से-कम कुछ मांद भवन हैं"
+},
+"D": {
+"en": "All shelters are houses",
+"hi": "सभी आश्रय घर हैं"
+}
+},
+"correct_option": "D",
+"explanation_en": "Step 1: (A) From 'No building is nest', some buildings are not nests -> True.\nStep 2: (B) From 'All houses are buildings', some buildings are house -> True.\nStep 3: (C) Since some dens are houses and all houses are buildings, some dens are buildings -> True.\nStep 4: (D) There is no definite relation between shelters and houses -> False.\nTherefore, option D does NOT follow.",
+"explanation_hi": "Step 1: विकल्प (A), (B) और (C) तीनों दिए गए कथनों से पूरी तरह सत्य हैं।\nStep 2: आश्रय और घर के बीच कोई पक्का संबंध नहीं दिया है, इसलिए विकल्प (D) 'सभी आश्रय घर हैं' गलत है।\nअतः विकल्प (D) कथनों का अनुसरण नहीं करता है।",
+"exam_name": "IBPS Bank PO/MT CWE-IV",
+"exam_year": "2014",
+"exam_date": "18.10.2014",
+"shift": "Not mentioned",
+"question_type": "Type-3: Based on Optional Conclusion",
+"difficulty": "Advanced",
+"source_page": 81
+},
+{
+"id": "SYL_048",
+"question_en": "Decide which of the given conclusions does NOT logically follow from the given statements:\n\nStatements:\nSome ends are terminals.\nAll terminals are stops.\nAll stops are posts.\nAll posts are locations.",
+"question_hi": "तय कीजिए कि दिए गए निष्कर्षों में से कौन-सा निष्कर्ष दिए गए कथनों का तार्किक रूप से अनुसरण नहीं करता है:\n\nकथन:\nकुछ छोर, टर्मिनल हैं।\nसभी टर्मिनल, पड़ाव हैं।\nसभी पड़ाव, चौकियां हैं।\nसभी चौकियां, अवस्थितियां हैं।",
+"options": {
+"A": {
+"en": "All terminals are locations",
+"hi": "सभी टर्मिनल अवस्थितियां हैं"
+},
+"B": {
+"en": "No terminal is end",
+"hi": "कोई टर्मिनल छोर नहीं है"
+},
+"C": {
+"en": "At least some ends are stops",
+"hi": "कम-से-कम कुछ छोर पड़ाव हैं"
+},
+"D": {
+"en": "Some ends are locations",
+"hi": "कुछ छोर अवस्थितियां हैं"
+}
+},
+"correct_option": "B",
+"explanation_en": "Step 1: Terminals -> Stops -> Posts -> Locations. Thus (A), (C), and (D) all logically follow.\nStep 2: Option (B) 'No terminal is end' directly contradicts the first statement 'Some ends are terminals'.\nTherefore, option B does NOT follow.",
+"explanation_hi": "Step 1: सभी टर्मिनल पड़ाव के अंदर, पड़ाव चौकियों के अंदर और चौकियां अवस्थितियों के अंदर हैं। इसलिए विकल्प (A), (C) और (D) सही हैं।\nStep 2: विकल्प (B) 'कोई टर्मिनल छोर नहीं है' पहले कथन 'कुछ छोर टर्मिनल हैं' के सीधे खिलाफ है।\nअतः विकल्प (B) कथनों का अनुसरण नहीं करता है।",
+"exam_name": "IBPS Bank PO/MT CWE-IV",
+"exam_year": "2014",
+"exam_date": "18.10.2014",
+"shift": "Not mentioned",
+"question_type": "Type-3: Based on Optional Conclusion",
+"difficulty": "Advanced",
+"source_page": 81
+},
+{
+"id": "SYL_049",
+"question_en": "Reverse Syllogism: Decide from which set of statements the given conclusions logically follow:\n\nConclusions:\nNo toxic is injection.\nSome injection are glucose.",
+"question_hi": "व्युत्क्रम न्याय निगमन (Reverse Syllogism): तय कीजिए कि नीचे दिए गए किस कथन-समूह से दिए गए निष्कर्ष तार्किक रूप से निकलते हैं:\n\nनिष्कर्ष:\nकोई टॉक्सिक इंजेक्शन नहीं है।\nकुछ इंजेक्शन ग्लूकोज हैं।",
+"options": {
+"A": {
+"en": "All toxic are tablet. No tablet is glucose. Some glucose are medicine. All medicine are injection.",
+"hi": "सभी टॉक्सिक टैबलेट हैं। कोई टैबलेट ग्लूकोज नहीं है। कुछ ग्लूकोज मेडिसिन हैं। सभी मेडिसिन इंजेक्शन हैं।"
+},
+"B": {
+"en": "Some toxic are tablet. All tablet are injection. Some injection are glucose. All glucose are medicine.",
+"hi": "कुछ टॉक्सिक टैबलेट हैं। सभी टैबलेट इंजेक्शन हैं। कुछ इंजेक्शन ग्लूकोज हैं। सभी ग्लूकोज मेडिसिन हैं।"
+},
+"C": {
+"en": "All tablet are toxic. No injection is toxic. Some glucose are injection. All glucose are medicine.",
+"hi": "सभी टैबलेट टॉक्सिक हैं। कोई इंजेक्शन टॉक्सिक नहीं है। कुछ ग्लूकोज इंजेक्शन हैं। सभी ग्लूकोज मेडिसिन हैं।"
+},
+"D": {
+"en": "Some injection are toxic. All injection are tablet. Some toxic are glucose. All glucose are medicine.",
+"hi": "कुछ इंजेक्शन टॉक्सिक हैं। सभी इंजेक्शन टैबलेट हैं। कुछ टॉक्सिक ग्लूकोज हैं। सभी ग्लूकोज मेडिसिन हैं।"
+}
+},
+"correct_option": "C",
+"explanation_en": "Step 1: In Option (A), no definite negative relation between toxic and injection is established.\nStep 2: In Option (B) and (D), some toxic are injection, which contradicts 'No toxic is injection'.\nStep 3: In Option (C), 'No injection is toxic' gives 'No toxic is injection', and 'Some glucose are injection' gives 'Some injection are glucose'.\nTherefore, option C is correct.",
+"explanation_hi": "Step 1: विकल्प (A) में टॉक्सिक और इंजेक्शन के बीच कोई पक्का नकारात्मक संबंध नहीं बनता।\nStep 2: विकल्प (B) और (D) में कुछ टॉक्सिक इंजेक्शन बन जाते हैं, जो निष्कर्ष के खिलाफ है।\nStep 3: विकल्प (C) में 'कोई इंजेक्शन टॉक्सिक नहीं है' से पहला निष्कर्ष और 'कुछ ग्लूकोज इंजेक्शन हैं' से दूसरा निष्कर्ष बिल्कुल सही निकलता है।\nअतः विकल्प (C) सही है।",
+"exam_name": "IBPS PO Mains",
+"exam_year": "2016",
+"exam_date": "Not mentioned",
+"shift": "Not mentioned",
+"question_type": "Type-4: Based on Reverse Syllogism",
+"difficulty": "Advanced",
+"source_page": 82
+},
+{
+"id": "SYL_050",
+"question_en": "Reverse Syllogism: Decide from which set of statements the given conclusions logically follow:\n\nConclusions:\nSome clock are watch.\nSome wheel are buses.",
+"question_hi": "व्युत्क्रम न्याय निगमन (Reverse Syllogism): तय कीजिए कि नीचे दिए गए किस कथन-समूह से दिए गए निष्कर्ष तार्किक रूप से निकलते हैं:\n\nनिष्कर्ष:\nकुछ क्लॉक वॉच हैं।\nकुछ व्हील बस हैं।",
+"options": {
+"A": {
+"en": "All watch are clocks. Some clocks are tyres. Some tyres are wheels. Some wheels are buses.",
+"hi": "सभी वॉच क्लॉक हैं। कुछ क्लॉक टायर हैं। कुछ टायर व्हील हैं। कुछ व्हील बस हैं।"
+},
+"B": {
+"en": "Some watch are wheel. All wheel are tyre. Some tyre are buses. All buses are clock.",
+"hi": "कुछ वॉच व्हील हैं। सभी व्हील टायर हैं। कुछ टायर बस हैं। सभी बसें क्लॉक हैं।"
+},
+"C": {
+"en": "Some buses are tyres. Some tyre are clock. All clock are watch. Some watch are wheel.",
+"hi": "कुछ बसें टायर हैं। कुछ टायर क्लॉक हैं। सभी क्लॉक वॉच हैं। कुछ वॉच व्हील हैं।"
+},
+"D": {
+"en": "All tyre are buses. No clock is watch. Some buses are wheel. Some wheel are clock.",
+"hi": "सभी टायर बसें हैं। कोई क्लॉक वॉच नहीं है। कुछ बसें व्हील हैं। कुछ व्हील क्लॉक हैं।"
+}
+},
+"correct_option": "A",
+"explanation_en": "Step 1: In Option (A), 'All watch are clocks' directly implies 'Some clock are watch'.\nStep 2: Also in Option (A), 'Some wheels are buses' directly implies 'Some wheel are buses'.\nStep 3: Options (B), (C), and (D) fail to establish both conclusions simultaneously.\nTherefore, option A is correct.",
+"explanation_hi": "Step 1: विकल्प (A) के पहले कथन 'सभी वॉच क्लॉक हैं' से सीधा निष्कर्ष निकलता है कि कुछ क्लॉक वॉच हैं।\nStep 2: इसी विकल्प के आखिरी कथन 'कुछ व्हील बस हैं' से दूसरा निष्कर्ष सीधे सही हो जाता है।\nStep 3: बाकी विकल्पों (B, C, D) से दोनों निष्कर्ष एक साथ सिद्ध नहीं होते।\nअतः विकल्प (A) सही है।",
+"exam_name": "IBPS PO Mains",
+"exam_year": "2016",
+"exam_date": "Not mentioned",
+"shift": "Not mentioned",
+"question_type": "Type-4: Based on Reverse Syllogism",
+"difficulty": "Advanced",
+"source_page": 82
+}
+]
+}
+],
+"coverage_summary": {
+"total_sets": 5,
+"total_questions": 50,
+"types_covered": [
+"Type-1: Based on Two Conclusions",
+"Type-2: Based on Three or More Conclusions",
+"Type-3: Based on Optional Conclusion",
+"Type-4: Based on Reverse Syllogism"
+]
+}
+}
