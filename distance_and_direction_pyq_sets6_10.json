@@ -1,0 +1,1097 @@
+{
+"topic": "Distance and Direction (दूरी और दिशा)",
+"source_pdf": "07_Distance_and_Direction.pdf",
+"part": "Part 2 (Sets 6-10)",
+"sets": [
+{
+"set_number": 6,
+"set_level": "Medium",
+"questions": [
+{
+"id": 51,
+"question_en": "M is towards South of B. B is towards West of N. N is towards which direction from M?",
+"question_hi": "M, B के दक्षिण की ओर है। B, N के पश्चिम की ओर है। N, M की अपेक्षा किस दिशा में है?",
+"options": {
+"A": { "en": "North", "hi": "उत्तर" },
+"B": { "en": "East", "hi": "पूर्व" },
+"C": { "en": "North-East", "hi": "उत्तर-पूर्व" },
+"D": { "en": "Cannot be determined", "hi": "निर्धारित नहीं किया जा सकता" }
+},
+"correct_option": "C",
+"explanation_en": "Step 1: Let B be at (0, 0).\nStep 2: M is towards South of B => M = (0, -1).\nStep 3: B is towards West of N, which means N is towards East of B => N = (1, 0).\nStep 4: Looking from M(0, -1) to N(1, 0), N is to the East and North. Hence, N is in the North-East direction from M.",
+"explanation_hi": "चरण 1: मान लीजिए B = (0, 0) पर है।\nचरण 2: M, B के दक्षिण में है => M नीचे की ओर (0, -1) होगा।\nचरण 3: B, N के पश्चिम में है, यानी N, B के पूर्व में है => N दायीं ओर (1, 0) होगा।\nचरण 4: M से देखने पर N ऊपर (उत्तर) और दायीं ओर (पूर्व) है। अतः N, M से उत्तर-पूर्व दिशा में है।",
+"exam_name": "Narmada-Malwa Gramin Bank Clerk Exam",
+"exam_year": "2011",
+"exam_date": "02.01.2011",
+"shift": "Not mentioned",
+"question_type": "Type-1: Based on Single Questions",
+"difficulty": "Basic",
+"source_page": 5
+},
+{
+"id": 52,
+"question_en": "Shreya started from Point P and walked 2m towards West. She then took a right turn and walked 3m before taking a left turn and walking 5m. She finally took a left turn, walked 3m and stopped at Point Q. How far is Point Q from Point P?",
+"question_hi": "श्रेया ने बिंदु P से चलना प्रारंभ किया तथा 2 मी. पश्चिम की ओर चली। वह दायीं ओर मुड़ी तथा 3 मीटर चली, बायीं ओर मुड़ी तथा 5 मीटर चली। अंत में वह बायीं ओर मुड़कर 3 मी. चली तथा बिंदु Q पर रूक गयी। बिंदु Q, बिंदु P से कितनी दूरी पर है?",
+"options": {
+"A": { "en": "2 m", "hi": "2 मी." },
+"B": { "en": "6 m", "hi": "6 मी." },
+"C": { "en": "7 m", "hi": "7 मी." },
+"D": { "en": "8 m", "hi": "8 मी." }
+},
+"correct_option": "C",
+"explanation_en": "Step 1: Let Point P = (0, 0). Shreya walks 2m West => (-2, 0).\nStep 2: She turns right (North) and walks 3m => (-2, 3).\nStep 3: She turns left (West) and walks 5m => (-7, 3).\nStep 4: She turns left (South) and walks 3m to reach Q => Q = (-7, 0).\nStep 5: Distance between P(0, 0) and Q(-7, 0) = 2 + 5 = 7 m.",
+"explanation_hi": "चरण 1: मान लीजिए बिंदु P = (0, 0)। श्रेया 2 मी. पश्चिम चली => (-2, 0)।\nचरण 2: दायीं (उत्तर) मुड़कर 3 मी. चली => (-2, 3)।\nचरण 3: बायीं (पश्चिम) मुड़कर 5 मी. चली => (-7, 3)।\nचरण 4: अंत में बायीं (दक्षिण) मुड़कर 3 मी. चलकर Q = (-7, 0) पर रुकी।\nचरण 5: बिंदु P और Q के बीच की दूरी = 2 + 5 = 7 मीटर।",
+"exam_name": "Indian Overseas Bank Clerk Exam",
+"exam_year": "2011",
+"exam_date": "29.05.2011",
+"shift": "Not mentioned",
+"question_type": "Type-1: Based on Single Questions",
+"difficulty": "Basic",
+"source_page": 6
+},
+{
+"id": 53,
+"question_en": "A starts and walks towards south, he then turns to his right and walks 5 km, then again turns left and walks 3 km, and then again turns left and walks 5 km. In which direction is he from the starting point?",
+"question_hi": "A दक्षिण की ओर चलना शुरू करता है फिर अपनी दाईं ओर मुड़कर 5 किमी. चलता है और फिर दुबारा बाएं मुड़ कर 3 किमी. चलता है और फिर दुबारा बाएं मुड़ कर 5 किमी. चलता है। वह प्रारंभिक बिंदु से कौन-सी दिशा में है?",
+"options": {
+"A": { "en": "West", "hi": "पश्चिम" },
+"B": { "en": "South", "hi": "दक्षिण" },
+"C": { "en": "North", "hi": "उत्तर" },
+"D": { "en": "East", "hi": "पूरब" }
+},
+"correct_option": "B",
+"explanation_en": "Step 1: Let starting point = (0, 0). A walks some distance 'd' South => (0, -d).\nStep 2: He turns right (West) and walks 5 km => (-5, -d).\nStep 3: He turns left (South) and walks 3 km => (-5, -d - 3).\nStep 4: He turns left (East) and walks 5 km => (0, -d - 3).\nStep 5: Final coordinates (0, -d - 3) are directly to the South of the starting point (0, 0).",
+"explanation_hi": "चरण 1: मान लीजिए आरंभिक बिंदु = (0, 0)। A दक्षिण की ओर चलता है => (0, -d)।\nचरण 2: दाईं (पश्चिम) मुड़कर 5 किमी चलता है => (-5, -d)।\nचरण 3: बाएं (दक्षिण) मुड़कर 3 किमी चलता है => (-5, -d - 3)।\nचरण 4: फिर बाएं (पूर्व) मुड़कर 5 किमी चलता है => (0, -d - 3)।\nचरण 5: पश्चिम के 5 किमी और पूर्व के 5 किमी कट गए, तो अब वह प्रारंभिक बिंदु से ठीक दक्षिण दिशा में है।",
+"exam_name": "GIC Assistant Exam",
+"exam_year": "2013",
+"exam_date": "14.07.2013",
+"shift": "1st Sitting",
+"question_type": "Type-1: Based on Single Questions",
+"difficulty": "Basic",
+"source_page": 7
+},
+{
+"id": 54,
+"question_en": "Directions: Point E is 5m to the North of point A. Point K is 8m to the West of point E. Point B is 3m to the North of point P, which is 8m to the East of point O. Point C is 8m to the North of point X, which is 10m to the East of point B. Point O is 10m to the South of point K.\nQuestion: What is the distance between points A and B?",
+"question_hi": "निर्देश: बिंदु E, बिंदु A के उत्तर में 5 मी. की दूरी पर स्थित है। बिंदु K, बिंदु E के पश्चिम में 8 मी. की दूरी पर स्थित है। बिंदु B, बिंदु P के उत्तर में 3 मी. की दूरी पर स्थित है, जो बिंदु O के पूर्व में 8 मी. की दूरी पर स्थित है। बिंदु C, बिंदु X के उत्तर में 8 मी. की दूरी पर स्थित है, जो बिंदु B के पूर्व में 10 मी. की दूरी पर स्थित है। बिंदु O, बिंदु K के दक्षिण में 10 मी. की दूरी पर स्थित है।\nप्रश्न: बिंदु A और बिंदु B के बीच की दूरी कितनी है?",
+"options": {
+"A": { "en": "3 m", "hi": "3 मीटर" },
+"B": { "en": "2 m", "hi": "2 मीटर" },
+"C": { "en": "4 m", "hi": "4 मीटर" },
+"D": { "en": "5 m", "hi": "5 मीटर" }
+},
+"correct_option": "B",
+"explanation_en": "Step 1: Let A = (0, 0). E is 5m North of A => E = (0, 5).\nStep 2: K is 8m West of E => K = (-8, 5).\nStep 3: O is 10m South of K => O = (-8, -5).\nStep 4: P is 8m East of O => P = (0, -5).\nStep 5: B is 3m North of P => B = (0, -2).\nStep 6: Distance between A(0, 0) and B(0, -2) = 2 m.",
+"explanation_hi": "चरण 1: मान लीजिए A = (0, 0), तो E = (0, 5) और K = (-8, 5) होगा।\nचरण 2: O, K के 10 मी. दक्षिण में है => O = (-8, -5)।\nचरण 3: P, O के 8 मी. पूर्व में है => P = (0, -5)।\nचरण 4: B, P के 3 मी. उत्तर में है => B = (0, -2)।\nचरण 5: बिंदु A(0, 0) और B(0, -2) के बीच की दूरी = 10 - (5 + 3) = 2 मीटर।",
+"exam_name": "IBPS RRB PO Pre",
+"exam_year": "2020",
+"exam_date": "Not mentioned",
+"shift": "Not mentioned",
+"question_type": "Type-2: Based on Direct Questions",
+"difficulty": "Medium",
+"source_page": 8
+},
+{
+"id": 55,
+"question_en": "Directions: Point P is 5m to the north of Point Q. Point S is 5m west of Point R. Point M is 6m south of Point R. Point T is 12m south of Point S. Point Q is 8m west of Point T.\nQuestion: What is the direction of Point M with respect to Point P?",
+"question_hi": "निर्देश: बिंदु P, बिंदु Q के उत्तर में 5 मी. की दूरी पर है। बिंदु S, बिंदु R के पश्चिम में 5 मी. की दूरी पर है। बिंदु M, बिंदु R के दक्षिण में 6 मी. की दूरी पर है। बिंदु T, बिंदु S के दक्षिण में 12 मी. की दूरी पर है। बिंदु Q, बिंदु T के पश्चिम में 8 मी. की दूरी पर है।\nप्रश्न: बिंदु P के सापेक्ष बिंदु M की दिशा क्या है?",
+"options": {
+"A": { "en": "North", "hi": "उत्तर" },
+"B": { "en": "East", "hi": "पूर्व" },
+"C": { "en": "North-East", "hi": "उत्तर-पूर्व" },
+"D": { "en": "North-West", "hi": "उत्तर-पश्चिम" }
+},
+"correct_option": "C",
+"explanation_en": "Step 1: Let Q = (0, 0). P is 5m North of Q => P = (0, 5).\nStep 2: Q is 8m West of T => T = (8, 0).\nStep 3: T is 12m South of S => S = (8, 12).\nStep 4: S is 5m West of R => R = (13, 12).\nStep 5: M is 6m South of R => M = (13, 6).\nStep 6: Comparing M(13, 6) with P(0, 5): M is 13m East and 1m North of P. Hence, North-East.",
+"explanation_hi": "चरण 1: मान लीजिए Q = (0, 0), तो P = (0, 5) और T = (8, 0) होगा।\nचरण 2: S, T के 12 मी. उत्तर में => S = (8, 12), और R, S के 5 मी. पूर्व में => R = (13, 12)।\nचरण 3: M, R के 6 मी. दक्षिण में है => M = (13, 6)।\nचरण 4: बिंदु P(0, 5) के सापेक्ष बिंदु M(13, 6) पूर्व में 13 मी. और उत्तर में 1 मी. है। अतः M, P के उत्तर-पूर्व दिशा में है।",
+"exam_name": "IBPS RRB Clerk Pre",
+"exam_year": "2020",
+"exam_date": "Not mentioned",
+"shift": "Not mentioned",
+"question_type": "Type-2: Based on Direct Questions",
+"difficulty": "Medium",
+"source_page": 8
+},
+{
+"id": 56,
+"question_en": "Directions: Point S is 15m west of point R. Point R is 30m south of point Q. Point P is 20m west of point Q. Point U is 15m south of point P. Point T is 35m north of point S.\nQuestion: If point W is 5m East of point U, then what is the distance between point W and Point S?",
+"question_hi": "निर्देश: बिन्दु S, बिन्दु R के 15 मी. पश्चिम में है, बिन्दु R, बिन्दु Q के 30 मीटर दक्षिण में है। बिन्दु P, बिन्दु Q के 20 मी. पश्चिम में है, बिन्दु U, बिन्दु P के 15 मीटर दक्षिण में है, बिन्दु T, बिन्दु S के 35 मीटर उत्तर में है।\nप्रश्न: यदि बिन्दु W, बिन्दु U के 5 मी. पूर्व में है, तो बिन्दु W एवं S के बीच कितनी दूरी है?",
+"options": {
+"A": { "en": "5 m", "hi": "5 मी." },
+"B": { "en": "15 m", "hi": "15 मी." },
+"C": { "en": "25 m", "hi": "25 मी." },
+"D": { "en": "10 m", "hi": "10 मी." }
+},
+"correct_option": "B",
+"explanation_en": "Step 1: Let Q = (0, 0). R = (0, -30), S = (-15, -30).\nStep 2: P = (-20, 0), U = (-20, -15).\nStep 3: W is 5m East of U => W = (-15, -15).\nStep 4: Both W(-15, -15) and S(-15, -30) have the same x-coordinate (-15). Distance WS = |-15 - (-30)| = 15 m.",
+"explanation_hi": "चरण 1: मान लीजिए Q = (0, 0), तो R = (0, -30) और S = (-15, -30) होगा।\nचरण 2: P = (-20, 0) और U = (-20, -15) होगा।\nचरण 3: W, U के 5 मी. पूर्व में है => W = (-15, -15)।\nचरण 4: W(-15, -15) और S(-15, -30) एक ही ऊर्ध्वाधर रेखा पर हैं, तो इनके बीच की दूरी = 30 - 15 = 15 मीटर।",
+"exam_name": "SBI Clerk Pre",
+"exam_year": "2019",
+"exam_date": "Not mentioned",
+"shift": "Not mentioned",
+"question_type": "Type-2: Based on Direct Questions",
+"difficulty": "Medium",
+"source_page": 10
+},
+{
+"id": 57,
+"question_en": "Directions: Point C is 15m in the east of point F. Point A is 10m west of point B, which is 15m north of point H. Point D is 15m west of point E. Point B is 15m south of point C. Point E is 5m east of point H. Point G is 15m north of point A.\nQuestion: In which direction and at what distance is point G from point C?",
+"question_hi": "निर्देश: बिन्दु C बिन्दु F के 15 मीटर पूर्व में है। बिन्दु A, बिन्दु B के 10 मीटर पश्चिम में है, जो बिन्दु H के 15 मीटर उत्तर में है। बिन्दु D, बिन्दु E के 15 मी. पश्चिम में है। बिन्दु B, बिन्दु C के 15 मीटर दक्षिण में है। बिन्दु E, बिन्दु H के 5 मीटर पूर्व में है। बिन्दु G, बिन्दु A के 15 मीटर उत्तर में है।\nप्रश्न: बिन्दु G, बिन्दु C से किस दिशा में और कितनी दूरी पर है?",
+"options": {
+"A": { "en": "10 m, east", "hi": "10 मीटर, पूर्व" },
+"B": { "en": "5 m, east", "hi": "5 मीटर, पूर्व" },
+"C": { "en": "10 m, west", "hi": "10 मीटर, पश्चिम" },
+"D": { "en": "5 m, west", "hi": "5 मीटर, पश्चिम" }
+},
+"correct_option": "C",
+"explanation_en": "Step 1: Let B = (0, 0). Since B is 15m South of C => C = (0, 15).\nStep 2: A is 10m West of B => A = (-10, 0).\nStep 3: G is 15m North of A => G = (-10, 15).\nStep 4: Comparing G(-10, 15) with C(0, 15): G is 10 m to the West of C.",
+"explanation_hi": "चरण 1: मान लीजिए B = (0, 0), तो C = (0, 15) होगा।\nचरण 2: A, B के 10 मी. पश्चिम में है => A = (-10, 0)।\nचरण 3: G, A के 15 मी. उत्तर में है => G = (-10, 15)।\nचरण 4: बिंदु C(0, 15) से बिंदु G(-10, 15) ठीक 10 मीटर पश्चिम दिशा में है।",
+"exam_name": "IBPS Clerk Prelims",
+"exam_year": "2018",
+"exam_date": "Not mentioned",
+"shift": "Not mentioned",
+"question_type": "Type-2: Based on Direct Questions",
+"difficulty": "Medium",
+"source_page": 11
+},
+{
+"id": 58,
+"question_en": "Directions: Point U is 10m north of point Q. Point T is 10m east of point U. Point S is 15m south of point T. Point P is 20m south of point Q. Point R is 25m east of point P. Point L is 15m east of point S. Point M is the midpoint of point U and P.\nQuestion: Which of the following points are inline?",
+"question_hi": "निर्देश: बिंदु U, बिंदु Q के 10 मीटर उत्तर में है। बिन्दु T, बिंदु U के 10 मीटर पूर्व में है। बिंदु S, बिंदु T के 15 मीटर दक्षिण में है। बिंदु P, बिंदु Q के 20 मीटर दक्षिण में है। बिन्दु R, बिंदु P के 25 मीटर पूर्व में है। बिन्दु L, बिंदु S के 15 मीटर पूर्व में है और बिंदु M, बिंदु U और P का मध्य बिंदु है।\nप्रश्न: निम्नलिखित में से कौन-से बिंदु सीधी रेखा में हैं?",
+"options": {
+"A": { "en": "P, R, S", "hi": "P, R, S" },
+"B": { "en": "Q, M, L", "hi": "Q, M, L" },
+"C": { "en": "U, S, T", "hi": "U, S, T" },
+"D": { "en": "M, S, L", "hi": "M, S, L" }
+},
+"correct_option": "D",
+"explanation_en": "Step 1: Let Q = (0, 0). U = (0, 10), P = (0, -20).\nStep 2: M is midpoint of U(0, 10) and P(0, -20) => M = (0, (10 - 20)/2) = (0, -5).\nStep 3: T = (10, 10), S = (10, -5), L = (25, -5).\nStep 4: Points M(0, -5), S(10, -5), and L(25, -5) all have y = -5. Hence, M, S, L are inline.",
+"explanation_hi": "चरण 1: मान लीजिए Q = (0, 0), तो U = (0, 10) और P = (0, -20) होगा।\nचरण 2: U और P के बीच कुल दूरी 30 मी. है, तो मध्य बिंदु M, U से 15 मी. नीचे यानी (0, -5) पर होगा।\nचरण 3: T = (10, 10), S = (10, -5) और L = (25, -5) होगा।\nचरण 4: M, S और L तीनों बिंदु एक ही क्षैतिज सीधी रेखा (y = -5) पर स्थित हैं।",
+"exam_name": "SBI Clerk Prelims",
+"exam_year": "2018",
+"exam_date": "Not mentioned",
+"shift": "Not mentioned",
+"question_type": "Type-2: Based on Direct Questions",
+"difficulty": "Medium",
+"source_page": 12
+},
+{
+"id": 59,
+"question_en": "Directions: P is 9m to the south of K. K is 5m to the east of H. H is 4m to the north of B. L is 3m west of B. D is 7m south of L. G is 8m east of D.\nQuestion: If Point Z is 5m to the west of point P, then what is the distance between B and Z?",
+"question_hi": "निर्देश: P, K के दक्षिण में 9 मीटर की दूरी पर है। K, H के पूर्व में 5 मीटर की दूरी पर है। H, B के उत्तर में 4 मीटर की दूरी पर है। L, B के पश्चिम में 3 मी. की दूरी पर है। D, L के दक्षिण में 7 मीटर की दूरी पर है। G, D के पूर्व में 8 मीटर की दूरी पर है।\nप्रश्न: यदि बिंदु-Z, बिन्दु-P के पश्चिम में 5 मीटर की दूरी पर है, तो B और Z के मध्य की दूरी क्या है?",
+"options": {
+"A": { "en": "8 m", "hi": "8 मी." },
+"B": { "en": "9 m", "hi": "9 मी." },
+"C": { "en": "5 m", "hi": "5 मी." },
+"D": { "en": "2 m", "hi": "2 मी." }
+},
+"correct_option": "C",
+"explanation_en": "Step 1: Let K = (0, 0). P = (0, -9), H = (-5, 0), B = (-5, -4).\nStep 2: Z is 5m West of P(0, -9) => Z = (-5, -9).\nStep 3: Both B(-5, -4) and Z(-5, -9) lie on x = -5. Distance BZ = |-4 - (-9)| = 5 m.",
+"explanation_hi": "चरण 1: मान लीजिए K = (0, 0), तो P = (0, -9), H = (-5, 0) और B = (-5, -4) होगा।\nचरण 2: Z, P के 5 मी. पश्चिम में है => Z = (-5, -9)।\nचरण 3: बिंदु B(-5, -4) और Z(-5, -9) के बीच की दूरी = 9 - 4 = 5 मीटर।",
+"exam_name": "SBI PO Prelims",
+"exam_year": "2016",
+"exam_date": "Not mentioned",
+"shift": "Not mentioned",
+"question_type": "Type-2: Based on Direct Questions",
+"difficulty": "Medium",
+"source_page": 13
+},
+{
+"id": 60,
+"question_en": "Directions: Mark starts from his house and moves in the south direction. After moving 25m, he takes a right turn and moves 40m to reach his uncle's house. Again Mark starts moving southwards and after travelling 50m he takes a left turn and travels 80m to reach his aunt's home.\nQuestion: If point A is 25m to the north of uncle's house, then what is the distance between A and Mark's house?",
+"question_hi": "निर्देश: मार्क अपने घर से दक्षिण दिशा की ओर चलना शुरू करता है और 25 मी. चलने के बाद, वह दाईं ओर मुड़ता है और 40 मी. चलने के बाद अपने चाचा के घर पहुँचता है। मार्क दुबारा दक्षिण की ओर चलना शुरू करता है और 50 मी. चलने के बाद वह बाईं ओर मुड़ता है और 80 मी. चलने के बाद अपनी आंटी के घर पहुँचता है।\nप्रश्न: यदि बिंदु A, अंकल के घर से उत्तर की ओर 25 मी. की दूरी पर है, तो A और मार्क के घर के बीच की दूरी कितनी है?",
+"options": {
+"A": { "en": "40 m", "hi": "40 मी." },
+"B": { "en": "30 m", "hi": "30 मी." },
+"C": { "en": "20 m", "hi": "20 मी." },
+"D": { "en": "Can't be determined", "hi": "निर्धारित नहीं किया जा सकता" }
+},
+"correct_option": "A",
+"explanation_en": "Step 1: Let Mark's house = (0, 0). He moves 25m South => (0, -25).\nStep 2: Turns right (West) and moves 40m => Uncle's house = (-40, -25).\nStep 3: Point A is 25m North of Uncle's house => A = (-40, 0).\nStep 4: Distance between A(-40, 0) and Mark's house (0, 0) = 40 m.",
+"explanation_hi": "चरण 1: मान लीजिए मार्क का घर = (0, 0)। वह 25 मी. दक्षिण गया => (0, -25)।\nचरण 2: दाईं (पश्चिम) मुड़कर 40 मी. गया => अंकल का घर = (-40, -25)।\nचरण 3: बिंदु A, अंकल के घर से 25 मी. उत्तर में है => A = (-40, 0)।\nचरण 4: बिंदु A(-40, 0) और मार्क के घर (0, 0) के बीच की दूरी = 40 मीटर।",
+"exam_name": "IBPS RRB PO Prelims",
+"exam_year": "2016",
+"exam_date": "Not mentioned",
+"shift": "Not mentioned",
+"question_type": "Type-2: Based on Direct Questions",
+"difficulty": "Medium",
+"source_page": 15
+}
+]
+},
+{
+"set_number": 7,
+"set_level": "Advanced",
+"questions": [
+{
+"id": 61,
+"question_en": "Directions: Point Q is 12m to the East of point P. Point T is 18m to the South of Point Q. Sneha who is standing at point T, walks 4m towards East, takes a left turn and walks 18m. She takes a right turn, walks for 3m and stops at Point V.\nQuestion: How far and in which direction is Point Q with respect to Point V?",
+"question_hi": "निर्देश: बिंदु P के पूर्व में 12 मीटर की दूरी पर बिंदु Q है। बिंदु Q के दक्षिण में 18 मीटर की दूरी पर बिंदु T है। स्नेहा जो बिंदु T पर खड़ी है, 4 मीटर पूर्व की ओर चलती है, बायीं ओर मुड़ती है तथा 18 मीटर चलती है। वह दायीं ओर मुड़ती है, 3 मीटर चलकर बिंदु V पर रूक जाती है।\nप्रश्न: बिंदु V के संदर्भ में बिंदु Q कितनी दूरी पर तथा किस दिशा में है?",
+"options": {
+"A": { "en": "7m towards West", "hi": "7 मीटर पश्चिम की ओर" },
+"B": { "en": "16m towards East", "hi": "16 मीटर पूर्व की ओर" },
+"C": { "en": "9m towards East", "hi": "9 मीटर पूर्व की ओर" },
+"D": { "en": "15m towards East", "hi": "15 मीटर पूर्व की ओर" }
+},
+"correct_option": "A",
+"explanation_en": "Step 1: Let P = (0, 0). Q = (12, 0), T = (12, -18).\nStep 2: From T(12, -18), Sneha walks 4m East => (16, -18).\nStep 3: Left (North) 18m => (16, 0). Right (East) 3m => V = (19, 0).\nStep 4: Comparing Q(12, 0) with V(19, 0): Q is 19 - 12 = 7m towards West of V.",
+"explanation_hi": "चरण 1: मान लीजिए P = (0, 0), तो Q = (12, 0) और T = (12, -18) होगा।\nचरण 2: स्नेहा T से 4 मी. पूर्व (16, -18), फिर बायीं (उत्तर) 18 मी. (16, 0) और फिर दायीं (पूर्व) 3 मी. चलकर V = (19, 0) पर रुकती है।\nचरण 3: बिंदु V(19, 0) के संदर्भ में बिंदु Q(12, 0), 4 + 3 = 7 मीटर पश्चिम की ओर है।",
+"exam_name": "SBI Clerk Prelims",
+"exam_year": "2016",
+"exam_date": "22.05.2016",
+"shift": "Not mentioned",
+"question_type": "Type-2: Based on Direct Questions",
+"difficulty": "Medium",
+"source_page": 16
+},
+{
+"id": 62,
+"question_en": "Directions: Point N is 12m to the south of Point B. Point T is 18m to the west of Point N. Robert who is standing 5m east of Point B, walks 4m towards south, takes a right turn and walks 23m. He takes a right turn, walks for 10m and stops at Point G.\nQuestion: How far and in which direction is Point T with respect to Point G?",
+"question_hi": "निर्देश: बिंदु B के दक्षिण में 12 मीटर की दूरी पर बिंदु N है। बिंदु N के पश्चिम में 18 मीटर की दूरी पर बिंदु T है। रॉबर्ट जो बिंदु B के पूर्व में 5 मीटर की दूरी पर खड़ा है, 4 मीटर दक्षिण की ओर चलता है, फिर दायीं ओर मुड़कर 23 मीटर चलता है। वह दायीं ओर मुड़ता है, 10 मीटर चलकर बिंदु G पर रूक जाता है।\nप्रश्न: बिंदु G के संदर्भ में बिंदु T कितनी दूरी पर तथा किस दिशा में है?",
+"options": {
+"A": { "en": "8 metres towards south", "hi": "8 मीटर दक्षिण की ओर" },
+"B": { "en": "12 metres towards north", "hi": "12 मीटर उत्तर की ओर" },
+"C": { "en": "16 metres towards north", "hi": "16 मीटर उत्तर की ओर" },
+"D": { "en": "18 metres towards south", "hi": "18 मीटर दक्षिण की ओर" }
+},
+"correct_option": "D",
+"explanation_en": "Step 1: Let B = (0, 0). N = (0, -12), T = (-18, -12).\nStep 2: Robert starts at (5, 0), walks 4m South => (5, -4).\nStep 3: Turns right (West) and walks 23m => (5 - 23, -4) = (-18, -4).\nStep 4: Turns right (North) and walks 10m => G = (-18, 6).\nStep 5: Comparing T(-18, -12) with G(-18, 6): T is 6 - (-12) = 18 metres towards south of G.",
+"explanation_hi": "चरण 1: मान लीजिए B = (0, 0), तो N = (0, -12) और T = (-18, -12) होगा।\nचरण 2: रॉबर्ट (5, 0) से 4 मी. दक्षिण => (5, -4), दायीं (पश्चिम) 23 मी. => (-18, -4), और दायीं (उत्तर) 10 मी. चलकर G = (-18, 6) पर पहुँचता है।\nचरण 3: बिंदु G(-18, 6) के संदर्भ में बिंदु T(-18, -12) ठीक 10 + 8 = 18 मीटर दक्षिण की ओर है।",
+"exam_name": "SBI Clerk Online Exam",
+"exam_year": "2016",
+"exam_date": "04.06.2016",
+"shift": "Not mentioned",
+"question_type": "Type-2: Based on Direct Questions",
+"difficulty": "Medium",
+"source_page": 17
+},
+{
+"id": 63,
+"question_en": "Directions: P#Q means P is South of Q. P@Q means P is North of Q. P&Q means P is East of Q. PQ means P is West of Q. P£QS means P is the vertical midpoint of QS. Given: Point S is &15m of point B. Point J is @33m of point S. Point K is @25m of point B. Point L is $20m of point K. Point Q is #40m of point L. Point F is &40m of point Q. Point E£DF. Point D is @30m of Point F.\nQuestion: Point E is in which direction from point B?",
+"question_hi": "निर्देश: P#Q का अर्थ P, Q के दक्षिण में है। P@Q का अर्थ P, Q के उत्तर में है। P&Q का अर्थ P, Q के पूर्व में है। P$Q का अर्थ P, Q के पश्चिम में है। P£QS का अर्थ P ऊर्ध्वाधर रूप से QS का मध्य बिंदु है। दिया गया है: S, B के &15 मी.; J, S के @33 मी.; K, B के @25 मी.; L, K के $20 मी.; Q, L के #40 मी.; F, Q के &40 मी.; E£DF; और D, F के @30 मी. में है।\nप्रश्न: बिंदु B से बिंदु E किस दिशा में है?",
+"options": {
+"A": { "en": "#", "hi": "#" },
+"B": { "en": "@", "hi": "@" },
+"C": { "en": "$", "hi": "" },
+"D": { "en": "&", "hi": "&" }
+},
+"correct_option": "D",
+"explanation_en": "Step 1: Let B = (0, 0). K = (0, 25), L = (-20, 25), Q = (-20, -15), F = (20, -15), D = (20, 15).\nStep 2: E is the vertical midpoint of D(20, 15) and F(20, -15) => E = (20, 0).\nStep 3: Comparing E(20, 0) with B(0, 0): E is directly East of B, which is coded as '&'.",
+"explanation_hi": "चरण 1: मान लीजिए B = (0, 0), तो K = (0, 25), L = (-20, 25), Q = (-20, -15), F = (20, -15) और D = (20, 15) होगा।\nचरण 2: E, D(20, 15) और F(20, -15) का मध्य बिंदु है => E = (20, 0)।\nचरण 3: बिंदु B(0, 0) के सापेक्ष बिंदु E(20, 0) ठीक पूर्व में है, जिसका कोड '&' है।",
+"exam_name": "SBI PO Mains",
+"exam_year": "2018",
+"exam_date": "Not mentioned",
+"shift": "Not mentioned",
+"question_type": "Type-3: Based on Coded Questions",
+"difficulty": "Advanced",
+"source_page": 23
+},
+{
+"id": 64,
+"question_en": "Directions: P&Q means Q is East of P at a distance of either 12m or 6m. PQ means Q is West of P at a distance of either 15m or 3m. P#&Q means Q or P is South-East of P or Q.\nQuestion: K#&TM#&S&K&Z are related to each other such that K is in north of M. M and K are inline vertically. When MT > SK, then what is the sum of SK and MT?",
+"question_hi": "निर्देश: P&Q का अर्थ Q, P के पूर्व में या तो 12 मी. या 6 मी. की दूरी पर है। PQ का अर्थ Q, P के पश्चिम में या तो 15 मी. या 3 मी. की दूरी पर है। P#&Q का अर्थ Q या P, P या Q के दक्षिण-पूर्व में है।\nप्रश्न: K#&TM#&S&K&Z एक-दूसरे से इस प्रकार संबंधित हैं कि K, M के उत्तर में है। M और K ऊर्ध्वाधर रूप से एक रेखा में हैं। जब MT > SK हो, तो SK और MT का योग कितना है?",
+"options": {
+"A": { "en": "27 m", "hi": "27 मी." },
+"B": { "en": "21 m", "hi": "21 मी." },
+"C": { "en": "15 m", "hi": "15 मी." },
+"D": { "en": "Either (A) or (B)", "hi": "या तो (A) या (B)" }
+},
+"correct_option": "D",
+"explanation_en": "Step 1: From TM, distance MT is either 15m or 3m.\nStep 2: From S&K, distance SK is either 12m or 6m.\nStep 3: Since MT > SK, MT must be 15m (as 3m cannot be greater than 6m or 12m), while SK can be 6m or 12m.\nStep 4: Therefore, SK + MT = 15 + 6 = 21m OR 15 + 12 = 27m. Hence, Either (A) or (B).",
+"explanation_hi": "चरण 1: TM से MT की दूरी 15 मी. या 3 मी. होगी और S&K से SK की दूरी 12 मी. या 6 मी. होगी।\nचरण 2: चूँकि MT > SK दिया गया है, इसलिए MT निश्चित रूप से 15 मी. होगा और SK, 6 मी. या 12 मी. हो सकता है।\nचरण 3: अतः MT + SK = 15 + 6 = 21 मी. या 15 + 12 = 27 मी. होगा। सही उत्तर: या तो (A) या (B)।",
+"exam_name": "IBPS PO Mains",
+"exam_year": "2017",
+"exam_date": "Not mentioned",
+"shift": "Not mentioned",
+"question_type": "Type-3: Based on Coded Questions",
+"difficulty": "Advanced",
+"source_page": 25
+},
+{
+"id": 65,
+"question_en": "Directions: Raman starts walking from his home towards the north direction. After 20 km, he takes a right turn and walks 10 km to reach a hospital. From here, he takes a left turn and walks 12 km to reach his friend Jai's house. Now, he takes a left turn and walks 35 km to reach a bakery shop. At last, he takes two consecutive left turns and walks 12 km and 10 km respectively to reach his office.\nQuestion: Find the odd one out.",
+"question_hi": "निर्देश: रमन अपने घर से उत्तर दिशा की ओर चलना प्रारंभ करता है। 20 किमी चलने के बाद, वह दाईं ओर मुड़ता है और 10 किमी चलकर एक अस्पताल पहुंचता है। यहां से, वह बाएं मुड़ता है और 12 किमी. चलकर अपने मित्र जय के घर पहुंचता है। अब, वह बाईं ओर मुड़ता है और 35 किमी चलकर एक बेकरी की दुकान पर पहुंचता है। अंत में, वह लगातार दो बार बाईं ओर मुड़ता है और क्रमशः 12 किमी और 10 किमी चलकर अपने कार्यालय पहुंचता है।\nप्रश्न: निम्नलिखित में से विषम ज्ञात कीजिये?",
+"options": {
+"A": { "en": "Raman's office, Bakery shop", "hi": "रमन का कार्यालय, बेकरी की दुकान" },
+"B": { "en": "Hospital, Bakery shop", "hi": "अस्पताल, बेकरी की दुकान" },
+"C": { "en": "Raman's office, Jai's house", "hi": "रमन का कार्यालय, जय का घर" },
+"D": { "en": "Raman's home, Raman's office", "hi": "रमन का घर, रमन का कार्यालय" }
+},
+"correct_option": "C",
+"explanation_en": "Step 1: Coordinates: Home = (0, 0), Hospital = (10, 20), Jai's house = (10, 32), Bakery = (-25, 32), Office = (-15, 20).\nStep 2: Check direction of the 1st place w.r.t. the 2nd place:\n- (A) Office(-15, 20) w.r.t Bakery(-25, 32) => South-East.\n- (B) Hospital(10, 20) w.r.t Bakery(-25, 32) => South-East.\n- (C) Office(-15, 20) w.r.t Jai's house(10, 32) => South-West.\n- (D) Home(0, 0) w.r.t Office(-15, 20) => South-East.\nStep 3: Option (C) is South-West while all others are South-East. Hence, (C) is the odd one out.",
+"explanation_hi": "चरण 1: सभी स्थानों के निर्देशांक: घर = (0, 0), अस्पताल = (10, 20), जय का घर = (10, 32), बेकरी = (-25, 32), कार्यालय = (-15, 20)।\nचरण 2: विकल्प (A), (B) और (D) में पहला स्थान, दूसरे स्थान के दक्षिण-पूर्व दिशा में है।\nचरण 3: जबकि विकल्प (C) में रमन का कार्यालय, जय के घर के दक्षिण-पश्चिम दिशा में है। अतः (C) विषम है।",
+"exam_name": "IBPS RRB PO Mains",
+"exam_year": "2020",
+"exam_date": "Not mentioned",
+"shift": "Not mentioned",
+"question_type": "Type-4: Based on Puzzle Type Question",
+"difficulty": "Advanced",
+"source_page": 27
+},
+{
+"id": 66,
+"question_en": "Directions: Arun starts walking in east direction from point A. After walking for 16m he reaches point B. From B he takes right turn and walks for 13m to reach point C. Then he takes left turn and walks 15m to reach point D. Again he takes left turn and walks for 20m to reach point E and stops. Arun's friend Luv starts from P and walks for 16m in west direction to reach point Q. (Note: Point P is North of Point B and also West of Point E.)\nQuestion: If F is the mid-point of line ED, then F is in which direction with respect to point B?",
+"question_hi": "निर्देश: अरुण बिन्दु A से पूर्व दिशा में चलना आरंभ करता है। 16 मी. चलने के बाद वह बिन्दु B पर पहुंचता है। बिन्दु B से वह दायें मुड़ता है और बिन्दु C पर पहुंचने के लिए 13 मी. तक चलता है। फिर वह बायें मुड़ता है तथा बिन्दु D पर पहुंचने के लिए 15 मी. चलता है। फिर वह बिन्दु E पर पहुंचने के लिए बायें मुड़ता है और 20 मी. तक चलता है और रुक जाता है। अरुण का मित्र लव बिन्दु P से चलना आरंभ करता है और बिंदु Q पर पहुंचने के लिए पश्चिम दिशा की ओर 16 मी. चलता है। (नोट: बिन्दु P, बिंदु B के उत्तर में है और साथ ही बिंदु E के पश्चिम में है)।\nप्रश्न: यदि बिंदु F, रेखा ED का मध्य बिंदु है, तो बिंदु B के संदर्भ में बिंदु F किस दिशा में है?",
+"options": {
+"A": { "en": "East", "hi": "पूर्व" },
+"B": { "en": "South-East", "hi": "दक्षिण-पूर्व" },
+"C": { "en": "North-West", "hi": "उत्तर-पश्चिम" },
+"D": { "en": "North-East", "hi": "उत्तर-पूर्व" }
+},
+"correct_option": "B",
+"explanation_en": "Step 1: Let A = (0, 0). B = (16, 0), C = (16, -13), D = (31, -13), E = (31, 7).\nStep 2: F is the midpoint of E(31, 7) and D(31, -13) => F = (31, (7 - 13)/2) = (31, -3).\nStep 3: Comparing F(31, -3) with B(16, 0): F is 15m East and 3m South of B. Hence, South-East.",
+"explanation_hi": "चरण 1: मान लीजिए A = (0, 0), तो B = (16, 0), C = (16, -13), D = (31, -13) और E = (31, 7) होगा।\nचरण 2: रेखा ED की लंबाई 20 मी. है, तो मध्य बिंदु F, E से 10 मी. नीचे यानी (31, -3) पर होगा।\nचरण 3: बिंदु B(16, 0) के संदर्भ में बिंदु F(31, -3) पूर्व और दक्षिण में है। अतः सही उत्तर दक्षिण-पूर्व है।",
+"exam_name": "IBPS RRB Clerk Mains",
+"exam_year": "2018",
+"exam_date": "Not mentioned",
+"shift": "Not mentioned",
+"question_type": "Type-4: Based on Puzzle Type Question",
+"difficulty": "Advanced",
+"source_page": 28
+},
+{
+"id": 67,
+"question_en": "Directions: Six Horses A, B, C, D, E, F are standing in a row facing north at a distance which is a successive multiple of 4 in an increasing order from the left. Horse F is second to the right of Horse C. The total distance between Horse E and D is 52m. Only one Horse stands in between Horse B and Horse E. Horse F and Horse D are standing next to each other. Horse A and Horse F are not standing next to Horse B.\nQuestion: What is the total distance between Horse E and Horse A?",
+"question_hi": "निर्देश: छह घोड़े A, B, C, D, E, F एक पंक्ति में उत्तर की ओर उन्मुख होकर एक निश्चित दूरी पर खड़े हैं, जो बायें से आरोही क्रम में 4 का क्रमागत गुणज है। घोड़ा F, घोड़ा C के दायें ओर दूसरे स्थान पर है। घोड़े E और D के मध्य कुल दूरी 52 मी. है। घोड़ा B और घोड़ा E के मध्य केवल एक घोड़ा खड़ा है। घोड़ा F और घोड़ा D एक-दूसरे के अगले स्थान पर खड़े हैं। घोड़ा A और घोड़ा F, घोड़ा B के अगले स्थान पर नहीं खड़े हैं।\nप्रश्न: घोड़ा E और घोड़ा A के मध्य कुल दूरी कितनी है?",
+"options": {
+"A": { "en": "74 m", "hi": "74 मी." },
+"B": { "en": "80 m", "hi": "80 मी." },
+"C": { "en": "84 m", "hi": "84 मी." },
+"D": { "en": "88 m", "hi": "88 मी." }
+},
+"correct_option": "C",
+"explanation_en": "Step 1: Distance between E and D = 52m = 24m + 28m (successive multiples of 4).\nStep 2: From the clues, the order from left to right is: B -(16m)- C -(20m)- E -(24m)- F -(28m)- D -(32m)- A.\nStep 3: Total distance between Horse E and Horse A = 24 + 28 + 32 = 84 m.",
+"explanation_hi": "चरण 1: E और D के बीच की दूरी 52 मी. = 24 + 28 मी. है।\nचरण 2: सभी शर्तों को मिलाने पर बायें से दायें घोड़ों का क्रम और दूरी: B -(16)- C -(20)- E -(24)- F -(28)- D -(32)- A।\nचरण 3: घोड़ा E और घोड़ा A के बीच कुल दूरी = 24 + 28 + 32 = 84 मीटर।",
+"exam_name": "SBI Clerk Mains",
+"exam_year": "2018",
+"exam_date": "Not mentioned",
+"shift": "Not mentioned",
+"question_type": "Type-4: Based on Puzzle Type Question",
+"difficulty": "Advanced",
+"source_page": 29
+},
+{
+"id": 68,
+"question_en": "Directions: A person starts walking from A to reach B, which is 15m east of A. He then takes a right turn and walks 20m to reach point C. From C, he takes a left turn and walks 15m to point D, then again takes a left turn and walks 10m to point E. From E, he takes a left turn and walks 20m to reach point F. He then takes a right turn and walks 5m to reach G and finally takes a left turn to reach point H, which is 10m away from G.\nQuestion: Which of the following is the nearest point to X, which is the mid-point of BC?",
+"question_hi": "निर्देश: एक व्यक्ति A से बिन्दु B पर पहुँचने के लिए चलना आरंभ करता है, जो A से 15 मी. पूर्व है। फिर वह दायें मुड़ता है और बिन्दु C पर पहुँचने के लिए 20 मी. चलता है। C से वह बायें मुड़ता है और बिन्दु D तक पहुंचने के लिए 15 मी. चलता है। फिर वहां से बायें मुड़कर बिन्दु E तक 10 मी. चलता है। E से वह बायें मुड़ता है और बिन्दु F पर पहुँचने के लिए 20 मी. चलता है। फिर वह दायें मुड़ता है और बिन्दु G पर पहुँचने के लिए 5 मी. चलता है और अन्त में बिन्दु H पर पहुँचने के लिए बाएं मुड़ता है, जो बिन्दु G से 10 मी. की दूरी पर है।\nप्रश्न: निम्नलिखित में से X का सबसे निकटतम बिन्दु कौन-सा है, जहाँ X, BC का मध्य बिन्दु है?",
+"options": {
+"A": { "en": "E", "hi": "E" },
+"B": { "en": "F", "hi": "F" },
+"C": { "en": "C", "hi": "C" },
+"D": { "en": "B", "hi": "B" }
+},
+"correct_option": "B",
+"explanation_en": "Step 1: Let A = (0, 0). B = (15, 0), C = (15, -20), D = (30, -20), E = (30, -10), F = (10, -10).\nStep 2: X is the midpoint of B(15, 0) and C(15, -20) => X = (15, -10).\nStep 3: Distances from X(15, -10): XB = 10m, XC = 10m, XE = 15m, XF = |15 - 10| = 5m.\nStep 4: Thus, F is the nearest point to X.",
+"explanation_hi": "चरण 1: मान लीजिए A = (0, 0), तो B = (15, 0), C = (15, -20), D = (30, -20), E = (30, -10) और F = (10, -10) होगा।\nचरण 2: X, BC का मध्य बिंदु है => X = (15, -10)।\nचरण 3: X से दूरियाँ: B = 10 मी., C = 10 मी., E = 15 मी., और F = 5 मी.।\nचरण 4: अतः X का सबसे निकटतम बिंदु F है।",
+"exam_name": "IBPS RRB PO Mains",
+"exam_year": "2018",
+"exam_date": "Not mentioned",
+"shift": "Not mentioned",
+"question_type": "Type-4: Based on Puzzle Type Question",
+"difficulty": "Advanced",
+"source_page": 30
+},
+{
+"id": 69,
+"question_en": "Directions: Six cars A, B, C, D, E, F are parked in a row facing north direction. The distances between adjacent cars are successive multiples of 3. The distance between A and B is 33m and car A is to the immediate left of car B. The distance between cars E and F is 99m. The distance between E and D is a multiple of 2. Car B is 75m away from car C. Car D is to the left of car C, but not to the immediate left of C.\nQuestion: What is the position of car 'A' with respect to car 'E'?",
+"question_hi": "निर्देश: A, B, C, D, E, F छह कारें उत्तर दिशा की ओर पार्क की गई हैं। दो आसन्न कारों के बीच की दूरी 3 की क्रमागत गुणज है। A और B के बीच का अंतर 33 मीटर है और कार A, कार B के ठीक बाएँ है। कार E और F के बीच की दूरी 99 मीटर है तथा E और D के बीच की दूरी 2 का गुणज है। कार B, कार C से 75 मीटर की दूरी पर है। कार D, कार C के बाईं ओर किसी स्थान पर है, लेकिन कार C के ठीक बाएँ नहीं है।\nप्रश्न: कार 'E' के सन्दर्भ में कार 'A' की स्थिति क्या है?",
+"options": {
+"A": { "en": "75 m towards right", "hi": "दायीं ओर 75 मी." },
+"B": { "en": "To the immediate right", "hi": "ठीक दायीं ओर" },
+"C": { "en": "36 m towards left", "hi": "बायीं ओर 36 मी. पर" },
+"D": { "en": "69 m towards left", "hi": "बायीं ओर 69 मी. पर" }
+},
+"correct_option": "D",
+"explanation_en": "Step 1: Since AB = 33m, BC = 75m (36 + 39), and FE = 99m (30 + 33 + 36), the 5 successive gaps are 27m, 30m, 33m, 36m, 39m.\nStep 2: Arranging from left to right: D -(27m)- F -(30m)- A -(33m)- B -(36m)- E -(39m)- C.\nStep 3: Check ED = 27 + 30 + 33 + 36 = 126m (multiple of 2, verified).\nStep 4: Distance from E to A = 36 + 33 = 69 m towards the left of E.",
+"explanation_hi": "चरण 1: दी गई शर्तों (AB = 33 मी., BC = 75 = 36 + 39 मी., FE = 99 = 30 + 33 + 36 मी.) से 3 के क्रमागत गुणज 27, 30, 33, 36, 39 मीटर होंगे।\nचरण 2: बायें से दायें कारों का क्रम: D -(27)- F -(30)- A -(33)- B -(36)- E -(39)- C।\nचरण 3: कार E के बायीं ओर कार A की दूरी = 36 + 33 = 69 मीटर।",
+"exam_name": "SBI PO Mains",
+"exam_year": "2017",
+"exam_date": "Not mentioned",
+"shift": "Not mentioned",
+"question_type": "Type-4: Based on Puzzle Type Question",
+"difficulty": "Advanced",
+"source_page": 31
+},
+{
+"id": 70,
+"question_en": "Directions: Five cars A, B, C, D, F are parked in a row facing north direction. The distance between the 1st and 2nd car is 3m, 1st and 3rd is 6m, 1st and 4th is 9m, and so on. Car A is standing at the left end. Two cars are standing between Car A and Car B. Car C stands second to the left of Car B. Car F is an immediate neighbor of Car C. Only one car stands between Car F and Car D. Car G starts moving from point P which is 5m north of Car F. Car G moves 12m in north-east direction till point Q. Point Q and Car D are inline vertically.\nQuestion: What is the distance between Car G's new position and Car D's old position?",
+"question_hi": "निर्देश: पांच कार A, B, C, D, F एक पंक्ति में उत्तर दिशा की ओर मुख करके पार्क की गयी हैं। पहली और दूसरी कार के बीच 3 मीटर, पहली और तीसरी के बीच 6 मीटर, पहली और चौथी के बीच 9 मीटर और इसी तरह आगे भी दूरी है। कार A बायें अंत पर खड़ी है। कार A और B के बीच दो कारें खड़ी हैं। कार C, कार B के बायें से दूसरे स्थान पर है। कार F, कार C की निकटतम पड़ोसी है। कार F और D के बीच केवल एक कार है। कार G बिंदु P से चलना शुरू करती है, जो कार F से उत्तर की ओर 5 मीटर है। कार G उत्तर-पूर्व दिशा में 12 मीटर चलकर बिंदु Q पर पहुँचती है। बिंदु Q और कार D ऊर्ध्वाधर रूप से समान रेखा में हैं।\nप्रश्न: कार G के नये स्थान और कार D के पुराने स्थान के बीच दूरी कितनी है?",
+"options": {
+"A": { "en": "√41 m", "hi": "√41 मीटर" },
+"B": { "en": "√21 m", "hi": "√21 मीटर" },
+"C": { "en": "6√3 + 5 m", "hi": "6√3 + 5 मीटर" },
+"D": { "en": "5√3 m", "hi": "5√3 मीटर" }
+},
+"correct_option": "C",
+"explanation_en": "Step 1: Adjacent cars are 3m apart. Arrangement from left to right: A(0, 0), C(3, 0), F(6, 0), B(9, 0), D(12, 0).\nStep 2: Point P is 5m North of F => P = (6, 5).\nStep 3: Point Q is vertically above D(12, 0), so horizontal distance from P(6, 5) to the vertical line through D is 12 - 6 = 6m.\nStep 4: Since PQ = 12m, vertical height of Q above P = √(12² - 6²) = √(144 - 36) = √108 = 6√3 m.\nStep 5: Total distance between Q (G's new position) and D (D's old position) = 6√3 + 5 m.",
+"explanation_hi": "चरण 1: बायें से दायें कारों का क्रम (3 मी. के अंतर पर): A(0), C(3), F(6), B(9), D(12)।\nचरण 2: F और D के बीच की क्षैतिज दूरी = 3 + 3 = 6 मीटर है।\nचरण 3: बिंदु P, F से 5 मी. उत्तर में है और PQ = 12 मी. है। चूँकि Q, D के ठीक ऊपर है, इसलिए P के स्तर से Q की ऊँचाई = √(12² - 6²) = √(144 - 36) = √108 = 6√3 मीटर।\nचरण 4: अतः Q से D के पुराने स्थान की कुल दूरी = 6√3 + 5 मीटर।",
+"exam_name": "IBPS Clerk Mains",
+"exam_year": "2017",
+"exam_date": "Not mentioned",
+"shift": "Not mentioned",
+"question_type": "Type-4: Based on Puzzle Type Question",
+"difficulty": "Advanced",
+"source_page": 32
+}
+]
+},
+{
+"set_number": 8,
+"set_level": "Medium",
+"questions": [
+{
+"id": 71,
+"question_en": "A man walks 12m east from point A and reaches point B. From point B he takes a left turn and walks 4m, then he takes a right turn and walks 6m, again he takes a right turn and walks 7m, and again takes a right turn and reaches point M. If it is given that point B is to the north of point M, then what is the distance between B and M?",
+"question_hi": "एक व्यक्ति बिंदु A से 12 मीटर पूर्व की ओर चलता है और बिन्दु B पर पहुँचता है। वह बिंदु B से बायें मुड़ता है और 4 मीटर चलता है एवं फिर वह दायें मुड़ता है और 6 मीटर चलता है तथा वह पुनः दायें मुड़ता है और 7 मीटर चलता है और फिर से दायें मुड़ता है और बिंदु M पर पहुँचता है। यदि यह दिया गया है कि बिंदु B, बिंदु M से उत्तर की ओर स्थित है, तो B और M के मध्य कितनी दूरी है?",
+"options": {
+"A": { "en": "7 m", "hi": "7 मीटर" },
+"B": { "en": "6 m", "hi": "6 मीटर" },
+"C": { "en": "5 m", "hi": "5 मीटर" },
+"D": { "en": "3 m", "hi": "3 मीटर" }
+},
+"correct_option": "D",
+"explanation_en": "Step 1: Let A = (0, 0). He walks 12m East to B => B = (12, 0).\nStep 2: Left (North) 4m => (12, 4). Right (East) 6m => (18, 4).\nStep 3: Right (South) 7m => (18, -3).\nStep 4: Right (West) to M such that B(12, 0) is directly North of M => M = (12, -3).\nStep 5: Distance between B(12, 0) and M(12, -3) = 7 - 4 = 3 m.",
+"explanation_hi": "चरण 1: मान लीजिए A = (0, 0), तो B = (12, 0) होगा।\nचरण 2: बायें (उत्तर) 4 मी. => (12, 4), दायें (पूर्व) 6 मी. => (18, 4)।\nचरण 3: दायें (दक्षिण) 7 मी. => (18, -3)।\nचरण 4: फिर दायें (पश्चिम) मुड़कर बिंदु M = (12, -3) पर पहुँचता है, क्योंकि B, M के ठीक उत्तर में है।\nचरण 5: B और M के बीच की दूरी = 7 - 4 = 3 मीटर।",
+"exam_name": "SBI PO Prelims",
+"exam_year": "2017",
+"exam_date": "Not mentioned",
+"shift": "Not mentioned",
+"question_type": "Type-1: Based on Single Questions",
+"difficulty": "Medium",
+"source_page": 1
+},
+{
+"id": 72,
+"question_en": "Directions: Point P is 5m to the north of Point Q. Point S is 5m west of Point R. Point M is 6m south of Point R. Point T is 12m south of Point S. Point Q is 8m west of Point T.\nQuestion: What is the direction of Point Q with respect to Point M?",
+"question_hi": "निर्देश: बिंदु P, बिंदु Q के उत्तर में 5 मी. की दूरी पर है। बिंदु S, बिंदु R के पश्चिम में 5 मी. की दूरी पर है। बिंदु M, बिंदु R के दक्षिण में 6 मी. की दूरी पर है। बिंदु T, बिंदु S के दक्षिण में 12 मी. की दूरी पर है। बिंदु Q, बिंदु T के पश्चिम में 8 मी. की दूरी पर है।\nप्रश्न: बिंदु M के सापेक्ष, बिंदु Q की दिशा क्या है?",
+"options": {
+"A": { "en": "South-East", "hi": "दक्षिण-पूर्व" },
+"B": { "en": "South", "hi": "दक्षिण" },
+"C": { "en": "North", "hi": "उत्तर" },
+"D": { "en": "South-West", "hi": "दक्षिण-पश्चिम" }
+},
+"correct_option": "D",
+"explanation_en": "Step 1: Let Q = (0, 0). T = (8, 0), S = (8, 12), R = (13, 12), M = (13, 6).\nStep 2: Comparing Q(0, 0) with M(13, 6): Q is 13m West and 6m South of M.\nStep 3: Hence, Point Q is in the South-West direction with respect to Point M.",
+"explanation_hi": "चरण 1: मान लीजिए Q = (0, 0), तो T = (8, 0), S = (8, 12), R = (13, 12) और M = (13, 6) होगा।\nचरण 2: बिंदु M(13, 6) के सापेक्ष बिंदु Q(0, 0) पश्चिम और दक्षिण दोनों ओर है।\nचरण 3: अतः बिंदु Q, बिंदु M के दक्षिण-पश्चिम दिशा में है।",
+"exam_name": "IBPS RRB Clerk Pre",
+"exam_year": "2020",
+"exam_date": "Not mentioned",
+"shift": "Not mentioned",
+"question_type": "Type-2: Based on Direct Questions",
+"difficulty": "Medium",
+"source_page": 8
+},
+{
+"id": 73,
+"question_en": "Directions: Point A is 15m to the South of point B, which is 15m to the West of point C. Point F is 25m to the West of point E, which is 25m to the South of point C. Point G, which is towards the West of point B, is towards the North of point F.\nQuestion: In which direction is C with respect to G?",
+"question_hi": "निर्देश: बिन्दु A बिन्दु B के दक्षिण में 15 मीटर की दूरी पर है, जो बिंदु C के पश्चिम में 15 मीटर की दूरी पर है। बिंदु F, बिंदु E के पश्चिम में 25 मीटर की दूरी पर है, जो बिंदु C के दक्षिण में 25 मीटर की दूरी पर है। बिंदु G, बिंदु B के पश्चिम की ओर है, जो बिंदु F के उत्तर की ओर है।\nप्रश्न: G के संदर्भ में C किस दिशा में है?",
+"options": {
+"A": { "en": "East", "hi": "पूर्व" },
+"B": { "en": "West", "hi": "पश्चिम" },
+"C": { "en": "North", "hi": "उत्तर" },
+"D": { "en": "South", "hi": "दक्षिण" }
+},
+"correct_option": "A",
+"explanation_en": "Step 1: Let C = (0, 0). B = (-15, 0), E = (0, -25), F = (-25, -25).\nStep 2: G is West of B (y = 0) and North of F (x = -25) => G = (-25, 0).\nStep 3: Comparing C(0, 0) with G(-25, 0): C is directly to the East of G.",
+"explanation_hi": "चरण 1: मान लीजिए C = (0, 0), तो B = (-15, 0), E = (0, -25) और F = (-25, -25) होगा।\nचरण 2: G, B के पश्चिम में और F के उत्तर में है => G = (-25, 0)।\nचरण 3: बिंदु G(-25, 0) के संदर्भ में बिंदु C(0, 0) ठीक पूर्व दिशा में है।",
+"exam_name": "IBPS RRB Clerk Mains",
+"exam_year": "2020",
+"exam_date": "Not mentioned",
+"shift": "Not mentioned",
+"question_type": "Type-2: Based on Direct Questions",
+"difficulty": "Medium",
+"source_page": 9
+},
+{
+"id": 74,
+"question_en": "Directions: Point A is 15m to the South of point B, which is 15m to the West of point C. Point F is 25m to the West of point E, which is 25m to the South of point C. Point G, which is towards the West of point B, is towards the North of point F.\nQuestion: In which direction is point E with respect to point B?",
+"question_hi": "निर्देश: बिन्दु A बिन्दु B के दक्षिण में 15 मीटर की दूरी पर है, जो बिंदु C के पश्चिम में 15 मीटर की दूरी पर है। बिंदु F, बिंदु E के पश्चिम में 25 मीटर की दूरी पर है, जो बिंदु C के दक्षिण में 25 मीटर की दूरी पर है। बिंदु G, बिंदु B के पश्चिम की ओर है, जो बिंदु F के उत्तर की ओर है।\nप्रश्न: बिंदु B के संदर्भ में बिंदु E किस दिशा में है?",
+"options": {
+"A": { "en": "South-East", "hi": "दक्षिण-पूर्व" },
+"B": { "en": "South-West", "hi": "दक्षिण-पश्चिम" },
+"C": { "en": "North-West", "hi": "उत्तर-पश्चिम" },
+"D": { "en": "South", "hi": "दक्षिण" }
+},
+"correct_option": "A",
+"explanation_en": "Step 1: Let C = (0, 0). Then B = (-15, 0) and E = (0, -25).\nStep 2: Looking from B(-15, 0) to E(0, -25), E is 15m East and 25m South.\nStep 3: Hence, Point E is in the South-East direction with respect to Point B.",
+"explanation_hi": "चरण 1: मान लीजिए C = (0, 0), तो B = (-15, 0) और E = (0, -25) होगा।\nचरण 2: बिंदु B(-15, 0) से देखने पर बिंदु E(0, -25) पूर्व और दक्षिण दोनों ओर है।\nचरण 3: अतः बिंदु E, बिंदु B के दक्षिण-पूर्व दिशा में है।",
+"exam_name": "IBPS RRB Clerk Mains",
+"exam_year": "2020",
+"exam_date": "Not mentioned",
+"shift": "Not mentioned",
+"question_type": "Type-2: Based on Direct Questions",
+"difficulty": "Medium",
+"source_page": 9
+},
+{
+"id": 75,
+"question_en": "Directions: Point S is 15m west of point R. Point R is 30m south of point Q. Point P is 20m west of point Q. Point U is 15m south of point P. Point T is 35m north of point S.\nQuestion: Three of the following four pairs are alike in a certain way and so form a group. Which of the following does not belong to that group?",
+"question_hi": "निर्देश: बिन्दु S, बिन्दु R के 15 मी. पश्चिम में है, बिन्दु R, बिन्दु Q के 30 मीटर दक्षिण में है। बिन्दु P, बिन्दु Q के 20 मी. पश्चिम में है, बिन्दु U, बिन्दु P के 15 मीटर दक्षिण में है, बिन्दु T, बिन्दु S के 35 मीटर उत्तर में है।\nप्रश्न: निम्न चार जोड़ों में से तीन किसी प्रकार एक समान हैं और एक समूह बनाते हैं, इनमें से कौन-सा समूह से संबंधित नहीं है?",
+"options": {
+"A": { "en": "P, T", "hi": "P, T" },
+"B": { "en": "U, Q", "hi": "U, Q" },
+"C": { "en": "R, P", "hi": "R, P" },
+"D": { "en": "S, Q", "hi": "S, Q" }
+},
+"correct_option": "C",
+"explanation_en": "Step 1: Coordinates: Q = (0, 0), R = (0, -30), S = (-15, -30), T = (-15, 5), P = (-20, 0), U = (-20, -15).\nStep 2: Direction of 1st point w.r.t. 2nd point:\n- (A) P(-20, 0) w.r.t T(-15, 5) => South-West.\n- (B) U(-20, -15) w.r.t Q(0, 0) => South-West.\n- (C) R(0, -30) w.r.t P(-20, 0) => South-East.\n- (D) S(-15, -30) w.r.t Q(0, 0) => South-West.\nStep 3: Hence, (R, P) does not belong to the group.",
+"explanation_hi": "चरण 1: निर्देशांक: Q = (0, 0), R = (0, -30), S = (-15, -30), T = (-15, 5), P = (-20, 0), U = (-20, -15)।\nचरण 2: विकल्प (A), (B) और (D) में पहला बिंदु, दूसरे बिंदु के दक्षिण-पश्चिम में है।\nचरण 3: जबकि विकल्प (C) में बिंदु R, बिंदु P के दक्षिण-पूर्व में है। अतः (R, P) समूह से भिन्न है।",
+"exam_name": "SBI Clerk Pre",
+"exam_year": "2019",
+"exam_date": "Not mentioned",
+"shift": "Not mentioned",
+"question_type": "Type-2: Based on Direct Questions",
+"difficulty": "Medium",
+"source_page": 10
+},
+{
+"id": 76,
+"question_en": "Directions: Point B is 10m to the West of point A. Point C is 15m to the South of point B. Point D is 15m to the North of point A. Point E is 15m to the East of point D. Point C is 15m to the West of point F. Point G is 10m to the East of point C. Point H is 15m to the North of point F. Point R is 3m to the East of point E.\nQuestion: Which of the following does not represent a straight line?",
+"question_hi": "निर्देश: बिंदु B, बिंदु A के 10 मीटर पश्चिम में है। बिंदु C, बिंदु B के 15 मीटर दक्षिण में है। बिंदु D, बिंदु A के 15 मीटर उत्तर में है। बिंदु E, बिंदु D के 15 मीटर पूर्व में है। बिन्दु C बिन्दु F के पश्चिम में 15 मी. है, बिंदु G, बिंदु C के पूर्व में 10 मी. है। बिंदु H, बिंदु F के 15 मीटर उत्तर में है। बिंदु R, बिंदु E के 3 मीटर पूर्व में है।\nप्रश्न: निम्न में से कौन-सा सीधी पंक्ति का प्रतिनिधित्व नहीं करता है?",
+"options": {
+"A": { "en": "CGF", "hi": "CGF" },
+"B": { "en": "GAD", "hi": "GAD" },
+"C": { "en": "BAH", "hi": "BAH" },
+"D": { "en": "FHE", "hi": "FHE" }
+},
+"correct_option": "D",
+"explanation_en": "Step 1: Let A = (0, 0). Then B = (-10, 0), C = (-10, -15), D = (0, 15), E = (15, 15), F = (5, -15), G = (0, -15), H = (5, 0).\nStep 2: Check collinearity:\n- CGF: y = -15 (straight line).\n- GAD: x = 0 (straight line).\n- BAH: y = 0 (straight line).\n- FHE: F(5, -15), H(5, 0), E(15, 15) => NOT in a straight line.",
+"explanation_hi": "चरण 1: मान लीजिए A = (0, 0), तो B = (-10, 0), C = (-10, -15), D = (0, 15), E = (15, 15), F = (5, -15), G = (0, -15) और H = (5, 0) होगा।\nचरण 2: CGF, GAD और BAH तीनों सीधी रेखाएँ बनाते हैं।\nचरण 3: जबकि F(5, -15), H(5, 0) और E(15, 15) एक सीधी रेखा में नहीं हैं। अतः FHE सही उत्तर है।",
+"exam_name": "IBPS Clerk Pre",
+"exam_year": "2019",
+"exam_date": "Not mentioned",
+"shift": "Not mentioned",
+"question_type": "Type-2: Based on Direct Questions",
+"difficulty": "Medium",
+"source_page": 10
+},
+{
+"id": 77,
+"question_en": "Directions: Point B is 10m to the West of point A. Point C is 15m to the South of point B. Point D is 15m to the North of point A. Point E is 15m to the East of point D. Point C is 15m to the West of point F. Point G is 10m to the East of point C. Point H is 15m to the North of point F. Point R is 3m to the East of point E.\nQuestion: Which of the following statements is true?",
+"question_hi": "निर्देश: बिंदु B, बिंदु A के 10 मीटर पश्चिम में है। बिंदु C, बिंदु B के 15 मीटर दक्षिण में है। बिंदु D, बिंदु A के 15 मीटर उत्तर में है। बिंदु E, बिंदु D के 15 मीटर पूर्व में है। बिन्दु C बिन्दु F के पश्चिम में 15 मी. है, बिंदु G, बिंदु C के पूर्व में 10 मी. है। बिंदु H, बिंदु F के 15 मीटर उत्तर में है। बिंदु R, बिंदु E के 3 मीटर पूर्व में है।\nप्रश्न: निम्न में से कौन-सा कथन सही है?",
+"options": {
+"A": { "en": "Point D is to the South of point A", "hi": "बिंदु D, बिंदु A के दक्षिण में है।" },
+"B": { "en": "Point H is to the East of point B", "hi": "बिंदु H, बिंदु B के पूर्व में है।" },
+"C": { "en": "Point H and G lie on the same line", "hi": "बिंदु H और G एक ही पंक्ति में आते हैं।" },
+"D": { "en": "Point F is to the West of point G", "hi": "बिंदु F, बिंदु G के पश्चिम में है।" }
+},
+"correct_option": "B",
+"explanation_en": "Step 1: Coordinates: A = (0, 0), B = (-10, 0), D = (0, 15), F = (5, -15), G = (0, -15), H = (5, 0).\nStep 2: Checking options:\n- (A) D is North of A (False).\n- (B) H(5, 0) is 15m to the East of B(-10, 0) (True).\n- (C) H(5, 0) and G(0, -15) are diagonal, not on the same horizontal/vertical line (False).\n- (D) F(5, -15) is East of G(0, -15) (False).",
+"explanation_hi": "चरण 1: निर्देशांकों के अनुसार B = (-10, 0) और H = (5, 0) है।\nचरण 2: दोनों एक ही क्षैतिज रेखा (y = 0) पर हैं और H, B के 15 मीटर पूर्व में है।\nचरण 3: इसलिए कथन (B) 'बिंदु H, बिंदु B के पूर्व में है' पूरी तरह सही है।",
+"exam_name": "IBPS Clerk Pre",
+"exam_year": "2019",
+"exam_date": "Not mentioned",
+"shift": "Not mentioned",
+"question_type": "Type-2: Based on Direct Questions",
+"difficulty": "Medium",
+"source_page": 10
+},
+{
+"id": 78,
+"question_en": "Directions: Point C is 15m in the east of point F. Point A is 10m west of point B, which is 15m north of point H. Point D is 15m west of point E. Point B is 15m south of point C. Point E is 5m east of point H. Point G is 15m north of point A.\nQuestion: Point D is in which direction with respect to point A?",
+"question_hi": "निर्देश: बिन्दु C बिन्दु F के 15 मीटर पूर्व में है। बिन्दु A, बिन्दु B के 10 मीटर पश्चिम में है, जो बिन्दु H के 15 मीटर उत्तर में है। बिन्दु D, बिन्दु E के 15 मी. पश्चिम में है। बिन्दु B, बिन्दु C के 15 मीटर दक्षिण में है। बिन्दु E, बिन्दु H के 5 मीटर पूर्व में है। बिन्दु G, बिन्दु A के 15 मीटर उत्तर में है।\nप्रश्न: बिन्दु D, बिन्दु A के संदर्भ में किस दिशा में है?",
+"options": {
+"A": { "en": "South", "hi": "दक्षिण" },
+"B": { "en": "North", "hi": "उत्तर" },
+"C": { "en": "North-East", "hi": "उत्तर-पूर्व" },
+"D": { "en": "West", "hi": "पश्चिम" }
+},
+"correct_option": "A",
+"explanation_en": "Step 1: Let B = (0, 0). A is 10m West of B => A = (-10, 0).\nStep 2: B is 15m North of H => H = (0, -15).\nStep 3: E is 5m East of H => E = (5, -15).\nStep 4: D is 15m West of E => D = (5 - 15, -15) = (-10, -15).\nStep 5: Comparing D(-10, -15) with A(-10, 0): D is directly South of A.",
+"explanation_hi": "चरण 1: मान लीजिए B = (0, 0), तो A = (-10, 0) और H = (0, -15) होगा।\nचरण 2: E, H के 5 मी. पूर्व में है => E = (5, -15)।\nचरण 3: D, E के 15 मी. पश्चिम में है => D = (-10, -15)।\nचरण 4: बिंदु A(-10, 0) के संदर्भ में बिंदु D(-10, -15) ठीक दक्षिण दिशा में है।",
+"exam_name": "IBPS Clerk Prelims",
+"exam_year": "2018",
+"exam_date": "Not mentioned",
+"shift": "Not mentioned",
+"question_type": "Type-2: Based on Direct Questions",
+"difficulty": "Medium",
+"source_page": 11
+},
+{
+"id": 79,
+"question_en": "Directions: Point C is 15m in the east of point F. Point A is 10m west of point B, which is 15m north of point H. Point D is 15m west of point E. Point B is 15m south of point C. Point E is 5m east of point H. Point G is 15m north of point A.\nQuestion: Point F is in which direction with respect to point E?",
+"question_hi": "निर्देश: बिन्दु C बिन्दु F के 15 मीटर पूर्व में है। बिन्दु A, बिन्दु B के 10 मीटर पश्चिम में है, जो बिन्दु H के 15 मीटर उत्तर में है। बिन्दु D, बिन्दु E के 15 मी. पश्चिम में है। बिन्दु B, बिन्दु C के 15 मीटर दक्षिण में है। बिन्दु E, बिन्दु H के 5 मीटर पूर्व में है। बिन्दु G, बिन्दु A के 15 मीटर उत्तर में है।\nप्रश्न: बिन्दु F, बिन्दु E के सन्दर्भ में किस दिशा में है?",
+"options": {
+"A": { "en": "North-East", "hi": "उत्तर-पूर्व" },
+"B": { "en": "South-West", "hi": "दक्षिण-पश्चिम" },
+"C": { "en": "South-East", "hi": "दक्षिण-पूर्व" },
+"D": { "en": "North-West", "hi": "उत्तर-पश्चिम" }
+},
+"correct_option": "D",
+"explanation_en": "Step 1: Let B = (0, 0). C = (0, 15), F = (-15, 15).\nStep 2: H = (0, -15), E = (5, -15).\nStep 3: Comparing F(-15, 15) with E(5, -15): F is 20m West and 30m North of E. Hence, North-West.",
+"explanation_hi": "चरण 1: मान लीजिए B = (0, 0), तो C = (0, 15) और F = (-15, 15) होगा।\nचरण 2: H = (0, -15) और E = (5, -15) होगा।\nचरण 3: बिंदु E(5, -15) के संदर्भ में बिंदु F(-15, 15) पश्चिम और उत्तर दोनों ओर है। अतः सही उत्तर उत्तर-पश्चिम है।",
+"exam_name": "IBPS Clerk Prelims",
+"exam_year": "2018",
+"exam_date": "Not mentioned",
+"shift": "Not mentioned",
+"question_type": "Type-2: Based on Direct Questions",
+"difficulty": "Medium",
+"source_page": 11
+},
+{
+"id": 80,
+"question_en": "Directions: Point U is 10m north of point Q. Point T is 10m east of point U. Point S is 15m south of point T. Point P is 20m south of point Q. Point R is 25m east of point P. Point L is 15m east of point S. Point M is the midpoint of point U and P.\nQuestion: In which direction is point T with respect to P?",
+"question_hi": "निर्देश: बिंदु U, बिंदु Q के 10 मीटर उत्तर में है। बिन्दु T, बिंदु U के 10 मीटर पूर्व में है। बिंदु S, बिंदु T के 15 मीटर दक्षिण में है। बिंदु P, बिंदु Q के 20 मीटर दक्षिण में है। बिन्दु R, बिंदु P के 25 मीटर पूर्व में है। बिन्दु L, बिंदु S के 15 मीटर पूर्व में है और बिंदु M, बिंदु U और P का मध्य बिंदु है।\nप्रश्न: P के संबंध में T किस दिशा में है?",
+"options": {
+"A": { "en": "North-West", "hi": "उत्तर-पश्चिम" },
+"B": { "en": "South-West", "hi": "दक्षिण-पश्चिम" },
+"C": { "en": "South-East", "hi": "दक्षिण-पूर्व" },
+"D": { "en": "North-East", "hi": "उत्तर-पूर्व" }
+},
+"correct_option": "D",
+"explanation_en": "Step 1: Let Q = (0, 0). U = (0, 10), T = (10, 10), P = (0, -20).\nStep 2: Comparing T(10, 10) with P(0, -20): T is 10m East and 30m North of P. Hence, North-East.",
+"explanation_hi": "चरण 1: मान लीजिए Q = (0, 0), तो U = (0, 10), T = (10, 10) और P = (0, -20) होगा।\nचरण 2: बिंदु P(0, -20) से देखने पर बिंदु T(10, 10) पूर्व और उत्तर दोनों ओर है। अतः T, P के उत्तर-पूर्व दिशा में है।",
+"exam_name": "SBI Clerk Prelims",
+"exam_year": "2018",
+"exam_date": "Not mentioned",
+"shift": "Not mentioned",
+"question_type": "Type-2: Based on Direct Questions",
+"difficulty": "Medium",
+"source_page": 11
+}
+]
+},
+{
+"set_number": 9,
+"set_level": "Medium to Advanced",
+"questions": [
+{
+"id": 81,
+"question_en": "Directions: D is 20m in south of A. C is 5m east of D. E is 10m north of C. F is 10m east of E. G is 15m south of F. X is 15m west of G. B is 10m to the east of A. Z is 10m to the south of B. L is 10m to east of C.\nQuestion: Three of the following four pairs are alike in a certain way and so form a group. Which of the following does not belong to that group?",
+"question_hi": "निर्देश: D, A के दक्षिण में 20 मी. पर है। C, D के पूर्व में 5 मी. पर है। E, C के उत्तर में 10 मी. पर है। F, E के पूर्व में 10 मी. पर है। G, F के दक्षिण में 15 मी. पर है। X, G के पश्चिम में 15 मी. पर है। B, A के पूर्व में 10 मी. पर है। Z, B के दक्षिण में 10 मी. पर है। L, C के पूर्व में 10 मी. पर है।\nप्रश्न: निम्नलिखित में से तीन किसी निश्चित रूप से समान हैं और एक समूह बनाते हैं। निम्नलिखित में से कौन-सा उस समूह से सम्बन्धित नहीं है?",
+"options": {
+"A": { "en": "EF", "hi": "EF" },
+"B": { "en": "EC", "hi": "EC" },
+"C": { "en": "LG", "hi": "LG" },
+"D": { "en": "BZ", "hi": "BZ" }
+},
+"correct_option": "C",
+"explanation_en": "Step 1: Let A = (0, 0). D = (0, -20), C = (5, -20), E = (5, -10), F = (15, -10), G = (15, -25), B = (10, 0), Z = (10, -10), L = (15, -20).\nStep 2: Calculate distances:\n- EF = 10m\n- EC = 10m\n- BZ = 10m\n- LG = |-20 - (-25)| = 5m.\nStep 3: Since LG is 5m while all others are 10m, LG does not belong to the group.",
+"explanation_hi": "चरण 1: निर्देशांकों के अनुसार E = (5, -10), F = (15, -10), C = (5, -20), B = (10, 0), Z = (10, -10), L = (15, -20) और G = (15, -25) है।\nचरण 2: EF = 10 मी., EC = 10 मी. और BZ = 10 मी. है, जबकि L और G के बीच की दूरी केवल 5 मी. है।\nचरण 3: अतः LG समूह से संबंधित नहीं है।",
+"exam_name": "IBPS PO Prelims",
+"exam_year": "2018",
+"exam_date": "Not mentioned",
+"shift": "Not mentioned",
+"question_type": "Type-2: Based on Direct Questions",
+"difficulty": "Medium",
+"source_page": 12
+},
+{
+"id": 82,
+"question_en": "Directions: D is 20m in south of A. C is 5m east of D. E is 10m north of C. F is 10m east of E. G is 15m south of F. X is 15m west of G. B is 10m to the east of A. Z is 10m to the south of B. L is 10m to east of C.\nQuestion: What is the distance between point F and L?",
+"question_hi": "निर्देश: D, A के दक्षिण में 20 मी. पर है। C, D के पूर्व में 5 मी. पर है। E, C के उत्तर में 10 मी. पर है। F, E के पूर्व में 10 मी. पर है। G, F के दक्षिण में 15 मी. पर है। X, G के पश्चिम में 15 मी. पर है। B, A के पूर्व में 10 मी. पर है। Z, B के दक्षिण में 10 मी. पर है। L, C के पूर्व में 10 मी. पर है।\nप्रश्न: बिन्दु F और L के बीच की दूरी कितनी है?",
+"options": {
+"A": { "en": "10 m", "hi": "10 मी." },
+"B": { "en": "5 m", "hi": "5 मी." },
+"C": { "en": "15 m", "hi": "15 मी." },
+"D": { "en": "20 m", "hi": "20 मी." }
+},
+"correct_option": "A",
+"explanation_en": "Step 1: From the layout: E = (5, -10), C = (5, -20), F = (15, -10), L = (15, -20).\nStep 2: Points E, F, L, C form a rectangle of 10m x 10m.\nStep 3: Distance between F(15, -10) and L(15, -20) = 10 m.",
+"explanation_hi": "चरण 1: मान लीजिए A = (0, 0), तो C = (5, -20), E = (5, -10), F = (15, -10) और L = (15, -20) होगा।\nचरण 2: F और L एक ही ऊर्ध्वाधर रेखा पर हैं और इनके बीच की दूरी = EC = 10 मीटर है।",
+"exam_name": "IBPS PO Prelims",
+"exam_year": "2018",
+"exam_date": "Not mentioned",
+"shift": "Not mentioned",
+"question_type": "Type-2: Based on Direct Questions",
+"difficulty": "Medium",
+"source_page": 13
+},
+{
+"id": 83,
+"question_en": "Directions: P is to the north of Q and S is to the east of P, who is to the south of W. T is to the west of P.\nQuestion: Who among the following is towards the south of W and north of Q?",
+"question_hi": "निर्देश: P, Q के उत्तर में है और S, P के पूर्व में है, जो W के दक्षिण में है। T, P के पश्चिम में है।\nप्रश्न: निम्नलिखित में से कौन W के दक्षिण और Q के उत्तर में है?",
+"options": {
+"A": { "en": "P", "hi": "P" },
+"B": { "en": "T", "hi": "T" },
+"C": { "en": "S", "hi": "S" },
+"D": { "en": "Q", "hi": "Q" }
+},
+"correct_option": "A",
+"explanation_en": "Step 1: Place P at (0, 0).\nStep 2: P is North of Q => Q is South of P (0, -1).\nStep 3: P is South of W => W is North of P (0, 1).\nStep 4: Clearly, P lies directly South of W and North of Q.",
+"explanation_hi": "चरण 1: मान लीजिए P बीच में है।\nचरण 2: P, Q के उत्तर में है और W के दक्षिण में है।\nचरण 3: अतः W के दक्षिण और Q के उत्तर में बिंदु P स्थित है।",
+"exam_name": "SBI Clerk Prelims",
+"exam_year": "2016",
+"exam_date": "Not mentioned",
+"shift": "Not mentioned",
+"question_type": "Type-2: Based on Direct Questions",
+"difficulty": "Basic",
+"source_page": 13
+},
+{
+"id": 84,
+"question_en": "Directions: P is to the north of Q and S is to the east of P, who is to the south of W. T is to the west of P.\nQuestion: W is in which direction with respect to T?",
+"question_hi": "निर्देश: P, Q के उत्तर में है और S, P के पूर्व में है, जो W के दक्षिण में है। T, P के पश्चिम में है।\nप्रश्न: T के संदर्भ में W किस दिशा में है?",
+"options": {
+"A": { "en": "North", "hi": "उत्तर" },
+"B": { "en": "North-East", "hi": "उत्तर-पूर्व" },
+"C": { "en": "South-West", "hi": "दक्षिण-पश्चिम" },
+"D": { "en": "West", "hi": "पश्चिम" }
+},
+"correct_option": "B",
+"explanation_en": "Step 1: Let P = (0, 0). Then W = (0, 1) and T = (-1, 0).\nStep 2: Looking from T(-1, 0) to W(0, 1), W is to the East and North.\nStep 3: Hence, W is in the North-East direction with respect to T.",
+"explanation_hi": "चरण 1: मान लीजिए P = (0, 0), तो W = (0, 1) और T = (-1, 0) होगा।\nचरण 2: T(-1, 0) से देखने पर W ऊपर (उत्तर) और दायीं ओर (पूर्व) है।\nचरण 3: अतः W, T के उत्तर-पूर्व दिशा में स्थित है।",
+"exam_name": "SBI Clerk Prelims",
+"exam_year": "2016",
+"exam_date": "Not mentioned",
+"shift": "Not mentioned",
+"question_type": "Type-2: Based on Direct Questions",
+"difficulty": "Basic",
+"source_page": 13
+},
+{
+"id": 85,
+"question_en": "Directions: Point B is 12m South of Point A. Point C is 24m East of point B. Point D is 8m South of Point C. Point D is 12m East of Point E and Point F is 8m North of Point E. Point H is 20m North of Point D. Point G is midpoint of the line A to H.\nQuestion: In which direction is Point G with respect to Point B?",
+"question_hi": "निर्देश: बिन्दु B, बिंदु A के दक्षिण में 12 मी. पर है। बिंदु C, बिंदु B के पूर्व में 24 मी. पर है। बिंदु D, बिंदु C के दक्षिण में 8 मी. पर है। बिंदु D, बिंदु E के पूर्व में 12 मी. पर है और बिंदु F, बिन्दु E के उत्तर में 8 मी. पर है। बिंदु H, बिंदु D के उत्तर में 20 मी. पर है। बिंदु G, रेखा A से H का मध्य बिंदु है।\nप्रश्न: बिंदु B के सन्दर्भ में, बिंदु G किस दिशा में है?",
+"options": {
+"A": { "en": "West", "hi": "पश्चिम" },
+"B": { "en": "South-East", "hi": "दक्षिण-पूर्व" },
+"C": { "en": "North-East", "hi": "उत्तर-पूर्व" },
+"D": { "en": "North-West", "hi": "उत्तर-पश्चिम" }
+},
+"correct_option": "C",
+"explanation_en": "Step 1: Let A = (0, 0). B = (0, -12), C = (24, -12), D = (24, -20).\nStep 2: H is 20m North of D(24, -20) => H = (24, 0).\nStep 3: G is midpoint of A(0, 0) and H(24, 0) => G = (12, 0).\nStep 4: Comparing G(12, 0) with B(0, -12): G is 12m East and 12m North of B. Hence, North-East.",
+"explanation_hi": "चरण 1: मान लीजिए A = (0, 0), तो B = (0, -12), C = (24, -12) और D = (24, -20) होगा।\nचरण 2: H, D के 20 मी. उत्तर में है => H = (24, 0)।\nचरण 3: G, A और H का मध्य बिंदु है => G = (12, 0)।\nचरण 4: बिंदु B(0, -12) के संदर्भ में बिंदु G(12, 0) पूर्व और उत्तर दोनों में है। अतः सही उत्तर उत्तर-पूर्व है।",
+"exam_name": "IBPS RRB Clerk Mains",
+"exam_year": "2016",
+"exam_date": "Not mentioned",
+"shift": "Not mentioned",
+"question_type": "Type-2: Based on Direct Questions",
+"difficulty": "Medium",
+"source_page": 14
+},
+{
+"id": 86,
+"question_en": "Directions: A vehicle starts from point P and runs 10 km towards North. It takes a right turn and runs 15 km. Now it runs 6 km after taking a left turn. Finally, it takes a left turn, runs 15 km and stops at point Q.\nQuestion: Towards which direction was the vehicle moving before it stopped at point Q?",
+"question_hi": "निर्देश: एक वाहन बिंदु P से चलना प्रारंभ करता है और उत्तर की ओर 10 किमी चलता है। वह दाएं ओर मुड़ता है और 15 किमी चलता है। अब वह बाएं ओर मुड़ने के बाद 6 किमी चलता है। अंत में, वह बाएं ओर मुड़ जाता है और 15 किमी. चलता है तथा बिंदु Q पर रुक जाता है।\nप्रश्न: बिंदु Q पर रुकने से पहले वह वाहन किस दिशा में चल रहा था?",
+"options": {
+"A": { "en": "North", "hi": "उत्तर" },
+"B": { "en": "East", "hi": "पूर्व" },
+"C": { "en": "South", "hi": "दक्षिण" },
+"D": { "en": "West", "hi": "पश्चिम" }
+},
+"correct_option": "D",
+"explanation_en": "Step 1: Starts facing North.\nStep 2: Right turn => faces East.\nStep 3: Left turn => faces North.\nStep 4: Final left turn => faces West. Thus, it was moving towards West before stopping at Q.",
+"explanation_hi": "चरण 1: वाहन उत्तर दिशा में चलना शुरू करता है।\nचरण 2: दाएं मुड़ने पर पूर्व दिशा में चलता है।\nचरण 3: बाएं मुड़ने पर उत्तर दिशा में चलता है।\nचरण 4: अंत में बाएं मुड़ने पर पश्चिम दिशा में चलता है। अतः रुकने से पहले वह पश्चिम दिशा में चल रहा था।",
+"exam_name": "IBPS RRB Clerk Prelims",
+"exam_year": "2016",
+"exam_date": "Not mentioned",
+"shift": "Not mentioned",
+"question_type": "Type-2: Based on Direct Questions",
+"difficulty": "Basic",
+"source_page": 14
+},
+{
+"id": 87,
+"question_en": "Directions: Mark starts from his house and moves in the south direction. After moving 25m, he takes a right turn and moves 40m to reach his uncle's house. Again Mark starts moving southwards and after travelling 50m he takes a left turn and travels 80m to reach his aunt's home.\nQuestion: In which direction is his aunt's house located with respect to his house?",
+"question_hi": "निर्देश: मार्क अपने घर से दक्षिण दिशा की ओर चलना शुरू करता है और 25 मी. चलने के बाद, वह दाईं ओर मुड़ता है और 40 मी. चलने के बाद अपने चाचा के घर पहुँचता है। मार्क दुबारा दक्षिण की ओर चलना शुरू करता है और 50 मी. चलने के बाद वह बाईं ओर मुड़ता है और 80 मी. चलने के बाद अपनी आंटी के घर पहुँचता है।\nप्रश्न: मार्क के घर के सन्दर्भ में उसकी आंटी का घर किस दिशा की ओर है?",
+"options": {
+"A": { "en": "South-West", "hi": "दक्षिण-पश्चिम" },
+"B": { "en": "South-East", "hi": "दक्षिण-पूर्व" },
+"C": { "en": "North-East", "hi": "उत्तर-पूर्व" },
+"D": { "en": "North-West", "hi": "उत्तर-पश्चिम" }
+},
+"correct_option": "B",
+"explanation_en": "Step 1: Let Mark's house = (0, 0). Moves 25m South => (0, -25).\nStep 2: Right (West) 40m => Uncle's house = (-40, -25).\nStep 3: South 50m => (-40, -75). Left (East) 80m => Aunt's house = (40, -75).\nStep 4: Comparing Aunt's house (40, -75) with Mark's house (0, 0): it is 40m East and 75m South. Hence, South-East.",
+"explanation_hi": "चरण 1: मान लीजिए मार्क का घर = (0, 0)। 25 मी. दक्षिण => (0, -25), दाईं (पश्चिम) 40 मी. => (-40, -25)।\nचरण 2: फिर 50 मी. दक्षिण => (-40, -75), फिर बाईं (पूर्व) 80 मी. => आंटी का घर = (40, -75)।\nचरण 3: मार्क के घर (0, 0) के संदर्भ में आंटी का घर (40, -75) पूर्व और दक्षिण दोनों ओर है। अतः सही उत्तर दक्षिण-पूर्व है।",
+"exam_name": "IBPS RRB PO Prelims",
+"exam_year": "2016",
+"exam_date": "Not mentioned",
+"shift": "Not mentioned",
+"question_type": "Type-2: Based on Direct Questions",
+"difficulty": "Medium",
+"source_page": 15
+},
+{
+"id": 88,
+"question_en": "Directions: B is 25m south of A. C is 10m east of B. D is 30m north of C. E is 7m east of D. X is 18m south of E. M is 12m south of X. C is 7m west of M.\nQuestion: B is in which direction from Point D?",
+"question_hi": "निर्देश: B, A के दक्षिण में 25 मी. की दूरी पर है। C, B के पूर्व में 10 मी. की दूरी पर है। D, C के उत्तर में 30 मी. की दूरी पर है। E, D के पूर्व में 7 मी. की दूरी पर है। X, E के दक्षिण में 18 मी. की दूरी पर है। M, X के दक्षिण में 12 मी. की दूरी पर है। C, M के पश्चिम में 7 मी. की दूरी पर है।\nप्रश्न: बिन्दु D से, बिंदु B किस दिशा में है?",
+"options": {
+"A": { "en": "South", "hi": "दक्षिण" },
+"B": { "en": "South-West", "hi": "दक्षिण-पश्चिम" },
+"C": { "en": "North-East", "hi": "उत्तर-पूर्व" },
+"D": { "en": "South-East", "hi": "दक्षिण-पूर्व" }
+},
+"correct_option": "B",
+"explanation_en": "Step 1: Let A = (0, 0). B = (0, -25), C = (10, -25), D = (10, 5).\nStep 2: Looking from D(10, 5) to B(0, -25): B is 10m West and 30m South of D.\nStep 3: Hence, Point B is in the South-West direction from Point D.",
+"explanation_hi": "चरण 1: मान लीजिए A = (0, 0), तो B = (0, -25), C = (10, -25) और D = (10, 5) होगा।\nचरण 2: बिंदु D(10, 5) से देखने पर बिंदु B(0, -25) पश्चिम और दक्षिण दोनों ओर है।\nचरण 3: अतः बिंदु B, बिंदु D के दक्षिण-पश्चिम में है।",
+"exam_name": "IBPS PO Prelims",
+"exam_year": "2016",
+"exam_date": "Not mentioned",
+"shift": "Not mentioned",
+"question_type": "Type-2: Based on Direct Questions",
+"difficulty": "Medium",
+"source_page": 15
+},
+{
+"id": 89,
+"question_en": "Directions: B is 25m south of A. C is 10m east of B. D is 30m north of C. E is 7m east of D. X is 18m south of E. M is 12m south of X. C is 7m west of M.\nQuestion: If Point W is 3m to the north of A, then what is the distance between B and W?",
+"question_hi": "निर्देश: B, A के दक्षिण में 25 मी. की दूरी पर है। C, B के पूर्व में 10 मी. की दूरी पर है। D, C के उत्तर में 30 मी. की दूरी पर है। E, D के पूर्व में 7 मी. की दूरी पर है। X, E के दक्षिण में 18 मी. की दूरी पर है। M, X के दक्षिण में 12 मी. की दूरी पर है। C, M के पश्चिम में 7 मी. की दूरी पर है।\nप्रश्न: यदि बिन्दु W, बिन्दु A के उत्तर में 3 मी. की दूरी पर है, तो B और W के बीच दूरी कितनी है?",
+"options": {
+"A": { "en": "28 m", "hi": "28 मी." },
+"B": { "en": "15 m", "hi": "15 मी." },
+"C": { "en": "21 m", "hi": "21 मी." },
+"D": { "en": "24 m", "hi": "24 मी." }
+},
+"correct_option": "A",
+"explanation_en": "Step 1: Let A = (0, 0). B is 25m South of A => B = (0, -25).\nStep 2: W is 3m North of A => W = (0, 3).\nStep 3: Since W, A, and B lie on the same vertical line, distance BW = 25 + 3 = 28 m.",
+"explanation_hi": "चरण 1: B, A के 25 मी. दक्षिण में है और W, A के 3 मी. उत्तर में है।\nचरण 2: तीनों बिंदु एक ही सीधी ऊर्ध्वाधर रेखा में हैं, इसलिए B और W के बीच की दूरी = 25 + 3 = 28 मीटर।",
+"exam_name": "IBPS PO Prelims",
+"exam_year": "2016",
+"exam_date": "Not mentioned",
+"shift": "Not mentioned",
+"question_type": "Type-2: Based on Direct Questions",
+"difficulty": "Medium",
+"source_page": 15
+},
+{
+"id": 90,
+"question_en": "Directions: B is 25m south of A. C is 10m east of B. D is 30m north of C. E is 7m east of D. X is 18m south of E. M is 12m south of X. C is 7m west of M.\nQuestion: What is the distance between B and M?",
+"question_hi": "निर्देश: B, A के दक्षिण में 25 मी. की दूरी पर है। C, B के पूर्व में 10 मी. की दूरी पर है। D, C के उत्तर में 30 मी. की दूरी पर है। E, D के पूर्व में 7 मी. की दूरी पर है। X, E के दक्षिण में 18 मी. की दूरी पर है। M, X के दक्षिण में 12 मी. की दूरी पर है। C, M के पश्चिम में 7 मी. की दूरी पर है।\nप्रश्न: B और M के बीच दूरी कितनी है?",
+"options": {
+"A": { "en": "17 m", "hi": "17 मी." },
+"B": { "en": "15 m", "hi": "15 मी." },
+"C": { "en": "21 m", "hi": "21 मी." },
+"D": { "en": "19 m", "hi": "19 मी." }
+},
+"correct_option": "A",
+"explanation_en": "Step 1: C is 10m East of B, and C is 7m West of M (meaning M is 7m East of C).\nStep 2: Points B, C, and M lie on a straight horizontal line.\nStep 3: Total distance between B and M = BC + CM = 10 + 7 = 17 m.",
+"explanation_hi": "चरण 1: C, B के 10 मी. पूर्व में है और M, C के 7 मी. पूर्व में है।\nचरण 2: B, C और M एक ही सीधी क्षैतिज रेखा पर स्थित हैं।\nचरण 3: अतः B और M के बीच की कुल दूरी = 10 + 7 = 17 मीटर।",
+"exam_name": "IBPS PO Prelims",
+"exam_year": "2016",
+"exam_date": "Not mentioned",
+"shift": "Not mentioned",
+"question_type": "Type-2: Based on Direct Questions",
+"difficulty": "Medium",
+"source_page": 15
+}
+]
+},
+{
+"set_number": 10,
+"set_level": "Advanced",
+"questions": [
+{
+"id": 91,
+"question_en": "Directions: Point C is 12m to the west of point D. Point F is 8m to the north of point D. Point Y is 5m to the east of point F. Point Y is 14m to the north of point N. Point N is 5m to the east of point S.\nQuestion: Which of the following points is exactly 6m away from point S?",
+"question_hi": "निर्देश: बिंदु D के पश्चिम में 12 मीटर की दूरी पर बिंदु C है। बिंदु D के उत्तर में 8 मीटर की दूरी पर बिंदु F है। बिंदु F के पूर्व में 5 मीटर की दूरी पर बिंदु Y है। बिंदु Y, बिंदु N के 14 मी. उत्तर में है। बिंदु S के पूर्व में 5 मीटर की दूरी पर बिंदु N है।\nप्रश्न: निम्नलिखित में से कौन-सा बिन्दु S से ठीक 6 मीटर की दूरी पर है?",
+"options": {
+"A": { "en": "C", "hi": "C" },
+"B": { "en": "D", "hi": "D" },
+"C": { "en": "Y", "hi": "Y" },
+"D": { "en": "F", "hi": "F" }
+},
+"correct_option": "B",
+"explanation_en": "Step 1: Let D = (0, 0). C = (-12, 0), F = (0, 8), Y = (5, 8).\nStep 2: Y is 14m North of N => N = (5, 8 - 14) = (5, -6).\nStep 3: N is 5m East of S => S = (0, -6).\nStep 4: Distance between S(0, -6) and D(0, 0) = 6 m. Hence, point D is exactly 6m away from S.",
+"explanation_hi": "चरण 1: मान लीजिए D = (0, 0), तो C = (-12, 0), F = (0, 8) और Y = (5, 8) होगा।\nचरण 2: Y, N के 14 मी. उत्तर में है, तो N = (5, -6) होगा।\nचरण 3: N, S के 5 मी. पूर्व में है, तो S = (0, -6) होगा।\nचरण 4: बिंदु S(0, -6) और D(0, 0) के बीच की दूरी = 14 - 8 = 6 मीटर है। अतः सही उत्तर D है।",
+"exam_name": "NIACL Assistant Online Exam",
+"exam_year": "2015",
+"exam_date": "26.05.2015",
+"shift": "Not mentioned",
+"question_type": "Type-2: Based on Direct Questions",
+"difficulty": "Medium",
+"source_page": 18
+},
+{
+"id": 92,
+"question_en": "Directions: Point A is 5m to the North of point C. Point B is 10m to the West of point A. Point D is 2.5m to the South of point B. Point E is 10m to the East of point D. Point E is 5m to the South of point F.\nQuestion: How far is point F from point A?",
+"question_hi": "निर्देश: बिंदु C के उत्तर में 5 मीटर की दूरी पर बिंदु A है। बिंदु A के पश्चिम में 10 मीटर की दूरी पर बिंदु B है। बिंदु B के दक्षिण में 2.5 मीटर की दूरी पर बिंदु D है। बिंदु D के पूर्व में 10 मीटर की दूरी पर बिंदु E है। बिंदु F के दक्षिण में 5 मीटर की दूरी पर बिंदु E है।\nप्रश्न: बिंदु A से कितनी दूरी पर बिंदु F है?",
+"options": {
+"A": { "en": "2 metres", "hi": "2 मीटर" },
+"B": { "en": "8 metres", "hi": "8 मीटर" },
+"C": { "en": "2.5 metres", "hi": "2.5 मीटर" },
+"D": { "en": "5 metres", "hi": "5 मीटर" }
+},
+"correct_option": "C",
+"explanation_en": "Step 1: Let C = (0, 0). A = (0, 5), B = (-10, 5), D = (-10, 2.5).\nStep 2: E is 10m East of D => E = (0, 2.5).\nStep 3: E is 5m South of F => F = (0, 2.5 + 5) = (0, 7.5).\nStep 4: Distance between F(0, 7.5) and A(0, 5) = 7.5 - 5 = 2.5 metres.",
+"explanation_hi": "चरण 1: मान लीजिए C = (0, 0), तो A = (0, 5), B = (-10, 5) और D = (-10, 2.5) होगा।\nचरण 2: E, D के 10 मी. पूर्व में है => E = (0, 2.5)।\nचरण 3: F, E के 5 मी. उत्तर में है => F = (0, 7.5)।\nचरण 4: बिंदु A(0, 5) और F(0, 7.5) के बीच की दूरी = 5 - 2.5 = 2.5 मीटर।",
+"exam_name": "IBPS RRBs Office Assistant CWE-IV Exam",
+"exam_year": "2015",
+"exam_date": "13.09.2015",
+"shift": "Not mentioned",
+"question_type": "Type-2: Based on Direct Questions",
+"difficulty": "Medium",
+"source_page": 19
+},
+{
+"id": 93,
+"question_en": "Directions: Point A is 11 metres to the north of point B. Point C is 11 metres to the east of point B. Point D is 5 metres to the north of point C. Point E is 7 metres to the west of point D. Point F is 9 metres to the north of point E. Point G is 4 metres to the west of point F.\nQuestion: Which of the following three points lie in a straight line?",
+"question_hi": "निर्देश: बिंदु A बिंदु B के उत्तर में 11 मीटर की दूरी पर है। बिंदु C, बिंदु B के पूर्व में 11 मीटर की दूरी पर है। बिंदु D, बिंदु C के उत्तर में 5 मीटर की दूरी पर है। बिंदु E, बिंदु D के पश्चिम में 7 मीटर की दूरी पर है। बिंदु F, बिंदु E के उत्तर में 9 मीटर की दूरी पर है। बिंदु G, बिंदु F के पश्चिम में 4 मीटर की दूरी पर है।\nप्रश्न: निम्नलिखित में से कौन-सी तीन बिंदुएं एक सीधी रेखा में हैं?",
+"options": {
+"A": { "en": "A, E and D", "hi": "A, E तथा D" },
+"B": { "en": "F, E and C", "hi": "F, E तथा C" },
+"C": { "en": "G, F and B", "hi": "G, F तथा B" },
+"D": { "en": "G, A and B", "hi": "G, A तथा B" }
+},
+"correct_option": "D",
+"explanation_en": "Step 1: Let B = (0, 0). A = (0, 11), C = (11, 0), D = (11, 5).\nStep 2: E is 7m West of D => E = (4, 5).\nStep 3: F is 9m North of E => F = (4, 14).\nStep 4: G is 4m West of F => G = (0, 14).\nStep 5: Points G(0, 14), A(0, 11), and B(0, 0) all lie on the vertical line x = 0. Hence, G, A and B lie in a straight line.",
+"explanation_hi": "चरण 1: मान लीजिए B = (0, 0), तो A = (0, 11), C = (11, 0), D = (11, 5), E = (4, 5), F = (4, 14) और G = (0, 14) होगा।\nचरण 2: बिंदु G(0, 14), A(0, 11) और B(0, 0) तीनों एक ही ऊर्ध्वाधर रेखा (x = 0) पर स्थित हैं।\nचरण 3: अतः G, A तथा B एक सीधी रेखा में हैं।",
+"exam_name": "IBPS Bank Clerk CWE",
+"exam_year": "2013",
+"exam_date": "14.12.2013",
+"shift": "Not mentioned",
+"question_type": "Type-2: Based on Direct Questions",
+"difficulty": "Medium",
+"source_page": 20
+},
+{
+"id": 94,
+"question_en": "Directions: A%B (7) means A is 12m in north of B. AB (12) means A is 17m in south of B. A#B (32) means A is 37m in east of B. A&B (14) means A is 19m in west of B. Given: M%K (33), J#K (9), G%J (19), H&G (23), NH (25).\nQuestion: K is in which direction with respect to G?",
+"question_hi": "निर्देश: A%B (7) का अर्थ है A, B के 12 मी. उत्तर में है। AB (12) का अर्थ है A, B के 17 मी. दक्षिण में है। A#B (32) का अर्थ है A, B के 37 मी. पूर्व में है। A&B (14) का अर्थ है A, B के 19 मी. पश्चिम में है। दिया गया है: M%K (33), J#K (9), G%J (19), H&G (23), NH (25)।\nप्रश्न: G के सन्दर्भ में K किस दिशा में है?",
+"options": {
+"A": { "en": "North", "hi": "उत्तर" },
+"B": { "en": "West", "hi": "पश्चिम" },
+"C": { "en": "North-West", "hi": "उत्तर-पश्चिम" },
+"D": { "en": "South-West", "hi": "दक्षिण-पश्चिम" }
+},
+"correct_option": "D",
+"explanation_en": "Step 1: Actual distance = (given number + 5)m. Let K = (0, 0).\nStep 2: J#K (9) => J is 14m East of K => J = (14, 0).\nStep 3: G%J (19) => G is 24m North of J => G = (14, 24).\nStep 4: Comparing K(0, 0) with G(14, 24): K is 14m West and 24m South of G. Hence, South-West.",
+"explanation_hi": "चरण 1: हर संख्या में 5 जोड़ने पर वास्तविक दूरी मिलती है। मान लीजिए K = (0, 0)।\nचरण 2: J#K (9) => J, K के 14 मी. पूर्व में है => J = (14, 0)।\nचरण 3: G%J (19) => G, J के 24 मी. उत्तर में है => G = (14, 24)।\nचरण 4: बिंदु G(14, 24) के संदर्भ में बिंदु K(0, 0) पश्चिम और दक्षिण दोनों ओर है। अतः सही उत्तर दक्षिण-पश्चिम है।",
+"exam_name": "IBPS Clerk Mains",
+"exam_year": "2018",
+"exam_date": "Not mentioned",
+"shift": "Not mentioned",
+"question_type": "Type-3: Based on Coded Questions",
+"difficulty": "Advanced",
+"source_page": 22
+},
+{
+"id": 95,
+"question_en": "Directions: 'A × B' means 'A is to the South of B'. 'A + B' means 'A is to the North of B'. 'A % B' means 'A is to the East of B'. 'A - B' means 'A is to the West of B'.\nQuestion: In the equation F % Q + R - S, S is in which direction with respect to Q?",
+"question_hi": "निर्देश: 'A × B' का अर्थ है 'A, B के दक्षिण की ओर है'। 'A + B' का अर्थ है 'A, B के उत्तर की ओर है'। 'A % B' का अर्थ है 'A, B के पूर्व की ओर है'। 'A - B' का अर्थ है 'A, B के पश्चिम की ओर है'।\nप्रश्न: अभिव्यक्ति 'F % Q + R - S' में Q की अपेक्षा 'S' किस दिशा में है?",
+"options": {
+"A": { "en": "East", "hi": "पूर्व" },
+"B": { "en": "South", "hi": "दक्षिण" },
+"C": { "en": "West", "hi": "पश्चिम" },
+"D": { "en": "South-East", "hi": "दक्षिण-पूर्व" }
+},
+"correct_option": "D",
+"explanation_en": "Step 1: Decode F % Q + R - S:\n- F % Q => F is East of Q.\n- Q + R => Q is North of R.\n- R - S => R is West of S (meaning S is East of R).\nStep 2: Let R = (0, 0). Then Q = (0, 1) and S = (1, 0).\nStep 3: Looking from Q(0, 1) to S(1, 0), S is to the East and South. Hence, South-East.",
+"explanation_hi": "चरण 1: समीकरण का अर्थ: F, Q के पूर्व में है; Q, R के उत्तर में है; और R, S के पश्चिम में (अर्थात् S, R के पूर्व में) है।\nचरण 2: मान लीजिए R = (0, 0), तो Q ऊपर (0, 1) और S दायीं ओर (1, 0) होगा।\nचरण 3: Q से देखने पर S दक्षिण-पूर्व दिशा में है।",
+"exam_name": "UCO Bank Clerk Exam",
+"exam_year": "2011",
+"exam_date": "23.01.2011",
+"shift": "1st Sitting",
+"question_type": "Type-3: Based on Coded Questions",
+"difficulty": "Medium",
+"source_page": 26
+},
+{
+"id": 96,
+"question_en": "Directions: Six Horses A, B, C, D, E, F are standing in a row facing north at a distance which is a successive multiple of 4 in an increasing order from the left. Horse F is second to the right of Horse C. The total distance between Horse E and D is 52m. Only one Horse stands in between Horse B and Horse E. Horse F and Horse D are standing next to each other. Horse A and Horse F are not standing next to Horse B. Horse A starts moving east for 12m, turns right and moves 20m, then again turns right and moves 72m and stops at point H.\nQuestion: In which direction and at what distance is point H with respect to F's initial position?",
+"question_hi": "निर्देश: छह घोड़े A, B, C, D, E, F एक पंक्ति में उत्तर की ओर उन्मुख होकर एक निश्चित दूरी पर खड़े हैं, जो बायें से आरोही क्रम में 4 का क्रमागत गुणज है। घोड़ा F, घोड़ा C के दायें दूसरे स्थान पर है। घोड़े E और D के मध्य कुल दूरी 52 मी. है। घोड़ा B और E के मध्य केवल एक घोड़ा खड़ा है। घोड़ा F और D एक-दूसरे के अगले स्थान पर खड़े हैं। घोड़ा A और F, B के अगले स्थान पर नहीं खड़े हैं। घोड़ा A पूर्व दिशा में 12 मी. चलकर दायें मुड़ता है और 20 मी. चलता है, फिर दायें मुड़कर 72 मी. चलकर बिंदु H पर रुकता है।\nप्रश्न: F के आरंभिक स्थान के संदर्भ में बिंदु H किस दिशा में और कितनी दूरी पर है?",
+"options": {
+"A": { "en": "20m, South", "hi": "20 मी., दक्षिण" },
+"B": { "en": "20m, North", "hi": "20 मी., उत्तर" },
+"C": { "en": "2m, South-East", "hi": "2 मी., दक्षिण-पूर्व" },
+"D": { "en": "20m, North-West", "hi": "20 मी., उत्तर-पश्चिम" }
+},
+"correct_option": "A",
+"explanation_en": "Step 1: From left to right, horses are at: B(0, 0), C(16, 0), E(36, 0), F(60, 0), D(88, 0), A(120, 0).\nStep 2: Horse A starts at (120, 0) -> 12m East (132, 0) -> 20m South (132, -20) -> 72m West => H = (60, -20).\nStep 3: Comparing H(60, -20) with F's initial position (60, 0): H is 20m directly South of F.",
+"explanation_hi": "चरण 1: बायें से दायें घोड़ों की स्थिति: B(0), C(16), E(36), F(60), D(88), A(120)।\nचरण 2: घोड़ा A (120, 0) से 12 मी. पूर्व, 20 मी. दक्षिण और 72 मी. पश्चिम चलकर बिंदु H = (60, -20) पर रुकता है।\nचरण 3: F के आरंभिक स्थान (60, 0) से बिंदु H(60, -20) ठीक 20 मीटर दक्षिण में है।",
+"exam_name": "SBI Clerk Mains",
+"exam_year": "2018",
+"exam_date": "Not mentioned",
+"shift": "Not mentioned",
+"question_type": "Type-4: Based on Puzzle Type Question",
+"difficulty": "Advanced",
+"source_page": 28
+},
+{
+"id": 97,
+"question_en": "Directions: A person starts walking from A to reach B, which is 15m east of A. He then takes a right turn and walks 20m to reach point C. From C, he takes a left turn and walks 15m to point D, then again takes a left turn and walks 10m to point E. From E, he takes a left turn and walks 20m to reach point F. He then takes a right turn and walks 5m to reach G and finally takes a left turn to reach point H, which is 10m away from G.\nQuestion: How far is point A from point H?",
+"question_hi": "निर्देश: एक व्यक्ति A से बिन्दु B पर पहुँचने के लिए चलना आरंभ करता है, जो A से 15 मी. पूर्व है। फिर वह दायें मुड़ता है और बिन्दु C पर पहुँचने के लिए 20 मी. चलता है। C से वह बायें मुड़ता है और बिन्दु D तक पहुंचने के लिए 15 मी. चलता है। फिर वहां से बायें मुड़कर बिन्दु E तक 10 मी. चलता है। E से वह बायें मुड़ता है और बिन्दु F पर पहुँचने के लिए 20 मी. चलता है। फिर वह दायें मुड़ता है और बिन्दु G पर पहुँचने के लिए 5 मी. चलता है और अन्त में बिन्दु H पर पहुँचने के लिए बाएं मुड़ता है, जो बिन्दु G से 10 मी. की दूरी पर है।\nप्रश्न: बिन्दु H से बिंदु A कितनी दूरी पर है?",
+"options": {
+"A": { "en": "5 m", "hi": "5 मी." },
+"B": { "en": "10 m", "hi": "10 मी." },
+"C": { "en": "15 m", "hi": "15 मी." },
+"D": { "en": "20 m", "hi": "20 मी." }
+},
+"correct_option": "A",
+"explanation_en": "Step 1: Let A = (0, 0). B = (15, 0), C = (15, -20), D = (30, -20), E = (30, -10).\nStep 2: F = (10, -10), G = (10, -5).\nStep 3: From G(10, -5), he takes a left turn (West) and walks 10m to reach H => H = (0, -5).\nStep 4: Distance between H(0, -5) and A(0, 0) = 5 m.",
+"explanation_hi": "चरण 1: मान लीजिए A = (0, 0), तो B = (15, 0), C = (15, -20), D = (30, -20), E = (30, -10), F = (10, -10) और G = (10, -5) होगा।\nचरण 2: G से बाएं (पश्चिम) 10 मी. चलने पर H = (0, -5) मिलता है।\nचरण 3: बिंदु H(0, -5) और बिंदु A(0, 0) के बीच की दूरी = 5 मीटर।",
+"exam_name": "IBPS RRB PO Mains",
+"exam_year": "2018",
+"exam_date": "Not mentioned",
+"shift": "Not mentioned",
+"question_type": "Type-4: Based on Puzzle Type Question",
+"difficulty": "Advanced",
+"source_page": 30
+},
+{
+"id": 98,
+"question_en": "Directions: AB axis is such that A is in north and B is in south direction. XY axis is such that X is in west and Y is in east direction. AB axis and XY axis intersect at point Q such that AQ = 15m, QB = 17m, QX = 12m, QY = 24m. Mehul starts from X and walks 20m south, then turns left and walks 32m. Arun starts from A and walks 20m east. Raju starts from Y and walks 5m north, turns left and walks 4m, and again turns left and walks 22m.\nQuestion: Point B is in which direction with respect to Arun's current position?",
+"question_hi": "निर्देश: AB अक्ष इस तरह से है कि A उत्तर में और B दक्षिण दिशा में है। XY अक्ष इस तरह से है कि X पश्चिम में और Y पूर्व दिशा में है। दोनों अक्ष बिंदु Q पर प्रतिच्छेद करते हैं जहाँ AQ = 15 मी., QB = 17 मी., QX = 12 मी. और QY = 24 मी. है। मेहुल X से 20 मी. दक्षिण चलता है और बायें मुड़कर 32 मी. चलता है। अरुण A से पूर्व दिशा में 20 मी. चलता है। राजू Y से उत्तर में 5 मी. चलता है, बायें मुड़कर 4 मी. और फिर बायें मुड़कर 22 मी. चलता है।\nप्रश्न: अरुण के वर्तमान स्थान के संदर्भ में बिंदु B किस दिशा में है?",
+"options": {
+"A": { "en": "South", "hi": "दक्षिण" },
+"B": { "en": "South-East", "hi": "दक्षिण-पूर्व" },
+"C": { "en": "South-West", "hi": "दक्षिण-पश्चिम" },
+"D": { "en": "West", "hi": "पश्चिम" }
+},
+"correct_option": "C",
+"explanation_en": "Step 1: Let Q = (0, 0). Then A = (0, 15) and B = (0, -17).\nStep 2: Arun starts at A(0, 15) and walks 20m East => Arun's current position = (20, 15).\nStep 3: Comparing B(0, -17) with Arun(20, 15): B is 20m West and 32m South of Arun. Hence, South-West.",
+"explanation_hi": "चरण 1: मान लीजिए Q = (0, 0), तो A = (0, 15) और B = (0, -17) होगा।\nचरण 2: अरुण A(0, 15) से 20 मी. पूर्व चलकर (20, 15) पर पहुँचता है।\nचरण 3: अरुण के वर्तमान स्थान (20, 15) के संदर्भ में बिंदु B(0, -17) पश्चिम और दक्षिण दोनों ओर है। अतः सही उत्तर दक्षिण-पश्चिम है।",
+"exam_name": "IBPS Clerk Mains",
+"exam_year": "2017",
+"exam_date": "Not mentioned",
+"shift": "Not mentioned",
+"question_type": "Type-4: Based on Puzzle Type Question",
+"difficulty": "Advanced",
+"source_page": 33
+},
+{
+"id": 99,
+"question_en": "Directions: AB axis is such that A is in north and B is in south direction. XY axis is such that X is in west and Y is in east direction. AB axis and XY axis intersect at point Q such that AQ = 15m, QB = 17m, QX = 12m, QY = 24m. Mehul starts from X and walks 20m south, then turns left and walks 32m. Arun starts from A and walks 20m east. Raju starts from Y and walks 5m north, turns left and walks 4m, and again turns left and walks 22m.\nQuestion: What is the distance between Raju's current position and Mehul's current position?",
+"question_hi": "निर्देश: AB अक्ष इस तरह से है कि A उत्तर में और B दक्षिण दिशा में है। XY अक्ष इस तरह से है कि X पश्चिम में और Y पूर्व दिशा में है। दोनों अक्ष बिंदु Q पर प्रतिच्छेद करते हैं जहाँ AQ = 15 मी., QB = 17 मी., QX = 12 मी. और QY = 24 मी. है। मेहुल X से 20 मी. दक्षिण चलता है और बायें मुड़कर 32 मी. चलता है। अरुण A से पूर्व दिशा में 20 मी. चलता है। राजू Y से उत्तर में 5 मी. चलता है, बायें मुड़कर 4 मी. और फिर बायें मुड़कर 22 मी. चलता है।\nप्रश्न: राजू के वर्तमान स्थान और मेहुल के वर्तमान स्थान के बीच दूरी कितनी है?",
+"options": {
+"A": { "en": "3 m", "hi": "3 मी." },
+"B": { "en": "5 m", "hi": "5 मी." },
+"C": { "en": "13 m", "hi": "13 मी." },
+"D": { "en": "22 m", "hi": "22 मी." }
+},
+"correct_option": "A",
+"explanation_en": "Step 1: Let Q = (0, 0). X = (-12, 0), Y = (24, 0).\nStep 2: Mehul from X(-12, 0): 20m South => (-12, -20), then Left (East) 32m => Mehul = (20, -20).\nStep 3: Raju from Y(24, 0): 5m North => (24, 5), Left (West) 4m => (20, 5), Left (South) 22m => Raju = (20, -17).\nStep 4: Distance between Raju(20, -17) and Mehul(20, -20) = |-17 - (-20)| = 3 m.",
+"explanation_hi": "चरण 1: मान लीजिए Q = (0, 0), तो X = (-12, 0) और Y = (24, 0) होगा।\nचरण 2: मेहुल X(-12, 0) से 20 मी. दक्षिण और फिर 32 मी. पूर्व चलकर (20, -20) पर पहुँचता है।\nचरण 3: राजू Y(24, 0) से 5 मी. उत्तर (24, 5), 4 मी. पश्चिम (20, 5) और 22 मी. दक्षिण चलकर (20, -17) पर पहुँचता है।\nचरण 4: राजू (20, -17) और मेहुल (20, -20) के बीच की दूरी = 20 - 17 = 3 मीटर।",
+"exam_name": "IBPS Clerk Mains",
+"exam_year": "2017",
+"exam_date": "Not mentioned",
+"shift": "Not mentioned",
+"question_type": "Type-4: Based on Puzzle Type Question",
+"difficulty": "Advanced",
+"source_page": 33
+},
+{
+"id": 100,
+"question_en": "Directions: 'A' walks 10 km north from point Q to reach point H. He takes a left turn and walks 9 km to reach point S. On the other side, 'B' walks 5 km north from point Y to reach point J. Point Y is 9 km either east or west from point Q. Next 'B' turns to his right and walks 4 km to reach point D. Also 'A' turned left from point S and reached point M after walking 5 km. M is in west direction from J.\nQuestion: What is the shortest distance between points M and J?",
+"question_hi": "निर्देश: 'A' बिन्दु Q से उत्तर की ओर 10 किमी चलता है और बिंदु H पर पहुँचता है। वह बाएं मुड़ता है और बिंदु S पर पहुँचने के लिए 9 किमी. चलता है। वहीं दूसरी ओर, 'B' बिंदु Y से उत्तर की ओर 5 किमी. चलता है और बिंदु J पर पहुँचता है। बिंदु Y, बिंदु Q से या तो पूर्व या पश्चिम में 9 किमी दूर है। इसके बाद, 'B' अपने दायें मुड़ता है और बिंदु D पर पहुँचने के लिए 4 किमी चलता है तथा 'A' बिंदु S से बायें मुड़ता है और 5 किमी. चलने के बाद बिंदु M पर पहुँच जाता है। M, बिंदु J से पश्चिम दिशा में है।\nप्रश्न: बिंदु M और J के मध्य न्यूनतम दूरी कितनी है?",
+"options": {
+"A": { "en": "10 km", "hi": "10 किमी." },
+"B": { "en": "26 km", "hi": "26 किमी." },
+"C": { "en": "18 km", "hi": "18 किमी." },
+"D": { "en": "12 km", "hi": "12 किमी." }
+},
+"correct_option": "C",
+"explanation_en": "Step 1: Let Q = (0, 0). H = (0, 10), S = (-9, 10), M = (-9, 5).\nStep 2: Since M(-9, 5) is to the West of J, Y must be 9 km East of Q => Y = (9, 0) and J = (9, 5).\nStep 3: Both M(-9, 5) and J(9, 5) lie on y = 5. Shortest distance MJ = 9 - (-9) = 18 km.",
+"explanation_hi": "चरण 1: मान लीजिए Q = (0, 0), तो H = (0, 10), S = (-9, 10) और M = (-9, 5) होगा।\nचरण 2: चूँकि M, J के पश्चिम में है, इसलिए Y, Q के 9 किमी पूर्व में (9, 0) पर और J = (9, 5) पर होगा।\nचरण 3: M(-9, 5) और J(9, 5) के बीच की सीधी दूरी = 9 + 9 = 18 किमी।",
+"exam_name": "IBPS RRB PO Mains",
+"exam_year": "2017",
+"exam_date": "Not mentioned",
+"shift": "Not mentioned",
+"question_type": "Type-4: Based on Puzzle Type Question",
+"difficulty": "Advanced",
+"source_page": 33
+}
+]
+}
+],
+"coverage_summary": {
+"total_sets": 5,
+"total_questions": 50,
+"types_covered": [
+"Type-1: Based on Single Questions (4 questions)",
+"Type-2: Based on Direct Questions (31 questions)",
+"Type-3: Based on Coded Questions (4 questions)",
+"Type-4: Based on Puzzle Type Question (11 questions)"
+]
+}
+}
