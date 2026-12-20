@@ -1,0 +1,1161 @@
+{
+"chapter_en": "Blood Relations",
+"chapter_hi": "रक्त संबंध",
+"part": 2,
+"source_pdf": "05_Blood_Relation.pdf",
+"sets": [
+{
+"set_number": 6,
+"set_title": "Set 6 - Basic (Single & Direct Blood-Relation)",
+"difficulty_level": "Basic",
+"questions": [
+{
+"id": "BR_S6_Q01",
+"question_en": "Pointing to a photograph Ranjit said, "She is the daughter of the son of my grandfather's only brother". How is the lady related to Ranjit?",
+"question_hi": "एक फोटो की ओर संकेत करते हुए रंजीत ने कहा, "वह मेरे ग्रैंडफादर के एकमात्र भाई के पुत्र की पुत्री है।" वह महिला रंजीत से किस प्रकार संबंधित है?",
+"options": {
+"A": { "en": "Cousin", "hi": "कजिन" },
+"B": { "en": "Niece", "hi": "नीस" },
+"C": { "en": "Sister", "hi": "बहन" },
+"D": { "en": "Can't say", "hi": "कहा नहीं जा सकता" },
+"E": { "en": "None of these", "hi": "इनमें से कोई नहीं" }
+},
+"correct_option": "A",
+"explanation_en": "Step 1: Ranjit's grandfather's only brother's son = Ranjit's father's cousin (Ranjit's uncle).\nStep 2: Daughter of that uncle = Ranjit's cousin.\nStep 3: Therefore, the lady in the photograph is Ranjit's cousin.",
+"explanation_hi": "Step 1: रंजीत के दादा के एकमात्र भाई का पुत्र = रंजीत के पिता का चचेरा भाई (रंजीत का चाचा/अंकल)।\nStep 2: उस चाचा की पुत्री = रंजीत की चचेरी बहन (कजिन)।\nStep 3: अतः वह महिला रंजीत की कजिन (Cousin) है।",
+"exam_name": "RBI Assistant Mains",
+"exam_year": "2017",
+"exam_date": "Not mentioned",
+"shift": "Not mentioned",
+"question_type": "Type-1: Based on Single Question",
+"difficulty": "Basic",
+"source_page": 2
+},
+{
+"id": "BR_S6_Q02",
+"question_en": "Pointing to a boy, Richa said, "He is the son of the wife of my grandmother's grandson". How is the boy related to Richa's mother?",
+"question_hi": "एक लड़के की ओर इशारा करते हुए, ऋचा ने कहा, "वह मेरी ग्रैंडमदर के ग्रैंडसन की पत्नी का पुत्र है।" वह लड़का ऋचा की माता से किस प्रकार संबंधित है?",
+"options": {
+"A": { "en": "Son", "hi": "पुत्र" },
+"B": { "en": "Grandson", "hi": "ग्रैंडसन" },
+"C": { "en": "Son-in-law", "hi": "दामाद" },
+"D": { "en": "Great Grandson", "hi": "ग्रेट ग्रैंडसन" },
+"E": { "en": "Cannot be determined", "hi": "निर्धारित नहीं किया जा सकता" }
+},
+"correct_option": "B",
+"explanation_en": "Step 1: Richa's grandmother's grandson = Richa's brother (son of Richa's mother).\nStep 2: Wife of Richa's brother = Daughter-in-law of Richa's mother.\nStep 3: Son of the daughter-in-law = Grandson of Richa's mother.",
+"explanation_hi": "Step 1: ऋचा की दादी का पोता = ऋचा का भाई (यानी ऋचा की माता का बेटा)।\nStep 2: ऋचा के भाई की पत्नी = ऋचा की माता की बहू।\nStep 3: बहू का बेटा = ऋचा की माता का पोता (Grandson)।",
+"exam_name": "IBPS Bank Clerk Online CWE",
+"exam_year": "2013",
+"exam_date": "08.12.2013",
+"shift": "Not mentioned",
+"question_type": "Type-1: Based on Single Question",
+"difficulty": "Basic",
+"source_page": 4
+},
+{
+"id": "BR_S6_Q03",
+"question_en": "There are 8 members P, Q, V, R, T, B, Z, and S in a family. P is the husband of V, who is the mother of S. Q is a male, who has only one child. Q and S are siblings of the same gender. B is the brother of V. R is the sister of Z, who is the mother of T. T is the daughter of Q. How is B related to P?",
+"question_hi": "एक परिवार में 8 सदस्य P, Q, V, R, T, B, Z और S हैं। P, V का पति है, जो S की माता है। Q एक पुरुष है, जिसकी केवल एक संतान है। Q और S समान लिंग के भाई-बहन हैं। B, V का भाई है। R, Z की बहन है, जो T की माता है। T, Q की पुत्री है। B, P से किस प्रकार संबंधित है?",
+"options": {
+"A": { "en": "Son-in-law", "hi": "सन-इन-लॉ" },
+"B": { "en": "Sister-in-law", "hi": "सिस्टर-इन-लॉ" },
+"C": { "en": "Brother-in-law", "hi": "ब्रदर-इन-लॉ" },
+"D": { "en": "Daughter-in-law", "hi": "डॉटर-इन-लॉ" },
+"E": { "en": "None of these", "hi": "इनमें से कोई नहीं" }
+},
+"correct_option": "C",
+"explanation_en": "Step 1: P (male) is the husband of V (female).\nStep 2: B (male) is the brother of V.\nStep 3: Wife's brother is brother-in-law. Therefore, B is the brother-in-law of P.",
+"explanation_hi": "Step 1: P (पुरुष), V (महिला) का पति है।\nStep 2: B (पुरुष), V का भाई है।\nStep 3: पत्नी का भाई साला (Brother-in-law) होता है, अतः B, P का ब्रदर-इन-लॉ है।",
+"exam_name": "SBI Clerk Prelims",
+"exam_year": "2021",
+"exam_date": "Not mentioned",
+"shift": "Not mentioned",
+"question_type": "Type-2: Based on Direct Blood-Relation",
+"difficulty": "Basic",
+"source_page": 5
+},
+{
+"id": "BR_S6_Q04",
+"question_en": "There are 8 members P, Q, V, R, T, B, Z, and S in a family. P is the husband of V, who is the mother of S. Q is a male, who has only one child. Q and S are siblings of the same gender. B is the brother of V. R is the sister of Z, who is the mother of T. T is the daughter of Q. How many male members are there in the family?",
+"question_hi": "एक परिवार में 8 सदस्य P, Q, V, R, T, B, Z और S हैं। P, V का पति है, जो S की माता है। Q एक पुरुष है, जिसकी केवल एक संतान है। Q और S समान लिंग के भाई-बहन हैं। B, V का भाई है। R, Z की बहन है, जो T की माता है। T, Q की पुत्री है। परिवार में कितने पुरुष सदस्य हैं?",
+"options": {
+"A": { "en": "5", "hi": "5" },
+"B": { "en": "6", "hi": "6" },
+"C": { "en": "Cannot be determined", "hi": "निर्धारित नहीं किया जा सकता" },
+"D": { "en": "3", "hi": "3" },
+"E": { "en": "4", "hi": "4" }
+},
+"correct_option": "E",
+"explanation_en": "Step 1: Identify genders of all 8 members: P (Male, husband of V), V (Female, mother of S), B (Male, brother of V).\nStep 2: Q (Male) and S (Male, same gender as Q).\nStep 3: Z (Female, mother of T), R (Female, sister of Z), T (Female, daughter of Q).\nStep 4: Total male members = P, B, Q, S = 4.",
+"explanation_hi": "Step 1: सभी 8 सदस्यों का लिंग देखें: P (पुरुष), V (महिला), B (पुरुष)।\nStep 2: Q (पुरुष) और S (पुरुष, क्योंकि Q और S का लिंग समान है)।\nStep 3: Z (महिला, T की माता), R (महिला, Z की बहन), T (महिला, Q की पुत्री)।\nStep 4: कुल पुरुष सदस्य = P, B, Q, S = 4।",
+"exam_name": "SBI Clerk Prelims",
+"exam_year": "2021",
+"exam_date": "Not mentioned",
+"shift": "Not mentioned",
+"question_type": "Type-2: Based on Direct Blood-Relation",
+"difficulty": "Basic",
+"source_page": 5
+},
+{
+"id": "BR_S6_Q05",
+"question_en": "There are 8 members A, B, C, D, E, F, G and H in a family. A is grandfather of F and father of C. B is mother of G. E is mother of F, and wife of C. G is sister of C. D is mother of E. F is sister of H. How is C related to D?",
+"question_hi": "एक परिवार में 8 सदस्य A, B, C, D, E, F, G और H हैं। A, F का दादा है और C का पिता है। B, G की माता है। E, F की माता है और C की पत्नी है। G, C की बहन है। D, E की माता है। F, H की बहन है। C, D से किस प्रकार संबंधित है?",
+"options": {
+"A": { "en": "Son", "hi": "पुत्र" },
+"B": { "en": "Son-in-law", "hi": "सन-इन-लॉ (दामाद)" },
+"C": { "en": "Brother", "hi": "भाई" },
+"D": { "en": "Father", "hi": "पिता" },
+"E": { "en": "Husband", "hi": "पति" }
+},
+"correct_option": "B",
+"explanation_en": "Step 1: E (female) is the wife of C (male).\nStep 2: D (female) is the mother of E.\nStep 3: Since C is the husband of D's daughter E, C is the son-in-law of D.",
+"explanation_hi": "Step 1: E (महिला), C (पुरुष) की पत्नी है।\nStep 2: D, E की माता है।\nStep 3: बेटी का पति दामाद होता है, अतः C, D का सन-इन-लॉ (दामाद) है।",
+"exam_name": "IBPS RRB Clerk Prelims",
+"exam_year": "2021",
+"exam_date": "Not mentioned",
+"shift": "Not mentioned",
+"question_type": "Type-2: Based on Direct Blood-Relation",
+"difficulty": "Basic",
+"source_page": 5
+},
+{
+"id": "BR_S6_Q06",
+"question_en": "There are six people in a three-generation family in which two are married couples. D is the spouse of F who has only one child. A is the brother-in-law of F. C is the father of A. E is the granddaughter of B who has only two sons. How many male members are there in the family?",
+"question_hi": "एक तीन पीढ़ी के परिवार में 6 व्यक्ति हैं, जिनमें से दो विवाहित जोड़े हैं। D, F का जीवनसाथी है, जिसका केवल एक बच्चा है। A, F का ब्रदर-इन-लॉ है। C, A का पिता है। E, B की ग्रैंडडॉटर है, जिसके केवल दो पुत्र हैं। परिवार में कितने पुरुष सदस्य हैं?",
+"options": {
+"A": { "en": "Two", "hi": "दो" },
+"B": { "en": "Four", "hi": "चार" },
+"C": { "en": "Three", "hi": "तीन" },
+"D": { "en": "Cannot be determined", "hi": "निर्धारित नहीं कर सकते" },
+"E": { "en": "Either three or four", "hi": "या तो तीन या चार" }
+},
+"correct_option": "C",
+"explanation_en": "Step 1: C (Male) and B (Female) are the 1st-generation couple with two sons: A (Male) and D (Male).\nStep 2: D (Male) is married to F (Female), and E (Female) is their daughter.\nStep 3: Total male members = C, A, D = 3.",
+"explanation_hi": "Step 1: C (पुरुष) और B (महिला) पहली पीढ़ी के पति-पत्नी हैं, जिनके दो पुत्र A (पुरुष) और D (पुरुष) हैं।\nStep 2: D (पुरुष) की शादी F (महिला) से हुई है और E (महिला) उनकी पुत्री है।\nStep 3: कुल पुरुष सदस्य = C, A, D = 3 (तीन)।",
+"exam_name": "IBPS RRB Clerk Prelims",
+"exam_year": "2020",
+"exam_date": "Not mentioned",
+"shift": "Not mentioned",
+"question_type": "Type-2: Based on Direct Blood-Relation",
+"difficulty": "Basic",
+"source_page": 5
+},
+{
+"id": "BR_S6_Q07",
+"question_en": "There are six people in a three-generation family in which two are married couples. D is the spouse of F who has only one child. A is the brother-in-law of F. C is the father of A. E is the granddaughter of B who has only two sons. Who amongst the following is the grandfather of E?",
+"question_hi": "एक तीन पीढ़ी के परिवार में 6 व्यक्ति हैं, जिनमें से दो विवाहित जोड़े हैं। D, F का जीवनसाथी है, जिसका केवल एक बच्चा है। A, F का ब्रदर-इन-लॉ है। C, A का पिता है। E, B की ग्रैंडडॉटर है, जिसके केवल दो पुत्र हैं। निम्नलिखित में से कौन E का ग्रैंडफादर है?",
+"options": {
+"A": { "en": "C", "hi": "C" },
+"B": { "en": "A", "hi": "A" },
+"C": { "en": "D", "hi": "D" },
+"D": { "en": "B", "hi": "B" },
+"E": { "en": "None of the above", "hi": "उपर्युक्त में से कोई नहीं" }
+},
+"correct_option": "A",
+"explanation_en": "Step 1: C (Male) is the husband of B (Female), and E is the granddaughter of B.\nStep 2: Therefore, C is the grandfather of E.",
+"explanation_hi": "Step 1: C (पुरुष) और B (महिला) पति-पत्नी हैं, और E, B की ग्रैंडडॉटर है।\nStep 2: अतः C, E का ग्रैंडफादर (दादा) है।",
+"exam_name": "IBPS RRB Clerk Prelims",
+"exam_year": "2020",
+"exam_date": "Not mentioned",
+"shift": "Not mentioned",
+"question_type": "Type-2: Based on Direct Blood-Relation",
+"difficulty": "Basic",
+"source_page": 5
+},
+{
+"id": "BR_S6_Q08",
+"question_en": "B is sister of A. A is father of G. H is the only son of F. F is only son-in-law of A. G is the mother of H. How is G related to B?",
+"question_hi": "B, A की बहन है। A, G का पिता है। H, F का एकमात्र पुत्र है। F, A का एकमात्र दामाद है। G, H की माँ है। G, B से किस प्रकार संबंधित है?",
+"options": {
+"A": { "en": "Brother", "hi": "भाई" },
+"B": { "en": "Niece", "hi": "नीस" },
+"C": { "en": "Sister", "hi": "बहन" },
+"D": { "en": "Nephew", "hi": "नेफ्यू" },
+"E": { "en": "None of these", "hi": "इनमें से कोई नहीं" }
+},
+"correct_option": "B",
+"explanation_en": "Step 1: B (female) is the sister of A (male).\nStep 2: G (female, mother of H) is the daughter of A.\nStep 3: Brother's daughter is niece. Therefore, G is the niece of B.",
+"explanation_hi": "Step 1: B (महिला), A (पुरुष) की बहन है।\nStep 2: G (महिला, H की माँ), A की पुत्री है।\nStep 3: भाई की बेटी भतीजी (Niece) होती है, अतः G, B की नीस है।",
+"exam_name": "IBPS RRB Clerk Prelims",
+"exam_year": "2016",
+"exam_date": "Not mentioned",
+"shift": "Not mentioned",
+"question_type": "Type-2: Based on Direct Blood-Relation",
+"difficulty": "Basic",
+"source_page": 11
+},
+{
+"id": "BR_S6_Q09",
+"question_en": "B is sister of A. A is father of G. H is the only son of F. F is only son-in-law of A. G is the mother of H. How is A related to H?",
+"question_hi": "B, A की बहन है। A, G का पिता है। H, F का एकमात्र पुत्र है। F, A का एकमात्र दामाद है। G, H की माँ है। A, H से किस प्रकार संबंधित है?",
+"options": {
+"A": { "en": "Uncle", "hi": "अंकल" },
+"B": { "en": "Father", "hi": "पिता" },
+"C": { "en": "Paternal grandfather", "hi": "दादा" },
+"D": { "en": "Maternal grandfather", "hi": "नाना" },
+"E": { "en": "None of these", "hi": "इनमें से कोई नहीं" }
+},
+"correct_option": "D",
+"explanation_en": "Step 1: G is the mother of H.\nStep 2: A is the father of G.\nStep 3: Mother's father is maternal grandfather. Therefore, A is the maternal grandfather of H.",
+"explanation_hi": "Step 1: G, H की माँ है।\nStep 2: A, G का पिता है।\nStep 3: माँ का पिता नाना होता है, अतः A, H का नाना (Maternal grandfather) है।",
+"exam_name": "IBPS RRB Clerk Prelims",
+"exam_year": "2016",
+"exam_date": "Not mentioned",
+"shift": "Not mentioned",
+"question_type": "Type-2: Based on Direct Blood-Relation",
+"difficulty": "Basic",
+"source_page": 11
+},
+{
+"id": "BR_S6_Q10",
+"question_en": "M is father of A and C. R is brother of C. A is husband of T and S is daughter of T. V is grandmother of S. If R has only one sister C, then what is the relation of A to S?",
+"question_hi": "M, A और C का पिता है। R, C का भाई है। A, T का पति है और S, T की पुत्री है। V, S की दादी है। यदि R की केवल एक बहन C है, तो A का S से क्या संबंध है?",
+"options": {
+"A": { "en": "Mother", "hi": "माँ" },
+"B": { "en": "Father", "hi": "पिता" },
+"C": { "en": "Uncle", "hi": "अंकल" },
+"D": { "en": "Can't be determined", "hi": "निर्धारित नहीं किया जा सकता" },
+"E": { "en": "None of these", "hi": "इनमें से कोई नहीं" }
+},
+"correct_option": "B",
+"explanation_en": "Step 1: A (male) is the husband of T (female).\nStep 2: S is the daughter of T.\nStep 3: Therefore, A is the father of S.",
+"explanation_hi": "Step 1: A (पुरुष), T (महिला) का पति है।\nStep 2: S, T की पुत्री है।\nStep 3: अतः A, S का पिता (Father) है।",
+"exam_name": "IBPS RRB PO Prelims",
+"exam_year": "2016",
+"exam_date": "Not mentioned",
+"shift": "Not mentioned",
+"question_type": "Type-2: Based on Direct Blood-Relation",
+"difficulty": "Basic",
+"source_page": 11
+}
+]
+},
+{
+"set_number": 7,
+"set_title": "Set 7 - Medium (Direct Blood-Relation)",
+"difficulty_level": "Medium",
+"questions": [
+{
+"id": "BR_S7_Q01",
+"question_en": "M is father of A and C. R is brother of C. A is husband of T and S is daughter of T. V is grandmother of S. How is M related to S?",
+"question_hi": "M, A और C का पिता है। R, C का भाई है। A, T का पति है और S, T की पुत्री है। V, S की दादी है। M, S से किस प्रकार संबंधित है?",
+"options": {
+"A": { "en": "Father", "hi": "पिता" },
+"B": { "en": "Father-in-law", "hi": "ससुर" },
+"C": { "en": "Grandfather", "hi": "दादा" },
+"D": { "en": "Granddaughter", "hi": "पोती" },
+"E": { "en": "None of these", "hi": "इनमें से कोई नहीं" }
+},
+"correct_option": "C",
+"explanation_en": "Step 1: A (husband of T) is the father of S.\nStep 2: M is the father of A.\nStep 3: Therefore, M is the grandfather of S.",
+"explanation_hi": "Step 1: A (T का पति), S का पिता है।\nStep 2: M, A का पिता है।\nStep 3: पिता के पिता दादा होते हैं, अतः M, S के दादा (Grandfather) हैं।",
+"exam_name": "IBPS RRB PO Prelims",
+"exam_year": "2016",
+"exam_date": "Not mentioned",
+"shift": "Not mentioned",
+"question_type": "Type-2: Based on Direct Blood-Relation",
+"difficulty": "Medium",
+"source_page": 11
+},
+{
+"id": "BR_S7_Q02",
+"question_en": "D is daughter of N. E is wife of N. G is sister of D. C is married to G. N has no son. K is mother of E. Q is only daughter of C. How is Q related to D?",
+"question_hi": "D, N की पुत्री है। E, N की पत्नी है। G, D की बहन है। C, G से विवाहित है। N का कोई पुत्र नहीं है। K, E की माँ है। Q, C की इकलौती पुत्री है। Q का D से क्या संबंध है?",
+"options": {
+"A": { "en": "Daughter", "hi": "पुत्री" },
+"B": { "en": "Cousin", "hi": "कजिन" },
+"C": { "en": "Niece", "hi": "नीस" },
+"D": { "en": "Sister-in-law", "hi": "सिस्टर-इन-लॉ" },
+"E": { "en": "Cannot be determined", "hi": "निर्धारित नहीं किया जा सकता" }
+},
+"correct_option": "C",
+"explanation_en": "Step 1: G (female) is the sister of D (female).\nStep 2: C (male) is married to G, and Q (female) is the daughter of C and G.\nStep 3: Sister's daughter is niece. Therefore, Q is the niece of D.",
+"explanation_hi": "Step 1: G, D की बहन है।\nStep 2: C का विवाह G से हुआ है और Q, C व G की पुत्री है।\nStep 3: बहन की बेटी भांजी (Niece) होती है, अतः Q, D की नीस है।",
+"exam_name": "IBPS PO Prelims",
+"exam_year": "2016",
+"exam_date": "Not mentioned",
+"shift": "Not mentioned",
+"question_type": "Type-2: Based on Direct Blood-Relation",
+"difficulty": "Medium",
+"source_page": 12
+},
+{
+"id": "BR_S7_Q03",
+"question_en": "D is daughter of N. E is wife of N. G is sister of D. C is married to G. N has no son. K is mother of E. Q is only daughter of C. How is N related to K?",
+"question_hi": "D, N की पुत्री है। E, N की पत्नी है। G, D की बहन है। C, G से विवाहित है। N का कोई पुत्र नहीं है। K, E की माँ है। Q, C की इकलौती पुत्री है। N का K से क्या संबंध है?",
+"options": {
+"A": { "en": "Brother-in-law", "hi": "ब्रदर-इन-लॉ" },
+"B": { "en": "Cousin", "hi": "कजिन" },
+"C": { "en": "Son-in-law", "hi": "दामाद" },
+"D": { "en": "Sister", "hi": "बहन" },
+"E": { "en": "Brother", "hi": "भाई" }
+},
+"correct_option": "C",
+"explanation_en": "Step 1: E (female) is the wife of N (male).\nStep 2: K (female) is the mother of E.\nStep 3: Daughter's husband is son-in-law. Thus, N is the son-in-law of K.",
+"explanation_hi": "Step 1: E (महिला), N (पुरुष) की पत्नी है।\nStep 2: K, E की माँ है।\nStep 3: बेटी का पति दामाद होता है, अतः N, K का दामाद (Son-in-law) है।",
+"exam_name": "IBPS PO Prelims",
+"exam_year": "2016",
+"exam_date": "Not mentioned",
+"shift": "Not mentioned",
+"question_type": "Type-2: Based on Direct Blood-Relation",
+"difficulty": "Medium",
+"source_page": 12
+},
+{
+"id": "BR_S7_Q04",
+"question_en": "D is daughter of N. E is wife of N. G is sister of D. C is married to G. N has no son. K is mother of E. Q is only daughter of C. How many daughters does N have?",
+"question_hi": "D, N की पुत्री है। E, N की पत्नी है। G, D की बहन है। C, G से विवाहित है। N का कोई पुत्र नहीं है। K, E की माँ है। Q, C की इकलौती पुत्री है। N की कितनी पुत्रियाँ हैं?",
+"options": {
+"A": { "en": "One", "hi": "एक" },
+"B": { "en": "Three", "hi": "तीन" },
+"C": { "en": "Two", "hi": "दो" },
+"D": { "en": "Cannot be determined", "hi": "निर्धारित नहीं किया जा सकता" },
+"E": { "en": "None of these", "hi": "इनमें से कोई नहीं" }
+},
+"correct_option": "C",
+"explanation_en": "Step 1: D is the daughter of N, and G is the sister of D.\nStep 2: No other children of N are mentioned, and N has no son.\nStep 3: Therefore, N has two daughters (D and G).",
+"explanation_hi": "Step 1: D, N की पुत्री है और G, D की बहन है।\nStep 2: N का कोई पुत्र नहीं है और किसी अन्य संतान की जानकारी नहीं दी गई है।\nStep 3: अतः N की दो पुत्रियाँ (D और G) हैं।",
+"exam_name": "IBPS PO Prelims",
+"exam_year": "2016",
+"exam_date": "Not mentioned",
+"shift": "Not mentioned",
+"question_type": "Type-2: Based on Direct Blood-Relation",
+"difficulty": "Medium",
+"source_page": 12
+},
+{
+"id": "BR_S7_Q05",
+"question_en": "R is married to U. U is the mother of L. L is the sister of D. U has only one daughter. D is married to J. K is the son of J. F is the mother of J. How is R related to K?",
+"question_hi": "R का विवाह U के साथ हुआ है। U, L की माता है। L, D की बहन है। U को केवल एक पुत्री है। D का विवाह J के साथ हुआ है। K, J का पुत्र है। F, J की माता है। R किस प्रकार K से संबंधित है?",
+"options": {
+"A": { "en": "Cannot be determined", "hi": "निर्धारित नहीं किया जा सकता" },
+"B": { "en": "Grandfather", "hi": "दादा/नाना" },
+"C": { "en": "Grandmother", "hi": "दादी/नानी" },
+"D": { "en": "Father", "hi": "पिता" },
+"E": { "en": "Uncle", "hi": "अंकल" }
+},
+"correct_option": "B",
+"explanation_en": "Step 1: U (female) is married to R (male), and they have two children: L (female) and D (male, since U has only one daughter).\nStep 2: D (male) is married to J (female), and K is their son.\nStep 3: Since R is the father of K's father D, R is the grandfather of K.",
+"explanation_hi": "Step 1: R (पुरुष) और U (महिला) पति-पत्नी हैं। उनके दो बच्चे L (पुत्री) और D (पुत्र) हैं।\nStep 2: D का विवाह J से हुआ है और K उनका पुत्र है।\nStep 3: पिता D के पिता R हुए, अतः R, K का दादा (Grandfather) है।",
+"exam_name": "IBPS Bank PO/MT CWE-V (Preliminary)",
+"exam_year": "2015",
+"exam_date": "03.10.2015",
+"shift": "Not mentioned",
+"question_type": "Type-2: Based on Direct Blood-Relation",
+"difficulty": "Medium",
+"source_page": 12
+},
+{
+"id": "BR_S7_Q06",
+"question_en": "K is the sister of H. N is the father of H. N is married to J. N has only one daughter. F is the sister of J. F is married to P. F is the daughter of S. How is N related to S?",
+"question_hi": "K, H की बहन है। N, H का पिता है। N का विवाह J के साथ हुआ है। N को केवल एक पुत्री है। F, J की बहन है। F का विवाह P के साथ हुआ है। F, S की पुत्री है। N किस प्रकार S से संबंधित है?",
+"options": {
+"A": { "en": "Cannot be determined", "hi": "निर्धारित नहीं किया जा सकता" },
+"B": { "en": "Son", "hi": "पुत्र" },
+"C": { "en": "Nephew", "hi": "भतीजा/भांजा" },
+"D": { "en": "Son-in-law", "hi": "दामाद" },
+"E": { "en": "Brother", "hi": "भाई" }
+},
+"correct_option": "D",
+"explanation_en": "Step 1: F (female) is the daughter of S, and F is the sister of J.\nStep 2: N (male, father of H) is married to J, so J is female (daughter of S).\nStep 3: Since N is the husband of S's daughter J, N is the son-in-law of S.",
+"explanation_hi": "Step 1: F, S की पुत्री है और J की बहन है।\nStep 2: N (पुरुष) का विवाह J (महिला) से हुआ है, यानी J भी S की पुत्री है।\nStep 3: बेटी का पति दामाद होता है, अतः N, S का दामाद (Son-in-law) है।",
+"exam_name": "IBPS RRBs Office Assistant CWE-IV Exam",
+"exam_year": "2015",
+"exam_date": "13.09.2015",
+"shift": "Not mentioned",
+"question_type": "Type-2: Based on Direct Blood-Relation",
+"difficulty": "Medium",
+"source_page": 13
+},
+{
+"id": "BR_S7_Q07",
+"question_en": "K is the sister of H. N is the father of H. N is married to J. N has only one daughter. F is the sister of J. F is married to P. F is the daughter of S. How is K related to F?",
+"question_hi": "K, H की बहन है। N, H का पिता है। N का विवाह J के साथ हुआ है। N को केवल एक पुत्री है। F, J की बहन है। F का विवाह P के साथ हुआ है। F, S की पुत्री है। K किस प्रकार F से संबंधित है?",
+"options": {
+"A": { "en": "Sister", "hi": "बहन" },
+"B": { "en": "Niece", "hi": "भतीजी/भांजी" },
+"C": { "en": "Cousin", "hi": "कजिन" },
+"D": { "en": "Cannot be determined", "hi": "निर्धारित नहीं किया जा सकता" },
+"E": { "en": "Sister-in-law", "hi": "साली/भाभी" }
+},
+"correct_option": "B",
+"explanation_en": "Step 1: K (female) is the daughter of N and J.\nStep 2: F (female) is the sister of J.\nStep 3: Sister's daughter is niece. Therefore, K is the niece of F.",
+"explanation_hi": "Step 1: K (पुत्री), N और J की संतान है।\nStep 2: F, J की बहन है।\nStep 3: बहन की बेटी भांजी (Niece) होती है, अतः K, F की भांजी/भतीजी है।",
+"exam_name": "IBPS RRBs Office Assistant CWE-IV Exam",
+"exam_year": "2015",
+"exam_date": "13.09.2015",
+"shift": "Not mentioned",
+"question_type": "Type-2: Based on Direct Blood-Relation",
+"difficulty": "Medium",
+"source_page": 13
+},
+{
+"id": "BR_S7_Q08",
+"question_en": "K is the sister of H. N is the father of H. N is married to J. N has only one daughter. F is the sister of J. F is married to P. F is the daughter of S. If H is married to T, then how is T related to J?",
+"question_hi": "K, H की बहन है। N, H का पिता है। N का विवाह J के साथ हुआ है। N को केवल एक पुत्री है। F, J की बहन है। F का विवाह P के साथ हुआ है। F, S की पुत्री है। यदि H का विवाह T के साथ हुआ है, तो T किस प्रकार J से संबंधित है?",
+"options": {
+"A": { "en": "Son", "hi": "पुत्र" },
+"B": { "en": "Son-in-law", "hi": "दामाद" },
+"C": { "en": "Daughter", "hi": "पुत्री" },
+"D": { "en": "Cannot be determined", "hi": "निर्धारित नहीं किया जा सकता" },
+"E": { "en": "Daughter-in-law", "hi": "पुत्रवधू" }
+},
+"correct_option": "E",
+"explanation_en": "Step 1: N and J have only one daughter, K. Therefore, their other child H must be male (son of N and J).\nStep 2: If H (male) is married to T, then T must be female (wife of H).\nStep 3: Son's wife is daughter-in-law. Hence, T is the daughter-in-law of J.",
+"explanation_hi": "Step 1: N और J की केवल एक पुत्री (K) है, इसलिए उनकी दूसरी संतान H जरूर पुरुष (पुत्र) होगी।\nStep 2: यदि H (पुरुष) का विवाह T से हुआ है, तो T महिला (H की पत्नी) होगी।\nStep 3: बेटे की पत्नी पुत्रवधू होती है, अतः T, J की पुत्रवधू (Daughter-in-law) है।",
+"exam_name": "IBPS RRBs Office Assistant CWE-IV Exam",
+"exam_year": "2015",
+"exam_date": "13.09.2015",
+"shift": "Not mentioned",
+"question_type": "Type-2: Based on Direct Blood-Relation",
+"difficulty": "Medium",
+"source_page": 13
+},
+{
+"id": "BR_S7_Q09",
+"question_en": "K is the father of G. G is the brother of M. K has only one son. G is married to P. R is the daughter of P. How is R related to M?",
+"question_hi": "K, G का पिता है। G, M का भाई है। K को केवल एक ही पुत्र है। G का विवाह P के साथ हुआ है। R, P की पुत्री है। R किस प्रकार M से संबंधित है?",
+"options": {
+"A": { "en": "Cannot be determined", "hi": "निर्धारित नहीं किया जा सकता" },
+"B": { "en": "Cousin", "hi": "कजिन" },
+"C": { "en": "Niece", "hi": "भतीजी/भांजी" },
+"D": { "en": "Sister", "hi": "बहन" },
+"E": { "en": "Aunt", "hi": "आंट" }
+},
+"correct_option": "C",
+"explanation_en": "Step 1: G (male) is the brother of M (female, since K has only one son).\nStep 2: G is married to P (female), and R (female) is their daughter.\nStep 3: Brother's daughter is niece. Therefore, R is the niece of M.",
+"explanation_hi": "Step 1: G (पुरुष), M (महिला, क्योंकि K का केवल एक पुत्र है) का भाई है।\nStep 2: G और P पति-पत्नी हैं और R उनकी पुत्री है।\nStep 3: भाई की बेटी भतीजी होती है, अतः R, M की भतीजी (Niece) है।",
+"exam_name": "Telangana Staff Cooperative Assistant / Staff Clerk Bank",
+"exam_year": "2015",
+"exam_date": "15.11.2015",
+"shift": "Not mentioned",
+"question_type": "Type-2: Based on Direct Blood-Relation",
+"difficulty": "Medium",
+"source_page": 13
+},
+{
+"id": "BR_S7_Q10",
+"question_en": "K is the father of G. G is the brother of M. K has only one son. G is married to P. R is the daughter of P. If R is married to A, then how is A related to G?",
+"question_hi": "K, G का पिता है। G, M का भाई है। K को केवल एक ही पुत्र है। G का विवाह P के साथ हुआ है। R, P की पुत्री है। यदि R का विवाह A के साथ हुआ है, तो A किस प्रकार G से संबंधित है?",
+"options": {
+"A": { "en": "Son-in-law", "hi": "दामाद" },
+"B": { "en": "Daughter-in-law", "hi": "पुत्रवधू" },
+"C": { "en": "Brother-in-law", "hi": "साला/जीजा" },
+"D": { "en": "Grandson", "hi": "पोता/नाती" },
+"E": { "en": "Cannot be determined", "hi": "निर्धारित नहीं किया जा सकता" }
+},
+"correct_option": "A",
+"explanation_en": "Step 1: G (male) is married to P (female), and R (female) is their daughter.\nStep 2: If R (female) is married to A, then A (male) is the husband of G's daughter.\nStep 3: Therefore, A is the son-in-law of G.",
+"explanation_hi": "Step 1: G और P पति-पत्नी हैं और R उनकी पुत्री है।\nStep 2: यदि R का विवाह A से हुआ है, तो A (पुरुष), G की बेटी का पति हुआ।\nStep 3: अतः A, G का दामाद (Son-in-law) है।",
+"exam_name": "Telangana Staff Cooperative Assistant / Staff Clerk Bank",
+"exam_year": "2015",
+"exam_date": "15.11.2015",
+"shift": "Not mentioned",
+"question_type": "Type-2: Based on Direct Blood-Relation",
+"difficulty": "Medium",
+"source_page": 13
+}
+]
+},
+{
+"set_number": 8,
+"set_title": "Set 8 - Medium (Direct Blood-Relation Puzzles)",
+"difficulty_level": "Medium",
+"questions": [
+{
+"id": "BR_S8_Q01",
+"question_en": "F is the grandson of U. M is the mother of F. M is married to P. P is the son of G. G is married to K. If D is the father of M, then how is F related to D?",
+"question_hi": "F, U का ग्रैंडसन (पोता/नाती) है। M, F की माता है। M का विवाह P के साथ हुआ है। P, G का पुत्र है। G का विवाह K के साथ हुआ है। यदि D पिता है M का, तब F किस प्रकार D से संबंधित है?",
+"options": {
+"A": { "en": "Father", "hi": "पिता" },
+"B": { "en": "Grandson", "hi": "नाती/पोता" },
+"C": { "en": "Son", "hi": "पुत्र" },
+"D": { "en": "Brother", "hi": "भाई" },
+"E": { "en": "Grandfather", "hi": "नाना/दादा" }
+},
+"correct_option": "B",
+"explanation_en": "Step 1: M (female) is the mother of F (male, grandson of U).\nStep 2: D is the father of M.\nStep 3: Daughter's son is grandson. Therefore, F is the grandson of D.",
+"explanation_hi": "Step 1: M, F (लड़का) की माता है।\nStep 2: D, M का पिता है।\nStep 3: बेटी का बेटा नाती (Grandson) होता है, अतः F, D का नाती/पोता है।",
+"exam_name": "IBPS Bank Clerk CWE-V (Preliminary)",
+"exam_year": "2015",
+"exam_date": "05.12.2015",
+"shift": "Not mentioned",
+"question_type": "Type-2: Based on Direct Blood-Relation",
+"difficulty": "Medium",
+"source_page": 14
+},
+{
+"id": "BR_S8_Q02",
+"question_en": "M is the father of V. V is the sister of X. X is married to R. R is the daughter of P. P is the wife of H. If N is the only child of V, then how is N related to M?",
+"question_hi": "M पिता है V का। V बहन है X की। X का विवाह R के साथ हुआ है। R पुत्री है P की। P पत्नी है H की। यदि N एकमात्र संतान है V की, तब N किस प्रकार M से संबंधित है?",
+"options": {
+"A": { "en": "Grandfather", "hi": "ग्रैंडफादर" },
+"B": { "en": "Daughter", "hi": "पुत्री" },
+"C": { "en": "Son", "hi": "पुत्र" },
+"D": { "en": "Cannot be determined", "hi": "निर्धारित नहीं किया जा सकता" },
+"E": { "en": "Brother", "hi": "भाई" }
+},
+"correct_option": "D",
+"explanation_en": "Step 1: M is the father of V (female), and N is the only child of V.\nStep 2: Thus, N is the grandchild (grandson or granddaughter) of M.\nStep 3: Since the gender of N is not given (and neither grandson nor granddaughter is in options), it cannot be determined.",
+"explanation_hi": "Step 1: M, V का पिता है और N, V की एकमात्र संतान है।\nStep 2: इसका मतलब N, M का नाती या नातिन है।\nStep 3: चूँकि N का लिंग पता नहीं है, इसलिए सही संबंध निर्धारित नहीं किया जा सकता।",
+"exam_name": "IBPS Bank Clerk CWE-V (Preliminary)",
+"exam_year": "2015",
+"exam_date": "06.12.2015",
+"shift": "Not mentioned",
+"question_type": "Type-2: Based on Direct Blood-Relation",
+"difficulty": "Medium",
+"source_page": 14
+},
+{
+"id": "BR_S8_Q03",
+"question_en": "M is the father of V. V is the sister of X. X is married to R. R is the daughter of P. P is the wife of H. How is X related to H?",
+"question_hi": "M पिता है V का। V बहन है X की। X का विवाह R के साथ हुआ है। R पुत्री है P की। P पत्नी है H की। X किस प्रकार H से संबंधित है?",
+"options": {
+"A": { "en": "Daughter-in-law", "hi": "पुत्रवधू" },
+"B": { "en": "Nephew", "hi": "भतीजा/भांजा" },
+"C": { "en": "Daughter", "hi": "पुत्री" },
+"D": { "en": "Son", "hi": "पुत्र" },
+"E": { "en": "Son-in-law", "hi": "दामाद" }
+},
+"correct_option": "E",
+"explanation_en": "Step 1: P (female) is the wife of H (male), and R (female) is their daughter.\nStep 2: X is married to R (female), so X is male (husband of R).\nStep 3: Daughter's husband is son-in-law. Therefore, X is the son-in-law of H.",
+"explanation_hi": "Step 1: P और H पति-पत्नी हैं और R उनकी पुत्री है।\nStep 2: X का विवाह R से हुआ है, यानी X (पुरुष), R का पति है।\nStep 3: बेटी का पति दामाद होता है, अतः X, H का दामाद (Son-in-law) है।",
+"exam_name": "IBPS Bank Clerk CWE-V (Preliminary)",
+"exam_year": "2015",
+"exam_date": "06.12.2015",
+"shift": "Not mentioned",
+"question_type": "Type-2: Based on Direct Blood-Relation",
+"difficulty": "Medium",
+"source_page": 14
+},
+{
+"id": "BR_S8_Q04",
+"question_en": "P is the brother of G. G is the mother of T. T is married to K. D is the son of K. B is the wife of D. If V is the sister of D, then how is B related to V?",
+"question_hi": "P, G का भाई है। G, T की माता है। T का विवाह K के साथ हुआ है। D, K का पुत्र है। B, D की पत्नी है। यदि V, D की बहन है, तो B किस प्रकार V से संबंधित है?",
+"options": {
+"A": { "en": "Sister-in-law", "hi": "सिस्टर-इन-लॉ" },
+"B": { "en": "Daughter", "hi": "पुत्री" },
+"C": { "en": "Sister", "hi": "बहन" },
+"D": { "en": "Cannot be determined", "hi": "निर्धारित नहीं किया जा सकता" },
+"E": { "en": "Mother-in-law", "hi": "सास" }
+},
+"correct_option": "A",
+"explanation_en": "Step 1: V (female) is the sister of D (male).\nStep 2: B (female) is the wife of D.\nStep 3: Brother's wife is sister-in-law. Therefore, B is the sister-in-law (भाभी) of V.",
+"explanation_hi": "Step 1: V (बहन), D (भाई) की बहन है।\nStep 2: B, D की पत्नी है।\nStep 3: भाई की पत्नी भाभी (Sister-in-law) होती है, अतः B, V की सिस्टर-इन-लॉ है।",
+"exam_name": "LIC Apprentice Development Officer (ADO Online) Exam",
+"exam_year": "2015",
+"exam_date": "19.07.2015",
+"shift": "Not mentioned",
+"question_type": "Type-2: Based on Direct Blood-Relation",
+"difficulty": "Medium",
+"source_page": 14
+},
+{
+"id": "BR_S8_Q05",
+"question_en": "P is the brother of G. G is the mother of T. T is married to K. D is the son of K. B is the wife of D. How is T related to P?",
+"question_hi": "P, G का भाई है। G, T की माता है। T का विवाह K के साथ हुआ है। D, K का पुत्र है। B, D की पत्नी है। T किस प्रकार P से संबंधित है?",
+"options": {
+"A": { "en": "Son", "hi": "पुत्र" },
+"B": { "en": "Cannot be determined", "hi": "निर्धारित नहीं किया जा सकता" },
+"C": { "en": "Sister", "hi": "बहन" },
+"D": { "en": "Brother", "hi": "भाई" },
+"E": { "en": "Daughter", "hi": "पुत्री" }
+},
+"correct_option": "B",
+"explanation_en": "Step 1: P (male) is the brother of G (female), and G is the mother of T.\nStep 2: So T is either the nephew or niece of P.\nStep 3: Since the gender of T is not known, the exact relation cannot be determined.",
+"explanation_hi": "Step 1: P (पुरुष), G (महिला) का भाई है और G, T की माता है।\nStep 2: इसका मतलब T, P का भांजा या भांजी है।\nStep 3: चूँकि T का लिंग पता नहीं है, इसलिए सही संबंध निर्धारित नहीं किया जा सकता।",
+"exam_name": "LIC Apprentice Development Officer (ADO Online) Exam",
+"exam_year": "2015",
+"exam_date": "19.07.2015",
+"shift": "Not mentioned",
+"question_type": "Type-2: Based on Direct Blood-Relation",
+"difficulty": "Medium",
+"source_page": 15
+},
+{
+"id": "BR_S8_Q06",
+"question_en": "T is the daughter of Y. Y is the father of G. G is the wife of N. N is the father of A. B is the sister of A. How is A related to Y?",
+"question_hi": "T, Y की पुत्री है। Y, G का पिता है। G, N की पत्नी है। N, A का पिता है। B, A की बहन है। A किस प्रकार Y से संबंधित है?",
+"options": {
+"A": { "en": "Niece", "hi": "भतीजी/भांजी" },
+"B": { "en": "Son", "hi": "पुत्र" },
+"C": { "en": "Daughter", "hi": "पुत्री" },
+"D": { "en": "Grandfather", "hi": "दादा/नाना" },
+"E": { "en": "Cannot be determined", "hi": "निर्धारित नहीं किया जा सकता" }
+},
+"correct_option": "E",
+"explanation_en": "Step 1: Y (male) is the father of G (female), and G is married to N (male).\nStep 2: A is the child of N and G, making A the grandchild (grandson or granddaughter) of Y.\nStep 3: Since the gender of A is not specified, the exact relation cannot be determined.",
+"explanation_hi": "Step 1: Y, G (पुत्री) का पिता है और G का विवाह N से हुआ है।\nStep 2: A, G और N की संतान है, यानी A, Y का नाती या नातिन है।\nStep 3: चूँकि A का लिंग निर्धारित नहीं है, इसलिए संबंध ज्ञात नहीं किया जा सकता।",
+"exam_name": "LIC Apprentice Development Officer (ADO Online) Exam",
+"exam_year": "2015",
+"exam_date": "25.07.2015",
+"shift": "Not mentioned",
+"question_type": "Type-2: Based on Direct Blood-Relation",
+"difficulty": "Medium",
+"source_page": 15
+},
+{
+"id": "BR_S8_Q07",
+"question_en": "T is the daughter of Y. Y is the father of G. G is the wife of N. N is the father of A. B is the sister of A. If H is the mother of T, then how is N related to H?",
+"question_hi": "T, Y की पुत्री है। Y, G का पिता है। G, N की पत्नी है। N, A का पिता है। B, A की बहन है। यदि H, T की माता है, तो N किस प्रकार H से संबंधित है?",
+"options": {
+"A": { "en": "Son-in-law", "hi": "दामाद" },
+"B": { "en": "Brother", "hi": "भाई" },
+"C": { "en": "Cannot be determined", "hi": "निर्धारित नहीं किया जा सकता" },
+"D": { "en": "Son", "hi": "पुत्र" },
+"E": { "en": "Father-in-law", "hi": "ससुर" }
+},
+"correct_option": "A",
+"explanation_en": "Step 1: Y (male) is the father of T and G. If H (female) is the mother of T, then H is the wife of Y and mother of G.\nStep 2: G (female) is the wife of N (male).\nStep 3: Since N is the husband of H's daughter G, N is the son-in-law of H.",
+"explanation_hi": "Step 1: Y, T और G का पिता है। यदि H, T की माता है, तो H, Y की पत्नी और G की भी माता है।\nStep 2: G, N (पुरुष) की पत्नी है।\nStep 3: बेटी का पति दामाद होता है, अतः N, H का दामाद (Son-in-law) है।",
+"exam_name": "LIC Apprentice Development Officer (ADO Online) Exam",
+"exam_year": "2015",
+"exam_date": "25.07.2015",
+"shift": "Not mentioned",
+"question_type": "Type-2: Based on Direct Blood-Relation",
+"difficulty": "Medium",
+"source_page": 15
+},
+{
+"id": "BR_S8_Q08",
+"question_en": "S is the sister of B. K is the brother of B. K is the son of L. L is married to Y. Y is the daughter of J. Y has only one daughter. J is married to C. K is the brother of D. D is married to T. How is T related to S?",
+"question_hi": "S, B की बहन है। K, B का भाई है। K, L का पुत्र है। L का विवाह Y के साथ हुआ है। Y, J की पुत्री है। Y को केवल एक पुत्री है। J का विवाह C के साथ हुआ है। K, D का भाई है। D का विवाह T के साथ हुआ है। T किस प्रकार S से संबंधित है?",
+"options": {
+"A": { "en": "Brother-in-law", "hi": "जीजा/साला" },
+"B": { "en": "Cousin", "hi": "कजिन" },
+"C": { "en": "Sister-in-law", "hi": "साली/भाभी" },
+"D": { "en": "Sister", "hi": "बहन" },
+"E": { "en": "Brother", "hi": "भाई" }
+},
+"correct_option": "C",
+"explanation_en": "Step 1: S (female), B, K (male), and D are all children of L and Y.\nStep 2: Since Y has only one daughter (S), the remaining children B, K, and D must all be male.\nStep 3: D (male) is married to T (female). Since T is the wife of S's brother D, T is the sister-in-law (भाभी) of S.",
+"explanation_hi": "Step 1: S (महिला), B, K (पुरुष) और D सभी L और Y की संतान हैं।\nStep 2: चूँकि Y की केवल एक पुत्री (S) है, इसलिए B, K और D तीनों पुत्र (पुरुष) होंगे।\nStep 3: D (पुरुष) की शादी T (महिला) से हुई है। भाई की पत्नी भाभी (Sister-in-law) होती है, अतः T, S की भाभी है।",
+"exam_name": "IBPS RRBs Officer Scale-I & II CWE",
+"exam_year": "2015",
+"exam_date": "12.09.2015",
+"shift": "Not mentioned",
+"question_type": "Type-2: Based on Direct Blood-Relation",
+"difficulty": "Medium",
+"source_page": 15
+},
+{
+"id": "BR_S8_Q09",
+"question_en": "A and B are husband and wife. C is son of B. D is son of C. C is married to P. P is mother of M. R is daughter of M. M is mother of T. Who among the following is the grandson of A?",
+"question_hi": "A तथा B पति-पत्नी हैं। C, B का पुत्र है। D, C का पुत्र है। C का विवाह P के साथ हुआ है। P, M की माता है। R, M की पुत्री है। M, T की माता है। निम्नलिखित में से कौन A का पोता है?",
+"options": {
+"A": { "en": "C", "hi": "C" },
+"B": { "en": "D", "hi": "D" },
+"C": { "en": "M", "hi": "M" },
+"D": { "en": "T", "hi": "T" },
+"E": { "en": "P", "hi": "P" }
+},
+"correct_option": "B",
+"explanation_en": "Step 1: A and B are husband and wife, and C (male) is their son.\nStep 2: D (male) is the son of C.\nStep 3: Son's son is grandson. Therefore, D is the grandson of A.",
+"explanation_hi": "Step 1: A और B पति-पत्नी हैं और C उनका पुत्र है।\nStep 2: D, C का पुत्र है।\nStep 3: बेटे का बेटा पोता होता है, अतः D, A का पोता (Grandson) है।",
+"exam_name": "SBI Clerk (Assistant) Online Exam",
+"exam_year": "2014",
+"exam_date": "20.07.2014",
+"shift": "Not mentioned",
+"question_type": "Type-2: Based on Direct Blood-Relation",
+"difficulty": "Medium",
+"source_page": 16
+},
+{
+"id": "BR_S8_Q10",
+"question_en": "G is the mother of R. R is the mother of S. S is the daughter of T. T is the brother of J. J is the mother of L. L is the daughter of Q. Q is the son of D. How is T related to G?",
+"question_hi": "G, R की माता है। R, S की माता है। S, T की पुत्री है। T, J का भाई है। J, L की माता है। L, Q की पुत्री है। Q, D का पुत्र है। T किस प्रकार G से संबंधित है?",
+"options": {
+"A": { "en": "Son", "hi": "पुत्र" },
+"B": { "en": "Daughter", "hi": "पुत्री" },
+"C": { "en": "Son-in-law", "hi": "दामाद" },
+"D": { "en": "Sister", "hi": "बहन" },
+"E": { "en": "Daughter-in-law", "hi": "पुत्रवधू" }
+},
+"correct_option": "C",
+"explanation_en": "Step 1: R (female) is the mother of S, and S is the daughter of T (male, brother of J). Thus, T is the husband of R.\nStep 2: G is the mother of R.\nStep 3: Since T is the husband of G's daughter R, T is the son-in-law of G.",
+"explanation_hi": "Step 1: R, S की माता है और S, T (पुरुष) की पुत्री है, यानी R और T पति-पत्नी हैं।\nStep 2: G, R की माता है।\nStep 3: बेटी का पति दामाद होता है, अतः T, G का दामाद (Son-in-law) है।",
+"exam_name": "SBI Assistant (Clerk Grade) Online Exam",
+"exam_year": "2014",
+"exam_date": "27.07.2014",
+"shift": "Not mentioned",
+"question_type": "Type-2: Based on Direct Blood-Relation",
+"difficulty": "Medium",
+"source_page": 16
+}
+]
+},
+{
+"set_number": 9,
+"set_title": "Set 9 - Medium to Advanced (PO/Mains Direct Puzzles)",
+"difficulty_level": "Advanced",
+"questions": [
+{
+"id": "BR_S9_Q01",
+"question_en": "In a family of seven members A, B, C, D, H, M and V there are two married couples. B is the sister of V and daughter of H who is the father-in-law of D. C and A are siblings. A is the sister of D who is the brother-in-law of V. M has two children. C is the sister-in-law of B. How many male members are there in the family?",
+"question_hi": "सात सदस्यों A, B, C, D, H, M और V के परिवार में दो विवाहित युगल हैं। B, V की बहन और H की पुत्री है जो D का ससुर है। C और A भाई-बहन हैं। A, D की बहन है जो V का ब्रदर-इन-लॉ है। M की दो संतान हैं। C, B की सिस्टर-इन-लॉ है। परिवार में कितने पुरुष सदस्य हैं?",
+"options": {
+"A": { "en": "Four", "hi": "चार" },
+"B": { "en": "Six", "hi": "छह" },
+"C": { "en": "Three", "hi": "तीन" },
+"D": { "en": "Can't be determined", "hi": "निर्धारित नहीं किया जा सकता" },
+"E": { "en": "None of the above", "hi": "उपरोक्त में से कोई नहीं" }
+},
+"correct_option": "D",
+"explanation_en": "Step 1: Couples are H (male)–M (female) and D (male)–B (female).\nStep 2: A (female) and C (female, sister-in-law of B) are sisters of D.\nStep 3: V is the sibling of B, but V's gender is never specified in the statements.\nStep 4: Therefore, the total number of male members cannot be determined.",
+"explanation_hi": "Step 1: परिवार के विवाहित जोड़े H (पुरुष)–M (महिला) और D (पुरुष)–B (महिला) हैं।\nStep 2: A (महिला) और C (महिला) दोनों D की बहनें हैं।\nStep 3: V, B का भाई या बहन है, लेकिन V का लिंग कहीं भी स्पष्ट नहीं किया गया है।\nStep 4: अतः परिवार में पुरुष सदस्यों की संख्या निर्धारित नहीं की जा सकती।",
+"exam_name": "SBI PO Prelims",
+"exam_year": "2020",
+"exam_date": "Not mentioned",
+"shift": "Not mentioned",
+"question_type": "Type-2: Based on Direct Blood-Relation",
+"difficulty": "Medium",
+"source_page": 6
+},
+{
+"id": "BR_S9_Q02",
+"question_en": "In a family of seven members A, B, C, D, H, M and V there are two married couples. B is the sister of V and daughter of H who is the father-in-law of D. C and A are siblings. A is the sister of D who is the brother-in-law of V. M has two children. C is the sister-in-law of B. Who amongst the following is the sister of A?",
+"question_hi": "सात सदस्यों A, B, C, D, H, M और V के परिवार में दो विवाहित युगल हैं। B, V की बहन और H की पुत्री है जो D का ससुर है। C और A भाई-बहन हैं। A, D की बहन है जो V का ब्रदर-इन-लॉ है। M की दो संतान हैं। C, B की सिस्टर-इन-लॉ है। निम्नलिखित में से कौन A की बहन है?",
+"options": {
+"A": { "en": "C", "hi": "C" },
+"B": { "en": "B", "hi": "B" },
+"C": { "en": "M", "hi": "M" },
+"D": { "en": "V", "hi": "V" },
+"E": { "en": "None of these", "hi": "इनमें से कोई नहीं" }
+},
+"correct_option": "A",
+"explanation_en": "Step 1: C and A are siblings, and A is the sister of D (who is married to B).\nStep 2: C is the sister-in-law of B, which confirms C is female.\nStep 3: Therefore, C is the sister of A.",
+"explanation_hi": "Step 1: C और A भाई-बहन हैं तथा A, D की बहन है (जिसकी शादी B से हुई है)।\nStep 2: C, B की सिस्टर-इन-लॉ है, जिससे साफ है कि C महिला है।\nStep 3: अतः C, A की बहन है।",
+"exam_name": "SBI PO Prelims",
+"exam_year": "2020",
+"exam_date": "Not mentioned",
+"shift": "Not mentioned",
+"question_type": "Type-2: Based on Direct Blood-Relation",
+"difficulty": "Medium",
+"source_page": 6
+},
+{
+"id": "BR_S9_Q03",
+"question_en": "In a three-generation family, there are nine members i.e. A, B, C, D, E, F, G, H and I. I is a son of E. G is the father of C who is the brother-in-law of I. A belongs to the first generation. F has only two children and they are of different gender. F is the mother-in-law of I. B and H are the grandsons of F. D is the daughter-in-law of E. People belonging to the first generation are married. How many members are unmarried in the family?",
+"question_hi": "तीन पीढ़ी वाले परिवार में नौ सदस्य A, B, C, D, E, F, G, H और I हैं। I, E का पुत्र है। G, C का पिता है, जो I का ब्रदर-इन-लॉ है। A पहली पीढ़ी से संबंधित है। F की केवल दो संतान हैं और वे अलग-अलग लिंग से संबंधित हैं। F, I की सास है। B और H, F के पोते/नाती हैं। D, E की पुत्रवधू है। पहली पीढ़ी से संबंधित व्यक्ति विवाहित हैं। परिवार में कितने सदस्य अविवाहित हैं?",
+"options": {
+"A": { "en": "Four", "hi": "चार" },
+"B": { "en": "Three", "hi": "तीन" },
+"C": { "en": "Two", "hi": "दो" },
+"D": { "en": "None", "hi": "कोई नहीं" },
+"E": { "en": "More than Four", "hi": "चार से अधिक" }
+},
+"correct_option": "B",
+"explanation_en": "Step 1: The married couples are: E–A (1st gen), G–F (1st gen), and I–D (2nd gen). That accounts for 6 married members.\nStep 2: The remaining 3 members are C (brother of D), B (son of I and D), and H (son of I and D).\nStep 3: Therefore, 3 members (C, B, H) are unmarried in the family.",
+"explanation_hi": "Step 1: परिवार में 3 विवाहित जोड़े हैं: E–A (पहली पीढ़ी), G–F (पहली पीढ़ी) और I–D (दूसरी पीढ़ी), यानी कुल 6 विवाहित सदस्य।\nStep 2: बचे हुए 3 सदस्य C, B और H अविवाहित हैं।\nStep 3: अतः परिवार में 3 (तीन) सदस्य अविवाहित हैं।",
+"exam_name": "IBPS RRB Clerk Mains",
+"exam_year": "2020",
+"exam_date": "Not mentioned",
+"shift": "Not mentioned",
+"question_type": "Type-2: Based on Direct Blood-Relation",
+"difficulty": "Advanced",
+"source_page": 6
+},
+{
+"id": "BR_S9_Q04",
+"question_en": "In a three-generation family, there are nine members i.e. A, B, C, D, E, F, G, H and I. I is a son of E. G is the father of C who is the brother-in-law of I. A belongs to the first generation. F has only two children and they are of different gender. F is the mother-in-law of I. B and H are the grandsons of F. D is the daughter-in-law of E. People belonging to the first generation are married. How is G related to D?",
+"question_hi": "तीन पीढ़ी वाले परिवार में नौ सदस्य A, B, C, D, E, F, G, H और I हैं। I, E का पुत्र है। G, C का पिता है, जो I का ब्रदर-इन-लॉ है। A पहली पीढ़ी से संबंधित है। F की केवल दो संतान हैं और वे अलग-अलग लिंग से संबंधित हैं। F, I की सास है। B और H, F के पोते/नाती हैं। D, E की पुत्रवधू है। पहली पीढ़ी से संबंधित व्यक्ति विवाहित हैं। G, D से किस प्रकार संबंधित है?",
+"options": {
+"A": { "en": "Father", "hi": "पिता" },
+"B": { "en": "Grandfather", "hi": "दादा/नाना" },
+"C": { "en": "Uncle", "hi": "अंकल" },
+"D": { "en": "Brother", "hi": "भाई" },
+"E": { "en": "Cannot be determined", "hi": "निर्धारित नहीं किया जा सकता" }
+},
+"correct_option": "A",
+"explanation_en": "Step 1: D is married to I, and F is the mother-in-law of I, so F is the mother of D.\nStep 2: G (male) is the father of C (brother-in-law of I, hence brother of D) and husband of F.\nStep 3: Therefore, G is the father of D.",
+"explanation_hi": "Step 1: D का विवाह I से हुआ है और F, I की सास है, यानी F, D की माता है।\nStep 2: G (पुरुष), F का पति और C (D का भाई) का पिता है।\nStep 3: अतः G, D का पिता (Father) है।",
+"exam_name": "IBPS RRB Clerk Mains",
+"exam_year": "2020",
+"exam_date": "Not mentioned",
+"shift": "Not mentioned",
+"question_type": "Type-2: Based on Direct Blood-Relation",
+"difficulty": "Advanced",
+"source_page": 6
+},
+{
+"id": "BR_S9_Q05",
+"question_en": "In a family of three generations and eight members, K is married to T, who is the only son of S. M is married to P, who is the mother of Q. U, who is the sister-in-law of T, is married. T has no sibling. H is the only son of Q. S is a male person. How many people are there in the third generation?",
+"question_hi": "तीन पीढ़ियों और आठ सदस्यों वाले एक परिवार में K, T से विवाहित है, जो S का इकलौता पुत्र है। M, P से विवाहित है, जो Q की माता है। U जो T की सिस्टर-इन-लॉ है, विवाहित है। T का कोई भाई-बहन नहीं है। H, Q का इकलौता पुत्र है। S पुरुष है। तीसरी पीढ़ी में कितने व्यक्ति हैं?",
+"options": {
+"A": { "en": "2", "hi": "2" },
+"B": { "en": "3", "hi": "3" },
+"C": { "en": "1", "hi": "1" },
+"D": { "en": "More than 3", "hi": "3 से अधिक" },
+"E": { "en": "None of the above", "hi": "उपर्युक्त में से कोई नहीं" }
+},
+"correct_option": "C",
+"explanation_en": "Step 1: 1st Generation: S (father of T), M and P (parents of K and Q) -> 3 members.\nStep 2: 2nd Generation: T–K (couple) and Q–U (couple) -> 4 members.\nStep 3: 3rd Generation: H (only son of Q) -> 1 member.",
+"explanation_hi": "Step 1: पहली पीढ़ी: S, M और P (3 सदस्य)।\nStep 2: दूसरी पीढ़ी: T–K और Q–U (4 सदस्य)।\nStep 3: तीसरी पीढ़ी: केवल H (Q का इकलौता पुत्र) = 1 व्यक्ति।",
+"exam_name": "IBPS RRB PO Prelims",
+"exam_year": "2020",
+"exam_date": "Not mentioned",
+"shift": "Not mentioned",
+"question_type": "Type-2: Based on Direct Blood-Relation",
+"difficulty": "Advanced",
+"source_page": 7
+},
+{
+"id": "BR_S9_Q06",
+"question_en": "In a family of three generations and eight members, K is married to T, who is the only son of S. M is married to P, who is the mother of Q. U, who is the sister-in-law of T, is married. T has no sibling. H is the only son of Q. S is a male person. What is the ratio of the number of females to that of male members in the family?",
+"question_hi": "तीन पीढ़ियों और आठ सदस्यों वाले एक परिवार में K, T से विवाहित है, जो S का इकलौता पुत्र है। M, P से विवाहित है, जो Q की माता है। U जो T की सिस्टर-इन-लॉ है, विवाहित है। T का कोई भाई-बहन नहीं है। H, Q का इकलौता पुत्र है। S पुरुष है। परिवार में महिलाओं की संख्या का पुरुषों की संख्या से अनुपात क्या है?",
+"options": {
+"A": { "en": "5:3", "hi": "5:3" },
+"B": { "en": "1:4", "hi": "1:4" },
+"C": { "en": "1:1", "hi": "1:1" },
+"D": { "en": "3:5", "hi": "3:5" },
+"E": { "en": "None of the above", "hi": "उपर्युक्त में से कोई नहीं" }
+},
+"correct_option": "D",
+"explanation_en": "Step 1: Females in the family: P (mother of Q), K (wife of T), and U (wife of Q) -> 3 females.\nStep 2: Males in the family: S (male), M (husband of P), T (son of S), Q (husband of U), and H (son of Q) -> 5 males.\nStep 3: Ratio of females to males = 3:5.",
+"explanation_hi": "Step 1: परिवार में महिलाएं: P, K और U = 3 महिलाएं।\nStep 2: परिवार में पुरुष: S, M, T, Q और H = 5 पुरुष।\nStep 3: महिलाओं और पुरुषों की संख्या का अनुपात = 3:5।",
+"exam_name": "IBPS RRB PO Prelims",
+"exam_year": "2020",
+"exam_date": "Not mentioned",
+"shift": "Not mentioned",
+"question_type": "Type-2: Based on Direct Blood-Relation",
+"difficulty": "Advanced",
+"source_page": 7
+},
+{
+"id": "BR_S9_Q07",
+"question_en": "P is the sister-in-law of Q. Q has no siblings. S is the father-in-law of Q. S has only one daughter. Only one child of S is married. T is the grandson of S. U is the maternal grandfather of T. V is the son-in-law of U. W is the sibling of V. X is the niece of W. How is X related to U?",
+"question_hi": "P, Q की सिस्टर-इन-लॉ है। Q का कोई सहोदर नहीं है। S, Q का ससुर है। S की केवल एक पुत्री है। S की केवल एक संतान विवाहित है। T, S का पोता है। U, T का नाना है। V, U का दामाद है। W, V का सहोदर है। X, W की भतीजी है। X, U से किस प्रकार संबंधित है?",
+"options": {
+"A": { "en": "Daughter", "hi": "पुत्री" },
+"B": { "en": "Granddaughter", "hi": "पोती/नातिन" },
+"C": { "en": "Grandson", "hi": "पोता" },
+"D": { "en": "Daughter-in-law", "hi": "बहू" },
+"E": { "en": "None of these", "hi": "इनमें से कोई नहीं" }
+},
+"correct_option": "B",
+"explanation_en": "Step 1: V (male) is the only married child of S, married to Q (daughter of U). W and P are unmarried siblings of V.\nStep 2: X (female) is the niece of W, so X must be the daughter of V and Q.\nStep 3: Since Q is the daughter of U, X is the granddaughter of U.",
+"explanation_hi": "Step 1: S के तीन बच्चे V, W और P हैं, जिनमें केवल V (पुरुष) विवाहित है (U की पुत्री Q से)।\nStep 2: X (महिला), W की भतीजी है, यानी X, V और Q की पुत्री है।\nStep 3: चूँकि Q, U की पुत्री है, इसलिए X, U की ग्रैंडडॉटर (नातिन/पोती) है।",
+"exam_name": "IBPS PO Prelims",
+"exam_year": "2019",
+"exam_date": "Not mentioned",
+"shift": "Not mentioned",
+"question_type": "Type-2: Based on Direct Blood-Relation",
+"difficulty": "Advanced",
+"source_page": 7
+},
+{
+"id": "BR_S9_Q08",
+"question_en": "There are seven members A, B, C, D, E, F and L in a family. There are two married couples and only three generations in the family. F is grandmother of B, who is niece of D. F has one son and one daughter. C is brother-in-law of D. L is grandfather of E. B has no siblings. How is A related to child of D?",
+"question_hi": "एक परिवार में सात सदस्य A, B, C, D, E, F और L हैं, जिसमें दो विवाहित युगल और केवल तीन पीढ़ियां हैं। F, B की ग्रैंड-मदर है, जो D की नीस है। F का एक पुत्र और एक पुत्री है। C, D का ब्रदर-इन-लॉ है। L, E का ग्रैंड-फादर है। B का कोई सहोदर नहीं है। A, D की संतान से किस प्रकार संबंधित है?",
+"options": {
+"A": { "en": "Grandfather", "hi": "ग्रैंड-फादर" },
+"B": { "en": "Aunt", "hi": "आंटी" },
+"C": { "en": "Uncle", "hi": "चाचा" },
+"D": { "en": "Brother", "hi": "भाई" },
+"E": { "en": "Cousin", "hi": "कजिन" }
+},
+"correct_option": "B",
+"explanation_en": "Step 1: F (female) and L (male) have one daughter A (married to C) and one son D.\nStep 2: B (female) is the child of A and C; E is the child of D.\nStep 3: Since A (female) is the sister of D, A is the aunt (बुआ) of D's child (E).",
+"explanation_hi": "Step 1: F और L के दो बच्चे हैं: पुत्री A (जिसकी शादी C से हुई) और पुत्र D।\nStep 2: B, A की बेटी है और E, D की संतान है।\nStep 3: चूँकि A, D की बहन है, इसलिए A, D की संतान की आंटी (बुआ) है।",
+"exam_name": "IBPS RRB Clerk Mains",
+"exam_year": "2018",
+"exam_date": "Not mentioned",
+"shift": "Not mentioned",
+"question_type": "Type-2: Based on Direct Blood-Relation",
+"difficulty": "Advanced",
+"source_page": 8
+},
+{
+"id": "BR_S9_Q09",
+"question_en": "All the given members belong to the same family. J is the brother of L. J is the only son of R. W is the father-in-law of L. D is the maternal grandfather of P, who is a male. Q is the only son of W. W is the grandfather of N and C is the daughter of N. How is P related to N?",
+"question_hi": "दिए गए सभी सदस्य समान परिवार से संबंधित हैं। J, L का भाई है। J, R का इकलौता पुत्र है। W, L का ससुर है। D, P का नाना है, जो कि पुरुष है। Q, W का इकलौता पुत्र है। W, N का दादा/नाना है और C, N की पुत्री है। P, N से किस प्रकार संबंधित है?",
+"options": {
+"A": { "en": "Mother", "hi": "माता" },
+"B": { "en": "Son", "hi": "पुत्र" },
+"C": { "en": "Brother", "hi": "भाई" },
+"D": { "en": "Father", "hi": "पिता" },
+"E": { "en": "None of these", "hi": "इनमें से कोई नहीं" }
+},
+"correct_option": "C",
+"explanation_en": "Step 1: J (male) is the only son of R (married to D), so L must be female (daughter of R and D).\nStep 2: W is father-in-law of L and Q is the only son of W, so L is married to Q.\nStep 3: D is maternal grandfather of P (male) and W is paternal grandfather of N. Thus, P and N are both children of Q and L.\nStep 4: Since P is male, P is the brother of N.",
+"explanation_hi": "Step 1: J (पुरुष), R का इकलौता बेटा है, इसलिए L (महिला) R और D की बेटी हुई।\nStep 2: W, L का ससुर है और Q, W का इकलौता बेटा है, यानी L का विवाह Q से हुआ है।\nStep 3: D, P (पुरुष) का नाना है और W, N का दादा है। इसका मतलब P और N दोनों Q व L के बच्चे हैं।\nStep 4: चूँकि P पुरुष है, इसलिए P, N का भाई (Brother) है।",
+"exam_name": "SBI Clerk Prelims",
+"exam_year": "2018",
+"exam_date": "Not mentioned",
+"shift": "Not mentioned",
+"question_type": "Type-2: Based on Direct Blood-Relation",
+"difficulty": "Advanced",
+"source_page": 8
+},
+{
+"id": "BR_S9_Q10",
+"question_en": "Six persons J, L, R, O, X, Z of a family were born in six different years: 1978, 1982, 1995, 1997, 2013 and 2015 (ages calculated on base year 2018). There is a difference of 18 years between the ages of O and J. O is the father of J. L is younger than R. X is not the oldest person of the family. R is not married to Z. Z was born in an even numbered year. L is the only granddaughter of the mother of O. Father of O is 4 years older than O's mother. J is the son of R. How is R related to Z?",
+"question_hi": "एक परिवार के छह व्यक्ति J, L, R, O, X, Z छह अलग-अलग वर्षों 1978, 1982, 1995, 1997, 2013 और 2015 में जन्म लेते हैं (आयु की गणना आधार वर्ष 2018 पर की गई है)। O और J की आयु के बीच 18 वर्षों का अंतर है। O, J का पिता है। L, R से छोटा है। X परिवार का सबसे बड़ा व्यक्ति नहीं है। R, Z से विवाहित नहीं है। Z का जन्म सम संख्या वाले वर्ष में हुआ था। L, O की माँ की इकलौती ग्रैंडडॉटर है। O का पिता, O की माँ से 4 वर्ष बड़ा है। J, R का पुत्र है। R, Z से किस प्रकार संबंधित है?",
+"options": {
+"A": { "en": "Daughter-in-law", "hi": "पुत्रवधू" },
+"B": { "en": "Mother", "hi": "माँ" },
+"C": { "en": "Aunt", "hi": "आंटी" },
+"D": { "en": "Daughter", "hi": "पुत्री" },
+"E": { "en": "None of these", "hi": "इनमें से कोई नहीं" }
+},
+"correct_option": "A",
+"explanation_en": "Step 1: Z (male, 1978) and X (female, 1982) are the parents of O (male, 1995).\nStep 2: O is the father of J (2013), and J is the son of R (1997). Therefore, R (female) is the wife of O.\nStep 3: Since R is the wife of Z's son O, R is the daughter-in-law of Z.",
+"explanation_hi": "Step 1: Z (पुरुष, 1978) और X (महिला, 1982), O (पुरुष, 1995) के माता-पिता हैं।\nStep 2: O, J का पिता है और J, R का पुत्र है, यानी R (महिला), O की पत्नी है।\nStep 3: बेटे O की पत्नी R हुई, अतः R, Z की पुत्रवधू (Daughter-in-law) है।",
+"exam_name": "SBI PO Mains",
+"exam_year": "2018",
+"exam_date": "Not mentioned",
+"shift": "Not mentioned",
+"question_type": "Type-2: Based on Direct Blood-Relation",
+"difficulty": "Advanced",
+"source_page": 9
+}
+]
+},
+{
+"set_number": 10,
+"set_title": "Set 10 - Advanced (Coded Blood-Relation)",
+"difficulty_level": "Advanced",
+"questions": [
+{
+"id": "BR_S10_Q01",
+"question_en": "Directions: 'A @ B' means A is the child of B; 'A © B' means A is the parent of B; 'A % B' means A is father-in-law of B; 'A & B' means A is brother-in-law of B; 'A $ B' means A is brother of B; 'A * B' means A is wife of B; 'A # B' means A is sister-in-law of B. If 'G * J $ K © Y @ V & C # G', then how is J related to C?",
+"question_hi": "निर्देश: 'A @ B' — A, B की संतान है; 'A © B' — A, B का माता-पिता है; 'A % B' — A, B का ससुर है; 'A & B' — A, B का ब्रदर-इन-लॉ है; 'A $ B' — A, B का भाई है; 'A * B' — A, B की पत्नी है; 'A # B' — A, B की सिस्टर-इन-लॉ है। यदि 'G * J $ K © Y @ V & C # G' है, तो J, C से किस प्रकार संबंधित है?",
+"options": {
+"A": { "en": "Father", "hi": "पिता" },
+"B": { "en": "Brother-in-law", "hi": "ब्रदर-इन-लॉ" },
+"C": { "en": "Daughter-in-law", "hi": "डॉटर-इन-लॉ" },
+"D": { "en": "Brother", "hi": "भाई" },
+"E": { "en": "None of these", "hi": "इनमें से कोई नहीं" }
+},
+"correct_option": "D",
+"explanation_en": "Step 1: G * J => G (female) is wife of J (male). J $ K => J is brother of K.\nStep 2: K © Y and Y @ V => K and V are parents of Y (married couple).\nStep 3: V & C => V (male) is brother-in-law of C (so K is female and sister of J and C).\nStep 4: C # G => C (female) is sister-in-law of G (wife of J). This confirms C is the sister of J. Hence, J is the brother of C.",
+"explanation_hi": "Step 1: G * J यानी G (पत्नी), J (पति) से विवाहित है और J $ K यानी J, K का भाई है।\nStep 2: K © Y और Y @ V यानी K और V पति-पत्नी हैं (Y के माता-पिता)।\nStep 3: V & C यानी V (पुरुष), C का ब्रदर-इन-लॉ है, और C # G यानी C (महिला), G की सिस्टर-इन-लॉ (ननद) है।\nStep 4: इससे स्पष्ट है कि C, J की बहन है, अतः J, C का भाई (Brother) है।",
+"exam_name": "SBI Clerk Mains",
+"exam_year": "2018",
+"exam_date": "Not mentioned",
+"shift": "Not mentioned",
+"question_type": "Type-3: Based on Coded Blood-Relation",
+"difficulty": "Advanced",
+"source_page": 19
+},
+{
+"id": "BR_S10_Q02",
+"question_en": "If 'P - Q' means 'P is father of Q', 'P ÷ Q' means 'P is sister of Q', 'P × Q' means 'P is mother of Q', and 'P + Q' means 'P is brother of Q', then how is R related to B in the expression 'B ÷ C - S + R'?",
+"question_hi": "यदि 'P - Q' का अर्थ 'P, Q का पिता है', 'P ÷ Q' का अर्थ 'P, Q की बहन है', 'P × Q' का अर्थ 'P, Q की माता है' और 'P + Q' का अर्थ 'P, Q का भाई है', तो व्यंजक 'B ÷ C - S + R' में R, B से किस प्रकार संबंधित है?",
+"options": {
+"A": { "en": "Nephew", "hi": "भतीजा" },
+"B": { "en": "Niece", "hi": "भतीजी" },
+"C": { "en": "Son", "hi": "पुत्र" },
+"D": { "en": "None of these", "hi": "इनमें से कोई नहीं" },
+"E": { "en": "Cannot be determined", "hi": "निर्धारित नहीं किया जा सकता" }
+},
+"correct_option": "E",
+"explanation_en": "Step 1: B ÷ C => B (female) is sister of C.\nStep 2: C - S => C (male) is father of S.\nStep 3: S + R => S (male) is brother of R. Thus, R is also a child of C (nephew or niece of B).\nStep 4: Since the gender of R is not determined, the exact relation cannot be determined.",
+"explanation_hi": "Step 1: B ÷ C यानी B, C की बहन है।\nStep 2: C - S यानी C, S का पिता है।\nStep 3: S + R यानी S, R का भाई है। इसका मतलब R, C की संतान है (B का भतीजा या भतीजी)।\nStep 4: चूँकि R का लिंग पता नहीं है, इसलिए संबंध निर्धारित नहीं किया जा सकता।",
+"exam_name": "SBI Clerk Mains",
+"exam_year": "2016",
+"exam_date": "Not mentioned",
+"shift": "Not mentioned",
+"question_type": "Type-3: Based on Coded Blood-Relation",
+"difficulty": "Advanced",
+"source_page": 21
+},
+{
+"id": "BR_S10_Q03",
+"question_en": "If 'M + N' means 'M is the sister of N', 'M = N' means 'M is the father of N', 'M - N' means 'M is the mother of N', 'M × N' means 'M is the brother of N', 'M ÷ N' means 'M is the son of N', 'M $ N' means 'M is the daughter of N', and 'M @ N' means 'M is the husband of N', then which of the following means 'L is the paternal uncle of F'?",
+"question_hi": "यदि 'M + N' — 'M, N की बहन है', 'M = N' — 'M, N का पिता है', 'M - N' — 'M, N की माता है', 'M × N' — 'M, N का भाई है', 'M ÷ N' — 'M, N का पुत्र है', 'M $ N' — 'M, N की पुत्री है' और 'M @ N' — 'M, N का पति है', तो निम्न में से किसका अर्थ है कि 'L, F का चाचा है'?",
+"options": {
+"A": { "en": "L × M + N ÷ P @ Q - J - T = F", "hi": "L × M + N ÷ P @ Q - J - T = F" },
+"B": { "en": "L × M + N ÷ P @ Q - J × T = F", "hi": "L × M + N ÷ P @ Q - J × T = F" },
+"C": { "en": "F × M + N ÷ P @ Q - J × T = L", "hi": "F × M + N ÷ P @ Q - J × T = L" },
+"D": { "en": "L + M + N ÷ P @ Q - J × T = F", "hi": "L + M + N ÷ P @ Q - J × T = F" },
+"E": { "en": "None of these", "hi": "इनमें से कोई नहीं" }
+},
+"correct_option": "B",
+"explanation_en": "Step 1: Check option (B): 'L × M + N ÷ P @ Q - J × T = F'.\nStep 2: L × M + N ÷ P => L (male), M (female), and N (male) are siblings and children of P.\nStep 3: P @ Q => P is husband of Q. Q - J × T => Q is mother of J, and J is brother of T. So L, M, N, J, and T are all siblings.\nStep 4: T = F => T is the father of F. Since L (male) is the brother of F's father T, L is the paternal uncle of F.",
+"explanation_hi": "Step 1: विकल्प (B) 'L × M + N ÷ P @ Q - J × T = F' की जाँच करें।\nStep 2: L × M + N ÷ P यानी L (पुरुष), M (महिला) और N (पुरुष) भाई-बहन हैं और P की संतान हैं।\nStep 3: P @ Q यानी P, Q का पति है। Q - J × T यानी Q, J और T की माता है। मतलब L, M, N, J और T सभी आपस में भाई-बहन हैं।\nStep 4: T = F यानी T, F का पिता है। पिता T का भाई L हुआ, अतः L, F का चाचा (Paternal uncle) है।",
+"exam_name": "RBI Assistant Mains",
+"exam_year": "2016",
+"exam_date": "Not mentioned",
+"shift": "Not mentioned",
+"question_type": "Type-3: Based on Coded Blood-Relation",
+"difficulty": "Advanced",
+"source_page": 22
+},
+{
+"id": "BR_S10_Q04",
+"question_en": "If 'A × B' means 'A is son of B', 'A + B' means 'A is daughter of B', 'A ÷ B' means 'A is brother of B', and 'A - B' means 'A is wife of B', then which of the following means 'P is father of K'?",
+"question_hi": "यदि 'A × B' का अर्थ 'A, B का पुत्र है', 'A + B' का अर्थ 'A, B की पुत्री है', 'A ÷ B' का अर्थ 'A, B का भाई है' और 'A - B' का अर्थ 'A, B की पत्नी है', तो निम्नलिखित में से किसका अर्थ है 'P, K का पिता है'?",
+"options": {
+"A": { "en": "K × L ÷ P - R", "hi": "K × L ÷ P - R" },
+"B": { "en": "K ÷ L + R - P", "hi": "K ÷ L + R - P" },
+"C": { "en": "K + R - L × P", "hi": "K + R - L × P" },
+"D": { "en": "R - P ÷ L + K", "hi": "R - P ÷ L + K" },
+"E": { "en": "None of these", "hi": "इनमें से कोई नहीं" }
+},
+"correct_option": "B",
+"explanation_en": "Step 1: Check option (B): 'K ÷ L + R - P'.\nStep 2: K ÷ L => K (male) is brother of L. L + R => L (female) is daughter of R. So K is also the son of R.\nStep 3: R - P => R (female) is wife of P (male).\nStep 4: Since K is the son of R and P is R's husband, P is the father of K.",
+"explanation_hi": "Step 1: विकल्प (B) 'K ÷ L + R - P' की जाँच करें।\nStep 2: K ÷ L यानी K, L का भाई है और L + R यानी L, R की पुत्री है। मतलब K, R का पुत्र है।\nStep 3: R - P यानी R (पत्नी), P (पति) से विवाहित है।\nStep 4: अतः P, K का पिता (Father) है।",
+"exam_name": "Corporation Bank Clerk Exam",
+"exam_year": "2011",
+"exam_date": "12.06.2011",
+"shift": "Not mentioned",
+"question_type": "Type-3: Based on Coded Blood-Relation",
+"difficulty": "Advanced",
+"source_page": 22
+},
+{
+"id": "BR_S10_Q05",
+"question_en": "If 'P * Q' means 'P is the mother of Q', 'P × Q' means 'P is the father of Q', 'P + Q' means 'P is the sister of Q', 'P - Q' means 'P is the brother of Q', 'P > Q' means 'P is the son of Q', and 'P < Q' means 'P is the daughter of Q', then in the expression 'P + Q > A - B', how is P related to B?",
+"question_hi": "यदि 'P * Q' का अर्थ 'P, Q की माता है', 'P × Q' का अर्थ 'P, Q का पिता है', 'P + Q' का अर्थ 'P, Q की बहन है', 'P - Q' का अर्थ 'P, Q का भाई है', 'P > Q' का अर्थ 'P, Q का पुत्र है' और 'P < Q' का अर्थ 'P, Q की पुत्री है', तो अभिव्यक्ति 'P + Q > A - B' में P का B से क्या संबंध है?",
+"options": {
+"A": { "en": "Daughter", "hi": "पुत्री" },
+"B": { "en": "Son", "hi": "पुत्र" },
+"C": { "en": "Niece", "hi": "नीस" },
+"D": { "en": "Nephew", "hi": "नेफ्यू" },
+"E": { "en": "Cannot be determined", "hi": "निर्धारित नहीं किया जा सकता" }
+},
+"correct_option": "C",
+"explanation_en": "Step 1: P + Q => P (female) is sister of Q.\nStep 2: Q > A => Q (male) is son of A. Therefore, P (female) is the daughter of A.\nStep 3: A - B => A (male) is brother of B.\nStep 4: Brother's daughter is niece. Hence, P is the niece of B.",
+"explanation_hi": "Step 1: P + Q यानी P (महिला), Q की बहन है।\nStep 2: Q > A यानी Q, A का पुत्र है, तो P, A की पुत्री हुई।\nStep 3: A - B यानी A (पुरुष), B का भाई है।\nStep 4: भाई की बेटी भतीजी (Niece) होती है, अतः P, B की नीस है।",
+"exam_name": "SBI & SBI Associates Clerk Exam",
+"exam_year": "2011",
+"exam_date": "16.01.2011",
+"shift": "1st Sitting",
+"question_type": "Type-3: Based on Coded Blood-Relation",
+"difficulty": "Advanced",
+"source_page": 23
+},
+{
+"id": "BR_S10_Q06",
+"question_en": "If 'P * Q' means 'P is the mother of Q', 'P × Q' means 'P is the father of Q', 'P + Q' means 'P is the sister of Q', 'P - Q' means 'P is the brother of Q', 'P > Q' means 'P is the son of Q', and 'P < Q' means 'P is the daughter of Q', then in the expression 'W > X < Y * Z', how is W related to Z?",
+"question_hi": "यदि 'P * Q' का अर्थ 'P, Q की माता है', 'P × Q' का अर्थ 'P, Q का पिता है', 'P + Q' का अर्थ 'P, Q की बहन है', 'P - Q' का अर्थ 'P, Q का भाई है', 'P > Q' का अर्थ 'P, Q का पुत्र है' और 'P < Q' का अर्थ 'P, Q की पुत्री है', तो अभिव्यक्ति 'W > X < Y * Z' में W का Z से क्या संबंध है?",
+"options": {
+"A": { "en": "Nephew", "hi": "नेफ्यू" },
+"B": { "en": "Uncle", "hi": "अंकल" },
+"C": { "en": "Son", "hi": "पुत्र" },
+"D": { "en": "Brother-in-law", "hi": "ब्रदर-इन-लॉ" },
+"E": { "en": "None of these", "hi": "इनमें से कोई नहीं" }
+},
+"correct_option": "A",
+"explanation_en": "Step 1: W > X => W (male) is son of X.\nStep 2: X < Y => X (female) is daughter of Y.\nStep 3: Y * Z => Y (female) is mother of Z. Thus, X is the sister of Z.\nStep 4: Sister's son is nephew. Therefore, W is the nephew of Z.",
+"explanation_hi": "Step 1: W > X यानी W (पुरुष), X का पुत्र है।\nStep 2: X < Y यानी X (महिला), Y की पुत्री है।\nStep 3: Y * Z यानी Y, Z की माता है। इसका मतलब X, Z की बहन हुई।\nStep 4: बहन का बेटा भांजा (Nephew) होता है, अतः W, Z का नेफ्यू है।",
+"exam_name": "SBI & SBI Associates Clerk Exam",
+"exam_year": "2011",
+"exam_date": "16.01.2011",
+"shift": "1st Sitting",
+"question_type": "Type-3: Based on Coded Blood-Relation",
+"difficulty": "Advanced",
+"source_page": 24
+},
+{
+"id": "BR_S10_Q07",
+"question_en": "If 'P * Q' means 'P is the mother of Q', 'P × Q' means 'P is the father of Q', 'P + Q' means 'P is the sister of Q', 'P - Q' means 'P is the brother of Q', 'P > Q' means 'P is the son of Q', and 'P < Q' means 'P is the daughter of Q', then which of the following means 'D is the aunt of C'?",
+"question_hi": "यदि 'P * Q' का अर्थ 'P, Q की माता है', 'P × Q' का अर्थ 'P, Q का पिता है', 'P + Q' का अर्थ 'P, Q की बहन है', 'P - Q' का अर्थ 'P, Q का भाई है', 'P > Q' का अर्थ 'P, Q का पुत्र है' और 'P < Q' का अर्थ 'P, Q की पुत्री है', तो निम्नलिखित में से किसका अर्थ है कि 'D, C की आंट है'?",
+"options": {
+"A": { "en": "D > B * A * C", "hi": "D > B * A * C" },
+"B": { "en": "D + B - C * A", "hi": "D + B - C * A" },
+"C": { "en": "D - B - A × C", "hi": "D - B - A × C" },
+"D": { "en": "D + B × A × C", "hi": "D + B × A × C" },
+"E": { "en": "None of these", "hi": "इनमें से कोई नहीं" }
+},
+"correct_option": "E",
+"explanation_en": "Step 1: For D to be aunt of C, D must be female and 1 generation above C.\nStep 2: In (A) 'D >' and (C) 'D -', D is male -> eliminate.\nStep 3: In (B) 'D + B - C * A', D is sister of B and B is brother of C, so D is C's sister (same generation) -> eliminate.\nStep 4: In (D) 'D + B × A × C', B is grandfather of C and D is B's sister, so D is grand-aunt (2 generations above C) -> eliminate.\nStep 5: Therefore, the answer is 'None of these'.",
+"explanation_hi": "Step 1: D को C की आंट होने के लिए D महिला होनी चाहिए और C से 1 पीढ़ी ऊपर होनी चाहिए।\nStep 2: विकल्प (A) और (C) में D पुरुष है, इसलिए दोनों गलत हैं।\nStep 3: विकल्प (B) में D, C की बहन है (समान पीढ़ी)।\nStep 4: विकल्प (D) में B, C का दादा है और D, B की बहन है, यानी D दो पीढ़ी ऊपर (ग्रैंड-आंट) है।\nStep 5: अतः सही उत्तर 'इनमें से कोई नहीं' (E) होगा।",
+"exam_name": "SBI & SBI Associates Clerk Exam",
+"exam_year": "2011",
+"exam_date": "16.01.2011",
+"shift": "1st Sitting",
+"question_type": "Type-3: Based on Coded Blood-Relation",
+"difficulty": "Advanced",
+"source_page": 24
+},
+{
+"id": "BR_S10_Q08",
+"question_en": "If 'A * Z' means 'A is the wife of Z', 'A × Z' means 'A is the husband of Z', 'A + Z' means 'A is the sister of Z', 'A - Z' means 'A is the brother of Z', 'A > Z' means 'A is the son of Z', and 'A < Z' means 'A is the daughter of Z', then which of the following means 'N is the daughter-in-law of A'?",
+"question_hi": "यदि 'A * Z' का अर्थ 'A, Z की पत्नी है', 'A × Z' का अर्थ 'A, Z का पति है', 'A + Z' का अर्थ 'A, Z की बहन है', 'A - Z' का अर्थ 'A, Z का भाई है', 'A > Z' का अर्थ 'A, Z का पुत्र है' और 'A < Z' का अर्थ 'A, Z की पुत्री है', तो निम्नलिखित में से किसका अर्थ है कि 'N, A की पुत्रवधू है'?",
+"options": {
+"A": { "en": "M + N * P > A", "hi": "M + N * P > A" },
+"B": { "en": "N < M × P + A", "hi": "N < M × P + A" },
+"C": { "en": "M - N × P < A", "hi": "M - N × P < A" },
+"D": { "en": "A < P + N × M", "hi": "A < P + N × M" },
+"E": { "en": "A < N < P * M", "hi": "A < N < P * M" }
+},
+"correct_option": "A",
+"explanation_en": "Step 1: Check option (A): 'M + N * P > A'.\nStep 2: N * P => N (female) is the wife of P (male).\nStep 3: P > A => P (male) is the son of A.\nStep 4: Son's wife is daughter-in-law. Therefore, N is the daughter-in-law of A.",
+"explanation_hi": "Step 1: विकल्प (A) 'M + N * P > A' की जाँच करें।\nStep 2: N * P का अर्थ है N (महिला), P (पुरुष) की पत्नी है।\nStep 3: P > A का अर्थ है P, A का पुत्र है।\nStep 4: बेटे की पत्नी पुत्रवधू होती है, अतः N, A की पुत्रवधू (Daughter-in-law) है।",
+"exam_name": "SBI & SBI Associates Clerk Exam",
+"exam_year": "2011",
+"exam_date": "16.01.2011",
+"shift": "2nd Sitting",
+"question_type": "Type-3: Based on Coded Blood-Relation",
+"difficulty": "Advanced",
+"source_page": 25
+},
+{
+"id": "BR_S10_Q09",
+"question_en": "If 'A * Z' means 'A is the wife of Z', 'A × Z' means 'A is the husband of Z', 'A + Z' means 'A is the sister of Z', 'A - Z' means 'A is the brother of Z', 'A > Z' means 'A is the son of Z', and 'A < Z' means 'A is the daughter of Z', then how is P related to F if 'Q × P < B + F'?",
+"question_hi": "यदि 'A * Z' का अर्थ 'A, Z की पत्नी है', 'A × Z' का अर्थ 'A, Z का पति है', 'A + Z' का अर्थ 'A, Z की बहन है', 'A - Z' का अर्थ 'A, Z का भाई है', 'A > Z' का अर्थ 'A, Z का पुत्र है' और 'A < Z' का अर्थ 'A, Z की पुत्री है', तो यदि 'Q × P < B + F' है, तो P का F से क्या संबंध है?",
+"options": {
+"A": { "en": "Daughter", "hi": "पुत्री" },
+"B": { "en": "Niece", "hi": "नीस" },
+"C": { "en": "Daughter-in-law", "hi": "पुत्रवधू" },
+"D": { "en": "Granddaughter", "hi": "ग्रैंडडॉटर" },
+"E": { "en": "Aunt", "hi": "आंट" }
+},
+"correct_option": "B",
+"explanation_en": "Step 1: Q × P => Q (male) is husband of P (female).\nStep 2: P < B => P (female) is daughter of B.\nStep 3: B + F => B (female) is sister of F.\nStep 4: Sister's daughter is niece. Therefore, P is the niece of F.",
+"explanation_hi": "Step 1: Q × P यानी Q, P का पति है (P महिला है)।\nStep 2: P < B यानी P, B की पुत्री है।\nStep 3: B + F यानी B, F की बहन है।\nStep 4: बहन की बेटी भांजी (Niece) होती है, अतः P, F की नीस है।",
+"exam_name": "SBI & SBI Associates Clerk Exam",
+"exam_year": "2011",
+"exam_date": "16.01.2011",
+"shift": "2nd Sitting",
+"question_type": "Type-3: Based on Coded Blood-Relation",
+"difficulty": "Advanced",
+"source_page": 25
+},
+{
+"id": "BR_S10_Q10",
+"question_en": "If 'A * Z' means 'A is the wife of Z', 'A × Z' means 'A is the husband of Z', 'A + Z' means 'A is the sister of Z', 'A - Z' means 'A is the brother of Z', 'A > Z' means 'A is the son of Z', and 'A < Z' means 'A is the daughter of Z', then how is M related to B if 'A * B > Z × S + M'?",
+"question_hi": "यदि 'A * Z' का अर्थ 'A, Z की पत्नी है', 'A × Z' का अर्थ 'A, Z का पति है', 'A + Z' का अर्थ 'A, Z की बहन है', 'A - Z' का अर्थ 'A, Z का भाई है', 'A > Z' का अर्थ 'A, Z का पुत्र है' और 'A < Z' का अर्थ 'A, Z की पुत्री है', तो यदि 'A * B > Z × S + M' है, तो M का B से क्या संबंध है?",
+"options": {
+"A": { "en": "Aunt", "hi": "आंट" },
+"B": { "en": "Grandfather", "hi": "ग्रैंडफादर" },
+"C": { "en": "Uncle", "hi": "अंकल" },
+"D": { "en": "Cousin", "hi": "कजिन" },
+"E": { "en": "Cannot be determined", "hi": "निर्धारित नहीं किया जा सकता" }
+},
+"correct_option": "E",
+"explanation_en": "Step 1: A * B => A (female) is wife of B (male). B > Z => B is son of Z.\nStep 2: Z × S => Z (male) is husband of S (female). So S is the mother of B.\nStep 3: S + M => S (female) is sister of M.\nStep 4: Since the gender of M is not given, M can be either the maternal uncle or maternal aunt of B. Therefore, it cannot be determined.",
+"explanation_hi": "Step 1: A * B यानी A, B की पत्नी है और B > Z यानी B, Z का पुत्र है।\nStep 2: Z × S यानी Z (पति), S (पत्नी) से विवाहित है, इसलिए S, B की माता है।\nStep 3: S + M यानी S, M की बहन है।\nStep 4: चूँकि M का लिंग पता नहीं है (M मामा या मौसी कुछ भी हो सकता है), इसलिए सही संबंध निर्धारित नहीं किया जा सकता।",
+"exam_name": "SBI & SBI Associates Clerk Exam",
+"exam_year": "2011",
+"exam_date": "16.01.2011",
+"shift": "2nd Sitting",
+"question_type": "Type-3: Based on Coded Blood-Relation",
+"difficulty": "Advanced",
+"source_page": 25
+}
+]
+}
+],
+"coverage_summary": {
+"total_sets": 5,
+"total_questions": 50,
+"types_covered": [
+{
+"type": "Type-1: Based on Single Question",
+"count": 2
+},
+{
+"type": "Type-2: Based on Direct Blood-Relation",
+"count": 38
+},
+{
+"type": "Type-3: Based on Coded Blood-Relation",
+"count": 10
+}
+]
+}
+}
