@@ -1,0 +1,1704 @@
+{
+"topic": "Inequality (असमानता) - Part 2",
+"source_pdf": "08_Inequality.pdf",
+"part": "Part 2 (Sets 6 to 10)",
+"sets": [
+{
+"set_number": 6,
+"set_title": "Set 6 - Basic (Direct Inequality - Single & Simple Statements)",
+"difficulty_level": "Basic",
+"questions": [
+{
+"id": "INEQ_S6_Q01",
+"question_en": "Statement: Q > I < N = K <= T <= E <= U >= Y >= R = P > O = D > J\nConclusions:\nI. U > I\nII. Y > J",
+"question_hi": "कथन: Q > I < N = K <= T <= E <= U >= Y >= R = P > O = D > J\nनिष्कर्ष:\nI. U > I\nII. Y > J",
+"options": {
+"A": {
+"en": "Only conclusion I is true",
+"hi": "केवल निष्कर्ष I सत्य है"
+},
+"B": {
+"en": "Only conclusion II is true",
+"hi": "केवल निष्कर्ष II सत्य है"
+},
+"C": {
+"en": "Neither conclusion I nor II is true",
+"hi": "न तो निष्कर्ष I और न ही II सत्य है"
+},
+"D": {
+"en": "Both conclusion I and II are true",
+"hi": "I और II दोनों निष्कर्ष सत्य हैं"
+}
+},
+"correct_option": "D",
+"explanation_en": "Step 1: Given statement is Q > I < N = K <= T <= E <= U >= Y >= R = P > O = D > J.\nStep 2: Check Conclusion I (U > I): From I < N = K <= T <= E <= U, all signs point in the same direction with '<', giving I < U, i.e., U > I. Hence, I is true.\nStep 3: Check Conclusion II (Y > J): From Y >= R = P > O = D > J, all signs point right with '>', giving Y > J. Hence, II is true.\nTherefore, both conclusion I and II are true.",
+"explanation_hi": "Step 1: दिया गया कथन है Q > I < N = K <= T <= E <= U >= Y >= R = P > O = D > J।\nStep 2: निष्कर्ष I (U > I) जाँचें: I < N = K <= T <= E <= U से I < U यानी U > I मिलता है। अतः I सही है।\nStep 3: निष्कर्ष II (Y > J) जाँचें: Y >= R = P > O = D > J से Y > J मिलता है। अतः II सही है।\nइसलिए, I और II दोनों निष्कर्ष सत्य हैं।",
+"exam_name": "IBPS RRB PO Pre",
+"exam_year": "2021",
+"exam_date": "Not mentioned",
+"shift": "Not mentioned",
+"question_type": "Direct Inequality",
+"difficulty": "Basic",
+"source_page": 6
+},
+{
+"id": "INEQ_S6_Q02",
+"question_en": "Statement: S >= T = A <= N < D\nConclusions:\nI. D > T\nII. S < N",
+"question_hi": "कथन: S >= T = A <= N < D\nनिष्कर्ष:\nI. D > T\nII. S < N",
+"options": {
+"A": {
+"en": "Only conclusion I is true",
+"hi": "केवल निष्कर्ष I सही है"
+},
+"B": {
+"en": "Only conclusion II is true",
+"hi": "केवल निष्कर्ष II सही है"
+},
+"C": {
+"en": "Either conclusion I or II is true",
+"hi": "या तो निष्कर्ष I या निष्कर्ष II सत्य है"
+},
+"D": {
+"en": "Neither conclusion I nor II is true",
+"hi": "न तो निष्कर्ष I न ही निष्कर्ष II सत्य है"
+}
+},
+"correct_option": "A",
+"explanation_en": "Step 1: Given statement is S >= T = A <= N < D.\nStep 2: Check Conclusion I (D > T): From T = A <= N < D, we get T < D, which means D > T. Hence, I is true.\nStep 3: Check Conclusion II (S < N): Between S and N (S >= T = A <= N), opposite signs (>= and <=) appear, so no definite relation exists. Hence, II is false.\nTherefore, only conclusion I is true.",
+"explanation_hi": "Step 1: दिया गया कथन है S >= T = A <= N < D।\nStep 2: निष्कर्ष I (D > T) जाँचें: T = A <= N < D से T < D यानी D > T साबित होता है। अतः I सही है।\nStep 3: निष्कर्ष II (S < N) जाँचें: S और N के बीच उल्टे चिह्न (>= और <=) हैं, इसलिए कोई पक्का संबंध नहीं बन सकता। अतः II गलत है।\nइसलिए, केवल निष्कर्ष I सही है।",
+"exam_name": "IBPS Clerk Pre",
+"exam_year": "2019",
+"exam_date": "Not mentioned",
+"shift": "Not mentioned",
+"question_type": "Direct Inequality",
+"difficulty": "Basic",
+"source_page": 10
+},
+{
+"id": "INEQ_S6_Q03",
+"question_en": "Statement: B >= L > A >= N < K\nConclusions:\nI. B > N\nII. L <= K",
+"question_hi": "कथन: B >= L > A >= N < K\nनिष्कर्ष:\nI. B > N\nII. L <= K",
+"options": {
+"A": {
+"en": "Only conclusion I is true",
+"hi": "केवल निष्कर्ष I सत्य है"
+},
+"B": {
+"en": "Only conclusion II is true",
+"hi": "केवल निष्कर्ष II सत्य है"
+},
+"C": {
+"en": "Either conclusion I or II is true",
+"hi": "या तो निष्कर्ष I या II सत्य है"
+},
+"D": {
+"en": "Neither conclusion I nor II is true",
+"hi": "न तो निष्कर्ष I न ही II सत्य है"
+}
+},
+"correct_option": "A",
+"explanation_en": "Step 1: Given statement is B >= L > A >= N < K.\nStep 2: Check Conclusion I (B > N): From B >= L > A >= N, all signs face right with '>', giving B > N. Hence, I is true.\nStep 3: Check Conclusion II (L <= K): Between L and K (L > A >= N < K), opposite signs (> and <) appear. Hence, II is false.\nTherefore, only conclusion I is true.",
+"explanation_hi": "Step 1: दिया गया कथन है B >= L > A >= N < K।\nStep 2: निष्कर्ष I (B > N) जाँचें: B >= L > A >= N से B > N पक्का सही है।\nStep 3: निष्कर्ष II (L <= K) जाँचें: L और K के बीच उल्टे चिह्न (> और <) हैं, इसलिए कोई निश्चित संबंध नहीं है। अतः II गलत है।\nइसलिए, केवल निष्कर्ष I सत्य है।",
+"exam_name": "RBI Assistant Prelims",
+"exam_year": "2017",
+"exam_date": "Not mentioned",
+"shift": "Not mentioned",
+"question_type": "Direct Inequality",
+"difficulty": "Basic",
+"source_page": 13
+},
+{
+"id": "INEQ_S6_Q04",
+"question_en": "Statement: B >= L > A >= N < K\nConclusions:\nI. L > N\nII. L = N",
+"question_hi": "कथन: B >= L > A >= N < K\nनिष्कर्ष:\nI. L > N\nII. L = N",
+"options": {
+"A": {
+"en": "Only conclusion I is true",
+"hi": "केवल निष्कर्ष I सत्य है"
+},
+"B": {
+"en": "Only conclusion II is true",
+"hi": "केवल निष्कर्ष II सत्य है"
+},
+"C": {
+"en": "Either conclusion I or II is true",
+"hi": "या तो निष्कर्ष I या II सत्य है"
+},
+"D": {
+"en": "Neither conclusion I nor II is true",
+"hi": "न तो निष्कर्ष I न ही II सत्य है"
+}
+},
+"correct_option": "A",
+"explanation_en": "Step 1: Given statement is B >= L > A >= N < K.\nStep 2: Check Conclusion I (L > N): From L > A >= N, we definitely get L > N. Hence, I is true.\nStep 3: Check Conclusion II (L = N): Since L > N strictly, L cannot be equal to N. Hence, II is false.\nTherefore, only conclusion I is true.",
+"explanation_hi": "Step 1: दिया गया कथन है B >= L > A >= N < K।\nStep 2: निष्कर्ष I (L > N) जाँचें: L > A >= N से निश्चित रूप से L > N मिलता है। अतः I सही है।\nStep 3: निष्कर्ष II (L = N) जाँचें: चूँकि L, N से बड़ा है, इसलिए L = N गलत है।\nइसलिए, केवल निष्कर्ष I सत्य है।",
+"exam_name": "RBI Assistant Prelims",
+"exam_year": "2017",
+"exam_date": "Not mentioned",
+"shift": "Not mentioned",
+"question_type": "Direct Inequality",
+"difficulty": "Basic",
+"source_page": 13
+},
+{
+"id": "INEQ_S6_Q05",
+"question_en": "Statement: Z > W > V = K < L < I\nConclusions:\nI. W > K\nII. I > K",
+"question_hi": "कथन: Z > W > V = K < L < I\nनिष्कर्ष:\nI. W > K\nII. I > K",
+"options": {
+"A": {
+"en": "Only conclusion I follows",
+"hi": "केवल निष्कर्ष I अनुसरण करता है"
+},
+"B": {
+"en": "Only conclusion II follows",
+"hi": "केवल निष्कर्ष II अनुसरण करता है"
+},
+"C": {
+"en": "Neither conclusion I nor II follows",
+"hi": "न तो निष्कर्ष I न ही II अनुसरण करता है"
+},
+"D": {
+"en": "Both conclusions I and II follow",
+"hi": "दोनों निष्कर्ष I और II अनुसरण करते हैं"
+}
+},
+"correct_option": "D",
+"explanation_en": "Step 1: Given statement is Z > W > V = K < L < I.\nStep 2: Check Conclusion I (W > K): From W > V = K, we get W > K. Hence, I is true.\nStep 3: Check Conclusion II (I > K): From K < L < I, we get K < I, i.e., I > K. Hence, II is true.\nTherefore, both conclusions I and II follow.",
+"explanation_hi": "Step 1: दिया गया कथन है Z > W > V = K < L < I।\nStep 2: निष्कर्ष I (W > K) जाँचें: W > V = K से W > K सही है।\nStep 3: निष्कर्ष II (I > K) जाँचें: K < L < I से K < I यानी I > K सही है।\nइसलिए, दोनों निष्कर्ष I और II अनुसरण करते हैं।",
+"exam_name": "IBPS Clerk Prelims",
+"exam_year": "2017",
+"exam_date": "Not mentioned",
+"shift": "Not mentioned",
+"question_type": "Direct Inequality",
+"difficulty": "Basic",
+"source_page": 15
+},
+{
+"id": "INEQ_S6_Q06",
+"question_en": "Statements: Q = H, H < L, L < F\nConclusions:\nI. Q < F\nII. H < F",
+"question_hi": "कथन: Q = H, H < L, L < F\nनिष्कर्ष:\nI. Q < F\nII. H < F",
+"options": {
+"A": {
+"en": "Only conclusion I is true",
+"hi": "केवल निष्कर्ष I सही है"
+},
+"B": {
+"en": "Only conclusion II is true",
+"hi": "केवल निष्कर्ष II सही है"
+},
+"C": {
+"en": "Neither conclusion I nor II is true",
+"hi": "न तो निष्कर्ष I न ही निष्कर्ष II सही है"
+},
+"D": {
+"en": "Both conclusions I and II are true",
+"hi": "दोनों निष्कर्ष I और II सही हैं"
+}
+},
+"correct_option": "D",
+"explanation_en": "Step 1: Combine the statements: Q = H < L < F.\nStep 2: Check Conclusion I (Q < F): From Q = H < L < F, we clearly get Q < F. Hence, I is true.\nStep 3: Check Conclusion II (H < F): From H < L < F, we get H < F. Hence, II is true.\nTherefore, both conclusions I and II are true.",
+"explanation_hi": "Step 1: कथनों को जोड़ें: Q = H < L < F।\nStep 2: निष्कर्ष I (Q < F) जाँचें: Q = H < L < F से Q < F बिल्कुल सही है।\nStep 3: निष्कर्ष II (H < F) जाँचें: H < L < F से H < F भी बिल्कुल सही है।\nअतः दोनों निष्कर्ष I और II सही हैं।",
+"exam_name": "IBPS Clerk Prelims",
+"exam_year": "2016",
+"exam_date": "Not mentioned",
+"shift": "Not mentioned",
+"question_type": "Direct Inequality",
+"difficulty": "Basic",
+"source_page": 15
+},
+{
+"id": "INEQ_S6_Q07",
+"question_en": "Statements: D > E, E >= I, I >= K\nConclusions:\nI. D >= I\nII. E >= K",
+"question_hi": "कथन: D > E, E >= I, I >= K\nनिष्कर्ष:\nI. D >= I\nII. E >= K",
+"options": {
+"A": {
+"en": "Only conclusion I is true",
+"hi": "केवल निष्कर्ष I सही है"
+},
+"B": {
+"en": "Only conclusion II is true",
+"hi": "केवल निष्कर्ष II सही है"
+},
+"C": {
+"en": "Either conclusion I or II is true",
+"hi": "या तो निष्कर्ष I या निष्कर्ष II सही है"
+},
+"D": {
+"en": "Both conclusions I and II are true",
+"hi": "दोनों निष्कर्ष I और II सही हैं"
+}
+},
+"correct_option": "B",
+"explanation_en": "Step 1: Combine the statements: D > E >= I >= K.\nStep 2: Check Conclusion I (D >= I): From D > E >= I, we get D > I strictly. Since D cannot be equal to I, D >= I is false.\nStep 3: Check Conclusion II (E >= K): From E >= I >= K, we directly get E >= K. Hence, II is true.\nTherefore, only conclusion II is true.",
+"explanation_hi": "Step 1: कथनों को जोड़ें: D > E >= I >= K।\nStep 2: निष्कर्ष I (D >= I) जाँचें: D > E >= I से D > I पक्का है (D, I के बराबर नहीं हो सकता), इसलिए D >= I गलत है।\nStep 3: निष्कर्ष II (E >= K) जाँचें: E >= I >= K से E >= K बिल्कुल सही है।\nअतः केवल निष्कर्ष II सही है।",
+"exam_name": "IBPS Clerk Prelims",
+"exam_year": "2016",
+"exam_date": "Not mentioned",
+"shift": "Not mentioned",
+"question_type": "Direct Inequality",
+"difficulty": "Basic",
+"source_page": 15
+},
+{
+"id": "INEQ_S6_Q08",
+"question_en": "Statements: V < W, W <= U, U < R\nConclusions:\nI. V < R\nII. W < R",
+"question_hi": "कथन: V < W, W <= U, U < R\nनिष्कर्ष:\nI. V < R\nII. W < R",
+"options": {
+"A": {
+"en": "Only conclusion I is true",
+"hi": "केवल निष्कर्ष I सही है"
+},
+"B": {
+"en": "Only conclusion II is true",
+"hi": "केवल निष्कर्ष II सही है"
+},
+"C": {
+"en": "Neither conclusion I nor II is true",
+"hi": "न तो निष्कर्ष I न ही निष्कर्ष II सही है"
+},
+"D": {
+"en": "Both conclusions I and II are true",
+"hi": "दोनों निष्कर्ष I और II सही हैं"
+}
+},
+"correct_option": "D",
+"explanation_en": "Step 1: Combine the statements: V < W <= U < R.\nStep 2: Check Conclusion I (V < R): From V < W <= U < R, we get V < R. Hence, I is true.\nStep 3: Check Conclusion II (W < R): From W <= U < R, we get W < R. Hence, II is true.\nTherefore, both conclusions I and II are true.",
+"explanation_hi": "Step 1: कथनों को जोड़ें: V < W <= U < R।\nStep 2: निष्कर्ष I (V < R) जाँचें: V < W <= U < R से V < R सही है।\nStep 3: निष्कर्ष II (W < R) जाँचें: W <= U < R से W < R सही है।\nअतः दोनों निष्कर्ष I और II सही हैं।",
+"exam_name": "IBPS Clerk Prelims",
+"exam_year": "2016",
+"exam_date": "Not mentioned",
+"shift": "Not mentioned",
+"question_type": "Direct Inequality",
+"difficulty": "Basic",
+"source_page": 15
+},
+{
+"id": "INEQ_S6_Q09",
+"question_en": "Statements: M > K, K = H, H >= L\nConclusions:\nI. M > L\nII. M < H",
+"question_hi": "कथन: M > K, K = H, H >= L\nनिष्कर्ष:\nI. M > L\nII. M < H",
+"options": {
+"A": {
+"en": "Only conclusion I is true",
+"hi": "केवल निष्कर्ष I सही है"
+},
+"B": {
+"en": "Only conclusion II is true",
+"hi": "केवल निष्कर्ष II सही है"
+},
+"C": {
+"en": "Either conclusion I or II is true",
+"hi": "या तो निष्कर्ष I या निष्कर्ष II सही है"
+},
+"D": {
+"en": "Neither conclusion I nor II is true",
+"hi": "न तो निष्कर्ष I न ही निष्कर्ष II सही है"
+}
+},
+"correct_option": "A",
+"explanation_en": "Step 1: Combine the statements: M > K = H >= L.\nStep 2: Check Conclusion I (M > L): From M > K = H >= L, we get M > L. Hence, I is true.\nStep 3: Check Conclusion II (M < H): From M > K = H, we get M > H, so M < H is false.\nTherefore, only conclusion I is true.",
+"explanation_hi": "Step 1: कथनों को जोड़ें: M > K = H >= L।\nStep 2: निष्कर्ष I (M > L) जाँचें: M > K = H >= L से M > L सही है।\nStep 3: निष्कर्ष II (M < H) जाँचें: कथन से M > H मिलता है, इसलिए M < H गलत है।\nअतः केवल निष्कर्ष I सही है।",
+"exam_name": "IBPS Clerk Prelims",
+"exam_year": "2016",
+"exam_date": "Not mentioned",
+"shift": "Not mentioned",
+"question_type": "Direct Inequality",
+"difficulty": "Basic",
+"source_page": 16
+},
+{
+"id": "INEQ_S6_Q10",
+"question_en": "Statement: R <= N >= F > B\nConclusions:\nI. F = R\nII. B < N",
+"question_hi": "कथन: R <= N >= F > B\nनिष्कर्ष:\nI. F = R\nII. B < N",
+"options": {
+"A": {
+"en": "Only conclusion I is true",
+"hi": "केवल निष्कर्ष I सत्य है"
+},
+"B": {
+"en": "Only conclusion II is true",
+"hi": "केवल निष्कर्ष II सत्य है"
+},
+"C": {
+"en": "Either conclusion I or II is true",
+"hi": "या तो निष्कर्ष I या निष्कर्ष II सत्य है"
+},
+"D": {
+"en": "Neither conclusion I nor II is true",
+"hi": "न तो निष्कर्ष I न ही II सत्य है"
+}
+},
+"correct_option": "B",
+"explanation_en": "Step 1: Given statement is R <= N >= F > B.\nStep 2: Check Conclusion I (F = R): Between R and F (R <= N >= F), opposite signs appear, so no definite relation exists. Hence, I is false.\nStep 3: Check Conclusion II (B < N): From N >= F > B, we get N > B, i.e., B < N. Hence, II is true.\nTherefore, only conclusion II is true.",
+"explanation_hi": "Step 1: दिया गया कथन है R <= N >= F > B।\nStep 2: निष्कर्ष I (F = R) जाँचें: R और F के बीच उल्टे चिह्न (<= और >=) हैं, इसलिए कोई पक्का संबंध नहीं है। अतः I गलत है।\nStep 3: निष्कर्ष II (B < N) जाँचें: N >= F > B से N > B यानी B < N सही है।\nअतः केवल निष्कर्ष II सत्य है।",
+"exam_name": "IBPS RRB Clerk Prelims",
+"exam_year": "2016",
+"exam_date": "Not mentioned",
+"shift": "Not mentioned",
+"question_type": "Direct Inequality",
+"difficulty": "Basic",
+"source_page": 17
+}
+]
+},
+{
+"set_number": 7,
+"set_title": "Set 7 - Medium (Multi-Statement & Either/Or Direct Inequality)",
+"difficulty_level": "Medium",
+"questions": [
+{
+"id": "INEQ_S7_Q01",
+"question_en": "Statements: H > F >= D; C < X > E >= R; D > B <= V = C\nConclusions:\nI. X > B\nII. F >= V",
+"question_hi": "कथन: H > F >= D; C < X > E >= R; D > B <= V = C\nनिष्कर्ष:\nI. X > B\nII. F >= V",
+"options": {
+"A": {
+"en": "Only I follows",
+"hi": "केवल I अनुसरण करता है"
+},
+"B": {
+"en": "Only II follows",
+"hi": "केवल II अनुसरण करता है"
+},
+"C": {
+"en": "Either I or II follows",
+"hi": "या तो I या II अनुसरण करता है"
+},
+"D": {
+"en": "Neither I nor II follows",
+"hi": "न तो I न ही II अनुसरण करता है"
+}
+},
+"correct_option": "A",
+"explanation_en": "Step 1: Combine the statements: H > F >= D > B <= V = C < X > E >= R.\nStep 2: Check Conclusion I (X > B): From B <= V = C < X, we get B < X, i.e., X > B. Hence, I is true.\nStep 3: Check Conclusion II (F >= V): Between F and V (F >= D > B <= V), opposite signs (> and <=) appear. Hence, II is false.\nTherefore, only I follows.",
+"explanation_hi": "Step 1: सभी कथनों को जोड़ें: H > F >= D > B <= V = C < X > E >= R।\nStep 2: निष्कर्ष I (X > B) जाँचें: B <= V = C < X से B < X यानी X > B सही है।\nStep 3: निष्कर्ष II (F >= V) जाँचें: F और V के बीच उल्टे चिह्न (> और <=) हैं, इसलिए II गलत है।\nअतः केवल I अनुसरण करता है।",
+"exam_name": "IBPS PO Pre",
+"exam_year": "2020",
+"exam_date": "Not mentioned",
+"shift": "Not mentioned",
+"question_type": "Direct Inequality",
+"difficulty": "Medium",
+"source_page": 7
+},
+{
+"id": "INEQ_S7_Q02",
+"question_en": "Statements: W < E > R <= T <= Y; S >= A = Q < W; F > D >= S\nConclusions:\nI. D > Q\nII. D = Q",
+"question_hi": "कथन: W < E > R <= T <= Y; S >= A = Q < W; F > D >= S\nनिष्कर्ष:\nI. D > Q\nII. D = Q",
+"options": {
+"A": {
+"en": "Only I follows",
+"hi": "केवल I अनुसरण करता है"
+},
+"B": {
+"en": "Only II follows",
+"hi": "केवल II अनुसरण करता है"
+},
+"C": {
+"en": "Either I or II follows",
+"hi": "या तो I या II अनुसरण करता है"
+},
+"D": {
+"en": "Neither I nor II follows",
+"hi": "न तो I न ही II अनुसरण करता है"
+}
+},
+"correct_option": "C",
+"explanation_en": "Step 1: Connect the relevant statements using S: F > D >= S >= A = Q < W.\nStep 2: From D >= S >= A = Q, we get D >= Q, which means either D > Q or D = Q.\nStep 3: Individually both I (D > Q) and II (D = Q) are uncertain, so together they form an Either/Or pair.\nTherefore, either I or II follows.",
+"explanation_hi": "Step 1: ज़रूरी कथनों को S से जोड़ें: F > D >= S >= A = Q < W।\nStep 2: D >= S >= A = Q से D >= Q मिलता है, जिसका मतलब है या तो D > Q या D = Q।\nStep 3: अलग-अलग दोनों निश्चित नहीं हैं, इसलिए यह सम्पूरक युग्म (Either/Or) बनाते हैं।\nअतः या तो I या II अनुसरण करता है।",
+"exam_name": "IBPS PO Pre",
+"exam_year": "2020",
+"exam_date": "Not mentioned",
+"shift": "Not mentioned",
+"question_type": "Direct Inequality",
+"difficulty": "Medium",
+"source_page": 7
+},
+{
+"id": "INEQ_S7_Q03",
+"question_en": "Statements: T > Y > U > I >= K; V < B < N < M; K <= J <= H = G >= V\nConclusions:\nI. I > H\nII. G < N",
+"question_hi": "कथन: T > Y > U > I >= K; V < B < N < M; K <= J <= H = G >= V\nनिष्कर्ष:\nI. I > H\nII. G < N",
+"options": {
+"A": {
+"en": "Only I follows",
+"hi": "केवल I अनुसरण करता है"
+},
+"B": {
+"en": "Only II follows",
+"hi": "केवल II अनुसरण करता है"
+},
+"C": {
+"en": "Either I or II follows",
+"hi": "या तो I या II अनुसरण करता है"
+},
+"D": {
+"en": "Neither I nor II follows",
+"hi": "न तो I न ही II अनुसरण करता है"
+}
+},
+"correct_option": "D",
+"explanation_en": "Step 1: Combine the statements: T > Y > U > I >= K <= J <= H = G >= V < B < N < M.\nStep 2: Check Conclusion I (I > H): Between I and H (I >= K <= J <= H), opposite signs (>= and <=) appear. Hence, I is false.\nStep 3: Check Conclusion II (G < N): Between G and N (G >= V < B < N), opposite signs (>= and <) appear. Hence, II is false.\nTherefore, neither I nor II follows.",
+"explanation_hi": "Step 1: सभी कथनों को जोड़ें: T > Y > U > I >= K <= J <= H = G >= V < B < N < M।\nStep 2: निष्कर्ष I (I > H) जाँचें: I और H के बीच उल्टे चिह्न (>= और <=) हैं -> गलत।\nStep 3: निष्कर्ष II (G < N) जाँचें: G और N के बीच उल्टे चिह्न (>= और <) हैं -> गलत।\nअतः न तो I न ही II अनुसरण करता है।",
+"exam_name": "IBPS PO Pre",
+"exam_year": "2020",
+"exam_date": "Not mentioned",
+"shift": "Not mentioned",
+"question_type": "Direct Inequality",
+"difficulty": "Medium",
+"source_page": 8
+},
+{
+"id": "INEQ_S7_Q04",
+"question_en": "Statements: A > B < C = D <= E; Q >= R < O > E\nConclusions:\nI. D > R\nII. B < O",
+"question_hi": "कथन: A > B < C = D <= E; Q >= R < O > E\nनिष्कर्ष:\nI. D > R\nII. B < O",
+"options": {
+"A": {
+"en": "Only conclusion I is true",
+"hi": "केवल निष्कर्ष I सत्य है"
+},
+"B": {
+"en": "Only conclusion II is true",
+"hi": "केवल निष्कर्ष II सत्य है"
+},
+"C": {
+"en": "Either conclusion I or II is true",
+"hi": "या तो निष्कर्ष I या II सत्य है"
+},
+"D": {
+"en": "Neither conclusion I nor II is true",
+"hi": "न तो निष्कर्ष I न ही II सत्य है"
+}
+},
+"correct_option": "B",
+"explanation_en": "Step 1: Combine via E: A > B < C = D <= E < O > R <= Q.\nStep 2: Check Conclusion I (D > R): Between D and R (D <= E < O > R), opposite signs (< and >) appear. Hence, I is false.\nStep 3: Check Conclusion II (B < O): From B < C = D <= E < O, all signs point left, giving B < O. Hence, II is true.\nTherefore, only conclusion II is true.",
+"explanation_hi": "Step 1: E के ज़रिए कथनों को जोड़ें: A > B < C = D <= E < O > R <= Q।\nStep 2: निष्कर्ष I (D > R) जाँचें: D और R के बीच उल्टे चिह्न (< और >) हैं -> गलत।\nStep 3: निष्कर्ष II (B < O) जाँचें: B < C = D <= E < O से B < O बिल्कुल सही है।\nअतः केवल निष्कर्ष II सत्य है।",
+"exam_name": "IBPS RRB PO Pre",
+"exam_year": "2020",
+"exam_date": "Not mentioned",
+"shift": "Not mentioned",
+"question_type": "Direct Inequality",
+"difficulty": "Medium",
+"source_page": 9
+},
+{
+"id": "INEQ_S7_Q05",
+"question_en": "Statements: P > Q < A < B >= E; M > N = B <= X\nConclusions:\nI. P > N\nII. M > Q",
+"question_hi": "कथन: P > Q < A < B >= E; M > N = B <= X\nनिष्कर्ष:\nI. P > N\nII. M > Q",
+"options": {
+"A": {
+"en": "Only conclusion I is true",
+"hi": "केवल निष्कर्ष I सत्य है"
+},
+"B": {
+"en": "Only conclusion II is true",
+"hi": "केवल निष्कर्ष II सत्य है"
+},
+"C": {
+"en": "Either conclusion I or II is true",
+"hi": "या तो निष्कर्ष I या II सत्य है"
+},
+"D": {
+"en": "Neither conclusion I nor II is true",
+"hi": "न तो निष्कर्ष I न ही II सत्य है"
+}
+},
+"correct_option": "B",
+"explanation_en": "Step 1: Connect via B: P > Q < A < B = N < M.\nStep 2: Check Conclusion I (P > N): Between P and N (P > Q < A < B = N), opposite signs (> and <) appear. Hence, I is false.\nStep 3: Check Conclusion II (M > Q): From Q < A < B = N < M, we get Q < M, i.e., M > Q. Hence, II is true.\nTherefore, only conclusion II is true.",
+"explanation_hi": "Step 1: B के माध्यम से जोड़ें: P > Q < A < B = N < M।\nStep 2: निष्कर्ष I (P > N) जाँचें: P और N के बीच उल्टे चिह्न (> और <) हैं -> गलत।\nStep 3: निष्कर्ष II (M > Q) जाँचें: Q < A < B = N < M से Q < M यानी M > Q सही है।\nअतः केवल निष्कर्ष II सत्य है।",
+"exam_name": "IBPS RRB PO Pre",
+"exam_year": "2020",
+"exam_date": "Not mentioned",
+"shift": "Not mentioned",
+"question_type": "Direct Inequality",
+"difficulty": "Medium",
+"source_page": 9
+},
+{
+"id": "INEQ_S7_Q06",
+"question_en": "Statements: A > B < C < D; F < C < E < R\nConclusions:\nI. E > B\nII. A > D",
+"question_hi": "कथन: A > B < C < D; F < C < E < R\nनिष्कर्ष:\nI. E > B\nII. A > D",
+"options": {
+"A": {
+"en": "Only conclusion I follows",
+"hi": "केवल निष्कर्ष I अनुसरण करता है"
+},
+"B": {
+"en": "Only conclusion II follows",
+"hi": "केवल निष्कर्ष II अनुसरण करता है"
+},
+"C": {
+"en": "Either conclusion I or II follows",
+"hi": "या तो निष्कर्ष I या II अनुसरण करता है"
+},
+"D": {
+"en": "Neither conclusion I nor II follows",
+"hi": "न तो निष्कर्ष I न ही II अनुसरण करता है"
+}
+},
+"correct_option": "A",
+"explanation_en": "Step 1: Connect via C.\nStep 2: Check Conclusion I (E > B): From B < C < E, we get B < E, i.e., E > B. Hence, I is true.\nStep 3: Check Conclusion II (A > D): From A > B < C < D, opposite signs (> and <) appear between A and D. Hence, II is false.\nTherefore, only conclusion I follows.",
+"explanation_hi": "Step 1: दोनों कथनों को C से जोड़ें।\nStep 2: निष्कर्ष I (E > B) जाँचें: B < C < E से B < E यानी E > B सही है।\nStep 3: निष्कर्ष II (A > D) जाँचें: A > B < C < D में A और D के बीच उल्टे चिह्न (> और <) हैं -> गलत।\nअतः केवल निष्कर्ष I अनुसरण करता है।",
+"exam_name": "IBPS PO Pre",
+"exam_year": "2019",
+"exam_date": "Not mentioned",
+"shift": "Not mentioned",
+"question_type": "Direct Inequality",
+"difficulty": "Medium",
+"source_page": 11
+},
+{
+"id": "INEQ_S7_Q07",
+"question_en": "Statements: M > U > L <= N; L >= Y > A\nConclusions:\nI. Y < N\nII. Y = N",
+"question_hi": "कथन: M > U > L <= N; L >= Y > A\nनिष्कर्ष:\nI. Y < N\nII. Y = N",
+"options": {
+"A": {
+"en": "Both I and II are true",
+"hi": "दोनों I और II सत्य हैं"
+},
+"B": {
+"en": "Only II is true",
+"hi": "केवल II सत्य है"
+},
+"C": {
+"en": "Only I is true",
+"hi": "केवल I सत्य है"
+},
+"D": {
+"en": "Either I or II is true",
+"hi": "या तो I या II सत्य है"
+}
+},
+"correct_option": "D",
+"explanation_en": "Step 1: Connect statements via L: Y <= L <= N.\nStep 2: From Y <= L <= N, we get Y <= N, meaning either Y < N or Y = N.\nStep 3: Individually neither I nor II is definitely true, so they form a complementary Either/Or pair.\nTherefore, either I or II is true.",
+"explanation_hi": "Step 1: कथनों को L से जोड़ें: Y <= L <= N।\nStep 2: इससे Y <= N मिलता है, जिसका अर्थ है या तो Y < N या Y = N।\nStep 3: अलग-अलग दोनों पक्के नहीं हैं, इसलिए यह Either/Or युग्म बनाते हैं।\nअतः या तो I या II सत्य है।",
+"exam_name": "SBI PO Prelims",
+"exam_year": "2017",
+"exam_date": "Not mentioned",
+"shift": "Not mentioned",
+"question_type": "Direct Inequality",
+"difficulty": "Medium",
+"source_page": 12
+},
+{
+"id": "INEQ_S7_Q08",
+"question_en": "Statements: J >= A > D = E; L < A < M\nConclusions:\nI. M < J\nII. J > L",
+"question_hi": "कथन: J >= A > D = E; L < A < M\nनिष्कर्ष:\nI. M < J\nII. J > L",
+"options": {
+"A": {
+"en": "Only II is true",
+"hi": "केवल II सत्य है"
+},
+"B": {
+"en": "Only I is true",
+"hi": "केवल I सत्य है"
+},
+"C": {
+"en": "Either I or II is true",
+"hi": "या तो I या II सत्य है"
+},
+"D": {
+"en": "Both I and II are true",
+"hi": "दोनों I और II सत्य हैं"
+}
+},
+"correct_option": "A",
+"explanation_en": "Step 1: Connect statements via A.\nStep 2: Check Conclusion I (M < J): J >= A < M has opposite signs (>= and <) between J and M. Hence, I is false.\nStep 3: Check Conclusion II (J > L): From J >= A > L, we get J > L. Hence, II is true.\nTherefore, only II is true.",
+"explanation_hi": "Step 1: दोनों कथनों को A से जोड़ें।\nStep 2: निष्कर्ष I (M < J) जाँचें: J >= A < M में उल्टे चिह्न (>= और <) हैं -> गलत।\nStep 3: निष्कर्ष II (J > L) जाँचें: J >= A > L से J > L बिल्कुल सही है।\nअतः केवल II सत्य है।",
+"exam_name": "SBI PO Prelims",
+"exam_year": "2017",
+"exam_date": "Not mentioned",
+"shift": "Not mentioned",
+"question_type": "Direct Inequality",
+"difficulty": "Medium",
+"source_page": 12
+},
+{
+"id": "INEQ_S7_Q09",
+"question_en": "Statements: R >= S >= T > U > X; T < V < W\nConclusions:\nI. R > X\nII. X < W",
+"question_hi": "कथन: R >= S >= T > U > X; T < V < W\nनिष्कर्ष:\nI. R > X\nII. X < W",
+"options": {
+"A": {
+"en": "Only conclusion I follows",
+"hi": "केवल निष्कर्ष I अनुसरण करता है"
+},
+"B": {
+"en": "Only conclusion II follows",
+"hi": "केवल निष्कर्ष II अनुसरण करता है"
+},
+"C": {
+"en": "Neither conclusion I nor II follows",
+"hi": "न तो निष्कर्ष I न ही निष्कर्ष II अनुसरण करता है"
+},
+"D": {
+"en": "Both conclusions I and II follow",
+"hi": "निष्कर्ष I और II दोनों अनुसरण करते हैं"
+}
+},
+"correct_option": "D",
+"explanation_en": "Step 1: Check Conclusion I (R > X): From R >= S >= T > U > X, we directly get R > X. Hence, I is true.\nStep 2: Check Conclusion II (X < W): Connect via T -> W > V > T > U > X, which gives W > X, i.e., X < W. Hence, II is true.\nTherefore, both conclusions I and II follow.",
+"explanation_hi": "Step 1: निष्कर्ष I (R > X) जाँचें: R >= S >= T > U > X से सीधा R > X मिलता है। अतः I सही है।\nStep 2: निष्कर्ष II (X < W) जाँचें: T से जोड़ने पर W > V > T > U > X बनता है, जिससे X < W सही है।\nअतः निष्कर्ष I और II दोनों अनुसरण करते हैं।",
+"exam_name": "IBPS RRB PO Prelims",
+"exam_year": "2017",
+"exam_date": "Not mentioned",
+"shift": "Not mentioned",
+"question_type": "Direct Inequality",
+"difficulty": "Medium",
+"source_page": 13
+},
+{
+"id": "INEQ_S7_Q10",
+"question_en": "Statements: L > I = N > P; I >= R > K; N <= E < Z\nConclusions:\nI. E > P\nII. R < L",
+"question_hi": "कथन: L > I = N > P; I >= R > K; N <= E < Z\nनिष्कर्ष:\nI. E > P\nII. R < L",
+"options": {
+"A": {
+"en": "Only conclusion I is true",
+"hi": "केवल निष्कर्ष I सत्य है"
+},
+"B": {
+"en": "Only conclusion II is true",
+"hi": "केवल निष्कर्ष II सत्य है"
+},
+"C": {
+"en": "Neither conclusion I nor II is true",
+"hi": "न तो निष्कर्ष I न ही II सत्य है"
+},
+"D": {
+"en": "Both conclusions I and II are true",
+"hi": "निष्कर्ष I और II दोनों सत्य हैं"
+}
+},
+"correct_option": "D",
+"explanation_en": "Step 1: Check Conclusion I (E > P): Connect via N -> P < N <= E, which gives P < E, i.e., E > P. Hence, I is true.\nStep 2: Check Conclusion II (R < L): Connect via I -> L > I >= R, which gives L > R, i.e., R < L. Hence, II is true.\nTherefore, both conclusions I and II are true.",
+"explanation_hi": "Step 1: निष्कर्ष I (E > P) जाँचें: N से जोड़ने पर P < N <= E मिलता है, जिससे E > P सही है।\nStep 2: निष्कर्ष II (R < L) जाँचें: I से जोड़ने पर L > I >= R मिलता है, जिससे R < L सही है।\nअतः निष्कर्ष I और II दोनों सत्य हैं।",
+"exam_name": "IBPS PO Prelims",
+"exam_year": "2017",
+"exam_date": "Not mentioned",
+"shift": "Not mentioned",
+"question_type": "Direct Inequality",
+"difficulty": "Medium",
+"source_page": 14
+}
+]
+},
+{
+"set_number": 8,
+"set_title": "Set 8 - Medium (Missing Letter/Number/Symbol Based Inequality)",
+"difficulty_level": "Medium",
+"questions": [
+{
+"id": "INEQ_S8_Q01",
+"question_en": "Which of the following symbols should be placed in the blank spaces respectively (in the same order from left to right) in order to complete the given expression in such a manner that both 'A > I' as well as 'V >= T' definitely hold true?\nA _ V _ I _ C _ T",
+"question_hi": "निम्नलिखित में से कौन से प्रतीकों को उसी क्रम में बाएँ से दाएँ खाली स्थानों पर रखा जाए ताकि दी गई अभिव्यक्ति इस प्रकार पूर्ण हो जाए कि 'A > I' तथा 'V >= T' दोनों निश्चित रूप से सत्य हों?\nA _ V _ I _ C _ T",
+"options": {
+"A": {
+"en": ">, =, <=, >",
+"hi": ">, =, <=, >"
+},
+"B": {
+"en": ">=, <=, >, =",
+"hi": ">=, <=, >, ="
+},
+"C": {
+"en": ">, >=, >=, =",
+"hi": ">, >=, >=, ="
+},
+"D": {
+"en": "<=, =, >, >=",
+"hi": "<=, =, >, >="
+}
+},
+"correct_option": "C",
+"explanation_en": "Step 1: Test Option C: A > V >= I >= C = T.\nStep 2: Check A > I: From A > V >= I, we clearly get A > I (True).\nStep 3: Check V >= T: From V >= I >= C = T, we clearly get V >= T (True).\nStep 4: Options A, B, and D contain opposite signs that break either A > I or V >= T.\nTherefore, Option C is correct.",
+"explanation_hi": "Step 1: विकल्प C रखने पर: A > V >= I >= C = T।\nStep 2: A > I जाँचें: A > V >= I से A > I पक्का सही है।\nStep 3: V >= T जाँचें: V >= I >= C = T से V >= T भी पक्का सही है।\nStep 4: बाकी विकल्पों (A, B, D) में उल्टे चिह्न आ जाने से शर्तें पूरी नहीं होतीं।\nअतः विकल्प C सही है।",
+"exam_name": "IBPS RRBs Officer Scale-I & II CWE",
+"exam_year": "2015",
+"exam_date": "13.09.2015",
+"shift": "Not mentioned",
+"question_type": "Missing Letter/Number/Symbol",
+"difficulty": "Medium",
+"source_page": 2
+},
+{
+"id": "INEQ_S8_Q02",
+"question_en": "Which of the following expressions will be true if the expression 'R > O = A > S < T' is definitely true?",
+"question_hi": "यदि अभिव्यक्ति 'R > O = A > S < T' निश्चित रूप से सत्य है, तो निम्नलिखित में से कौन-सी अभिव्यक्ति सत्य होगी?",
+"options": {
+"A": {
+"en": "O > T",
+"hi": "O > T"
+},
+"B": {
+"en": "S < R",
+"hi": "S < R"
+},
+"C": {
+"en": "T > A",
+"hi": "T > A"
+},
+"D": {
+"en": "S = O",
+"hi": "S = O"
+}
+},
+"correct_option": "B",
+"explanation_en": "Step 1: Given expression is R > O = A > S < T.\nStep 2: Check Option A (O > T): Opposite signs (> and <) between O and T -> False.\nStep 3: Check Option B (S < R): From R > O = A > S, we get R > S, i.e., S < R -> True.\nStep 4: Check Option C (T > A): Opposite signs between A and T -> False.\nStep 5: Check Option D (S = O): O = A > S gives O > S, so S = O is false.\nTherefore, Option B is correct.",
+"explanation_hi": "Step 1: दिया गया व्यंजक है R > O = A > S < T।\nStep 2: विकल्प A (O > T) और C (T > A) में उल्टे चिह्न हैं -> गलत।\nStep 3: विकल्प B (S < R): R > O = A > S से R > S यानी S < R बिल्कुल सही है।\nStep 4: विकल्प D (S = O) गलत है क्योंकि O > S है।\nअतः विकल्प B सही है।",
+"exam_name": "SBI Probationary Officer Exam",
+"exam_year": "2013",
+"exam_date": "28.04.2013",
+"shift": "Not mentioned",
+"question_type": "Missing Letter/Number/Symbol",
+"difficulty": "Medium",
+"source_page": 3
+},
+{
+"id": "INEQ_S8_Q03",
+"question_en": "Which of the following symbols should be placed in the blank spaces respectively (in the same order from left to right) in order to complete the given expression in such a manner that makes the expressions 'B > N' as well as 'D <= L' definitely true?\nB _ L _ O _ N _ D",
+"question_hi": "अभिव्यक्ति 'B > N' तथा 'D <= L' को निश्चित रूप से सत्य बनाने के लिए दी गई अभिव्यक्ति के रिक्त स्थानों में क्रमशः कौन से संकेत रखे जाएँगे (उसी क्रम में बाएँ से दाएँ)?\nB _ L _ O _ N _ D",
+"options": {
+"A": {
+"en": "=, =, >=, >=",
+"hi": "=, =, >=, >="
+},
+"B": {
+"en": ">, >=, =, >",
+"hi": ">, >=, =, >"
+},
+"C": {
+"en": ">, <, =, <=",
+"hi": ">, <, =, <="
+},
+"D": {
+"en": ">, =, =, >=",
+"hi": ">, =, =, >="
+}
+},
+"correct_option": "D",
+"explanation_en": "Step 1: Test Option D: B > L = O = N >= D.\nStep 2: Check B > N: From B > L = O = N, we get B > N (True).\nStep 3: Check D <= L: From L = O = N >= D, we get L >= D, i.e., D <= L (True).\nStep 4: Option A gives B >= N (not B > N); Option B gives L > D strictly (so D <= L fails); Option C has opposite signs.\nTherefore, Option D is correct.",
+"explanation_hi": "Step 1: विकल्प D रखने पर: B > L = O = N >= D।\nStep 2: B > N जाँचें: B > L = O = N से B > N पक्का सही है।\nStep 3: D <= L जाँचें: L = O = N >= D से L >= D यानी D <= L भी पक्का सही है।\nStep 4: विकल्प A, B और C दोनों शर्तों को एक साथ पूरा नहीं करते।\nअतः विकल्प D सही है।",
+"exam_name": "SBI Probationary Officer Exam",
+"exam_year": "2013",
+"exam_date": "28.04.2013",
+"shift": "Not mentioned",
+"question_type": "Missing Letter/Number/Symbol",
+"difficulty": "Medium",
+"source_page": 3
+},
+{
+"id": "INEQ_S8_Q04",
+"question_en": "In which of the following expressions will the expression 'H < J' be definitely true?",
+"question_hi": "निम्न में से किस अभिव्यक्ति में 'H < J' अभिव्यक्ति निश्चित रूप से सत्य होगी?",
+"options": {
+"A": {
+"en": "G < H >= I = J",
+"hi": "G < H >= I = J"
+},
+"B": {
+"en": "H > G >= I = J",
+"hi": "H > G >= I = J"
+},
+"C": {
+"en": "J = I >= G > H",
+"hi": "J = I >= G > H"
+},
+"D": {
+"en": "H >= G > I < J",
+"hi": "H >= G > I < J"
+}
+},
+"correct_option": "C",
+"explanation_en": "Step 1: Check Option A: H >= I = J -> H >= J (False).\nStep 2: Check Option B: H > G >= I = J -> H > J (False).\nStep 3: Check Option C: J = I >= G > H -> J > H, i.e., H < J (Definitely True).\nStep 4: Check Option D: H >= G > I < J -> Opposite signs between H and J (False).\nTherefore, Option C is correct.",
+"explanation_hi": "Step 1: विकल्प A से H >= J और B से H > J मिलता है -> दोनों गलत।\nStep 2: विकल्प C: J = I >= G > H से J > H यानी H < J निश्चित रूप से सत्य है।\nStep 3: विकल्प D में H और J के बीच उल्टे चिह्न हैं -> गलत।\nअतः विकल्प C सही है।",
+"exam_name": "IBPS Bank Clerk CWE",
+"exam_year": "2012",
+"exam_date": "22.12.2012",
+"shift": "Not mentioned",
+"question_type": "Missing Letter/Number/Symbol",
+"difficulty": "Medium",
+"source_page": 4
+},
+{
+"id": "INEQ_S8_Q05",
+"question_en": "Which of the following expressions will be true if the expression 'M >= K < T = Q' is definitely true?",
+"question_hi": "यदि अभिव्यक्ति 'M >= K < T = Q' निश्चित रूप से सत्य हो तो निम्न में से कौन-सी अभिव्यक्ति सत्य होगी?",
+"options": {
+"A": {
+"en": "Q > K",
+"hi": "Q > K"
+},
+"B": {
+"en": "M >= T",
+"hi": "M >= T"
+},
+"C": {
+"en": "M < Q",
+"hi": "M < Q"
+},
+"D": {
+"en": "T = M",
+"hi": "T = M"
+}
+},
+"correct_option": "A",
+"explanation_en": "Step 1: Given expression is M >= K < T = Q.\nStep 2: Check Option A (Q > K): From K < T = Q, we get K < Q, i.e., Q > K (True).\nStep 3: Options B, C, and D relate M with T or Q, where opposite signs (>= and <) appear, so none of them is true.\nTherefore, Option A is correct.",
+"explanation_hi": "Step 1: दिया गया व्यंजक है M >= K < T = Q।\nStep 2: विकल्प A (Q > K): K < T = Q से K < Q यानी Q > K बिल्कुल सही है।\nStep 3: विकल्प B, C और D में M व T/Q के बीच उल्टे चिह्न होने से वे सभी गलत हैं।\nअतः विकल्प A सही है।",
+"exam_name": "IBPS Bank Clerk CWE",
+"exam_year": "2012",
+"exam_date": "22.12.2012",
+"shift": "Not mentioned",
+"question_type": "Missing Letter/Number/Symbol",
+"difficulty": "Medium",
+"source_page": 4
+},
+{
+"id": "INEQ_S8_Q06",
+"question_en": "Which of the following expressions may NOT be true if the expression 'Z >= Y = W <= X' is definitely true?",
+"question_hi": "यदि अभिव्यक्ति 'Z >= Y = W <= X' निश्चित रूप से सत्य है, तो निम्न में से कौन-सी अभिव्यक्ति सत्य नहीं हो सकती है?",
+"options": {
+"A": {
+"en": "W <= Z",
+"hi": "W <= Z"
+},
+"B": {
+"en": "X >= Z",
+"hi": "X >= Z"
+},
+"C": {
+"en": "Y <= X",
+"hi": "Y <= X"
+},
+"D": {
+"en": "All are true",
+"hi": "सभी सत्य हैं"
+}
+},
+"correct_option": "B",
+"explanation_en": "Step 1: Given expression is Z >= Y = W <= X.\nStep 2: Check Option A (W <= Z): From Z >= Y = W, we get Z >= W, i.e., W <= Z (Definitely True).\nStep 3: Check Option C (Y <= X): From Y = W <= X, we get Y <= X (Definitely True).\nStep 4: Check Option B (X >= Z): Between Z and X, opposite signs (>= and <=) appear, so X >= Z is uncertain (may NOT be true).\nTherefore, Option B is correct.",
+"explanation_hi": "Step 1: दिया गया व्यंजक है Z >= Y = W <= X।\nStep 2: विकल्प A (W <= Z) और C (Y <= X) दोनों निश्चित रूप से सत्य हैं।\nStep 3: विकल्प B (X >= Z): Z और X के बीच उल्टे चिह्न (>= और <=) हैं, इसलिए X >= Z निश्चित रूप से सत्य नहीं है।\nअतः विकल्प B सही है।",
+"exam_name": "IBPS Bank Clerk CWE",
+"exam_year": "2012",
+"exam_date": "22.12.2012",
+"shift": "Not mentioned",
+"question_type": "Missing Letter/Number/Symbol",
+"difficulty": "Medium",
+"source_page": 5
+},
+{
+"id": "INEQ_S8_Q07",
+"question_en": "In which of the following expressions does the expression 'A > D' hold true?",
+"question_hi": "निम्न में से किस अभिव्यक्ति में 'A > D' अभिव्यक्ति सत्य है?",
+"options": {
+"A": {
+"en": "A = B < C <= D",
+"hi": "A = B < C <= D"
+},
+"B": {
+"en": "D >= B > C > A",
+"hi": "D >= B > C > A"
+},
+"C": {
+"en": "B = D > C >= A",
+"hi": "B = D > C >= A"
+},
+"D": {
+"en": "A >= C > B = D",
+"hi": "A >= C > B = D"
+}
+},
+"correct_option": "D",
+"explanation_en": "Step 1: Check Option A: A = B < C <= D -> A < D (False).\nStep 2: Check Option B: D >= B > C > A -> D > A, i.e., A < D (False).\nStep 3: Check Option C: B = D > C >= A -> D > A (False).\nStep 4: Check Option D: A >= C > B = D -> A > D (Definitely True).\nTherefore, Option D is correct.",
+"explanation_hi": "Step 1: विकल्प A, B और C तीनों से A < D मिलता है, इसलिए ये गलत हैं।\nStep 2: विकल्प D: A >= C > B = D से साफ़ तौर पर A > D साबित होता है।\nअतः विकल्प D सही है।",
+"exam_name": "IBPS Bank Clerk CWE",
+"exam_year": "2012",
+"exam_date": "22.12.2012",
+"shift": "Not mentioned",
+"question_type": "Missing Letter/Number/Symbol",
+"difficulty": "Medium",
+"source_page": 5
+},
+{
+"id": "INEQ_S8_Q08",
+"question_en": "In which of the following expressions will the expressions 'R < P' as well as 'S > Q' be definitely true?",
+"question_hi": "निम्नलिखित किस अभिव्यक्ति में अभिव्यक्तियाँ 'R < P' तथा 'S > Q' निश्चित रूप से सत्य हैं?",
+"options": {
+"A": {
+"en": "P > Q = R <= T < S",
+"hi": "P > Q = R <= T < S"
+},
+"B": {
+"en": "S > T >= R > Q < P",
+"hi": "S > T >= R > Q < P"
+},
+"C": {
+"en": "Q > R <= T > P >= S",
+"hi": "Q > R <= T > P >= S"
+},
+"D": {
+"en": "S > T >= R > Q > P",
+"hi": "S > T >= R > Q > P"
+}
+},
+"correct_option": "A",
+"explanation_en": "Step 1: Check Option A: P > Q = R <= T < S.\nStep 2: From P > Q = R, we get P > R, i.e., R < P (True).\nStep 3: From Q = R <= T < S, we get Q < S, i.e., S > Q (True).\nStep 4: Options B, C, and D do not satisfy R < P.\nTherefore, Option A is correct.",
+"explanation_hi": "Step 1: विकल्प A जाँचें: P > Q = R <= T < S।\nStep 2: P > Q = R से P > R यानी R < P बिल्कुल सही है।\nStep 3: Q = R <= T < S से Q < S यानी S > Q भी बिल्कुल सही है।\nStep 4: बाकी विकल्पों में R < P सत्य नहीं है।\nअतः विकल्प A सही है।",
+"exam_name": "SBI Associate Banks PO Exam",
+"exam_year": "2011",
+"exam_date": "07.08.2011",
+"shift": "Not mentioned",
+"question_type": "Missing Letter/Number/Symbol",
+"difficulty": "Medium",
+"source_page": 5
+},
+{
+"id": "INEQ_S8_Q09",
+"question_en": "What should be placed in place of question marks (?) in the equation 'B <= A ? N ? K ? S' to make 'A > S' always true?",
+"question_hi": "दिए गए समीकरण 'B <= A ? N ? K ? S' में प्रश्नवाचक चिह्नों (?) के स्थान पर क्या आएगा, जिससे 'A > S' सदैव सिद्ध हो?",
+"options": {
+"A": {
+"en": "=, >, >=",
+"hi": "=, >, >="
+},
+"B": {
+"en": "=, <, >=",
+"hi": "=, <, >="
+},
+"C": {
+"en": "=, >, <",
+"hi": "=, >, <"
+},
+"D": {
+"en": "=, >, <=",
+"hi": "=, >, <="
+}
+},
+"correct_option": "A",
+"explanation_en": "Step 1: To make A > S definitely true in A ? N ? K ? S, all signs must point right (>, >=, or =) with at least one '>'.\nStep 2: Test Option A (=, >, >=): B <= A = N > K >= S -> Clearly A > S is always true.\nStep 3: Options B, C, and D introduce '<' or '<=', creating opposite signs.\nTherefore, Option A is correct.",
+"explanation_hi": "Step 1: A > S को पक्का सही बनाने के लिए A और S के बीच सभी चिह्न दाएँ मुँह वाले (>, >= या =) होने चाहिए और कम से कम एक '>' ज़रूरी है।\nStep 2: विकल्प A (=, >, >=) रखने पर B <= A = N > K >= S बनता है, जिससे A > S सदैव सत्य होता है।\nStep 3: अन्य विकल्पों में उल्टे चिह्न आ जाते हैं।\nअतः विकल्प A सही है।",
+"exam_name": "RBI Assistant Prelims",
+"exam_year": "2016",
+"exam_date": "Not mentioned",
+"shift": "Not mentioned",
+"question_type": "Missing Letter/Number/Symbol",
+"difficulty": "Medium",
+"source_page": 17
+},
+{
+"id": "INEQ_S8_Q10",
+"question_en": "Which of the following symbols should replace the signs () and (#) respectively in the given expression in order to make the expressions 'P > C' and 'C <= B' definitely true?\nA > B >= R $ C < R <= Z = M # P >= X",
+"question_hi": "व्यंजकों 'P > C' और 'C <= B' को निश्चित रूप से सत्य बनाने के क्रम में, दिए गए व्यंजक में प्रतीक () और (#) को क्रमशः निम्नलिखित में से किन प्रतीकों द्वारा प्रतिस्थापित किया जाना चाहिए?\nA > B >= R $ C < R <= Z = M # P >= X",
+"options": {
+"A": {
+"en": ">=, >",
+"hi": ">=, >"
+},
+"B": {
+"en": ">=, <=",
+"hi": ">=, <="
+},
+"C": {
+"en": ">, =",
+"hi": ">, ="
+},
+"D": {
+"en": "=, >=",
+"hi": "=, >="
+}
+},
+"correct_option": "B",
+"explanation_en": "Step 1: For C <= B (i.e., B >= C) in B >= R $ C, '' must be '>=' or '='.\nStep 2: For P > C (i.e., C < P) in C < R <= Z = M # P, '#' can be '<=', '<', or '='.\nStep 3: Check Option B (>=, <=): B >= R >= C gives B >= C (C <= B is True), and C < R <= Z = M <= P gives C < P (P > C is True).\nStep 4: Options A and D put '>' or '>=' at '#', breaking C < P; Option C puts '>' at '', making B > C strictly (so C <= B fails).\nTherefore, Option B is correct.",
+"explanation_hi": "Step 1: C <= B (यानी B >= C) सही होने के लिए B >= R $ C में '$' की जगह '>=' या '=' होना चाहिए।\nStep 2: P > C (यानी C < P) सही होने के लिए C < R <= Z = M # P में '#' की जगह '<=', '<' या '=' होना चाहिए।\nStep 3: विकल्प B (>=, <=) रखने पर दोनों शर्तें B >= C (यानी C <= B) और C < P (यानी P > C) निश्चित रूप से सत्य होती हैं।\nअतः विकल्प B सही है।",
+"exam_name": "SBI PO Prelims",
+"exam_year": "2017",
+"exam_date": "Not mentioned",
+"shift": "Not mentioned",
+"question_type": "Missing Letter/Number/Symbol",
+"difficulty": "Advanced",
+"source_page": 2
+}
+]
+},
+{
+"set_number": 9,
+"set_title": "Set 9 - Medium to Advanced (Complex Multi-Statement & 4-Conclusion Direct Inequality)",
+"difficulty_level": "Medium",
+"questions": [
+{
+"id": "INEQ_S9_Q01",
+"question_en": "Statements: L > I = N > P; I >= R > K; N <= E < Z\nConclusions:\nI. K > N\nII. I < Z",
+"question_hi": "कथन: L > I = N > P; I >= R > K; N <= E < Z\nनिष्कर्ष:\nI. K > N\nII. I < Z",
+"options": {
+"A": {
+"en": "Only conclusion I is true",
+"hi": "केवल निष्कर्ष I सत्य है"
+},
+"B": {
+"en": "Only conclusion II is true",
+"hi": "केवल निष्कर्ष II सत्य है"
+},
+"C": {
+"en": "Either conclusion I or II is true",
+"hi": "या तो निष्कर्ष I या II सत्य है"
+},
+"D": {
+"en": "Neither conclusion I nor II is true",
+"hi": "न तो निष्कर्ष I न ही II सत्य है"
+}
+},
+"correct_option": "B",
+"explanation_en": "Step 1: Check Conclusion I (K > N): Connect via I -> N = I >= R > K gives N > K, so K > N is false.\nStep 2: Check Conclusion II (I < Z): Connect via N -> I = N <= E < Z gives I < Z. Hence, II is true.\nTherefore, only conclusion II is true.",
+"explanation_hi": "Step 1: निष्कर्ष I (K > N) जाँचें: N = I >= R > K से N > K मिलता है, इसलिए K > N गलत है।\nStep 2: निष्कर्ष II (I < Z) जाँचें: I = N <= E < Z से I < Z बिल्कुल सही है।\nअतः केवल निष्कर्ष II सत्य है।",
+"exam_name": "IBPS PO Prelims",
+"exam_year": "2017",
+"exam_date": "Not mentioned",
+"shift": "Not mentioned",
+"question_type": "Direct Inequality",
+"difficulty": "Medium",
+"source_page": 14
+},
+{
+"id": "INEQ_S9_Q02",
+"question_en": "Statements: S > A = N >= D; A >= L > E; M <= L <= D\nConclusions:\nI. A > M\nII. A = M",
+"question_hi": "कथन: S > A = N >= D; A >= L > E; M <= L <= D\nनिष्कर्ष:\nI. A > M\nII. A = M",
+"options": {
+"A": {
+"en": "Only conclusion I is true",
+"hi": "केवल निष्कर्ष I सत्य है"
+},
+"B": {
+"en": "Only conclusion II is true",
+"hi": "केवल निष्कर्ष II सत्य है"
+},
+"C": {
+"en": "Either conclusion I or II is true",
+"hi": "या तो निष्कर्ष I या II सत्य है"
+},
+"D": {
+"en": "Neither conclusion I nor II is true",
+"hi": "न तो निष्कर्ष I न ही II सत्य है"
+}
+},
+"correct_option": "C",
+"explanation_en": "Step 1: Connect statements via L: A >= L >= M.\nStep 2: From A >= L >= M, we get A >= M, which means either A > M or A = M.\nStep 3: Individually neither I nor II is definite, so together they form an Either/Or complementary pair.\nTherefore, either conclusion I or II is true.",
+"explanation_hi": "Step 1: L से जोड़ने पर A >= L >= M मिलता है।\nStep 2: इससे A >= M साबित होता है, यानी या तो A > M या A = M।\nStep 3: अलग-अलग दोनों पक्के नहीं हैं, इसलिए यह Either/Or युग्म है।\nअतः या तो निष्कर्ष I या II सत्य है।",
+"exam_name": "IBPS PO Prelims",
+"exam_year": "2017",
+"exam_date": "Not mentioned",
+"shift": "Not mentioned",
+"question_type": "Direct Inequality",
+"difficulty": "Medium",
+"source_page": 14
+},
+{
+"id": "INEQ_S9_Q03",
+"question_en": "Statements: A > B <= C = D <= E; C >= F = G > H\nConclusions:\nI. G <= E\nII. A > H",
+"question_hi": "कथन: A > B <= C = D <= E; C >= F = G > H\nनिष्कर्ष:\nI. G <= E\nII. A > H",
+"options": {
+"A": {
+"en": "Only conclusion I follows",
+"hi": "केवल निष्कर्ष I अनुसरण करता है"
+},
+"B": {
+"en": "Only conclusion II follows",
+"hi": "केवल निष्कर्ष II अनुसरण करता है"
+},
+"C": {
+"en": "Either conclusion I or II follows",
+"hi": "या तो निष्कर्ष I या II अनुसरण करता है"
+},
+"D": {
+"en": "Neither conclusion I nor II follows",
+"hi": "न तो निष्कर्ष I न ही II अनुसरण करता है"
+}
+},
+"correct_option": "A",
+"explanation_en": "Step 1: Check Conclusion I (G <= E): Connect via C -> G = F <= C = D <= E gives G <= E. Hence, I is true.\nStep 2: Check Conclusion II (A > H): Connect via C -> A > B <= C >= F = G > H has opposite signs (> and <=) between A and H. Hence, II is false.\nTherefore, only conclusion I follows.",
+"explanation_hi": "Step 1: निष्कर्ष I (G <= E) जाँचें: C से जोड़ने पर G = F <= C = D <= E मिलता है, जिससे G <= E सही है।\nStep 2: निष्कर्ष II (A > H) जाँचें: A > B <= C >= F = G > H में उल्टे चिह्न होने से II गलत है।\nअतः केवल निष्कर्ष I अनुसरण करता है।",
+"exam_name": "SBI PO Prelims",
+"exam_year": "2016",
+"exam_date": "Not mentioned",
+"shift": "Not mentioned",
+"question_type": "Direct Inequality",
+"difficulty": "Medium",
+"source_page": 16
+},
+{
+"id": "INEQ_S9_Q04",
+"question_en": "Statements: P < H = O >= N; E >= H < S\nConclusions:\nI. N <= E\nII. S > P",
+"question_hi": "कथन: P < H = O >= N; E >= H < S\nनिष्कर्ष:\nI. N <= E\nII. S > P",
+"options": {
+"A": {
+"en": "Only conclusion I follows",
+"hi": "केवल निष्कर्ष I अनुसरण करता है"
+},
+"B": {
+"en": "Only conclusion II follows",
+"hi": "केवल निष्कर्ष II अनुसरण करता है"
+},
+"C": {
+"en": "Neither conclusion I nor II follows",
+"hi": "न तो निष्कर्ष I न ही II अनुसरण करता है"
+},
+"D": {
+"en": "Both conclusions I and II follow",
+"hi": "दोनों निष्कर्ष I और II अनुसरण करते हैं"
+}
+},
+"correct_option": "D",
+"explanation_en": "Step 1: Check Conclusion I (N <= E): Connect via H -> E >= H = O >= N gives E >= N, i.e., N <= E. Hence, I is true.\nStep 2: Check Conclusion II (S > P): Connect via H -> P < H < S gives P < S, i.e., S > P. Hence, II is true.\nTherefore, both conclusions I and II follow.",
+"explanation_hi": "Step 1: निष्कर्ष I (N <= E) जाँचें: H से जोड़ने पर E >= H = O >= N मिलता है, जिससे N <= E सही है।\nStep 2: निष्कर्ष II (S > P) जाँचें: P < H < S से S > P सही है।\nअतः दोनों निष्कर्ष I और II अनुसरण करते हैं।",
+"exam_name": "SBI PO Prelims",
+"exam_year": "2016",
+"exam_date": "Not mentioned",
+"shift": "Not mentioned",
+"question_type": "Direct Inequality",
+"difficulty": "Medium",
+"source_page": 16
+},
+{
+"id": "INEQ_S9_Q05",
+"question_en": "Statements: G >= F > A = C < D; A = B >= E < H\nConclusions:\nI. A <= G\nII. D > E",
+"question_hi": "कथन: G >= F > A = C < D; A = B >= E < H\nनिष्कर्ष:\nI. A <= G\nII. D > E",
+"options": {
+"A": {
+"en": "Only conclusion I is true",
+"hi": "केवल निष्कर्ष I सत्य है"
+},
+"B": {
+"en": "Only conclusion II is true",
+"hi": "केवल निष्कर्ष II सत्य है"
+},
+"C": {
+"en": "Either conclusion I or II is true",
+"hi": "या तो निष्कर्ष I या निष्कर्ष II सत्य है"
+},
+"D": {
+"en": "Neither conclusion I nor II is true",
+"hi": "न तो निष्कर्ष I न ही निष्कर्ष II सत्य है"
+}
+},
+"correct_option": "B",
+"explanation_en": "Step 1: Check Conclusion I (A <= G): From G >= F > A, we get G > A strictly (i.e., A < G). Since A cannot be equal to G, A <= G is false.\nStep 2: Check Conclusion II (D > E): Connect via A -> D > C = A = B >= E gives D > E. Hence, II is true.\nTherefore, only conclusion II is true.",
+"explanation_hi": "Step 1: निष्कर्ष I (A <= G) जाँचें: G >= F > A से A < G पक्का है (बराबर नहीं हो सकता), इसलिए A <= G गलत है।\nStep 2: निष्कर्ष II (D > E) जाँचें: A से जोड़ने पर D > C = A = B >= E मिलता है, जिससे D > E सही है।\nअतः केवल निष्कर्ष II सत्य है।",
+"exam_name": "RBI Assistant Prelims",
+"exam_year": "2016",
+"exam_date": "Not mentioned",
+"shift": "Not mentioned",
+"question_type": "Direct Inequality",
+"difficulty": "Medium",
+"source_page": 17
+},
+{
+"id": "INEQ_S9_Q06",
+"question_en": "Statements: P > Q >= R; T = R <= A; A >= B\nConclusions:\nI. B < P\nII. P <= B",
+"question_hi": "कथन: P > Q >= R; T = R <= A; A >= B\nनिष्कर्ष:\nI. B < P\nII. P <= B",
+"options": {
+"A": {
+"en": "Only conclusion I is true",
+"hi": "केवल निष्कर्ष I सत्य है"
+},
+"B": {
+"en": "Only conclusion II is true",
+"hi": "केवल निष्कर्ष II सत्य है"
+},
+"C": {
+"en": "Either conclusion I or II is true",
+"hi": "या तो निष्कर्ष I या निष्कर्ष II सत्य है"
+},
+"D": {
+"en": "Neither conclusion I nor II is true",
+"hi": "न तो निष्कर्ष I न ही निष्कर्ष II सत्य है"
+}
+},
+"correct_option": "C",
+"explanation_en": "Step 1: Combine statements: P > Q >= R <= A >= B.\nStep 2: Between P and B, opposite signs (>= and <=) appear, so no definite relation exists.\nStep 3: Individually both I (B < P, i.e., P > B) and II (P <= B) are false.\nStep 4: Together they cover all three possible relations (>, =, <) between P and B.\nTherefore, either conclusion I or II is true.",
+"explanation_hi": "Step 1: कथनों को जोड़ें: P > Q >= R <= A >= B।\nStep 2: P और B के बीच उल्टे चिह्न हैं, इसलिए कोई निश्चित संबंध नहीं है।\nStep 3: अलग-अलग I (P > B) और II (P <= B) दोनों गलत हैं, पर मिलकर तीनों चिह्न (>, =, <) पूरे करते हैं।\nअतः या तो निष्कर्ष I या निष्कर्ष II सत्य है।",
+"exam_name": "RBI Assistant Prelims",
+"exam_year": "2016",
+"exam_date": "Not mentioned",
+"shift": "Not mentioned",
+"question_type": "Direct Inequality",
+"difficulty": "Medium",
+"source_page": 17
+},
+{
+"id": "INEQ_S9_Q07",
+"question_en": "Statements: S <= L <= I = P >= E > R; L > Q\nConclusions:\nI. P >= S\nII. I > R",
+"question_hi": "कथन: S <= L <= I = P >= E > R; L > Q\nनिष्कर्ष:\nI. P >= S\nII. I > R",
+"options": {
+"A": {
+"en": "Only conclusion II is true",
+"hi": "केवल निष्कर्ष II सत्य है"
+},
+"B": {
+"en": "Only conclusion I is true",
+"hi": "केवल निष्कर्ष I सत्य है"
+},
+"C": {
+"en": "Both conclusions I and II are true",
+"hi": "निष्कर्ष I और II दोनों सत्य हैं"
+},
+"D": {
+"en": "Neither conclusion I nor II is true",
+"hi": "न तो निष्कर्ष I न ही II सत्य है"
+}
+},
+"correct_option": "C",
+"explanation_en": "Step 1: Given statement is S <= L <= I = P >= E > R.\nStep 2: Check Conclusion I (P >= S): From S <= L <= I = P, we get S <= P, i.e., P >= S. Hence, I is true.\nStep 3: Check Conclusion II (I > R): From I = P >= E > R, we get I > R. Hence, II is true.\nTherefore, both conclusions I and II are true.",
+"explanation_hi": "Step 1: दिया गया कथन है S <= L <= I = P >= E > R।\nStep 2: निष्कर्ष I (P >= S): S <= L <= I = P से P >= S सही है।\nStep 3: निष्कर्ष II (I > R): I = P >= E > R से I > R सही है।\nअतः निष्कर्ष I और II दोनों सत्य हैं।",
+"exam_name": "IBPS PO Prelims",
+"exam_year": "2016",
+"exam_date": "Not mentioned",
+"shift": "Not mentioned",
+"question_type": "Direct Inequality",
+"difficulty": "Medium",
+"source_page": 18
+},
+{
+"id": "INEQ_S9_Q08",
+"question_en": "Statements: M >= D > F; E > G <= C = M\nConclusions:\nI. F < C\nII. G < D",
+"question_hi": "कथन: M >= D > F; E > G <= C = M\nनिष्कर्ष:\nI. F < C\nII. G < D",
+"options": {
+"A": {
+"en": "Only conclusion I is true",
+"hi": "केवल निष्कर्ष I सत्य है"
+},
+"B": {
+"en": "Only conclusion II is true",
+"hi": "केवल निष्कर्ष II सत्य है"
+},
+"C": {
+"en": "Either conclusion I or II is true",
+"hi": "या तो निष्कर्ष I या II सत्य है"
+},
+"D": {
+"en": "Neither conclusion I nor II is true",
+"hi": "न तो निष्कर्ष I न ही II सत्य है"
+}
+},
+"correct_option": "A",
+"explanation_en": "Step 1: Combine via M: E > G <= C = M >= D > F.\nStep 2: Check Conclusion I (F < C): From C = M >= D > F, we get C > F, i.e., F < C. Hence, I is true.\nStep 3: Check Conclusion II (G < D): Between G and D (G <= C = M >= D), opposite signs (<= and >=) appear. Hence, II is false.\nTherefore, only conclusion I is true.",
+"explanation_hi": "Step 1: M के ज़रिए जोड़ें: E > G <= C = M >= D > F।\nStep 2: निष्कर्ष I (F < C): C = M >= D > F से C > F यानी F < C सही है।\nStep 3: निष्कर्ष II (G < D): G और D के बीच उल्टे चिह्न (<= और >=) हैं -> गलत।\nअतः केवल निष्कर्ष I सत्य है।",
+"exam_name": "RBI Assistant Mains",
+"exam_year": "2016",
+"exam_date": "Not mentioned",
+"shift": "Not mentioned",
+"question_type": "Direct Inequality",
+"difficulty": "Medium",
+"source_page": 19
+},
+{
+"id": "INEQ_S9_Q09",
+"question_en": "Statements: K <= L < M > N >= O; T > M <= P\nConclusions:\nI. T > K\nII. P > O",
+"question_hi": "कथन: K <= L < M > N >= O; T > M <= P\nनिष्कर्ष:\nI. T > K\nII. P > O",
+"options": {
+"A": {
+"en": "Only conclusion I is true",
+"hi": "केवल निष्कर्ष I सत्य है"
+},
+"B": {
+"en": "Only conclusion II is true",
+"hi": "केवल निष्कर्ष II सत्य है"
+},
+"C": {
+"en": "Neither conclusion I nor II is true",
+"hi": "न तो निष्कर्ष I न ही II सत्य है"
+},
+"D": {
+"en": "Both conclusions I and II are true",
+"hi": "दोनों निष्कर्ष I व II सत्य हैं"
+}
+},
+"correct_option": "D",
+"explanation_en": "Step 1: Check Conclusion I (T > K): Connect via M -> K <= L < M < T gives K < T, i.e., T > K. Hence, I is true.\nStep 2: Check Conclusion II (P > O): Connect via M -> P >= M > N >= O gives P > O. Hence, II is true.\nTherefore, both conclusions I and II are true.",
+"explanation_hi": "Step 1: निष्कर्ष I (T > K) जाँचें: M से जोड़ने पर K <= L < M < T बनता है, जिससे T > K सही है।\nStep 2: निष्कर्ष II (P > O) जाँचें: P >= M > N >= O से P > O सही है।\nअतः दोनों निष्कर्ष I व II सत्य हैं।",
+"exam_name": "SBI Probationary Officer Online Exam",
+"exam_year": "2014",
+"exam_date": "21.06.2014",
+"shift": "Not mentioned",
+"question_type": "Direct Inequality",
+"difficulty": "Advanced",
+"source_page": 26
+},
+{
+"id": "INEQ_S9_Q10",
+"question_en": "Statements: K > G = M <= T; U < S < M\nConclusions:\nI. T >= K\nII. S < K\nIII. T > U\nIV. G <= U",
+"question_hi": "कथन: K > G = M <= T; U < S < M\nनिष्कर्ष:\nI. T >= K\nII. S < K\nIII. T > U\nIV. G <= U",
+"options": {
+"A": {
+"en": "Only conclusions I and III are true",
+"hi": "केवल निष्कर्ष I और III सत्य हैं"
+},
+"B": {
+"en": "Only conclusions III and IV are true",
+"hi": "केवल निष्कर्ष III और IV सत्य हैं"
+},
+"C": {
+"en": "Only conclusions I, III and IV are true",
+"hi": "केवल निष्कर्ष I, III और IV सत्य हैं"
+},
+"D": {
+"en": "Only conclusions II and III are true",
+"hi": "केवल निष्कर्ष II और III सत्य हैं"
+}
+},
+"correct_option": "D",
+"explanation_en": "Step 1: Connect statements via M.\nStep 2: Check I (T >= K): K > G = M <= T has opposite signs (> and <=) -> False.\nStep 3: Check II (S < K): From K > G = M > S, we get K > S, i.e., S < K -> True.\nStep 4: Check III (T > U): From T >= M > S > U, we get T > U -> True.\nStep 5: Check IV (G <= U): From G = M > S > U, we get G > U, so G <= U is False.\nTherefore, only conclusions II and III are true.",
+"explanation_hi": "Step 1: दोनों कथनों को M से जोड़ें।\nStep 2: I (T >= K): K > G = M <= T में उल्टे चिह्न हैं -> गलत।\nStep 3: II (S < K): K > G = M > S से K > S यानी S < K सही है।\nStep 4: III (T > U): T >= M > S > U से T > U सही है।\nStep 5: IV (G <= U): G > U मिलता है, इसलिए G <= U गलत है।\nअतः केवल निष्कर्ष II और III सत्य हैं।",
+"exam_name": "IBPS Bank PO/MT CWE-IV",
+"exam_year": "2014",
+"exam_date": "18.10.2014",
+"shift": "Not mentioned",
+"question_type": "Direct Inequality",
+"difficulty": "Advanced",
+"source_page": 27
+}
+]
+},
+{
+"set_number": 10,
+"set_title": "Set 10 - Advanced (Coded Inequality Across Banking Exams)",
+"difficulty_level": "Advanced",
+"questions": [
+{
+"id": "INEQ_S10_Q01",
+"question_en": "Directions: 'P @ Q' means P <= Q; 'P δ Q' means P >= Q; 'P % Q' means P = Q; 'P * Q' means P < Q; 'P # Q' means P > Q.\nStatements: H * N; N @ K; K # D\nConclusions:\nI. D # N\nII. H δ K",
+"question_hi": "निर्देश: 'P @ Q' का अर्थ है P <= Q; 'P δ Q' का अर्थ है P >= Q; 'P % Q' का अर्थ है P = Q; 'P * Q' का अर्थ है P < Q; 'P # Q' का अर्थ है P > Q।\nकथन: H * N; N @ K; K # D\nनिष्कर्ष:\nI. D # N\nII. H δ K",
+"options": {
+"A": {
+"en": "Only Conclusion I is true",
+"hi": "केवल निष्कर्ष I सत्य है"
+},
+"B": {
+"en": "Only Conclusion II is true",
+"hi": "केवल निष्कर्ष II सत्य है"
+},
+"C": {
+"en": "Neither Conclusion I nor II is true",
+"hi": "न तो निष्कर्ष I न ही II सत्य है"
+},
+"D": {
+"en": "Either Conclusion I or II is true",
+"hi": "या तो निष्कर्ष I या II सत्य है"
+}
+},
+"correct_option": "C",
+"explanation_en": "Step 1: Decode statements: H < N, N <= K, K > D. Combined: H < N <= K > D.\nStep 2: Check I (D # N -> D > N): Between N and D (N <= K > D), opposite signs appear -> False.\nStep 3: Check II (H δ K -> H >= K): From H < N <= K, we get H < K, so H >= K is False.\nTherefore, neither Conclusion I nor II is true.",
+"explanation_hi": "Step 1: कथनों को डिकोड करें: H < N <= K > D।\nStep 2: I (D > N): N और D के बीच उल्टे चिह्न (<= और >) हैं -> गलत।\nStep 3: II (H >= K): कथन से H < K मिलता है, इसलिए H >= K गलत है।\nअतः न तो निष्कर्ष I न ही II सत्य है।",
+"exam_name": "IBPS Bank Clerk Online CWE-IV",
+"exam_year": "2014",
+"exam_date": "07.12.2014",
+"shift": "Not mentioned",
+"question_type": "Coded Inequality",
+"difficulty": "Advanced",
+"source_page": 29
+},
+{
+"id": "INEQ_S10_Q02",
+"question_en": "Directions: 'P @ Q' means P <= Q; 'P δ Q' means P >= Q; 'P % Q' means P = Q; 'P * Q' means P < Q; 'P # Q' means P > Q.\nStatements: M # R; R δ T; T @ P\nConclusions:\nI. R % P\nII. T * M",
+"question_hi": "निर्देश: 'P @ Q' का अर्थ है P <= Q; 'P δ Q' का अर्थ है P >= Q; 'P % Q' का अर्थ है P = Q; 'P * Q' का अर्थ है P < Q; 'P # Q' का अर्थ है P > Q।\nकथन: M # R; R δ T; T @ P\nनिष्कर्ष:\nI. R % P\nII. T * M",
+"options": {
+"A": {
+"en": "Only Conclusion I is true",
+"hi": "केवल निष्कर्ष I सत्य है"
+},
+"B": {
+"en": "Only Conclusion II is true",
+"hi": "केवल निष्कर्ष II सत्य है"
+},
+"C": {
+"en": "Both Conclusions I and II are true",
+"hi": "दोनों निष्कर्ष I और II सत्य हैं"
+},
+"D": {
+"en": "Neither Conclusion I nor II is true",
+"hi": "न तो निष्कर्ष I और न ही II सत्य है"
+}
+},
+"correct_option": "B",
+"explanation_en": "Step 1: Decode statements: M > R, R >= T, T <= P. Combined: M > R >= T <= P.\nStep 2: Check I (R % P -> R = P): Between R and P (R >= T <= P), opposite signs appear -> False.\nStep 3: Check II (T * M -> T < M): From M > R >= T, we get M > T, i.e., T < M -> True.\nTherefore, only Conclusion II is true.",
+"explanation_hi": "Step 1: कथनों को डिकोड करें: M > R >= T <= P।\nStep 2: I (R = P): R और P के बीच उल्टे चिह्न (>= और <=) हैं -> गलत।\nStep 3: II (T < M): M > R >= T से M > T यानी T < M बिल्कुल सही है।\nअतः केवल निष्कर्ष II सत्य है।",
+"exam_name": "IBPS Bank Clerk Online CWE-IV",
+"exam_year": "2014",
+"exam_date": "07.12.2014",
+"shift": "Not mentioned",
+"question_type": "Coded Inequality",
+"difficulty": "Advanced",
+"source_page": 29
+},
+{
+"id": "INEQ_S10_Q03",
+"question_en": "Directions: 'P @ Q' means P >= Q; 'P © Q' means P <= Q; 'P * Q' means P = Q; 'P # Q' means P > Q; 'P % Q' means P < Q.\nStatements: M # J, J © K, K % R\nConclusions:\nI. R # J\nII. R # M",
+"question_hi": "निर्देश: 'P @ Q' का अर्थ है P >= Q; 'P © Q' का अर्थ है P <= Q; 'P * Q' का अर्थ है P = Q; 'P # Q' का अर्थ है P > Q; 'P % Q' का अर्थ है P < Q।\nकथन: M # J, J © K, K % R\nनिष्कर्ष:\nI. R # J\nII. R # M",
+"options": {
+"A": {
+"en": "Only Conclusion I is true",
+"hi": "केवल निष्कर्ष I सत्य है"
+},
+"B": {
+"en": "Only Conclusion II is true",
+"hi": "केवल निष्कर्ष II सत्य है"
+},
+"C": {
+"en": "Either Conclusion I or II is true",
+"hi": "या तो निष्कर्ष I या II सत्य है"
+},
+"D": {
+"en": "Neither Conclusion I nor II is true",
+"hi": "न तो निष्कर्ष I न ही II सत्य है"
+}
+},
+"correct_option": "A",
+"explanation_en": "Step 1: Decode statements: M > J, J <= K, K < R. Combined: M > J <= K < R.\nStep 2: Check I (R # J -> R > J): From J <= K < R, we get J < R, i.e., R > J -> True.\nStep 3: Check II (R # M -> R > M): Between M and R (M > J <= K < R), opposite signs appear -> False.\nTherefore, only Conclusion I is true.",
+"explanation_hi": "Step 1: कथनों को डिकोड करें: M > J <= K < R।\nStep 2: I (R > J): J <= K < R से J < R यानी R > J सही है।\nStep 3: II (R > M): M और R के बीच उल्टे चिह्न (> और <=) हैं -> गलत।\nअतः केवल निष्कर्ष I सत्य है।",
+"exam_name": "IBPS Bank Clerk CWE (West Zone)",
+"exam_year": "2011",
+"exam_date": "27.11.2011",
+"shift": "IInd Sitting",
+"question_type": "Coded Inequality",
+"difficulty": "Advanced",
+"source_page": 31
+},
+{
+"id": "INEQ_S10_Q04",
+"question_en": "Directions: 'P @ Q' means P >= Q; 'P © Q' means P <= Q; 'P * Q' means P = Q; 'P # Q' means P > Q; 'P % Q' means P < Q.\nStatements: W @ D, D © F, F # K\nConclusions:\nI. W # F\nII. K % D",
+"question_hi": "निर्देश: 'P @ Q' का अर्थ है P >= Q; 'P © Q' का अर्थ है P <= Q; 'P * Q' का अर्थ है P = Q; 'P # Q' का अर्थ है P > Q; 'P % Q' का अर्थ है P < Q।\nकथन: W @ D, D © F, F # K\nनिष्कर्ष:\nI. W # F\nII. K % D",
+"options": {
+"A": {
+"en": "Only Conclusion I is true",
+"hi": "केवल निष्कर्ष I सत्य है"
+},
+"B": {
+"en": "Only Conclusion II is true",
+"hi": "केवल निष्कर्ष II सत्य है"
+},
+"C": {
+"en": "Either Conclusion I or II is true",
+"hi": "या तो निष्कर्ष I या II सत्य है"
+},
+"D": {
+"en": "Neither Conclusion I nor II is true",
+"hi": "न तो निष्कर्ष I न ही II सत्य है"
+}
+},
+"correct_option": "D",
+"explanation_en": "Step 1: Decode statements: W >= D, D <= F, F > K. Combined: W >= D <= F > K.\nStep 2: Check I (W # F -> W > F): Opposite signs (>= and <=) between W and F -> False.\nStep 3: Check II (K % D -> K < D): Opposite signs (<= and >) between D and K -> False.\nTherefore, neither Conclusion I nor II is true.",
+"explanation_hi": "Step 1: कथनों को डिकोड करें: W >= D <= F > K।\nStep 2: I (W > F): W और F के बीच उल्टे चिह्न हैं -> गलत।\nStep 3: II (K < D): D और K के बीच उल्टे चिह्न हैं -> गलत।\nअतः न तो निष्कर्ष I न ही II सत्य है।",
+"exam_name": "IBPS Bank Clerk CWE (West Zone)",
+"exam_year": "2011",
+"exam_date": "27.11.2011",
+"shift": "IInd Sitting",
+"question_type": "Coded Inequality",
+"difficulty": "Advanced",
+"source_page": 32
+},
+{
+"id": "INEQ_S10_Q05",
+"question_en": "Directions: 'P @ Q' means P >= Q; 'P © Q' means P <= Q; 'P * Q' means P = Q; 'P # Q' means P > Q; 'P % Q' means P < Q.\nStatements: A © T, T @ N, N * W\nConclusions:\nI. W * T\nII. W % T",
+"question_hi": "निर्देश: 'P @ Q' का अर्थ है P >= Q; 'P © Q' का अर्थ है P <= Q; 'P * Q' का अर्थ है P = Q; 'P # Q' का अर्थ है P > Q; 'P % Q' का अर्थ है P < Q।\nकथन: A © T, T @ N, N * W\nनिष्कर्ष:\nI. W * T\nII. W % T",
+"options": {
+"A": {
+"en": "Only Conclusion I is true",
+"hi": "केवल निष्कर्ष I सत्य है"
+},
+"B": {
+"en": "Only Conclusion II is true",
+"hi": "केवल निष्कर्ष II सत्य है"
+},
+"C": {
+"en": "Either Conclusion I or II is true",
+"hi": "या तो निष्कर्ष I या II सत्य है"
+},
+"D": {
+"en": "Neither Conclusion I nor II is true",
+"hi": "न तो निष्कर्ष I न ही II सत्य है"
+}
+},
+"correct_option": "C",
+"explanation_en": "Step 1: Decode statements: A <= T, T >= N, N = W. Combined: A <= T >= N = W.\nStep 2: From T >= N = W, we get T >= W, i.e., W <= T (either W = T or W < T).\nStep 3: Decode conclusions: I. W = T (uncertain), II. W < T (uncertain).\nStep 4: Combining I and II satisfies W <= T, forming a complementary Either/Or pair.\nTherefore, either Conclusion I or II is true.",
+"explanation_hi": "Step 1: कथनों को डिकोड करें: A <= T >= N = W।\nStep 2: T >= N = W से T >= W यानी W <= T मिलता है (या तो W = T या W < T)।\nStep 3: दोनों निष्कर्ष (I. W = T, II. W < T) अलग-अलग अनिश्चित हैं, पर मिलकर Either/Or युग्म बनाते हैं।\nअतः या तो निष्कर्ष I या II सत्य है।",
+"exam_name": "IBPS Bank Clerk CWE (West Zone)",
+"exam_year": "2011",
+"exam_date": "27.11.2011",
+"shift": "IInd Sitting",
+"question_type": "Coded Inequality",
+"difficulty": "Advanced",
+"source_page": 32
+},
+{
+"id": "INEQ_S10_Q06",
+"question_en": "Directions: 'P @ Q' means P >= Q; 'P © Q' means P <= Q; 'P * Q' means P = Q; 'P # Q' means P > Q; 'P % Q' means P < Q.\nStatements: B * K, K % N, N @ D\nConclusions:\nI. D # K\nII. N # B",
+"question_hi": "निर्देश: 'P @ Q' का अर्थ है P >= Q; 'P © Q' का अर्थ है P <= Q; 'P * Q' का अर्थ है P = Q; 'P # Q' का अर्थ है P > Q; 'P % Q' का अर्थ है P < Q।\nकथन: B * K, K % N, N @ D\nनिष्कर्ष:\nI. D # K\nII. N # B",
+"options": {
+"A": {
+"en": "Only Conclusion I is true",
+"hi": "केवल निष्कर्ष I सत्य है"
+},
+"B": {
+"en": "Only Conclusion II is true",
+"hi": "केवल निष्कर्ष II सत्य है"
+},
+"C": {
+"en": "Either Conclusion I or II is true",
+"hi": "या तो निष्कर्ष I या II सत्य है"
+},
+"D": {
+"en": "Neither Conclusion I nor II is true",
+"hi": "न तो निष्कर्ष I न ही II सत्य है"
+}
+},
+"correct_option": "B",
+"explanation_en": "Step 1: Decode statements: B = K, K < N, N >= D. Combined: B = K < N >= D.\nStep 2: Check I (D # K -> D > K): Between K and D (K < N >= D), opposite signs appear -> False.\nStep 3: Check II (N # B -> N > B): From B = K < N, we get B < N, i.e., N > B -> True.\nTherefore, only Conclusion II is true.",
+"explanation_hi": "Step 1: कथनों को डिकोड करें: B = K < N >= D।\nStep 2: I (D > K): K और D के बीच उल्टे चिह्न (< और >=) हैं -> गलत।\nStep 3: II (N > B): B = K < N से B < N यानी N > B बिल्कुल सही है।\nअतः केवल निष्कर्ष II सत्य है।",
+"exam_name": "IBPS Bank Clerk CWE (West Zone)",
+"exam_year": "2011",
+"exam_date": "27.11.2011",
+"shift": "IInd Sitting",
+"question_type": "Coded Inequality",
+"difficulty": "Advanced",
+"source_page": 32
+},
+{
+"id": "INEQ_S10_Q07",
+"question_en": "Directions: 'A δ B' means A < B; 'A % B' means A = B; 'A * B' means A <= B; 'A $ B' means A > B; 'A © B' means A >= B.\nStatements: B δ A, A * M, W © M\nConclusions:\nI. W $ B\nII. A * W",
+"question_hi": "निर्देश: 'A δ B' का अर्थ है A < B; 'A % B' का अर्थ है A = B; 'A * B' का अर्थ है A <= B; 'A $ B' का अर्थ है A > B; 'A © B' का अर्थ है A >= B।\nकथन: B δ A, A * M, W © M\nनिष्कर्ष:\nI. W $ B\nII. A * W",
+"options": {
+"A": {
+"en": "Only Conclusion I is true",
+"hi": "केवल निष्कर्ष I सत्य है"
+},
+"B": {
+"en": "Only Conclusion II is true",
+"hi": "केवल निष्कर्ष II सत्य है"
+},
+"C": {
+"en": "Neither Conclusion I nor II is true",
+"hi": "न तो निष्कर्ष I न ही II सत्य है"
+},
+"D": {
+"en": "Both Conclusions I and II are true",
+"hi": "दोनों निष्कर्ष I व II सत्य हैं"
+}
+},
+"correct_option": "D",
+"explanation_en": "Step 1: Decode statements: B < A, A <= M, W >= M (i.e., M <= W). Combined: B < A <= M <= W.\nStep 2: Check I (W $ B -> W > B): From B < A <= M <= W, we get B < W, i.e., W > B -> True.\nStep 3: Check II (A * W -> A <= W): From A <= M <= W, we get A <= W -> True.\nTherefore, both Conclusions I and II are true.",
+"explanation_hi": "Step 1: कथनों को डिकोड करें: B < A <= M <= W।\nStep 2: I (W $ B यानी W > B): B < A <= M <= W से W > B सही है।\nStep 3: II (A * W यानी A <= W): A <= M <= W से A <= W सही है।\nअतः दोनों निष्कर्ष I व II सत्य हैं।",
+"exam_name": "IBPS Bank Clerk CWE (North Zone)",
+"exam_year": "2011",
+"exam_date": "27.11.2011",
+"shift": "II Sitting",
+"question_type": "Coded Inequality",
+"difficulty": "Advanced",
+"source_page": 33
+},
+{
+"id": "INEQ_S10_Q08",
+"question_en": "Directions: 'A δ B' means A <= B; 'A % B' means A >= B; 'A © B' means A = B; 'A $ B' means A > B; 'A * B' means A < B.\nStatements: R $ J, J % M, M © K\nConclusions:\nI. K © J\nII. K * J",
+"question_hi": "निर्देश: 'A δ B' का अर्थ है A <= B; 'A % B' का अर्थ है A >= B; 'A © B' का अर्थ है A = B; 'A $ B' का अर्थ है A > B; 'A * B' का अर्थ है A < B।\nकथन: R $ J, J % M, M © K\nनिष्कर्ष:\nI. K © J\nII. K * J",
+"options": {
+"A": {
+"en": "Only Conclusion I is true",
+"hi": "केवल निष्कर्ष I सत्य है"
+},
+"B": {
+"en": "Only Conclusion II is true",
+"hi": "केवल निष्कर्ष II सत्य है"
+},
+"C": {
+"en": "Either Conclusion I or II is true",
+"hi": "या तो निष्कर्ष I या II सत्य है"
+},
+"D": {
+"en": "Neither Conclusion I nor II is true",
+"hi": "न तो निष्कर्ष I न ही II सत्य है"
+}
+},
+"correct_option": "C",
+"explanation_en": "Step 1: Decode statements: R > J, J >= M, M = K. Combined: R > J >= M = K.\nStep 2: From J >= M = K, we get J >= K, i.e., K <= J (either K = J or K < J).\nStep 3: Decode conclusions: I. K = J (uncertain), II. K < J (uncertain).\nStep 4: Together I and II form a complementary Either/Or pair.\nTherefore, either Conclusion I or II is true.",
+"explanation_hi": "Step 1: कथनों को डिकोड करें: R > J >= M = K।\nStep 2: J >= M = K से J >= K यानी K <= J मिलता है (या तो K = J या K < J)।\nStep 3: निष्कर्ष I (K = J) और II (K < J) अलग-अलग अनिश्चित हैं, पर मिलकर Either/Or युग्म बनाते हैं।\nअतः या तो निष्कर्ष I या II सत्य है।",
+"exam_name": "IBPS Bank Clerk CWE (Eastern Zone)",
+"exam_year": "2011",
+"exam_date": "27.11.2011",
+"shift": "Ist Sitting",
+"question_type": "Coded Inequality",
+"difficulty": "Advanced",
+"source_page": 33
+},
+{
+"id": "INEQ_S10_Q09",
+"question_en": "Directions: 'A $ B' means A = B; 'A δ B' means A >= B; 'A © B' means A <= B; 'A * B' means A < B; 'A @ B' means A > B.\nStatements: W $ F, F δ R, R * M\nConclusions:\nI. R * W\nII. R $ W",
+"question_hi": "निर्देश: 'A $ B' का अर्थ है A = B; 'A δ B' का अर्थ है A >= B; 'A © B' का अर्थ है A <= B; 'A * B' का अर्थ है A < B; 'A @ B' का अर्थ है A > B।\nकथन: W $ F, F δ R, R * M\nनिष्कर्ष:\nI. R * W\nII. R $ W",
+"options": {
+"A": {
+"en": "Only Conclusion I is true",
+"hi": "केवल निष्कर्ष I सत्य है"
+},
+"B": {
+"en": "Only Conclusion II is true",
+"hi": "केवल निष्कर्ष II सत्य है"
+},
+"C": {
+"en": "Either Conclusion I or II is true",
+"hi": "या तो निष्कर्ष I या II सत्य है"
+},
+"D": {
+"en": "Neither Conclusion I nor II is true",
+"hi": "न तो निष्कर्ष I न ही II सत्य है"
+}
+},
+"correct_option": "C",
+"explanation_en": "Step 1: Decode statements: W = F, F >= R, R < M. Combined: W = F >= R < M.\nStep 2: From W = F >= R, we get W >= R, i.e., R <= W (either R < W or R = W).\nStep 3: Decode conclusions: I. R < W (uncertain), II. R = W (uncertain).\nStep 4: Combining I and II satisfies R <= W, forming an Either/Or complementary pair.\nTherefore, either Conclusion I or II is true.",
+"explanation_hi": "Step 1: कथनों को डिकोड करें: W = F >= R < M।\nStep 2: W = F >= R से W >= R यानी R <= W मिलता है (या तो R < W या R = W)।\nStep 3: दोनों निष्कर्ष (I. R < W, II. R = W) मिलकर Either/Or युग्म बनाते हैं।\nअतः या तो निष्कर्ष I या II सत्य है।",
+"exam_name": "IBPS Bank Clerk CWE (South Zone)",
+"exam_year": "2011",
+"exam_date": "27.11.2011",
+"shift": "Ist Sitting",
+"question_type": "Coded Inequality",
+"difficulty": "Advanced",
+"source_page": 34
+},
+{
+"id": "INEQ_S10_Q10",
+"question_en": "Directions: 'A $ B' means A = B; 'A δ B' means A >= B; 'A © B' means A <= B; 'A * B' means A < B; 'A @ B' means A > B.\nStatements: V δ T, T @ N, N $ J\nConclusions:\nI. J * T\nII. N * V",
+"question_hi": "निर्देश: 'A $ B' का अर्थ है A = B; 'A δ B' का अर्थ है A >= B; 'A © B' का अर्थ है A <= B; 'A * B' का अर्थ है A < B; 'A @ B' का अर्थ है A > B।\nकथन: V δ T, T @ N, N $ J\nनिष्कर्ष:\nI. J * T\nII. N * V",
+"options": {
+"A": {
+"en": "Only Conclusion I is true",
+"hi": "केवल निष्कर्ष I सत्य है"
+},
+"B": {
+"en": "Only Conclusion II is true",
+"hi": "केवल निष्कर्ष II सत्य है"
+},
+"C": {
+"en": "Neither Conclusion I nor II is true",
+"hi": "न तो निष्कर्ष I न ही II सत्य है"
+},
+"D": {
+"en": "Both Conclusions I and II are true",
+"hi": "दोनों निष्कर्ष I व II सत्य हैं"
+}
+},
+"correct_option": "D",
+"explanation_en": "Step 1: Decode statements: V >= T, T > N, N = J. Combined: V >= T > N = J.\nStep 2: Check I (J * T -> J < T): From T > N = J, we get T > J, i.e., J < T -> True.\nStep 3: Check II (N * V -> N < V): From V >= T > N, we get V > N, i.e., N < V -> True.\nTherefore, both Conclusions I and II are true.",
+"explanation_hi": "Step 1: कथनों को डिकोड करें: V >= T > N = J।\nStep 2: I (J < T): T > N = J से T > J यानी J < T सही है।\nStep 3: II (N < V): V >= T > N से V > N यानी N < V सही है।\nअतः दोनों निष्कर्ष I व II सत्य हैं।",
+"exam_name": "IBPS Bank Clerk CWE (South Zone)",
+"exam_year": "2011",
+"exam_date": "27.11.2011",
+"shift": "Ist Sitting",
+"question_type": "Coded Inequality",
+"difficulty": "Advanced",
+"source_page": 34
+}
+]
+}
+],
+"coverage_summary": {
+"part": "Part 2 (Sets 6-10)",
+"total_sets": 5,
+"total_questions": 50,
+"cumulative_with_part1": "10 sets (100 unique PYQs total, zero repetition)",
+"types_covered": [
+"Direct Inequality (30 questions)",
+"Missing Letter/Number/Symbol (10 questions)",
+"Coded Inequality (10 questions)"
+],
+"note": "All 4 Reverse Inequality questions present in 08_Inequality.pdf (Q217-Q220) were already included in Part 1 (Set 5), so none were repeated here."
+}
+}
