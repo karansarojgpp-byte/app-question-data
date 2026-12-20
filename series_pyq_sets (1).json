@@ -1,0 +1,1761 @@
+{
+  "chapter": "Series (श्रृंखला)",
+  "sets": [
+    {
+      "set_number": 1,
+      "difficulty_level": "Basic",
+      "questions": [
+        {
+          "id": "series_s1_q1",
+          "question_en": "What will come in the place of question mark (?) in the given series? BX-7, DV-14, FT-28, HR-56, ?",
+          "question_hi": "दी गई श्रृंखला में प्रश्न-चिह्न (?) के स्थान पर क्या आएगा? BX-7, DV-14, FT-28, HR-56, ?",
+          "options": {
+            "A": {
+              "en": "JQ-112",
+              "hi": "JQ-112"
+            },
+            "B": {
+              "en": "JP-112",
+              "hi": "JP-112"
+            },
+            "C": {
+              "en": "KP-112",
+              "hi": "KP-112"
+            },
+            "D": {
+              "en": "JP-114",
+              "hi": "JP-114"
+            }
+          },
+          "correct_option": "B",
+          "explanation_en": "Step 1: First letters increase by +2: B -> D -> F -> H -> J. Step 2: Second letters decrease by -2: X -> V -> T -> R -> P. Step 3: Numbers are multiplied by 2: 7 x 2 = 14, 14 x 2 = 28, 28 x 2 = 56, 56 x 2 = 112. Hence, the next term is JP-112.",
+          "explanation_hi": "चरण 1: पहले अक्षर में +2 हो रहा है: B -> D -> F -> H -> J। चरण 2: दूसरे अक्षर में -2 हो रहा है: X -> V -> T -> R -> P। चरण 3: संख्या हर बार दोगुनी (x2) हो रही है: 7 x 2 = 14, 14 x 2 = 28, 28 x 2 = 56, 56 x 2 = 112। इसलिए अगला पद JP-112 होगा।",
+          "exam_name": "SBI PO Prelims",
+          "exam_year": "2018",
+          "exam_date": "Not mentioned",
+          "shift": "Not mentioned",
+          "series_type": "Alphanumeric",
+          "question_type": "Next Term",
+          "difficulty": "Basic",
+          "source_page": 1
+        },
+        {
+          "id": "series_s1_q2",
+          "question_en": "What should come in place of the question mark (?) in the following series? AZ2, DW3, GT5, JQ7, ?",
+          "question_hi": "निम्नलिखित श्रृंखला में प्रश्नचिह्न (?) के स्थान पर क्या आना चाहिए? AZ2, DW3, GT5, JQ7, ?",
+          "options": {
+            "A": {
+              "en": "LN9",
+              "hi": "LN9"
+            },
+            "B": {
+              "en": "NM9",
+              "hi": "NM9"
+            },
+            "C": {
+              "en": "MN9",
+              "hi": "MN9"
+            },
+            "D": {
+              "en": "MN11",
+              "hi": "MN11"
+            }
+          },
+          "correct_option": "D",
+          "explanation_en": "Step 1: First letters follow +3: A -> D -> G -> J -> M. Step 2: Second letters follow -3: Z -> W -> T -> Q -> N. Step 3: Numbers are consecutive prime numbers: 2, 3, 5, 7, 11. Therefore, the next term is MN11.",
+          "explanation_hi": "चरण 1: पहले अक्षर में +3 का पैटर्न है: A -> D -> G -> J -> M। चरण 2: दूसरे अक्षर में -3 का पैटर्न है: Z -> W -> T -> Q -> N। चरण 3: संख्याएं लगातार अभाज्य संख्याएं (Prime Numbers) हैं: 2, 3, 5, 7, 11। अतः सही उत्तर MN11 होगा।",
+          "exam_name": "IBPS Clerk Prelims",
+          "exam_year": "2016",
+          "exam_date": "Not mentioned",
+          "shift": "Not mentioned",
+          "series_type": "Alphanumeric",
+          "question_type": "Next Term",
+          "difficulty": "Basic",
+          "source_page": 1
+        },
+        {
+          "id": "series_s1_q3",
+          "question_en": "What should come next in the following number series? 0 2 4 6 2 3 0 2 4 6 4 5 0 2 4 6 6 7 0 2 ?",
+          "question_hi": "निम्नलिखित संख्या श्रृंखला में अगला अंक क्या होगा? 0 2 4 6 2 3 0 2 4 6 4 5 0 2 4 6 6 7 0 2 ?",
+          "options": {
+            "A": {
+              "en": "4",
+              "hi": "4"
+            },
+            "B": {
+              "en": "2",
+              "hi": "2"
+            },
+            "C": {
+              "en": "6",
+              "hi": "6"
+            },
+            "D": {
+              "en": "8",
+              "hi": "8"
+            }
+          },
+          "correct_option": "A",
+          "explanation_en": "Break the series into groups of 6 digits: (0 2 4 6 2 3), (0 2 4 6 4 5), (0 2 4 6 6 7), (0 2 4 6 ...). The first four digits of every group are always 0 2 4 6. After 0 2, the next digit is 4.",
+          "explanation_hi": "श्रृंखला को 6-6 अंकों के समूह में बांटें: (0 2 4 6 2 3), (0 2 4 6 4 5), (0 2 4 6 6 7), (0 2 4 6 ...)। हर समूह के पहले चार अंक 0 2 4 6 हैं। इसलिए 0 2 के बाद अगला अंक 4 आएगा।",
+          "exam_name": "United India Insurance AO Exam",
+          "exam_year": "2013",
+          "exam_date": "26.05.2013",
+          "shift": "Not mentioned",
+          "series_type": "Number",
+          "question_type": "Next Term",
+          "difficulty": "Basic",
+          "source_page": 2
+        },
+        {
+          "id": "series_s1_q4",
+          "question_en": "Which of the following will come next in the following series? 0 9 0 1 9 0 1 2 9 0 1 2 3 9 0 1 2 3 4 9 0 1 2 3 4 5 9 0 1 2 3 4 5",
+          "question_hi": "निम्नलिखित श्रृंखला में आगे निम्नलिखित में से क्या आएगा? 0 9 0 1 9 0 1 2 9 0 1 2 3 9 0 1 2 3 4 9 0 1 2 3 4 5 9 0 1 2 3 4 5",
+          "options": {
+            "A": {
+              "en": "0",
+              "hi": "0"
+            },
+            "B": {
+              "en": "6",
+              "hi": "6"
+            },
+            "C": {
+              "en": "9",
+              "hi": "9"
+            },
+            "D": {
+              "en": "7",
+              "hi": "7"
+            }
+          },
+          "correct_option": "B",
+          "explanation_en": "Group the series using 9 as a separator: 0 | 9 | 01 | 9 | 012 | 9 | 0123 | 9 | 01234 | 9 | 012345 | 9 | 0123456. Each segment adds one more consecutive digit. So after 012345, the next digit is 6.",
+          "explanation_hi": "श्रृंखला में 9 के बाद हर बार एक अंक बढ़ रहा है: 0 (9) 01 (9) 012 (9) 0123 (9) 01234 (9) 012345 (9) 0123456। इसलिए अंत में 012345 के बाद अगला अंक 6 होगा।",
+          "exam_name": "SBI & SBI Associates Clerk Exam",
+          "exam_year": "2012",
+          "exam_date": "14.10.2012",
+          "shift": "2nd Sitting",
+          "series_type": "Number",
+          "question_type": "Next Term",
+          "difficulty": "Basic",
+          "source_page": 3
+        },
+        {
+          "id": "series_s1_q5",
+          "question_en": "Study the following arrangement: 1 5 8 4 2 1 5 2 3 4 5 6 7 8 9 5 1 4 1 5 6 8 7 4. Which of the following is ninth to the left of twenty-first from the left end of the above arrangement?",
+          "question_hi": "निम्नलिखित व्यवस्था का अध्ययन करें: 1 5 8 4 2 1 5 2 3 4 5 6 7 8 9 5 1 4 1 5 6 8 7 4। उपरोक्त व्यवस्था में निम्नलिखित में से कौन बाएं से इक्कीसवें के बाएं नौवां है?",
+          "options": {
+            "A": {
+              "en": "7",
+              "hi": "7"
+            },
+            "B": {
+              "en": "5",
+              "hi": "5"
+            },
+            "C": {
+              "en": "6",
+              "hi": "6"
+            },
+            "D": {
+              "en": "8",
+              "hi": "8"
+            }
+          },
+          "correct_option": "C",
+          "explanation_en": "When both directions are Left-Left, subtract the positions: 21 - 9 = 12th from the left end. Counting from the left (1,5,8,4,2,1,5,2,3,4,5,6), the 12th digit is 6.",
+          "explanation_hi": "जब दोनों दिशाएं बाएं-बाएं हों, तो स्थान घटाते हैं: 21 - 9 = बाएं से 12वां अंक। बाएं से गिनने पर (1,5,8,4,2,1,5,2,3,4,5,6) 12वां अंक 6 है।",
+          "exam_name": "IBPS RRBs Office Assistant Online Exam",
+          "exam_year": "2013",
+          "exam_date": "29.09.2013",
+          "shift": "Not mentioned",
+          "series_type": "Number",
+          "question_type": "Position-based",
+          "difficulty": "Basic",
+          "source_page": 7
+        },
+        {
+          "id": "series_s1_q6",
+          "question_en": "Study the following arrangement: 1 5 8 4 2 1 5 2 3 4 5 6 7 8 9 5 1 4 1 5 6 8 7 4. How many such 1s are there in the above arrangement, each of which is immediately followed by a perfect square?",
+          "question_hi": "निम्नलिखित व्यवस्था का अध्ययन करें: 1 5 8 4 2 1 5 2 3 4 5 6 7 8 9 5 1 4 1 5 6 8 7 4। उपरोक्त व्यवस्था में ऐसे 1 कितने हैं जिनमें से प्रत्येक के तुरंत बाद एक पूर्ण वर्ग अंक है?",
+          "options": {
+            "A": {
+              "en": "None",
+              "hi": "कोई नहीं"
+            },
+            "B": {
+              "en": "One",
+              "hi": "एक"
+            },
+            "C": {
+              "en": "Two",
+              "hi": "दो"
+            },
+            "D": {
+              "en": "Three",
+              "hi": "तीन"
+            }
+          },
+          "correct_option": "B",
+          "explanation_en": "Single-digit perfect squares are 1, 4, and 9. Checking every '1' in the series: 15 (no), 15 (no), 14 (yes, 4 is 2^2), 15 (no). Thus, there is only 1 such '1'.",
+          "explanation_hi": "एक अंक वाले पूर्ण वर्ग 1, 4 और 9 होते हैं। श्रृंखला में हर '1' के बाद वाला अंक देखने पर: 15 (नहीं), 15 (नहीं), 14 (हां, 4 एक पूर्ण वर्ग है), 15 (नहीं)। अतः केवल एक ऐसा 1 है।",
+          "exam_name": "IBPS RRBs Office Assistant Online Exam",
+          "exam_year": "2013",
+          "exam_date": "29.09.2013",
+          "shift": "Not mentioned",
+          "series_type": "Number",
+          "question_type": "Condition-based Counting",
+          "difficulty": "Basic",
+          "source_page": 8
+        },
+        {
+          "id": "series_s1_q7",
+          "question_en": "Study the following arrangement: 1 5 8 4 2 1 5 2 3 4 5 6 7 8 9 5 1 4 1 5 6 8 7 4. How many such 4s are there in the above arrangement, each of which is immediately preceded by a digit which has a numerical value more than four?",
+          "question_hi": "निम्नलिखित व्यवस्था का अध्ययन करें: 1 5 8 4 2 1 5 2 3 4 5 6 7 8 9 5 1 4 1 5 6 8 7 4। उपरोक्त व्यवस्था में ऐसे 4 कितने हैं, जिनमें से प्रत्येक के तुरंत पहले वह अंक है जिसका संख्यात्मक मान 4 से अधिक है?",
+          "options": {
+            "A": {
+              "en": "None",
+              "hi": "कोई नहीं"
+            },
+            "B": {
+              "en": "One",
+              "hi": "एक"
+            },
+            "C": {
+              "en": "Two",
+              "hi": "दो"
+            },
+            "D": {
+              "en": "Three",
+              "hi": "तीन"
+            }
+          },
+          "correct_option": "C",
+          "explanation_en": "Look for 4s preceded by 5, 6, 7, 8, or 9. Checking all 4s in the series: 84 (yes), 34 (no), 14 (no), 74 (yes). So there are 2 such 4s (84 and 74).",
+          "explanation_hi": "ऐसे 4 ढूंढें जिनके ठीक पहले 4 से बड़ा अंक (5, 6, 7, 8 या 9) हो। सभी 4 जांचने पर: 84 (हां), 34 (नहीं), 14 (नहीं), 74 (हां)। कुल दो ऐसे 4 हैं (84 और 74)।",
+          "exam_name": "IBPS RRBs Office Assistant Online Exam",
+          "exam_year": "2013",
+          "exam_date": "29.09.2013",
+          "shift": "Not mentioned",
+          "series_type": "Number",
+          "question_type": "Condition-based Counting",
+          "difficulty": "Basic",
+          "source_page": 8
+        },
+        {
+          "id": "series_s1_q8",
+          "question_en": "Study the following sequence: A @ 3 4 % E N M $ 8 6 & L D S # 9 8 6 Q Y Z 1 7 % R O G @ 2 I B 2 U &. Which of the following element is sixth to the left of the fourteenth from the left end of the given arrangement?",
+          "question_hi": "निम्नलिखित व्यवस्था का अध्ययन करें: A @ 3 4 % E N M $ 8 6 & L D S # 9 8 6 Q Y Z 1 7 % R O G @ 2 I B 2 U &। ऊपर दी गई व्यवस्था में, बाएं छोर से चौदहवें तत्व के बाएं छठे स्थान पर कौन-सा तत्व होगा?",
+          "options": {
+            "A": {
+              "en": "6",
+              "hi": "6"
+            },
+            "B": {
+              "en": "%",
+              "hi": "%"
+            },
+            "C": {
+              "en": "$",
+              "hi": "$"
+            },
+            "D": {
+              "en": "M",
+              "hi": "M"
+            }
+          },
+          "correct_option": "D",
+          "explanation_en": "For Left-Left, subtract positions: 14 - 6 = 8th element from the left end. Counting from left: A(1), @(2), 3(3), 4(4), %(5), E(6), N(7), M(8). The 8th element is M.",
+          "explanation_hi": "दोनों दिशाएं बाएं होने पर घटाते हैं: 14 - 6 = बाएं से 8वां तत्व। बाएं से गिनने पर: A(1), @(2), 3(3), 4(4), %(5), E(6), N(7), M(8)। अतः सही उत्तर M है।",
+          "exam_name": "SBI Clerk Pre",
+          "exam_year": "2019",
+          "exam_date": "Not mentioned",
+          "shift": "Not mentioned",
+          "series_type": "Mixed",
+          "question_type": "Position-based",
+          "difficulty": "Basic",
+          "source_page": 20
+        },
+        {
+          "id": "series_s1_q9",
+          "question_en": "Study the following information: S M P 6 3 * $ A 4 L N @ Z 5 # V U 7 E 8 B % T Y X G 2 I & 9 W. Which of the following is the third to the left of the fifteenth from the left end?",
+          "question_hi": "निम्नलिखित जानकारी का अध्ययन करें: S M P 6 3 * $ A 4 L N @ Z 5 # V U 7 E 8 B % T Y X G 2 I & 9 W। निम्नलिखित में से कौन बाएं छोर से पंद्रहवें के बाईं ओर तीसरा है?",
+          "options": {
+            "A": {
+              "en": "@",
+              "hi": "@"
+            },
+            "B": {
+              "en": "5",
+              "hi": "5"
+            },
+            "C": {
+              "en": "U",
+              "hi": "U"
+            },
+            "D": {
+              "en": "7",
+              "hi": "7"
+            }
+          },
+          "correct_option": "A",
+          "explanation_en": "3rd to the left of 15th from left = (15 - 3) = 12th element from the left end. Counting 12 elements from left: S, M, P, 6, 3, *, $, A, 4, L, N, @. The 12th element is @.",
+          "explanation_hi": "बाएं से 15वें के बाएं तीसरा = (15 - 3) = बाएं से 12वां तत्व। बाएं से गिनने पर (S, M, P, 6, 3, *, $, A, 4, L, N, @) 12वां तत्व @ है।",
+          "exam_name": "IBPS RRB Clerk Pre",
+          "exam_year": "2021",
+          "exam_date": "Not mentioned",
+          "shift": "Not mentioned",
+          "series_type": "Mixed",
+          "question_type": "Position-based",
+          "difficulty": "Basic",
+          "source_page": 28
+        },
+        {
+          "id": "series_s1_q10",
+          "question_en": "Study the following arrangement: M 7 £ 8 L P @ ? 6 N B T Y 3 2 = E $ 4 9 © G H 5. How many such letters are there in the arrangement each of which is immediately followed by a number?",
+          "question_hi": "निम्नलिखित व्यवस्था का अध्ययन करें: M 7 £ 8 L P @ ? 6 N B T Y 3 2 = E $ 4 9 © G H 5। व्यवस्था में ऐसे कितने वर्ण हैं, जिनमें से प्रत्येक के ठीक बाद एक संख्या है?",
+          "options": {
+            "A": {
+              "en": "Three",
+              "hi": "तीन"
+            },
+            "B": {
+              "en": "Four",
+              "hi": "चार"
+            },
+            "C": {
+              "en": "One",
+              "hi": "एक"
+            },
+            "D": {
+              "en": "Two",
+              "hi": "दो"
+            }
+          },
+          "correct_option": "A",
+          "explanation_en": "Scan for the pattern [Letter + Number]: M7, Y3, and H5. No other letter is immediately followed by a digit. Hence, there are 3 such letters.",
+          "explanation_hi": "व्यवस्था में [अक्षर + संख्या] का पैटर्न देखें: M7, Y3 और H5। किसी और अक्षर के ठीक बाद संख्या नहीं है। इसलिए कुल 3 ऐसे अक्षर हैं।",
+          "exam_name": "SBI Clerk Prelims",
+          "exam_year": "2016",
+          "exam_date": "Not mentioned",
+          "shift": "Not mentioned",
+          "series_type": "Mixed",
+          "question_type": "Condition-based Counting",
+          "difficulty": "Basic",
+          "source_page": 32
+        }
+      ]
+    },
+    {
+      "set_number": 2,
+      "difficulty_level": "Basic",
+      "questions": [
+        {
+          "id": "series_s2_q1",
+          "question_en": "Which of the following will come next in the following series? 9 1 9 8 2 9 8 7 3 9 8 7 6 4 9 8 7 6 5 5 9 8 7 6 5 4 6 9 8 7 6 5 4",
+          "question_hi": "निम्नलिखित श्रृंखला में अगला पद क्या होगा? 9 1 9 8 2 9 8 7 3 9 8 7 6 4 9 8 7 6 5 5 9 8 7 6 5 4 6 9 8 7 6 5 4",
+          "options": {
+            "A": {
+              "en": "7",
+              "hi": "7"
+            },
+            "B": {
+              "en": "8",
+              "hi": "8"
+            },
+            "C": {
+              "en": "3",
+              "hi": "3"
+            },
+            "D": {
+              "en": "2",
+              "hi": "2"
+            }
+          },
+          "correct_option": "C",
+          "explanation_en": "Group the series as: (9, 1), (9 8, 2), (9 8 7, 3), (9 8 7 6, 4), (9 8 7 6 5, 5), (9 8 7 6 5 4, 6), (9 8 7 6 5 4 3, 7). Each descending sequence from 9 gains one more digit. After 9 8 7 6 5 4, the next digit is 3.",
+          "explanation_hi": "श्रृंखला को इस तरह बांटें: (9, 1), (98, 2), (987, 3), (9876, 4), (98765, 5), (987654, 6), (9876543, 7)। हर बार 9 से घटते क्रम में एक अंक और जुड़ रहा है। इसलिए 9 8 7 6 5 4 के बाद अगला अंक 3 होगा।",
+          "exam_name": "IBPS RRBs Office Assistant CWE",
+          "exam_year": "2012",
+          "exam_date": "09.09.2012",
+          "shift": "Not mentioned",
+          "series_type": "Number",
+          "question_type": "Next Term",
+          "difficulty": "Basic",
+          "source_page": 2
+        },
+        {
+          "id": "series_s2_q2",
+          "question_en": "How many 7's are there in the number series which are followed by 2 or 3 or 4 or 5? 7 3 7 2 7 4 7 5 7 5 7 2 0 7 0 7 2 7 3 7 4 7 5 7 6 7 7 7 8 7 4 7 2 7 3 7 3 7 5 7 6 7 7 7 8 7 9 7 7 7 2 7 3",
+          "question_hi": "निम्नलिखित संख्या श्रृंखला में कितने '7' हैं जिनके बाद 2 या 3 या 4 या 5 आता है? 7 3 7 2 7 4 7 5 7 5 7 2 0 7 0 7 2 7 3 7 4 7 5 7 6 7 7 7 8 7 4 7 2 7 3 7 3 7 5 7 6 7 7 7 8 7 9 7 7 7 2 7 3",
+          "options": {
+            "A": {
+              "en": "12",
+              "hi": "12"
+            },
+            "B": {
+              "en": "10",
+              "hi": "10"
+            },
+            "C": {
+              "en": "18",
+              "hi": "18"
+            },
+            "D": {
+              "en": "17",
+              "hi": "17"
+            }
+          },
+          "correct_option": "D",
+          "explanation_en": "Count all pairs of 72, 73, 74, or 75 in the sequence: 73, 72, 74, 75, 75, 72 (6), then 72, 73, 74, 75 (4), then 74, 72, 73, 73, 75 (5), and finally 72, 73 (2). Total = 6 + 4 + 5 + 2 = 17.",
+          "explanation_hi": "श्रृंखला में 72, 73, 74 या 75 के जोड़े गिनें: पहले भाग में 6 (73, 72, 74, 75, 75, 72), दूसरे भाग में 4 (72, 73, 74, 75), तीसरे भाग में 5 (74, 72, 73, 73, 75) और अंत में 2 (72, 73)। कुल = 6 + 4 + 5 + 2 = 17।",
+          "exam_name": "GIC Assistant Exam",
+          "exam_year": "2013",
+          "exam_date": "14.07.2013",
+          "shift": "1st Sitting",
+          "series_type": "Number",
+          "question_type": "Condition-based Counting",
+          "difficulty": "Medium",
+          "source_page": 2
+        },
+        {
+          "id": "series_s2_q3",
+          "question_en": "Study the following series: 3 A 9 C F 4 3 2 M 8 P Q 7 2 R 1 S 9 5 N 4 H 9 B 4 9 6 P A 5. How many letters are there in the series each of which is immediately preceded by an odd number and immediately followed by an even number?",
+          "question_hi": "निम्नलिखित श्रृंखला का अध्ययन करें: 3 A 9 C F 4 3 2 M 8 P Q 7 2 R 1 S 9 5 N 4 H 9 B 4 9 6 P A 5। श्रृंखला में ऐसे कितने अक्षर हैं जिनमें से प्रत्येक के ठीक पहले एक विषम संख्या और ठीक बाद में एक सम संख्या है?",
+          "options": {
+            "A": {
+              "en": "Three",
+              "hi": "तीन"
+            },
+            "B": {
+              "en": "One",
+              "hi": "एक"
+            },
+            "C": {
+              "en": "None",
+              "hi": "कोई नहीं"
+            },
+            "D": {
+              "en": "Two",
+              "hi": "दो"
+            }
+          },
+          "correct_option": "D",
+          "explanation_en": "We need the pattern [Odd Number - Letter - Even Number]. Scanning the series gives only two matches: 5 N 4 and 9 B 4. Hence, the answer is Two.",
+          "explanation_hi": "हमें [विषम संख्या - अक्षर - सम संख्या] का पैटर्न चाहिए। पूरी श्रृंखला देखने पर केवल दो समूह मिलते हैं: 5 N 4 और 9 B 4। इसलिए उत्तर दो होगा।",
+          "exam_name": "IBPS RRB Clerk Pre",
+          "exam_year": "2020",
+          "exam_date": "Not mentioned",
+          "shift": "Not mentioned",
+          "series_type": "Alphanumeric",
+          "question_type": "Condition-based Counting",
+          "difficulty": "Medium",
+          "source_page": 5
+        },
+        {
+          "id": "series_s2_q4",
+          "question_en": "Study the following number sequence: 9 3 2 4 5 7 9 5 8 1 5 0 6 4 2 9 8 2 6 3 5 9 8 2 1 5 4 3 2 1. If all the odd numbers are dropped from the series, which number will be eighth to the left of eleventh number from the left end?",
+          "question_hi": "निम्नलिखित संख्या श्रृंखला का अध्ययन करें: 9 3 2 4 5 7 9 5 8 1 5 0 6 4 2 9 8 2 6 3 5 9 8 2 1 5 4 3 2 1। यदि सभी विषम संख्याओं को श्रृंखला से हटा दिया जाता है, तो कौन-सी संख्या बाएं सिरे से ग्यारहवीं संख्या के बाएं से आठवीं होगी?",
+          "options": {
+            "A": {
+              "en": "2",
+              "hi": "2"
+            },
+            "B": {
+              "en": "8",
+              "hi": "8"
+            },
+            "C": {
+              "en": "6",
+              "hi": "6"
+            },
+            "D": {
+              "en": "4",
+              "hi": "4"
+            }
+          },
+          "correct_option": "B",
+          "explanation_en": "Step 1: 8th to the left of 11th from left = (11 - 8) = 3rd from the left end. Step 2: Dropping all odd digits leaves even digits: 2, 4, 8, 0, 6, 4, 2, 8, 2, 6, 8, 2, 4, 2. The 3rd number from left is 8.",
+          "explanation_hi": "चरण 1: बाएं से 11वीं संख्या के बाएं 8वीं = (11 - 8) = बाएं से तीसरी संख्या। चरण 2: सभी विषम अंक हटाने पर बचे अंक: 2, 4, 8, 0, 6, 4, 2, 8, 2, 6, 8, 2, 4, 2। बाएं से तीसरा अंक 8 है।",
+          "exam_name": "IBPS RRB Clerk Prelims",
+          "exam_year": "2017",
+          "exam_date": "Not mentioned",
+          "shift": "Not mentioned",
+          "series_type": "Number",
+          "question_type": "Element Deletion & Position",
+          "difficulty": "Medium",
+          "source_page": 6
+        },
+        {
+          "id": "series_s2_q5",
+          "question_en": "Study the following arrangement: 1 5 8 4 2 1 5 2 3 4 5 6 7 8 9 5 1 4 1 5 6 8 7 4. If all the even digits are deleted from the above arrangement, which of the following will be tenth from the right end of the arrangement?",
+          "question_hi": "निम्नलिखित व्यवस्था का अध्ययन करें: 1 5 8 4 2 1 5 2 3 4 5 6 7 8 9 5 1 4 1 5 6 8 7 4। यदि उपरोक्त व्यवस्था में से सभी सम अंकों को निकाल दिया जाए तो निम्नलिखित में से कौन-सा दाएं छोर से दसवां होगा?",
+          "options": {
+            "A": {
+              "en": "5",
+              "hi": "5"
+            },
+            "B": {
+              "en": "3",
+              "hi": "3"
+            },
+            "C": {
+              "en": "1",
+              "hi": "1"
+            },
+            "D": {
+              "en": "7",
+              "hi": "7"
+            }
+          },
+          "correct_option": "A",
+          "explanation_en": "Deleting all even digits (2, 4, 6, 8) leaves: 1 5 1 5 3 5 7 9 5 1 1 5 7 (13 digits). Counting 10th from the right end gives 5.",
+          "explanation_hi": "सभी सम अंक (2, 4, 6, 8) हटाने पर शेष व्यवस्था: 1 5 1 5 3 5 7 9 5 1 1 5 7। दाएं छोर से 10वां अंक गिनने पर 5 प्राप्त होता है।",
+          "exam_name": "IBPS RRBs Office Assistant Online Exam",
+          "exam_year": "2013",
+          "exam_date": "29.09.2013",
+          "shift": "Not mentioned",
+          "series_type": "Number",
+          "question_type": "Element Deletion & Position",
+          "difficulty": "Medium",
+          "source_page": 8
+        },
+        {
+          "id": "series_s2_q6",
+          "question_en": "Following question is based on the five three-digit numbers: 563 218 732 491 929. If the third digit of the highest number is divided by the first digit of the lowest number, then what will be the resultant?",
+          "question_hi": "निम्नलिखित प्रश्न नीचे दी गई पांच तीन-अंकीय संख्याओं पर आधारित है: 563 218 732 491 929। यदि सबसे बड़ी संख्या का तीसरा अंक, सबसे छोटी संख्या के पहले अंक से विभाजित किया जाता है, तो परिणाम क्या होगा?",
+          "options": {
+            "A": {
+              "en": "4",
+              "hi": "4"
+            },
+            "B": {
+              "en": "6",
+              "hi": "6"
+            },
+            "C": {
+              "en": "4.5",
+              "hi": "4.5"
+            },
+            "D": {
+              "en": "5",
+              "hi": "5"
+            }
+          },
+          "correct_option": "C",
+          "explanation_en": "Highest number = 929, its 3rd digit = 9. Lowest number = 218, its 1st digit = 2. Resultant = 9 / 2 = 4.5.",
+          "explanation_hi": "सबसे बड़ी संख्या = 929, इसका तीसरा अंक = 9। सबसे छोटी संख्या = 218, इसका पहला अंक = 2। भाग देने पर परिणाम = 9 / 2 = 4.5।",
+          "exam_name": "SBI Clerk Prelims",
+          "exam_year": "2018",
+          "exam_date": "Not mentioned",
+          "shift": "Not mentioned",
+          "series_type": "Number",
+          "question_type": "Pair/Group-based Operations",
+          "difficulty": "Basic",
+          "source_page": 21
+        },
+        {
+          "id": "series_s2_q7",
+          "question_en": "Following question is based on the five three-digit numbers: 753 481 647 374 298. If all the numbers are arranged in ascending order from left to right, which of the following will be the sum of all the three digits of the number which is exactly in the middle of the new arrangement?",
+          "question_hi": "निम्नलिखित प्रश्न नीचे दी गई तीन अंकों की पांच संख्याओं पर आधारित है: 753 481 647 374 298। यदि सभी संख्याओं को बाएं से दाएं आरोही क्रम में व्यवस्थित किया जाता है, तो नई व्यवस्था के ठीक मध्य में आने वाली संख्या के सभी तीन अंकों का योग क्या होगा?",
+          "options": {
+            "A": {
+              "en": "17",
+              "hi": "17"
+            },
+            "B": {
+              "en": "15",
+              "hi": "15"
+            },
+            "C": {
+              "en": "14",
+              "hi": "14"
+            },
+            "D": {
+              "en": "13",
+              "hi": "13"
+            }
+          },
+          "correct_option": "D",
+          "explanation_en": "Arranging in ascending order: 298, 374, 481, 647, 753. The middle number is 481. Sum of its digits = 4 + 8 + 1 = 13.",
+          "explanation_hi": "संख्याओं को आरोही (बढ़ते) क्रम में लिखने पर: 298, 374, 481, 647, 753। ठीक बीच की संख्या 481 है। इसके अंकों का योग = 4 + 8 + 1 = 13।",
+          "exam_name": "RBI Assistant Prelims",
+          "exam_year": "2017",
+          "exam_date": "Not mentioned",
+          "shift": "Not mentioned",
+          "series_type": "Number",
+          "question_type": "Pair/Group-based Operations",
+          "difficulty": "Basic",
+          "source_page": 22
+        },
+        {
+          "id": "series_s2_q8",
+          "question_en": "Following question is based on the five three-digit numbers: 753 481 647 374 298. What will be the resultant if the third digit of the lowest number is multiplied with the second digit of the highest number?",
+          "question_hi": "निम्नलिखित प्रश्न नीचे दी गई तीन अंकों की पांच संख्याओं पर आधारित है: 753 481 647 374 298। सबसे छोटी संख्या के तीसरे अंक तथा सबसे बड़ी संख्या के दूसरे अंक के गुणनफल का परिणाम क्या होगा?",
+          "options": {
+            "A": {
+              "en": "27",
+              "hi": "27"
+            },
+            "B": {
+              "en": "40",
+              "hi": "40"
+            },
+            "C": {
+              "en": "20",
+              "hi": "20"
+            },
+            "D": {
+              "en": "45",
+              "hi": "45"
+            }
+          },
+          "correct_option": "B",
+          "explanation_en": "Lowest number = 298, its 3rd digit = 8. Highest number = 753, its 2nd digit = 5. Product = 8 x 5 = 40.",
+          "explanation_hi": "सबसे छोटी संख्या = 298, इसका तीसरा अंक = 8। सबसे बड़ी संख्या = 753, इसका दूसरा अंक = 5। गुणनफल = 8 x 5 = 40।",
+          "exam_name": "RBI Assistant Prelims",
+          "exam_year": "2017",
+          "exam_date": "Not mentioned",
+          "shift": "Not mentioned",
+          "series_type": "Number",
+          "question_type": "Pair/Group-based Operations",
+          "difficulty": "Basic",
+          "source_page": 22
+        },
+        {
+          "id": "series_s2_q9",
+          "question_en": "Following question is based on the five numbers: 834 427 563 649 975. What is the addition of the 3rd digit of the highest number and the 2nd digit of the lowest number?",
+          "question_hi": "निम्नलिखित प्रश्न नीचे दी गई पांच संख्याओं पर आधारित है: 834 427 563 649 975। सबसे बड़ी संख्या के तीसरे अंक तथा सबसे छोटी संख्या के दूसरे अंक का योग क्या होगा?",
+          "options": {
+            "A": {
+              "en": "7",
+              "hi": "7"
+            },
+            "B": {
+              "en": "6",
+              "hi": "6"
+            },
+            "C": {
+              "en": "3",
+              "hi": "3"
+            },
+            "D": {
+              "en": "4",
+              "hi": "4"
+            }
+          },
+          "correct_option": "A",
+          "explanation_en": "Highest number = 975, its 3rd digit = 5. Lowest number = 427, its 2nd digit = 2. Addition = 5 + 2 = 7.",
+          "explanation_hi": "सबसे बड़ी संख्या = 975, इसका तीसरा अंक = 5। सबसे छोटी संख्या = 427, इसका दूसरा अंक = 2। योग = 5 + 2 = 7।",
+          "exam_name": "IBPS Clerk Prelims",
+          "exam_year": "2017",
+          "exam_date": "Not mentioned",
+          "shift": "Not mentioned",
+          "series_type": "Number",
+          "question_type": "Pair/Group-based Operations",
+          "difficulty": "Basic",
+          "source_page": 23
+        },
+        {
+          "id": "series_s2_q10",
+          "question_en": "Study the following information: 2 # C D 6 % F I M K H 8 © @ T U V 4 € 2 7 8 $ H O K W 5 Y 4 ¥ Y A P @. Which of the following is the ninth to the right of the twenty-third element from the right end of the above arrangement?",
+          "question_hi": "निम्नलिखित जानकारी का अध्ययन करें: 2 # C D 6 % F I M K H 8 © @ T U V 4 € 2 7 8 $ H O K W 5 Y 4 ¥ Y A P @। उपरोक्त व्यवस्था के दाएं ओर से तेईसवें तत्व के दाएं ओर नौवां कौन सा है?",
+          "options": {
+            "A": {
+              "en": "8",
+              "hi": "8"
+            },
+            "B": {
+              "en": "@",
+              "hi": "@"
+            },
+            "C": {
+              "en": "©",
+              "hi": "©"
+            },
+            "D": {
+              "en": "4",
+              "hi": "4"
+            }
+          },
+          "correct_option": "A",
+          "explanation_en": "For Right-Right, subtract positions: 23 - 9 = 14th element from the right end. Counting from right: @(1), P(2), A(3), Y(4), ¥(5), 4(6), Y(7), 5(8), W(9), K(10), O(11), H(12), $(13), 8(14). The 14th element is 8.",
+          "explanation_hi": "दोनों दिशाएं दाएं होने पर घटाते हैं: 23 - 9 = दाएं छोर से 14वां तत्व। दाएं से गिनने पर (@, P, A, Y, ¥, 4, Y, 5, W, K, O, H, $, 8) 14वां तत्व 8 है।",
+          "exam_name": "SBI Clerk Prelims",
+          "exam_year": "2021",
+          "exam_date": "Not mentioned",
+          "shift": "Not mentioned",
+          "series_type": "Mixed",
+          "question_type": "Position-based",
+          "difficulty": "Medium",
+          "source_page": 29
+        }
+      ]
+    },
+    {
+      "set_number": 3,
+      "difficulty_level": "Medium",
+      "questions": [
+        {
+          "id": "series_s3_q1",
+          "question_en": "How many 9's are there in the number series which are followed by 2 or 3 or 4 or 5? 9 3 9 2 9 4 9 5 9 5 9 2 0 9 0 9 2 9 3 9 4 9 5 9 6 9 9 9 8 9 4 9 2 9 3 9 4 9 5 9 6 9 9 9 8 9 9 9 9 9 2 9 3",
+          "question_hi": "निम्नलिखित संख्या श्रृंखला में कितने '9' हैं, जिनके बाद 2 या 3 या 4 या 5 आता है? 9 3 9 2 9 4 9 5 9 5 9 2 0 9 0 9 2 9 3 9 4 9 5 9 6 9 9 9 8 9 4 9 2 9 3 9 4 9 5 9 6 9 9 9 8 9 9 9 9 9 2 9 3",
+          "options": {
+            "A": {
+              "en": "12",
+              "hi": "12"
+            },
+            "B": {
+              "en": "10",
+              "hi": "10"
+            },
+            "C": {
+              "en": "17",
+              "hi": "17"
+            },
+            "D": {
+              "en": "16",
+              "hi": "16"
+            }
+          },
+          "correct_option": "C",
+          "explanation_en": "Count all occurrences of 92, 93, 94, or 95: 93, 92, 94, 95, 95, 92 (6) + 92, 93, 94, 95 (4) + 94, 92, 93, 94, 95 (5) + 92, 93 (2). Total = 6 + 4 + 5 + 2 = 17.",
+          "explanation_hi": "श्रृंखला में 92, 93, 94 या 95 के जोड़े गिनें: 93, 92, 94, 95, 95, 92 (6) + 92, 93, 94, 95 (4) + 94, 92, 93, 94, 95 (5) + 92, 93 (2)। कुल = 17।",
+          "exam_name": "GIC Assistant Exam",
+          "exam_year": "2013",
+          "exam_date": "14.07.2013",
+          "shift": "2nd Sitting",
+          "series_type": "Number",
+          "question_type": "Condition-based Counting",
+          "difficulty": "Medium",
+          "source_page": 2
+        },
+        {
+          "id": "series_s3_q2",
+          "question_en": "Study the following series: 3 A 9 C F 4 3 2 M 8 P Q 7 2 R 1 S 9 5 N 4 H 9 B 4 9 6 P A 5. If all odd numbers are dropped from the series, then which of the following elements is eighth from the right end?",
+          "question_hi": "निम्नलिखित श्रृंखला का अध्ययन करें: 3 A 9 C F 4 3 2 M 8 P Q 7 2 R 1 S 9 5 N 4 H 9 B 4 9 6 P A 5। यदि श्रृंखला से सभी विषम संख्याओं को हटा दिया जाए, तो निम्नलिखित में से कौन सा तत्व दाएं छोर से आठवें स्थान पर होगा?",
+          "options": {
+            "A": {
+              "en": "4",
+              "hi": "4"
+            },
+            "B": {
+              "en": "R",
+              "hi": "R"
+            },
+            "C": {
+              "en": "S",
+              "hi": "S"
+            },
+            "D": {
+              "en": "N",
+              "hi": "N"
+            }
+          },
+          "correct_option": "D",
+          "explanation_en": "Dropping all odd numbers (1, 3, 5, 7, 9) from the right end leaves: ... N 4 H B 4 6 P A. Counting from the right: A(1), P(2), 6(3), 4(4), B(5), H(6), 4(7), N(8). The 8th element is N.",
+          "explanation_hi": "सभी विषम संख्याएं (1, 3, 5, 7, 9) हटाने पर दाईं ओर से तत्व बचते हैं: ... N 4 H B 4 6 P A। दाएं से गिनने पर 8वां तत्व N है।",
+          "exam_name": "IBPS RRB Clerk Pre",
+          "exam_year": "2020",
+          "exam_date": "Not mentioned",
+          "shift": "Not mentioned",
+          "series_type": "Alphanumeric",
+          "question_type": "Element Deletion & Position",
+          "difficulty": "Medium",
+          "source_page": 6
+        },
+        {
+          "id": "series_s3_q3",
+          "question_en": "Study the following number sequence: 9 3 2 4 5 7 9 5 8 1 5 0 6 4 2 9 8 2 6 3 5 9 8 2 1 5 4 3 2 1. How many odd numbers are there in the numeric series which are immediately preceded by a number, which is a whole square?",
+          "question_hi": "निम्नलिखित संख्या श्रृंखला का अध्ययन करें: 9 3 2 4 5 7 9 5 8 1 5 0 6 4 2 9 8 2 6 3 5 9 8 2 1 5 4 3 2 1। संख्या श्रृंखला में ऐसी कितनी विषम संख्याएं हैं जिनके ठीक पहले एक संख्या है, जो कि पूर्ण वर्ग है?",
+          "options": {
+            "A": {
+              "en": "One",
+              "hi": "एक"
+            },
+            "B": {
+              "en": "Two",
+              "hi": "दो"
+            },
+            "C": {
+              "en": "Three",
+              "hi": "तीन"
+            },
+            "D": {
+              "en": "More than three",
+              "hi": "तीन से अधिक"
+            }
+          },
+          "correct_option": "D",
+          "explanation_en": "Single-digit whole squares are 1, 4, and 9. Look for [1/4/9 followed by an odd digit]: 93, 45, 95, 15, 15, 43. There are 6 such odd numbers, which is more than three.",
+          "explanation_hi": "एक अंक वाले पूर्ण वर्ग 1, 4 और 9 हैं। श्रृंखला में [पूर्ण वर्ग + विषम अंक] के जोड़े हैं: 93, 45, 95, 15, 15, 43। कुल 6 ऐसी संख्याएं हैं, यानी तीन से अधिक।",
+          "exam_name": "IBPS RRB Clerk Prelims",
+          "exam_year": "2017",
+          "exam_date": "Not mentioned",
+          "shift": "Not mentioned",
+          "series_type": "Number",
+          "question_type": "Condition-based Counting",
+          "difficulty": "Medium",
+          "source_page": 6
+        },
+        {
+          "id": "series_s3_q4",
+          "question_en": "Study the following sequence: A @ 3 4 % E N M $ 8 6 & L D S # 9 8 6 Q Y Z 1 7 % R O G @ 2 I B 2 U &. If all the symbols are dropped from the series, which element will be twelfth from the right end?",
+          "question_hi": "निम्नलिखित व्यवस्था का अध्ययन करें: A @ 3 4 % E N M $ 8 6 & L D S # 9 8 6 Q Y Z 1 7 % R O G @ 2 I B 2 U &। यदि दी गई व्यवस्था में से सभी प्रतीकों को हटा दिया जाए, तो दाएं छोर से बारहवें स्थान पर कौन-सा तत्व होगा?",
+          "options": {
+            "A": {
+              "en": "9",
+              "hi": "9"
+            },
+            "B": {
+              "en": "Q",
+              "hi": "Q"
+            },
+            "C": {
+              "en": "R",
+              "hi": "R"
+            },
+            "D": {
+              "en": "Y",
+              "hi": "Y"
+            }
+          },
+          "correct_option": "D",
+          "explanation_en": "Ignoring all symbols (@, %, $, &, #), count 12 elements from the right end: U(1), 2(2), B(3), I(4), 2(5), G(6), O(7), R(8), 7(9), 1(10), Z(11), Y(12). Hence, Y is the 12th element.",
+          "explanation_hi": "सभी प्रतीक (@, %, $, &, #) हटाकर दाईं ओर से 12 तत्व गिनें: U(1), 2(2), B(3), I(4), 2(5), G(6), O(7), R(8), 7(9), 1(10), Z(11), Y(12)। इसलिए 12वां तत्व Y होगा।",
+          "exam_name": "SBI Clerk Pre",
+          "exam_year": "2019",
+          "exam_date": "Not mentioned",
+          "shift": "Not mentioned",
+          "series_type": "Mixed",
+          "question_type": "Element Deletion & Position",
+          "difficulty": "Medium",
+          "source_page": 20
+        },
+        {
+          "id": "series_s3_q5",
+          "question_en": "Study the following sequence: A @ 3 4 % E N M $ 8 6 & L D S # 9 8 6 Q Y Z 1 7 % R O G @ 2 I B 2 U &. How many such numbers are there in the given series which are immediately preceded by a symbol and immediately followed by a letter?",
+          "question_hi": "निम्नलिखित व्यवस्था का अध्ययन करें: A @ 3 4 % E N M $ 8 6 & L D S # 9 8 6 Q Y Z 1 7 % R O G @ 2 I B 2 U &। ऊपर दी गई व्यवस्था में ऐसी कितनी संख्याएं हैं जिनमें से प्रत्येक के तुरंत पहले एक प्रतीक तथा तुरंत बाद एक अक्षर है?",
+          "options": {
+            "A": {
+              "en": "None",
+              "hi": "कोई नहीं"
+            },
+            "B": {
+              "en": "One",
+              "hi": "एक"
+            },
+            "C": {
+              "en": "Two",
+              "hi": "दो"
+            },
+            "D": {
+              "en": "Three",
+              "hi": "तीन"
+            }
+          },
+          "correct_option": "B",
+          "explanation_en": "Check the pattern [Symbol - Number - Letter]. Looking after each symbol: @34 (no), $86 (no), #98 (no), @2I (yes). Only one such number exists (@2I).",
+          "explanation_hi": "[प्रतीक - संख्या - अक्षर] का पैटर्न देखें। हर प्रतीक के बाद जांचने पर: @34 (नहीं), $86 (नहीं), #98 (नहीं), @2I (हां)। अतः केवल एक ऐसी संख्या है।",
+          "exam_name": "SBI Clerk Pre",
+          "exam_year": "2019",
+          "exam_date": "Not mentioned",
+          "shift": "Not mentioned",
+          "series_type": "Mixed",
+          "question_type": "Condition-based Counting",
+          "difficulty": "Medium",
+          "source_page": 20
+        },
+        {
+          "id": "series_s3_q6",
+          "question_en": "Following question is based on the five three-digit numbers: 563 218 732 491 929. How many numbers will be there in the given series in which addition of first and third digit is greater than second digit?",
+          "question_hi": "निम्नलिखित प्रश्न नीचे दी गई पांच तीन-अंकीय संख्याओं पर आधारित है: 563 218 732 491 929। दी गई श्रृंखला में ऐसी कितनी संख्याएं हैं, जिनमें पहले और तीसरे अंक का योग दूसरे अंक से अधिक है?",
+          "options": {
+            "A": {
+              "en": "One",
+              "hi": "एक"
+            },
+            "B": {
+              "en": "Two",
+              "hi": "दो"
+            },
+            "C": {
+              "en": "Three",
+              "hi": "तीन"
+            },
+            "D": {
+              "en": "Four",
+              "hi": "चार"
+            }
+          },
+          "correct_option": "D",
+          "explanation_en": "Check (1st + 3rd) > 2nd for each number: 563 -> 5+3=8 > 6 (Yes); 218 -> 2+8=10 > 1 (Yes); 732 -> 7+2=9 > 3 (Yes); 491 -> 4+1=5 < 9 (No); 929 -> 9+9=18 > 2 (Yes). Total = 4.",
+          "explanation_hi": "हर संख्या के लिए (पहला + तीसरा अंक) > दूसरा अंक जांचें: 563 (8>6 हां), 218 (10>1 हां), 732 (9>3 हां), 491 (5<9 नहीं), 929 (18>2 हां)। कुल 4 संख्याएं हैं।",
+          "exam_name": "SBI Clerk Prelims",
+          "exam_year": "2018",
+          "exam_date": "Not mentioned",
+          "shift": "Not mentioned",
+          "series_type": "Number",
+          "question_type": "Pair/Group-based Operations",
+          "difficulty": "Medium",
+          "source_page": 21
+        },
+        {
+          "id": "series_s3_q7",
+          "question_en": "Following question is based on the five three-digit numbers: 753 481 647 374 298. If the positions of the second and the third digits of each of the numbers are interchanged, how many even numbers will be formed?",
+          "question_hi": "निम्नलिखित प्रश्न नीचे दी गई तीन अंकों की पांच संख्याओं पर आधारित है: 753 481 647 374 298। यदि प्रत्येक संख्या के दूसरे और तीसरे अंक के स्थानों को आपस में बदल दिया जाए, तो इस प्रकार कितनी सम संख्याएं प्राप्त होंगी?",
+          "options": {
+            "A": {
+              "en": "None",
+              "hi": "कोई नहीं"
+            },
+            "B": {
+              "en": "One",
+              "hi": "एक"
+            },
+            "C": {
+              "en": "Two",
+              "hi": "दो"
+            },
+            "D": {
+              "en": "Three",
+              "hi": "तीन"
+            }
+          },
+          "correct_option": "C",
+          "explanation_en": "Interchanging the 2nd and 3rd digits gives: 735, 418, 674, 347, 289. A number is even if its last digit is even. Here 418 and 674 are even. Total = Two.",
+          "explanation_hi": "दूसरे और तीसरे अंक को आपस में बदलने पर संख्याएं बनती हैं: 735, 418, 674, 347, 289। इनमें से 418 और 674 सम संख्याएं हैं। अतः कुल दो सम संख्याएं बनेंगी।",
+          "exam_name": "RBI Assistant Prelims",
+          "exam_year": "2017",
+          "exam_date": "Not mentioned",
+          "shift": "Not mentioned",
+          "series_type": "Number",
+          "question_type": "Pair/Group-based Operations",
+          "difficulty": "Medium",
+          "source_page": 22
+        },
+        {
+          "id": "series_s3_q8",
+          "question_en": "Following question is based on the five three-digit numbers: 753 481 647 374 298. If two is added to the first digit of each of the numbers, how many numbers thus formed will be divisible by three?",
+          "question_hi": "निम्नलिखित प्रश्न नीचे दी गई तीन अंकों की पांच संख्याओं पर आधारित है: 753 481 647 374 298। यदि प्रत्येक संख्या के पहले अंक में दो जोड़ दिया जाए, तो इस प्रकार बनी कितनी संख्याएं 3 से भाज्य होंगी?",
+          "options": {
+            "A": {
+              "en": "None",
+              "hi": "कोई नहीं"
+            },
+            "B": {
+              "en": "One",
+              "hi": "एक"
+            },
+            "C": {
+              "en": "Two",
+              "hi": "दो"
+            },
+            "D": {
+              "en": "Three",
+              "hi": "तीन"
+            }
+          },
+          "correct_option": "C",
+          "explanation_en": "Adding 2 to the first digit gives: 953, 681, 847, 574, 498. Check sum of digits for divisibility by 3: 953 (17, No), 681 (15, Yes), 847 (19, No), 574 (16, No), 498 (21, Yes). Total = Two.",
+          "explanation_hi": "पहले अंक में 2 जोड़ने पर संख्याएं बनती हैं: 953, 681, 847, 574, 498। 3 से भाज्यता के लिए अंकों का योग जांचें: 681 (6+8+1=15, हां) और 498 (4+9+8=21, हां)। अतः दो संख्याएं 3 से भाज्य हैं।",
+          "exam_name": "RBI Assistant Prelims",
+          "exam_year": "2017",
+          "exam_date": "Not mentioned",
+          "shift": "Not mentioned",
+          "series_type": "Number",
+          "question_type": "Pair/Group-based Operations",
+          "difficulty": "Medium",
+          "source_page": 22
+        },
+        {
+          "id": "series_s3_q9",
+          "question_en": "Study the following arrangement: B 5 R 1 @ E K 4 F 7 D A M 2 P 3 % 9 H I W 8 * 6 U J $ V Q #. Which of the following is exactly in the middle between D and U in the above arrangement?",
+          "question_hi": "निम्नलिखित व्यवस्था का अध्ययन करें: B 5 R 1 @ E K 4 F 7 D A M 2 P 3 % 9 H I W 8 * 6 U J $ V Q #। उपर्युक्त व्यवस्था में D और U के ठीक मध्य में कौन है?",
+          "options": {
+            "A": {
+              "en": "%",
+              "hi": "%"
+            },
+            "B": {
+              "en": "H",
+              "hi": "H"
+            },
+            "C": {
+              "en": "9",
+              "hi": "9"
+            },
+            "D": {
+              "en": "3",
+              "hi": "3"
+            }
+          },
+          "correct_option": "C",
+          "explanation_en": "Elements between D and U are: A, M, 2, P, 3, %, 9, H, I, W, 8, *, 6 (total 13 elements). The exact middle is the 7th element, which is 9.",
+          "explanation_hi": "D और U के बीच कुल 13 तत्व हैं: A, M, 2, P, 3, %, 9, H, I, W, 8, *, 6। ठीक बीच में 7वां तत्व होगा, जो कि 9 है।",
+          "exam_name": "SBI Clerk Prelims",
+          "exam_year": "2018",
+          "exam_date": "Not mentioned",
+          "shift": "Not mentioned",
+          "series_type": "Mixed",
+          "question_type": "Midway Element",
+          "difficulty": "Medium",
+          "source_page": 30
+        },
+        {
+          "id": "series_s3_q10",
+          "question_en": "Study the following arrangement: M 7 £ 8 L P @ ? 6 N B T Y 3 2 = E $ 4 9 © G H 5. If all the symbols are deleted from the arrangement, then which of the following will be fourth to the left of the 17th element from the left end?",
+          "question_hi": "निम्नलिखित व्यवस्था का अध्ययन करें: M 7 £ 8 L P @ ? 6 N B T Y 3 2 = E $ 4 9 © G H 5। यदि व्यवस्था में से सभी प्रतीकों को हटा दिया जाए, तो निम्नलिखित में से कौन सा बाएं छोर से 17वें तत्व के बाएं से चौथा होगा?",
+          "options": {
+            "A": {
+              "en": "9",
+              "hi": "9"
+            },
+            "B": {
+              "en": "E",
+              "hi": "E"
+            },
+            "C": {
+              "en": "Y",
+              "hi": "Y"
+            },
+            "D": {
+              "en": "2",
+              "hi": "2"
+            }
+          },
+          "correct_option": "B",
+          "explanation_en": "Step 1: 4th to the left of 17th from left = (17 - 4) = 13th from left. Step 2: Removing all symbols leaves: M 7 8 L P 6 N B T Y 3 2 E 4 9 G H 5. The 13th element from left is E.",
+          "explanation_hi": "चरण 1: बाएं से 17वें के बाएं चौथा = (17 - 4) = बाएं से 13वां तत्व। चरण 2: सभी प्रतीक हटाने पर शेष क्रम: M 7 8 L P 6 N B T Y 3 2 E 4 9 G H 5। बाएं से 13वां तत्व E है।",
+          "exam_name": "SBI Clerk Prelims",
+          "exam_year": "2016",
+          "exam_date": "Not mentioned",
+          "shift": "Not mentioned",
+          "series_type": "Mixed",
+          "question_type": "Element Deletion & Position",
+          "difficulty": "Medium",
+          "source_page": 32
+        }
+      ]
+    },
+    {
+      "set_number": 4,
+      "difficulty_level": "Medium",
+      "questions": [
+        {
+          "id": "series_s4_q1",
+          "question_en": "Study the following series: 2 5 8 3 2 7 3 9 5 6 4 3 8 7 1 3 2 5 6 7 1 2 4 8 7 5 6 2 4 7 8 6 2. How many numbers are there in the given series which are immediately preceded by an even number and immediately followed by an odd number?",
+          "question_hi": "निम्नलिखित श्रृंखला का अध्ययन करें: 2 5 8 3 2 7 3 9 5 6 4 3 8 7 1 3 2 5 6 7 1 2 4 8 7 5 6 2 4 7 8 6 2। दी गई श्रृंखला में ऐसी कितनी संख्याएं हैं, जिनके ठीक पहले एक सम संख्या और ठीक बाद में एक विषम संख्या है?",
+          "options": {
+            "A": {
+              "en": "Less than five",
+              "hi": "पांच से कम"
+            },
+            "B": {
+              "en": "Five",
+              "hi": "पांच"
+            },
+            "C": {
+              "en": "Six",
+              "hi": "छह"
+            },
+            "D": {
+              "en": "More than six",
+              "hi": "छह से अधिक"
+            }
+          },
+          "correct_option": "D",
+          "explanation_en": "Look for the pattern [Even - Any Digit - Odd]: 273 (7), 643 (4), 871 (7), 671 (7), 487 (8), 875 (7), 247 (4). There are 7 such numbers, which is more than six.",
+          "explanation_hi": "[सम संख्या - कोई अंक - विषम संख्या] का पैटर्न ढूंढें: 273, 643, 871, 671, 487, 875, 247। कुल 7 ऐसी संख्याएं हैं, यानी छह से अधिक।",
+          "exam_name": "IBPS Clerk Pre",
+          "exam_year": "2020",
+          "exam_date": "Not mentioned",
+          "shift": "Not mentioned",
+          "series_type": "Number",
+          "question_type": "Condition-based Counting",
+          "difficulty": "Medium",
+          "source_page": 5
+        },
+        {
+          "id": "series_s4_q2",
+          "question_en": "Study the following series: 2 5 8 3 2 7 3 9 5 6 4 3 8 7 1 3 2 5 6 7 1 2 4 8 7 5 6 2 4 7 8 6 2. Which of the following number is sixth to the right of the one which is eleventh to the left of the number which is eighth from the extreme right end of the series?",
+          "question_hi": "निम्नलिखित श्रृंखला का अध्ययन करें: 2 5 8 3 2 7 3 9 5 6 4 3 8 7 1 3 2 5 6 7 1 2 4 8 7 5 6 2 4 7 8 6 2। निम्नलिखित में से कौन-सी संख्या श्रृंखला में दाएं छोर से आठवीं संख्या के बाएं ग्यारहवीं संख्या के दाएं छठे स्थान पर होगी?",
+          "options": {
+            "A": {
+              "en": "1",
+              "hi": "1"
+            },
+            "B": {
+              "en": "3",
+              "hi": "3"
+            },
+            "C": {
+              "en": "7",
+              "hi": "7"
+            },
+            "D": {
+              "en": "2",
+              "hi": "2"
+            }
+          },
+          "correct_option": "A",
+          "explanation_en": "Start from the right end: 8th from right -> 11th to its left means 8 + 11 = 19th from right -> 6th to its right means 19 - 6 = 13th from right end. Counting 13 digits from right (2,6,8,7,4,2,6,5,7,8,4,2,1), the 13th digit is 1.",
+          "explanation_hi": "दाएं छोर से गिनें: दाएं से 8वें के बाएं 11वां = 8 + 11 = दाएं से 19वां। फिर उसके दाएं 6वां = 19 - 6 = दाएं से 13वां अंक। दाएं से 13वां अंक गिनने पर 1 मिलता है।",
+          "exam_name": "IBPS Clerk Pre",
+          "exam_year": "2020",
+          "exam_date": "Not mentioned",
+          "shift": "Not mentioned",
+          "series_type": "Number",
+          "question_type": "Position-based",
+          "difficulty": "Medium",
+          "source_page": 5
+        },
+        {
+          "id": "series_s4_q3",
+          "question_en": "Study the following number sequence: 9 3 2 4 5 7 9 5 8 1 5 0 6 4 2 9 8 2 6 3 5 9 8 2 1 5 4 3 2 1. How many total even numbers are immediately preceded by a 'whole cube' or 'whole square' in the above sequence?",
+          "question_hi": "निम्नलिखित संख्या श्रृंखला का अध्ययन करें: 9 3 2 4 5 7 9 5 8 1 5 0 6 4 2 9 8 2 6 3 5 9 8 2 1 5 4 3 2 1। उपर्युक्त श्रृंखला में ऐसी कुल कितनी सम संख्याएं हैं, जिनके ठीक पहले एक पूर्ण घन या पूर्ण वर्ग है?",
+          "options": {
+            "A": {
+              "en": "Four",
+              "hi": "चार"
+            },
+            "B": {
+              "en": "Five",
+              "hi": "पांच"
+            },
+            "C": {
+              "en": "Three",
+              "hi": "तीन"
+            },
+            "D": {
+              "en": "Six",
+              "hi": "छह"
+            }
+          },
+          "correct_option": "B",
+          "explanation_en": "Single-digit whole cubes/squares are 1, 4, 8, and 9. Find even digits immediately preceded by 1, 4, 8, or 9: 42 (2), 98 (8), 82 (2), 98 (8), 82 (2). Total = Five.",
+          "explanation_hi": "एक अंक वाले पूर्ण वर्ग या पूर्ण घन 1, 4, 8 और 9 हैं। इनसे ठीक बाद आने वाली सम संख्याएं हैं: 42, 98, 82, 98, 82। कुल पांच ऐसी सम संख्याएं हैं।",
+          "exam_name": "IBPS RRB Clerk Prelims",
+          "exam_year": "2017",
+          "exam_date": "Not mentioned",
+          "shift": "Not mentioned",
+          "series_type": "Number",
+          "question_type": "Condition-based Counting",
+          "difficulty": "Medium",
+          "source_page": 6
+        },
+        {
+          "id": "series_s4_q4",
+          "question_en": "Based on the sequence: A @ 3 4 % E N M $ 8 6 & L D S # 9 8 6 Q Y Z 1 7 % R O G @ 2 I B 2 U &. Find the odd one out.",
+          "question_hi": "दी गई व्यवस्था के आधार पर: A @ 3 4 % E N M $ 8 6 & L D S # 9 8 6 Q Y Z 1 7 % R O G @ 2 I B 2 U &। असमान समूह का चयन करें।",
+          "options": {
+            "A": {
+              "en": "N 6 4",
+              "hi": "N 6 4"
+            },
+            "B": {
+              "en": "D 8 6",
+              "hi": "D 8 6"
+            },
+            "C": {
+              "en": "Y % 8",
+              "hi": "Y % 8"
+            },
+            "D": {
+              "en": "8 E L",
+              "hi": "8 E L"
+            }
+          },
+          "correct_option": "D",
+          "explanation_en": "In options A (N 6 4), B (D 8 6), and C (Y % 8), the first element is a letter followed by two non-letters (numbers/symbols). In option D (8 E L), the first element is a number followed by two letters. Hence, 8 E L is the odd one out.",
+          "explanation_hi": "विकल्प A (N 6 4), B (D 8 6) और C (Y % 8) में पहला तत्व अक्षर है और बाकी दो संख्या/प्रतीक हैं। जबकि विकल्प D (8 E L) में पहला तत्व संख्या है और बाद के दो अक्षर हैं। इसलिए 8 E L भिन्न है।",
+          "exam_name": "SBI Clerk Pre",
+          "exam_year": "2019",
+          "exam_date": "Not mentioned",
+          "shift": "Not mentioned",
+          "series_type": "Mixed",
+          "question_type": "Odd One Out",
+          "difficulty": "Medium",
+          "source_page": 21
+        },
+        {
+          "id": "series_s4_q5",
+          "question_en": "Following question is based on the five three-digit numbers: 563 218 732 491 929. If 2 is subtracted from the second digit of all odd numbers and 2 is added in the first digit of all even numbers, then which number is the lowest number after the arrangement?",
+          "question_hi": "निम्नलिखित प्रश्न नीचे दी गई पांच तीन-अंकीय संख्याओं पर आधारित है: 563 218 732 491 929। यदि सभी विषम संख्याओं के दूसरे अंक से 2 घटा दिया जाता है और सभी सम संख्याओं के पहले अंक में 2 जोड़ दिया जाता है, तो व्यवस्था के बाद कौन-सी संख्या सबसे छोटी संख्या होगी?",
+          "options": {
+            "A": {
+              "en": "218",
+              "hi": "218"
+            },
+            "B": {
+              "en": "732",
+              "hi": "732"
+            },
+            "C": {
+              "en": "491",
+              "hi": "491"
+            },
+            "D": {
+              "en": "929",
+              "hi": "929"
+            }
+          },
+          "correct_option": "A",
+          "explanation_en": "Apply the rules: 563 (odd) -> 543; 218 (even) -> 418; 732 (even) -> 932; 491 (odd) -> 471; 929 (odd) -> 909. The lowest new number is 418, which corresponds to the original number 218.",
+          "explanation_hi": "नियम लागू करने पर: 563 (विषम) -> 543; 218 (सम) -> 418; 732 (सम) -> 932; 491 (विषम) -> 471; 929 (विषम) -> 909। सबसे छोटी नई संख्या 418 है, जो मूल संख्या 218 से बनी है।",
+          "exam_name": "SBI Clerk Prelims",
+          "exam_year": "2018",
+          "exam_date": "Not mentioned",
+          "shift": "Not mentioned",
+          "series_type": "Number",
+          "question_type": "Pair/Group-based Operations",
+          "difficulty": "Medium",
+          "source_page": 21
+        },
+        {
+          "id": "series_s4_q6",
+          "question_en": "Following question is based on the five three-digit numbers: 519 328 746 495 837. If half of the second highest number is subtracted from the third highest number, what will be the value?",
+          "question_hi": "निम्नलिखित प्रश्न नीचे दी गई पांच तीन-अंकीय संख्याओं पर आधारित है: 519 328 746 495 837। यदि दूसरी सबसे बड़ी संख्या के आधे को तीसरी सबसे बड़ी संख्या से घटा दिया जाए तो मान क्या होगा?",
+          "options": {
+            "A": {
+              "en": "156",
+              "hi": "156"
+            },
+            "B": {
+              "en": "146",
+              "hi": "146"
+            },
+            "C": {
+              "en": "213",
+              "hi": "213"
+            },
+            "D": {
+              "en": "314",
+              "hi": "314"
+            }
+          },
+          "correct_option": "B",
+          "explanation_en": "Descending order: 837, 746, 519, 495, 328. Second highest = 746, its half = 746 / 2 = 373. Third highest = 519. Difference = 519 - 373 = 146.",
+          "explanation_hi": "घटते क्रम में संख्याएं: 837, 746, 519, 495, 328। दूसरी सबसे बड़ी संख्या = 746, इसका आधा = 373। तीसरी सबसे बड़ी संख्या = 519। अंतर = 519 - 373 = 146।",
+          "exam_name": "IBPS RRB Clerk Mains",
+          "exam_year": "2017",
+          "exam_date": "Not mentioned",
+          "shift": "Not mentioned",
+          "series_type": "Number",
+          "question_type": "Pair/Group-based Operations",
+          "difficulty": "Medium",
+          "source_page": 23
+        },
+        {
+          "id": "series_s4_q7",
+          "question_en": "Following question is based on the five three-digit numbers: 395 432 823 657 278. If '2' is subtracted from the third digit of every odd number and '1' is added to the second digit of every even number, in how many numbers will a digit appear twice?",
+          "question_hi": "निम्नलिखित प्रश्न पांच तीन-अंकीय संख्याओं पर आधारित है: 395 432 823 657 278। यदि प्रत्येक विषम संख्या के तीसरे अंक में से '2' घटा दिया जाए तथा प्रत्येक सम संख्या के दूसरे अंक में '1' जोड़ दिया जाए, तो कितनी संख्याओं में एक अंक दो बार आएगा?",
+          "options": {
+            "A": {
+              "en": "Two",
+              "hi": "दो"
+            },
+            "B": {
+              "en": "Three",
+              "hi": "तीन"
+            },
+            "C": {
+              "en": "Four",
+              "hi": "चार"
+            },
+            "D": {
+              "en": "One",
+              "hi": "एक"
+            }
+          },
+          "correct_option": "C",
+          "explanation_en": "Apply rules: 395 (odd) -> 393 (3 repeats); 432 (even) -> 442 (4 repeats); 823 (odd) -> 821 (no repeat); 657 (odd) -> 655 (5 repeats); 278 (even) -> 288 (8 repeats). In 4 numbers, a digit appears twice.",
+          "explanation_hi": "नियम लगाने पर: 395 -> 393 (3 दो बार), 432 -> 442 (4 दो बार), 823 -> 821 (कोई नहीं), 657 -> 655 (5 दो बार), 278 -> 288 (8 दो बार)। कुल 4 संख्याओं में एक अंक दो बार आता है।",
+          "exam_name": "IBPS Bank Clerk CWE-V (Pre)",
+          "exam_year": "2015",
+          "exam_date": "06.12.2015",
+          "shift": "2nd Sitting",
+          "series_type": "Number",
+          "question_type": "Pair/Group-based Operations",
+          "difficulty": "Advanced",
+          "source_page": 26
+        },
+        {
+          "id": "series_s4_q8",
+          "question_en": "Study the arrangement: S M P 6 3 * $ A 4 L N @ Z 5 # V U 7 E 8 B % T Y X G 2 I & 9 W. Three of the following four are alike in a certain way based on their positions in the above arrangement and so form a group. Which is the one that does not belong to that group?",
+          "question_hi": "निम्नलिखित व्यवस्था का अध्ययन करें: S M P 6 3 * $ A 4 L N @ Z 5 # V U 7 E 8 B % T Y X G 2 I & 9 W। उपरोक्त क्रम में उनके पदों के आधार पर निम्नलिखित चार में से तीन एक निश्चित तरीके से समान हैं और एक समूह बनाते हैं। वह कौन सा है जो उस समूह से संबंधित नहीं है?",
+          "options": {
+            "A": {
+              "en": "A4*",
+              "hi": "A4*"
+            },
+            "B": {
+              "en": "TBY",
+              "hi": "TBY"
+            },
+            "C": {
+              "en": "V5U",
+              "hi": "V5U"
+            },
+            "D": {
+              "en": "PS6",
+              "hi": "PS6"
+            }
+          },
+          "correct_option": "A",
+          "explanation_en": "Check positional jumps in the series: T (-2) -> B (+3) -> Y; V (-2) -> 5 (+3) -> U; P (-2) -> S (+3) -> 6. Only A4* follows A (+1) -> 4 (-3) -> *. Hence, A4* does not belong to the group.",
+          "explanation_hi": "श्रृंखला में स्थान का अंतर देखें: T (-2) B (+3) Y; V (-2) 5 (+3) U; P (-2) S (+3) 6। केवल A4* में A (+1) 4 (-3) * का अलग पैटर्न है। इसलिए A4* समूह से भिन्न है।",
+          "exam_name": "IBPS RRB Clerk Pre",
+          "exam_year": "2021",
+          "exam_date": "Not mentioned",
+          "shift": "Not mentioned",
+          "series_type": "Mixed",
+          "question_type": "Odd One Out",
+          "difficulty": "Advanced",
+          "source_page": 28
+        },
+        {
+          "id": "series_s4_q9",
+          "question_en": "Study the following arrangement: B 5 R 1 @ E K 4 F 7 D A M 2 P 3 % 9 H I W 8 * 6 U J $ V Q #. How many such symbols are there in the above arrangement each of which is immediately preceded by a number but not immediately followed by a consonant?",
+          "question_hi": "निम्नलिखित व्यवस्था का अध्ययन करें: B 5 R 1 @ E K 4 F 7 D A M 2 P 3 % 9 H I W 8 * 6 U J $ V Q #। उपर्युक्त व्यवस्था में ऐसे कितने प्रतीक हैं, जिनके ठीक पहले एक संख्या है, लेकिन ठीक बाद व्यंजन नहीं है?",
+          "options": {
+            "A": {
+              "en": "None",
+              "hi": "कोई नहीं"
+            },
+            "B": {
+              "en": "One",
+              "hi": "एक"
+            },
+            "C": {
+              "en": "Two",
+              "hi": "दो"
+            },
+            "D": {
+              "en": "Three",
+              "hi": "तीन"
+            }
+          },
+          "correct_option": "D",
+          "explanation_en": "Check every symbol for [Number - Symbol - Not a Consonant]: 1 @ E (E is vowel, Yes), 3 % 9 (9 is number, Yes), 8 * 6 (6 is number, Yes). Other symbols ($ and #) are preceded by letters. Total = Three.",
+          "explanation_hi": "[संख्या - प्रतीक - व्यंजन नहीं] का पैटर्न जांचें: 1 @ E (E स्वर है, हां), 3 % 9 (9 संख्या है, हां), 8 * 6 (6 संख्या है, हां)। बाकी प्रतीकों से पहले अक्षर हैं। कुल तीन प्रतीक ऐसे हैं।",
+          "exam_name": "SBI Clerk Prelims",
+          "exam_year": "2018",
+          "exam_date": "Not mentioned",
+          "shift": "Not mentioned",
+          "series_type": "Mixed",
+          "question_type": "Condition-based Counting",
+          "difficulty": "Advanced",
+          "source_page": 30
+        },
+        {
+          "id": "series_s4_q10",
+          "question_en": "Study the following sequence: K F 5 L S 2 $ Z * O M 1 N 3 G B I 9 D 6 Y 4 ~ J 7 E. Which of the following is exactly midway between the tenth element from the right and fifth element from the left end?",
+          "question_hi": "नीचे दी गई श्रृंखला का अध्ययन करें: K F 5 L S 2 $ Z * O M 1 N 3 G B I 9 D 6 Y 4 ~ J 7 E। निम्नलिखित में से कौन-सा तत्व दाएं छोर से दसवें तत्व और बाएं छोर से पांचवें तत्व के ठीक मध्य है?",
+          "options": {
+            "A": {
+              "en": "O",
+              "hi": "O"
+            },
+            "B": {
+              "en": "M",
+              "hi": "M"
+            },
+            "C": {
+              "en": "1",
+              "hi": "1"
+            },
+            "D": {
+              "en": "*",
+              "hi": "*"
+            }
+          },
+          "correct_option": "B",
+          "explanation_en": "5th element from left = S. 10th element from right = I. Elements between S and I: 2, $, Z, *, O, M, 1, N, 3, G, B (11 elements). The exact middle is the 6th element, which is M.",
+          "explanation_hi": "बाएं से 5वां तत्व = S। दाएं से 10वां तत्व = I। S और I के बीच 11 तत्व हैं: 2, $, Z, *, O, M, 1, N, 3, G, B। ठीक बीच में 6वां तत्व M है।",
+          "exam_name": "RBI Assistant Mains",
+          "exam_year": "2016",
+          "exam_date": "Not mentioned",
+          "shift": "Not mentioned",
+          "series_type": "Mixed",
+          "question_type": "Midway Element",
+          "difficulty": "Advanced",
+          "source_page": 33
+        }
+      ]
+    },
+    {
+      "set_number": 5,
+      "difficulty_level": "Advanced",
+      "questions": [
+        {
+          "id": "series_s5_q1",
+          "question_en": "Study the following series: 2 5 8 3 2 7 3 9 5 6 4 3 8 7 1 3 2 5 6 7 1 2 4 8 7 5 6 2 4 7 8 6 2. Which of the following number will be seventh to the right of the one which is eleventh from the right end of the series when all the 2's and 6's are dropped and then the last eight numbers are reversed?",
+          "question_hi": "निम्नलिखित श्रृंखला का अध्ययन करें: 2 5 8 3 2 7 3 9 5 6 4 3 8 7 1 3 2 5 6 7 1 2 4 8 7 5 6 2 4 7 8 6 2। निम्नलिखित में से कौन सी संख्या उस संख्या के दाएं सातवें स्थान पर होगी, जो श्रृंखला के दाएं छोर से ग्यारहवें स्थान पर है, यदि सभी '2' और '6' को हटा दिया जाए और अंतिम आठ संख्याओं को उलट दिया जाए?",
+          "options": {
+            "A": {
+              "en": "4",
+              "hi": "4"
+            },
+            "B": {
+              "en": "8",
+              "hi": "8"
+            },
+            "C": {
+              "en": "7",
+              "hi": "7"
+            },
+            "D": {
+              "en": "5",
+              "hi": "5"
+            }
+          },
+          "correct_option": "C",
+          "explanation_en": "Step 1: Dropping all 2s and 6s leaves: 5 8 3 7 3 9 5 4 3 8 7 1 3 5 7 1 4 8 7 5 4 7 8. Step 2: Reversing the last 8 digits (1 4 8 7 5 4 7 8 -> 8 7 4 5 7 8 4 1) gives ending: ... 8 7 4 5 7 8 4 1. Step 3: 7th to right of 11th from right = (11 - 7) = 4th from right end, which is 7.",
+          "explanation_hi": "चरण 1: सभी 2 और 6 हटाने पर: 5 8 3 7 3 9 5 4 3 8 7 1 3 5 7 1 4 8 7 5 4 7 8। चरण 2: अंतिम 8 अंकों (1 4 8 7 5 4 7 8) को उलटने पर: 8 7 4 5 7 8 4 1। चरण 3: दाएं से 11वें के दाएं 7वां = (11 - 7) = दाएं से चौथा अंक = 7।",
+          "exam_name": "IBPS Clerk Pre",
+          "exam_year": "2020",
+          "exam_date": "Not mentioned",
+          "shift": "Not mentioned",
+          "series_type": "Number",
+          "question_type": "Reversal/Interchanging & Position",
+          "difficulty": "Advanced",
+          "source_page": 5
+        },
+        {
+          "id": "series_s5_q2",
+          "question_en": "Study the following series: 2 5 8 3 2 7 3 9 5 6 4 3 8 7 1 3 2 5 6 7 1 2 4 8 7 5 6 2 4 7 8 6 2. If the starting thirteen numbers are reversed, which of the following number is fifth to the left of the one which is sixteenth from the left end of the arrangement?",
+          "question_hi": "निम्नलिखित श्रृंखला का अध्ययन करें: 2 5 8 3 2 7 3 9 5 6 4 3 8 7 1 3 2 5 6 7 1 2 4 8 7 5 6 2 4 7 8 6 2। यदि शुरुआत की तेरह संख्याओं को उलट दिया जाए, तो व्यवस्था में निम्नलिखित में से कौन-सी संख्या उस संख्या के बाएं पांचवें स्थान पर होगी, जो बाएं छोर से सोलहवें स्थान पर है?",
+          "options": {
+            "A": {
+              "en": "5",
+              "hi": "5"
+            },
+            "B": {
+              "en": "3",
+              "hi": "3"
+            },
+            "C": {
+              "en": "4",
+              "hi": "4"
+            },
+            "D": {
+              "en": "8",
+              "hi": "8"
+            }
+          },
+          "correct_option": "D",
+          "explanation_en": "Step 1: 5th to left of 16th from left = (16 - 5) = 11th from left end. Step 2: Reversing the first 13 digits (2 5 8 3 2 7 3 9 5 6 4 3 8) gives: 8 3 4 6 5 9 3 7 2 3 8 5 2. The 11th digit from the left is 8.",
+          "explanation_hi": "चरण 1: बाएं से 16वें के बाएं 5वां = (16 - 5) = बाएं से 11वां अंक। चरण 2: पहले 13 अंकों को उलटने पर: 8 3 4 6 5 9 3 7 2 3 8 5 2। बाएं से 11वां अंक 8 है।",
+          "exam_name": "IBPS Clerk Pre",
+          "exam_year": "2020",
+          "exam_date": "Not mentioned",
+          "shift": "Not mentioned",
+          "series_type": "Number",
+          "question_type": "Reversal/Interchanging & Position",
+          "difficulty": "Advanced",
+          "source_page": 5
+        },
+        {
+          "id": "series_s5_q3",
+          "question_en": "Study the following number sequence: 9 3 2 4 5 7 9 5 8 1 5 0 6 4 2 9 8 2 6 3 5 9 8 2 1 5 4 3 2 1. If 1 is subtracted from all odd numbers and 2 is subtracted from all even numbers in the given number series, then which number will be sixteenth from the right end?",
+          "question_hi": "निम्नलिखित संख्या श्रृंखला का अध्ययन करें: 9 3 2 4 5 7 9 5 8 1 5 0 6 4 2 9 8 2 6 3 5 9 8 2 1 5 4 3 2 1। यदि दी गई संख्या श्रृंखला में सभी विषम संख्याओं से 1 घटा दिया जाए और सभी सम संख्याओं से 2 घटा दिया जाए, तो कौन-सी संख्या दाएं अंत से सोलहवीं होगी?",
+          "options": {
+            "A": {
+              "en": "0",
+              "hi": "0"
+            },
+            "B": {
+              "en": "2",
+              "hi": "2"
+            },
+            "C": {
+              "en": "3",
+              "hi": "3"
+            },
+            "D": {
+              "en": "8",
+              "hi": "8"
+            }
+          },
+          "correct_option": "A",
+          "explanation_en": "Total digits = 30. The 16th digit from the right end is the (30 - 16 + 1) = 15th digit from the left end. Counting 15th from left gives 2. Since 2 is an even number, subtract 2: 2 - 2 = 0.",
+          "explanation_hi": "कुल अंक 30 हैं। दाएं से 16वां अंक यानी बाएं से (30 - 16 + 1) = 15वां अंक, जो कि 2 है। चूंकि 2 एक सम संख्या है, इसमें से 2 घटाने पर: 2 - 2 = 0 मिलेगा।",
+          "exam_name": "IBPS RRB Clerk Prelims",
+          "exam_year": "2017",
+          "exam_date": "Not mentioned",
+          "shift": "Not mentioned",
+          "series_type": "Number",
+          "question_type": "Digit/Number Operations",
+          "difficulty": "Advanced",
+          "source_page": 6
+        },
+        {
+          "id": "series_s5_q4",
+          "question_en": "Study the following number sequence: 9 3 2 4 5 7 9 5 8 1 5 0 6 4 2 9 8 2 6 3 5 9 8 2 1 5 4 3 2 1. If the position of the 1st and the 16th numbers, the 2nd and the 17th numbers, and so on up to the 15th and the 30th numbers are interchanged, which number will be 7th to the right of 19th number from the right end?",
+          "question_hi": "निम्नलिखित संख्या श्रृंखला का अध्ययन करें: 9 3 2 4 5 7 9 5 8 1 5 0 6 4 2 9 8 2 6 3 5 9 8 2 1 5 4 3 2 1। यदि पहली और सोलहवीं संख्या, दूसरी और सत्रहवीं संख्या और इसी तरह 15वीं और 30वीं संख्या के स्थान आपस में बदल दिए जाएं, तो कौन-सी संख्या दाएं सिरे से 19वीं संख्या के दाएं से सातवीं होगी?",
+          "options": {
+            "A": {
+              "en": "5",
+              "hi": "5"
+            },
+            "B": {
+              "en": "9",
+              "hi": "9"
+            },
+            "C": {
+              "en": "8",
+              "hi": "8"
+            },
+            "D": {
+              "en": "4",
+              "hi": "4"
+            }
+          },
+          "correct_option": "D",
+          "explanation_en": "Step 1: 7th to right of 19th from right = (19 - 7) = 12th from the right end. Step 2: Interchanging the two halves puts the original first half (9 3 2 4 5 7 9 5 8 1 5 0 6 4 2) at the right end. Step 3: 12th from the right of these 15 digits is the 4th digit from the left of this half, which is 4.",
+          "explanation_hi": "चरण 1: दाएं से 19वीं के दाएं 7वीं = (19 - 7) = दाएं से 12वीं संख्या। चरण 2: दोनों आधे भाग बदलने पर पहला आधा भाग (9 3 2 4 5 7 9 5 8 1 5 0 6 4 2) दाईं ओर आ जाएगा। चरण 3: इस 15 अंकों के भाग में दाएं से 12वां अंक (यानी शुरू से चौथा) 4 है।",
+          "exam_name": "IBPS RRB Clerk Prelims",
+          "exam_year": "2017",
+          "exam_date": "Not mentioned",
+          "shift": "Not mentioned",
+          "series_type": "Number",
+          "question_type": "Reversal/Interchanging & Position",
+          "difficulty": "Advanced",
+          "source_page": 6
+        },
+        {
+          "id": "series_s5_q5",
+          "question_en": "Following question is based on the five three-digit numbers: 519 328 746 495 837. If in each number the third digit becomes the first digit, the first digit becomes the second digit and the second digit becomes the third digit, which of the following will be the second digit of the lowest number?",
+          "question_hi": "निम्नलिखित प्रश्न नीचे दी गई पांच तीन-अंकीय संख्याओं पर आधारित है: 519 328 746 495 837। यदि प्रत्येक संख्या में तीसरा अंक पहला अंक बना दिया जाए, पहले अंक को दूसरा अंक और दूसरे अंक को तीसरा अंक बना दिया जाए, तो सबसे छोटी संख्या का दूसरा अंक क्या होगा?",
+          "options": {
+            "A": {
+              "en": "1",
+              "hi": "1"
+            },
+            "B": {
+              "en": "2",
+              "hi": "2"
+            },
+            "C": {
+              "en": "4",
+              "hi": "4"
+            },
+            "D": {
+              "en": "9",
+              "hi": "9"
+            }
+          },
+          "correct_option": "C",
+          "explanation_en": "Shifting digits (ABC -> CAB): 519 -> 951, 328 -> 832, 746 -> 674, 495 -> 549, 837 -> 783. The lowest new number is 549, and its second digit is 4.",
+          "explanation_hi": "अंकों को बदलने पर (ABC -> CAB): 951, 832, 674, 549, 783। इनमें सबसे छोटी संख्या 549 है, जिसका दूसरा अंक 4 है।",
+          "exam_name": "IBPS RRB Clerk Mains",
+          "exam_year": "2017",
+          "exam_date": "Not mentioned",
+          "shift": "Not mentioned",
+          "series_type": "Number",
+          "question_type": "Pair/Group-based Operations",
+          "difficulty": "Advanced",
+          "source_page": 23
+        },
+        {
+          "id": "series_s5_q6",
+          "question_en": "Following question is based on the five three-digit numbers: 192 756 275 643 584. If all the digits in each of the numbers are arranged in ascending order within the number, what will be the difference between the highest and the second highest numbers thus formed?",
+          "question_hi": "निम्नलिखित प्रश्न नीचे दी गई पांच तीन-अंकीय संख्याओं पर आधारित है: 192 756 275 643 584। यदि प्रत्येक संख्या के अंकों को संख्या के अंदर ही आरोही क्रम में व्यवस्थित किया जाए, तो इस प्रकार बनी सबसे बड़ी संख्या तथा दूसरी सबसे बड़ी संख्या के बीच कितना अंतर होगा?",
+          "options": {
+            "A": {
+              "en": "201",
+              "hi": "201"
+            },
+            "B": {
+              "en": "112",
+              "hi": "112"
+            },
+            "C": {
+              "en": "109",
+              "hi": "109"
+            },
+            "D": {
+              "en": "436",
+              "hi": "436"
+            }
+          },
+          "correct_option": "C",
+          "explanation_en": "Sorting digits in ascending order within each number: 129, 567, 257, 346, 458. Highest = 567, Second highest = 458. Difference = 567 - 458 = 109.",
+          "explanation_hi": "हर संख्या के अंकों को बढ़ते क्रम में सजाने पर: 129, 567, 257, 346, 458। सबसे बड़ी संख्या = 567 और दूसरी सबसे बड़ी = 458। दोनों का अंतर = 567 - 458 = 109।",
+          "exam_name": "IBPS Bank Clerk CWE-V (Preliminary)",
+          "exam_year": "2015",
+          "exam_date": "05.12.2015",
+          "shift": "Not mentioned",
+          "series_type": "Number",
+          "question_type": "Pair/Group-based Operations",
+          "difficulty": "Advanced",
+          "source_page": 27
+        },
+        {
+          "id": "series_s5_q7",
+          "question_en": "Study the following alphanumeric series: 12AIFR 42WBOL 63EOCN 15TVMR 75GYTR. The words are arranged according to the descending order of the numbers attached to them from left to right, then how many alphabets are there in the English alphabetical series between the second letter from the left end and seventh letter from the right end?",
+          "question_hi": "निम्नलिखित अक्षरांकीय श्रृंखला का अध्ययन करें: 12AIFR 42WBOL 63EOCN 15TVMR 75GYTR। यदि शब्दों को उनसे संलग्न संख्याओं के अवरोही क्रम में बाएं से दाएं व्यवस्थित किया जाए, तो बाएं अंत से दूसरे अक्षर तथा दाएं अंत से सातवें अक्षर के बीच अंग्रेजी वर्णमाला में कितने अक्षर हैं?",
+          "options": {
+            "A": {
+              "en": "One",
+              "hi": "एक"
+            },
+            "B": {
+              "en": "Two",
+              "hi": "दो"
+            },
+            "C": {
+              "en": "Three",
+              "hi": "तीन"
+            },
+            "D": {
+              "en": "Four",
+              "hi": "चार"
+            }
+          },
+          "correct_option": "B",
+          "explanation_en": "Step 1: Arrange in descending order of numbers: 75GYTR, 63EOCN, 42WBOL, 15TVMR, 12AIFR. Step 2: Letter sequence becomes: G Y T R E O C N W B O L T V M R A I F R. Step 3: 2nd letter from left = Y; 7th letter from right = V. Between V and Y in the alphabet are W and X (2 letters).",
+          "explanation_hi": "चरण 1: संख्याओं के घटते क्रम में रखने पर: 75GYTR, 63EOCN, 42WBOL, 15TVMR, 12AIFR। चरण 2: अक्षरों का क्रम: G Y T R E O C N W B O L T V M R A I F R। चरण 3: बाएं से दूसरा अक्षर Y और दाएं से सातवां अक्षर V है। V और Y के बीच दो अक्षर (W, X) आते हैं।",
+          "exam_name": "IBPS Clerk Mains",
+          "exam_year": "2017",
+          "exam_date": "Not mentioned",
+          "shift": "Not mentioned",
+          "series_type": "Alphanumeric",
+          "question_type": "Alphanumeric Group Operations",
+          "difficulty": "Advanced",
+          "source_page": 31
+        },
+        {
+          "id": "series_s5_q8",
+          "question_en": "Study the following sequence: X N 5 C Z 2 $ P * A B 1 Q 3 Y N O 9 L 6 M 4 ~ F 7 I. If both the halves of the above sequence are written in reverse order, which will be the sixth element to the right of the sixteenth element from the right end?",
+          "question_hi": "नीचे दिए गए अनुक्रम का अध्ययन करें: X N 5 C Z 2 $ P * A B 1 Q 3 Y N O 9 L 6 M 4 ~ F 7 I। यदि उपरोक्त व्यवस्था के दोनों आधे भागों को विपरीत क्रम में लिखा जाए, तो दाएं छोर से सोलहवें तत्व के दाएं ओर से छठा तत्व कौन-सा होगा?",
+          "options": {
+            "A": {
+              "en": "4",
+              "hi": "4"
+            },
+            "B": {
+              "en": "~",
+              "hi": "~"
+            },
+            "C": {
+              "en": "O",
+              "hi": "O"
+            },
+            "D": {
+              "en": "N",
+              "hi": "N"
+            }
+          },
+          "correct_option": "B",
+          "explanation_en": "Step 1: 6th to right of 16th from right = (16 - 6) = 10th from right end. Step 2: Total 26 elements (13 + 13). Reversing the second half (3 Y N O 9 L 6 M 4 ~ F 7 I) gives: I 7 F ~ 4 M 6 L 9 O N Y 3. Step 3: Counting 10th from the right end of this reversed second half gives ~.",
+          "explanation_hi": "चरण 1: दाएं से 16वें के दाएं छठा = (16 - 6) = दाएं से 10वां तत्व। चरण 2: कुल 26 तत्व हैं (13 + 13)। दूसरे आधे भाग को उलटने पर: I 7 F ~ 4 M 6 L 9 O N Y 3। चरण 3: दाएं से 10वां तत्व गिनने पर ~ प्राप्त होता है।",
+          "exam_name": "RBI Assistant Prelims",
+          "exam_year": "2016",
+          "exam_date": "Not mentioned",
+          "shift": "Not mentioned",
+          "series_type": "Mixed",
+          "question_type": "Reversal/Interchanging & Position",
+          "difficulty": "Advanced",
+          "source_page": 34
+        },
+        {
+          "id": "series_s5_q9",
+          "question_en": "Study the following arrangement: H @ F ! 3 U 6 % G I T * P L 8 $ ^ 9 S 2 7 & A M K + J © D 4 # 5 & E. What should come in place of the question mark (?) in the following series based on the above arrangement? F3U, %IT, L$^, ?",
+          "question_hi": "नीचे दी गई व्यवस्था का अध्ययन करें: H @ F ! 3 U 6 % G I T * P L 8 $ ^ 9 S 2 7 & A M K + J © D 4 # 5 & E। उपरोक्त व्यवस्था के आधार पर निम्नलिखित श्रृंखला में प्रश्नचिह्न (?) के स्थान पर क्या आएगा? F3U, %IT, L$^, ?",
+          "options": {
+            "A": {
+              "en": "927",
+              "hi": "927"
+            },
+            "B": {
+              "en": "7&A",
+              "hi": "7&A"
+            },
+            "C": {
+              "en": "7AM",
+              "hi": "7AM"
+            },
+            "D": {
+              "en": "2&A",
+              "hi": "2&A"
+            }
+          },
+          "correct_option": "C",
+          "explanation_en": "Track positional jumps in the arrangement: 1st elements: F (+5) -> % (+6) -> L (+7) -> 7. 2nd elements: 3 (+5) -> I (+6) -> $ (+7) -> A. 3rd elements: U (+5) -> T (+6) -> ^ (+7) -> M. Hence, the next term is 7AM.",
+          "explanation_hi": "व्यवस्था में स्थानों की छलांग देखें: पहला तत्व: F (+5) -> % (+6) -> L (+7) -> 7। दूसरा तत्व: 3 (+5) -> I (+6) -> $ (+7) -> A। तीसरा तत्व: U (+5) -> T (+6) -> ^ (+7) -> M। इसलिए अगला पद 7AM होगा।",
+          "exam_name": "IBPS Bank Clerk CWE-II",
+          "exam_year": "2012",
+          "exam_date": "15.12.2012",
+          "shift": "Not mentioned",
+          "series_type": "Mixed",
+          "question_type": "Next Term",
+          "difficulty": "Advanced",
+          "source_page": 36
+        },
+        {
+          "id": "series_s5_q10",
+          "question_en": "Study the following arrangement: 2 4 8 5 6 β 1 3 @ 6 4 5 2 # 9 7 1 © 3 €. How many pairs of numbers are there in the series '2 4 8 5 6' highlighted in the above arrangement, each of which has as many numbers between them (in both forward and backward directions) as they have between them in the numerical series?",
+          "question_hi": "निम्नलिखित व्यवस्था का अध्ययन करें: 2 4 8 5 6 β 1 3 @ 6 4 5 2 # 9 7 1 © 3 €। उपरोक्त व्यवस्था में दी गई श्रृंखला '2 4 8 5 6' में संख्याओं के ऐसे कितने जोड़े हैं जिनमें से प्रत्येक के बीच (आगे और पीछे दोनों दिशाओं में) उतनी ही संख्याएं हैं, जितनी संख्यानुक्रम में होती हैं?",
+          "options": {
+            "A": {
+              "en": "One",
+              "hi": "एक"
+            },
+            "B": {
+              "en": "Two",
+              "hi": "दो"
+            },
+            "C": {
+              "en": "Three",
+              "hi": "तीन"
+            },
+            "D": {
+              "en": "Four",
+              "hi": "चार"
+            }
+          },
+          "correct_option": "D",
+          "explanation_en": "In '2 4 8 5 6', check gaps equal to numerical difference minus 1: Forward pairs: (2, 5) [2 digits between: 4, 8], (2, 6) [3 digits between: 4, 8, 5], (5, 6) [0 digits between]. Backward pair: (6, 8) [1 digit between: 5]. Total = 4 pairs.",
+          "explanation_hi": "'2 4 8 5 6' में ऐसे जोड़े ढूंढें जिनके बीच उतने ही अंक हों जितने गिनती में होते हैं: आगे की ओर से (2, 5), (2, 6), (5, 6) और पीछे की ओर से (6, 8)। कुल 4 जोड़े हैं।",
+          "exam_name": "Central Bank of India Clerk Exam",
+          "exam_year": "2011",
+          "exam_date": "13.02.2011",
+          "shift": "1st Sitting",
+          "series_type": "Mixed",
+          "question_type": "Number Pairs",
+          "difficulty": "Advanced",
+          "source_page": 37
+        }
+      ]
+    }
+  ],
+  "coverage_summary": {
+    "total_sets": 5,
+    "total_questions": 50,
+    "types_covered": {
+      "Next Term": 6,
+      "Position-based": 5,
+      "Condition-based Counting": 11,
+      "Element Deletion & Position": 5,
+      "Pair/Group-based Operations": 12,
+      "Midway Element": 2,
+      "Odd One Out": 2,
+      "Reversal/Interchanging & Position": 4,
+      "Digit/Number Operations": 1,
+      "Alphanumeric Group Operations": 1,
+      "Number Pairs": 1
+    },
+    "types_not_found": [
+      "Missing Number (Pure Arithmetic Number Series)",
+      "Wrong Number (Pure Number Series)",
+      "Difference Series (Pure Number Series)",
+      "Multiplication/Division Series (Pure Number Series)",
+      "Square-Cube Series (Pure Number Series)",
+      "Fibonacci-type Series",
+      "Alternating/Two-Pattern Series (Pure Number Series)"
+    ]
+  }
+}
