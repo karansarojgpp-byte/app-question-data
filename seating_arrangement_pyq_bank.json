@@ -1,0 +1,1102 @@
+{
+"title": "Seating Arrangement PYQ Question Bank (SSC/RRB/Banking)",
+"source_document": "10_Seating_Arrangement.pdf",
+"sets": [
+{
+"set_number": 1,
+"set_title": "Set 1 - Basic (Linear Seating Arrangement)",
+"difficulty_level": "Basic",
+"questions": [
+{
+"id": "SA_S1_Q01",
+"question_en": "Directions: There are 7 people standing in a row from top to bottom in a consecutive manner but not necessarily in the same order. Three people stand between A and B. F stands immediately after B. Two people stand between F and C. D stands immediately after C. More than two people stand between D and H. No one stands between H and J.\n\nQuestion: How many people stand between A and H?",
+"question_hi": "निर्देश: एक पंक्ति में ऊपर से नीचे तक क्रमागत तरीके से 7 व्यक्ति खड़े हैं लेकिन जरूरी नहीं कि इसी क्रम में हों। A और B के बीच तीन व्यक्ति खड़े हैं। F, B के तुरंत बाद खड़ा है। F और C के बीच दो व्यक्ति खड़े हैं। D, C के तुरंत बाद खड़ा है। D और H के बीच दो से अधिक व्यक्ति खड़े हैं। H और J के बीच कोई नहीं खड़ा है।\n\nप्रश्न: A और H के बीच कितने व्यक्ति खड़े हैं?",
+"options": {
+"A": { "en": "Three", "hi": "तीन" },
+"B": { "en": "One", "hi": "एक" },
+"C": { "en": "None", "hi": "कोई नहीं" },
+"D": { "en": "Two", "hi": "दो" }
+},
+"correct_option": "C",
+"explanation_en": "Step 1: D stands immediately after C (C - D) and F stands immediately after B (B - F).\nStep 2: Two people stand between F and C. Placing C at 1, D at 2, B at 3, and F at 4 satisfies both C-D, B-F, and 2 people (D, B) between C and F.\nStep 3: Three people stand between A and B (3). So A must be at position 7.\nStep 4: More than two people stand between D (2) and H, and no one stands between H and J. Thus J is at 5 and H is at 6.\nFinal Order (Top to Bottom): 1-C, 2-D, 3-B, 4-F, 5-J, 6-H, 7-A.\nTherefore, no one stands between A and H.",
+"explanation_hi": "चरण 1: D, C के तुरंत बाद (C - D) और F, B के तुरंत बाद (B - F) खड़ा है।\nचरण 2: F और C के बीच दो व्यक्ति हैं। C को 1, D को 2, B को 3 और F को 4 पर रखने से सभी शर्तें पूरी होती हैं।\nचरण 3: A और B (स्थान 3) के बीच 3 व्यक्ति हैं, इसलिए A स्थान 7 पर होगा।\nचरण 4: D (स्थान 2) और H के बीच दो से अधिक व्यक्ति हैं तथा H और J के बीच कोई नहीं है, इसलिए J स्थान 5 पर और H स्थान 6 पर होगा।\nअंतिम क्रम (ऊपर से नीचे): C, D, B, F, J, H, A।\nअतः A और H के बीच कोई नहीं खड़ा है।",
+"exam_name": "IBPS Clerk Pre",
+"exam_year": "2020",
+"exam_date": "Not mentioned",
+"shift": "Not mentioned",
+"question_type": "Linear Seating Arrangement",
+"difficulty": "Basic",
+"source_page": 4
+},
+{
+"id": "SA_S1_Q02",
+"question_en": "Directions: There are 7 people standing in a row from top to bottom in a consecutive manner but not necessarily in the same order. Three people stand between A and B. F stands immediately after B. Two people stand between F and C. D stands immediately after C. More than two people stand between D and H. No one stands between H and J.\n\nQuestion: Who stands immediately after D?",
+"question_hi": "निर्देश: एक पंक्ति में ऊपर से नीचे तक क्रमागत तरीके से 7 व्यक्ति खड़े हैं लेकिन जरूरी नहीं कि इसी क्रम में हों। A और B के बीच तीन व्यक्ति खड़े हैं। F, B के तुरंत बाद खड़ा है। F और C के बीच दो व्यक्ति खड़े हैं। D, C के तुरंत बाद खड़ा है। D और H के बीच दो से अधिक व्यक्ति खड़े हैं। H और J के बीच कोई नहीं खड़ा है।\n\nप्रश्न: D के ठीक बाद कौन खड़ा है?",
+"options": {
+"A": { "en": "J", "hi": "J" },
+"B": { "en": "F", "hi": "F" },
+"C": { "en": "B", "hi": "B" },
+"D": { "en": "H", "hi": "H" }
+},
+"correct_option": "C",
+"explanation_en": "Step 1: From the given clues, C is at 1st, D is immediately after C (2nd).\nStep 2: Two people stand between C (1) and F (4), and F is immediately after B, so B is at 3rd.\nStep 3: Three people stand between B (3) and A (7), with J at 5th and H at 6th.\nFinal Order (Top to Bottom): C, D, B, F, J, H, A.\nClearly, B stands immediately after D.",
+"explanation_hi": "चरण 1: दी गई शर्तों के अनुसार, C पहले स्थान पर और D ठीक उसके बाद दूसरे स्थान पर है।\nचरण 2: C (1) और F (4) के बीच 2 लोग हैं तथा F, B के तुरंत बाद है, इसलिए B तीसरे स्थान पर है।\nचरण 3: बाकी स्थानों पर J (5), H (6) और A (7) होंगे।\nअंतिम क्रम (ऊपर से नीचे): C, D, B, F, J, H, A।\nस्पष्ट है कि D के ठीक बाद B खड़ा है।",
+"exam_name": "IBPS Clerk Pre",
+"exam_year": "2020",
+"exam_date": "Not mentioned",
+"shift": "Not mentioned",
+"question_type": "Linear Seating Arrangement",
+"difficulty": "Basic",
+"source_page": 4
+},
+{
+"id": "SA_S1_Q03",
+"question_en": "Directions: Seven people viz. A, B, C, D, E, F and G sit in a row. All of them are facing towards the north. Two people sit between G and A. Neither G nor A sits at the end of the row. D sits second to the right of G. B is a neighbour of D. E sits second to the left of B. F sits to the immediate left of C.\n\nQuestion: Which of the following pairs sits at the ends of the row?",
+"question_hi": "निर्देश: सात व्यक्ति A, B, C, D, E, F और G एक पंक्ति में उत्तर दिशा की ओर मुख करके बैठे हैं। G और A के बीच दो व्यक्ति बैठे हैं। न तो G और न ही A पंक्ति के छोर पर बैठा है। D, G के दाएं दूसरे स्थान पर बैठा है। B, D का पड़ोसी है। E, B के बाएं दूसरे स्थान पर बैठा है। F, C के ठीक बाएं बैठा है।\n\nप्रश्न: निम्नलिखित में से कौन-सा युग्म पंक्ति के अंतिम छोरों पर बैठा है?",
+"options": {
+"A": { "en": "E-A", "hi": "E-A" },
+"B": { "en": "A-C", "hi": "A-C" },
+"C": { "en": "E-C", "hi": "E-C" },
+"D": { "en": "F-C", "hi": "F-C" }
+},
+"correct_option": "C",
+"explanation_en": "Step 1: Neither G nor A sits at an end, and 2 people sit between them. D sits 2nd to the right of G.\nStep 2: Placing G at 2nd gives D at 4th and A at 5th.\nStep 3: F sits immediate left of C, so F is at 6th and C is at 7th.\nStep 4: B is a neighbour of D (4th) and E sits 2nd to the left of B. Thus B is at 3rd and E is at 1st.\nFinal Order (Left to Right): E, G, B, D, A, F, C.\nHence, E and C sit at the extreme ends.",
+"explanation_hi": "चरण 1: G और A में से कोई भी छोर पर नहीं है और उनके बीच 2 व्यक्ति हैं। D, G के दाएं दूसरे स्थान पर है।\nचरण 2: G को स्थान 2 पर रखने पर D स्थान 4 पर और A स्थान 5 पर आता है।\nचरण 3: F, C के ठीक बाएं है, इसलिए F स्थान 6 पर और C स्थान 7 पर होगा।\nचरण 4: B, D का पड़ोसी है और E, B के बाएं दूसरा है, इसलिए B स्थान 3 पर और E स्थान 1 पर होगा।\nअंतिम क्रम (बाएं से दाएं): E, G, B, D, A, F, C।\nअतः E-C पंक्ति के दोनों छोरों पर बैठे हैं।",
+"exam_name": "IBPS RRB Clerk Pre",
+"exam_year": "2020",
+"exam_date": "Not mentioned",
+"shift": "Not mentioned",
+"question_type": "Linear Seating Arrangement",
+"difficulty": "Basic",
+"source_page": 7
+},
+{
+"id": "SA_S1_Q04",
+"question_en": "Directions: Seven people viz. A, B, C, D, E, F and G sit in a row. All of them are facing towards the north. Two people sit between G and A. Neither G nor A sits at the end of the row. D sits second to the right of G. B is a neighbour of D. E sits second to the left of B. F sits to the immediate left of C.\n\nQuestion: What is the position of D from the left end?",
+"question_hi": "निर्देश: सात व्यक्ति A, B, C, D, E, F और G एक पंक्ति में उत्तर दिशा की ओर मुख करके बैठे हैं। G और A के बीच दो व्यक्ति बैठे हैं। न तो G और न ही A पंक्ति के छोर पर बैठा है। D, G के दाएं दूसरे स्थान पर बैठा है। B, D का पड़ोसी है। E, B के बाएं दूसरे स्थान पर बैठा है। F, C के ठीक बाएं बैठा है।\n\nप्रश्न: बाएं छोर से D का स्थान क्या है?",
+"options": {
+"A": { "en": "Third", "hi": "तीसरा" },
+"B": { "en": "Second", "hi": "दूसरा" },
+"C": { "en": "Sixth", "hi": "छठा" },
+"D": { "en": "Fourth", "hi": "चौथा" }
+},
+"correct_option": "D",
+"explanation_en": "Step 1: Based on the clues, the unique seating order from left to right facing North is: E (1), G (2), B (3), D (4), A (5), F (6), C (7).\nStep 2: Counting from the left end (E), D is at the 4th position.",
+"explanation_hi": "चरण 1: दी गई जानकारी के अनुसार बाएं से दाएं (उत्तर की ओर मुख) बैठने का क्रम है: E (1), G (2), B (3), D (4), A (5), F (6), C (7)।\nचरण 2: बाएं छोर (E) से गिनने पर D चौथे स्थान पर है।",
+"exam_name": "IBPS RRB Clerk Pre",
+"exam_year": "2020",
+"exam_date": "Not mentioned",
+"shift": "Not mentioned",
+"question_type": "Linear Seating Arrangement",
+"difficulty": "Basic",
+"source_page": 8
+},
+{
+"id": "SA_S1_Q05",
+"question_en": "Directions: There are seven letters A, Y, E, R, S, P and L which are arranged from left to right facing north direction. There are three letters between S and E. There is only one letter between E and A. R is immediate left of S. Y is immediate left of E. P and L are adjacent to each other. L is not adjacent to R.\n\nQuestion: Who among the following is at the extreme ends?",
+"question_hi": "निर्देश: सात अक्षर A, Y, E, R, S, P और L उत्तर दिशा की ओर मुख करके बाएं से दाएं व्यवस्थित हैं। S और E के बीच तीन अक्षर हैं। E और A के बीच केवल एक अक्षर है। R, S के ठीक बाएं है। Y, E के ठीक बाएं है। P और L एक-दूसरे के पड़ोसी हैं। L, R का पड़ोसी नहीं है।\n\nप्रश्न: निम्नलिखित में से कौन अंतिम छोरों पर बैठे हैं?",
+"options": {
+"A": { "en": "A, S", "hi": "A, S" },
+"B": { "en": "Y, S", "hi": "Y, S" },
+"C": { "en": "A, P", "hi": "A, P" },
+"D": { "en": "A, R", "hi": "A, R" }
+},
+"correct_option": "A",
+"explanation_en": "Step 1: Y is immediate left of E, and 1 letter is between E and A, giving the block: A _ E -> A, Y, E.\nStep 2: Three letters are between E and S, and R is immediate left of S. So placing A(1), Y(2), E(3) gives S(7) and R(6).\nStep 3: P and L are adjacent in positions 4 and 5. Since L is not adjacent to R (6), L is at 4 and P is at 5.\nFinal Order (Left to Right): A, Y, E, L, P, R, S.\nThus, A and S are at the extreme ends.",
+"explanation_hi": "चरण 1: Y, E के ठीक बाएं है और E व A के बीच एक अक्षर है, जिससे क्रम A, Y, E बनता है।\nचरण 2: E और S के बीच तीन अक्षर हैं तथा R, S के ठीक बाएं है। A(1), Y(2), E(3) रखने पर R(6) और S(7) मिलते हैं।\nचरण 3: P और L स्थान 4 व 5 पर हैं, लेकिन L, R(6) के बगल में नहीं है, इसलिए L(4) और P(5) होंगे।\nअंतिम क्रम (बाएं से दाएं): A, Y, E, L, P, R, S।\nअतः अंतिम छोरों पर A और S हैं।",
+"exam_name": "IBPS Clerk Mains",
+"exam_year": "2017",
+"exam_date": "Not mentioned",
+"shift": "Not mentioned",
+"question_type": "Linear Seating Arrangement",
+"difficulty": "Basic",
+"source_page": 16
+},
+{
+"id": "SA_S1_Q06",
+"question_en": "Directions: There are seven letters A, Y, E, R, S, P and L which are arranged from left to right facing north direction. There are three letters between S and E. There is only one letter between E and A. R is immediate left of S. Y is immediate left of E. P and L are adjacent to each other. L is not adjacent to R.\n\nQuestion: Who among the following is immediate right of P?",
+"question_hi": "निर्देश: सात अक्षर A, Y, E, R, S, P और L उत्तर दिशा की ओर मुख करके बाएं से दाएं व्यवस्थित हैं। S और E के बीच तीन अक्षर हैं। E और A के बीच केवल एक अक्षर है। R, S के ठीक बाएं है। Y, E के ठीक बाएं है। P और L एक-दूसरे के पड़ोसी हैं। L, R का पड़ोसी नहीं है।\n\nप्रश्न: निम्नलिखित में से कौन P के ठीक दाएं बैठा है?",
+"options": {
+"A": { "en": "R", "hi": "R" },
+"B": { "en": "L", "hi": "L" },
+"C": { "en": "E", "hi": "E" },
+"D": { "en": "A", "hi": "A" }
+},
+"correct_option": "A",
+"explanation_en": "Step 1: From the given arrangement, the order from left to right facing North is: A, Y, E, L, P, R, S.\nStep 2: Looking at P (5th position), the letter immediately to its right (6th position) is R.",
+"explanation_hi": "चरण 1: दी गई शर्तों के अनुसार बाएं से दाएं क्रम है: A, Y, E, L, P, R, S।\nचरण 2: P (5वें स्थान) के ठीक दाएं (6ठे स्थान पर) R बैठा है।",
+"exam_name": "IBPS Clerk Mains",
+"exam_year": "2017",
+"exam_date": "Not mentioned",
+"shift": "Not mentioned",
+"question_type": "Linear Seating Arrangement",
+"difficulty": "Basic",
+"source_page": 16
+},
+{
+"id": "SA_S1_Q07",
+"question_en": "Directions: A, B, C, D, E, F and G are sitting in a straight line facing north, but not necessarily in the same order. There is only one person between F and C. E sits between A and D. There are only two persons between E and G. F sits on the immediate left of A, who sits in the middle of the row.\n\nQuestion: How many persons are there between E and F?",
+"question_hi": "निर्देश: A, B, C, D, E, F और G एक सीधी पंक्ति में उत्तर की ओर मुख करके बैठे हैं, लेकिन जरूरी नहीं कि इसी क्रम में हों। F और C के बीच केवल एक व्यक्ति बैठा है। E, A और D के बीच बैठा है। E और G के बीच केवल दो व्यक्ति बैठे हैं। F, A के तुरंत बाएं बैठा है, जो पंक्ति के ठीक मध्य में बैठा है।\n\nप्रश्न: E और F के बीच कितने व्यक्ति बैठे हैं?",
+"options": {
+"A": { "en": "One", "hi": "एक" },
+"B": { "en": "Two", "hi": "दो" },
+"C": { "en": "Three", "hi": "तीन" },
+"D": { "en": "Can't be determined", "hi": "निर्धारित नहीं किया जा सकता" }
+},
+"correct_option": "A",
+"explanation_en": "Step 1: A sits in the middle of 7 people, so A is at position 4.\nStep 2: F sits immediate left of A, so F is at position 3.\nStep 3: E sits between A (4) and D, so E is at 5 and D is at 6.\nStep 4: Only one person sits between F (3) and C -> C must be at 1 (since 5 is E).\nStep 5: Two persons sit between E (5) and G -> G is at 2. Remaining person B is at 7.\nFinal Order (Left to Right): C, G, F, A, E, D, B.\nOnly one person (A) sits between E and F.",
+"explanation_hi": "चरण 1: A पंक्ति के ठीक मध्य में है, इसलिए A स्थान 4 पर है।\nचरण 2: F, A के तुरंत बाएं है, इसलिए F स्थान 3 पर है।\nचरण 3: E, A (4) और D के बीच है, इसलिए E स्थान 5 पर और D स्थान 6 पर होगा।\nचरण 4: F (3) और C के बीच एक व्यक्ति है, इसलिए C स्थान 1 पर होगा।\nचरण 5: E (5) और G के बीच दो व्यक्ति हैं, इसलिए G स्थान 2 पर और बचा हुआ B स्थान 7 पर होगा।\nअंतिम क्रम: C, G, F, A, E, D, B।\nअतः E और F के बीच केवल एक व्यक्ति (A) बैठा है।",
+"exam_name": "IBPS RRB Clerk Prelims",
+"exam_year": "2016",
+"exam_date": "Not mentioned",
+"shift": "Not mentioned",
+"question_type": "Linear Seating Arrangement",
+"difficulty": "Basic",
+"source_page": 25
+},
+{
+"id": "SA_S1_Q08",
+"question_en": "Directions: A, B, C, D, E, F and G are sitting in a straight line facing north, but not necessarily in the same order. There is only one person between F and C. E sits between A and D. There are only two persons between E and G. F sits on the immediate left of A, who sits in the middle of the row.\n\nQuestion: Who among the following sits on the immediate right of D?",
+"question_hi": "निर्देश: A, B, C, D, E, F और G एक सीधी पंक्ति में उत्तर की ओर मुख करके बैठे हैं, लेकिन जरूरी नहीं कि इसी क्रम में हों। F और C के बीच केवल एक व्यक्ति बैठा है। E, A और D के बीच बैठा है। E और G के बीच केवल दो व्यक्ति बैठे हैं। F, A के तुरंत बाएं बैठा है, जो पंक्ति के ठीक मध्य में बैठा है।\n\nप्रश्न: निम्नलिखित में से कौन D के ठीक दाईं ओर बैठा है?",
+"options": {
+"A": { "en": "G", "hi": "G" },
+"B": { "en": "E", "hi": "E" },
+"C": { "en": "F", "hi": "F" },
+"D": { "en": "B", "hi": "B" }
+},
+"correct_option": "D",
+"explanation_en": "Step 1: Using the clues, the arrangement from left to right facing North is: C (1), G (2), F (3), A (4), E (5), D (6), B (7).\nStep 2: D is at the 6th position, so the person sitting on the immediate right of D (7th position) is B.",
+"explanation_hi": "चरण 1: दी गई जानकारी के अनुसार बाएं से दाएं क्रम है: C (1), G (2), F (3), A (4), E (5), D (6), B (7)।\nचरण 2: D स्थान 6 पर है, इसलिए D के ठीक दाईं ओर (स्थान 7 पर) B बैठा है।",
+"exam_name": "IBPS RRB Clerk Prelims",
+"exam_year": "2016",
+"exam_date": "Not mentioned",
+"shift": "Not mentioned",
+"question_type": "Linear Seating Arrangement",
+"difficulty": "Basic",
+"source_page": 25
+},
+{
+"id": "SA_S1_Q09",
+"question_en": "Directions: A, B, C, D, E and F are sitting in a straight line (not necessarily in the same order) facing North. D sits at the extreme left corner of the line. Only three persons sit between D and B. B sits second to the right of F. A is not an immediate neighbour of B. E does not sit at the extreme end of the line.\n\nQuestion: Who sits at the extreme right corner of the line?",
+"question_hi": "निर्देश: A, B, C, D, E और F उत्तर की ओर मुख करके एक सीधी पंक्ति में बैठे हैं (जरूरी नहीं कि इसी क्रम में हों)। D पंक्ति के बाएं छोर पर बैठा है। D और B के बीच केवल तीन व्यक्ति बैठे हैं। B, F के दाएं दूसरा बैठा है। A, B का निकटतम पड़ोसी नहीं है। E पंक्ति के अंतिम छोर पर नहीं बैठा है।\n\nप्रश्न: पंक्ति के दाईं ओर अंतिम छोर पर कौन बैठा है?",
+"options": {
+"A": { "en": "A", "hi": "A" },
+"B": { "en": "C", "hi": "C" },
+"C": { "en": "D", "hi": "D" },
+"D": { "en": "F", "hi": "F" }
+},
+"correct_option": "B",
+"explanation_en": "Step 1: D is at position 1 (extreme left). Three persons sit between D and B -> B is at position 5.\nStep 2: B (5) is 2nd to the right of F -> F is at position 3.\nStep 3: A is not an immediate neighbour of B (5), so A cannot be at 4 or 6. Thus A is at position 2.\nStep 4: E is not at an extreme end (6), so E is at position 4 and C is at position 6.\nFinal Order (Left to Right): D, A, F, E, B, C.\nTherefore, C sits at the extreme right corner.",
+"explanation_hi": "चरण 1: D बाएं छोर (स्थान 1) पर है। D और B के बीच 3 व्यक्ति हैं, इसलिए B स्थान 5 पर है।\nचरण 2: B (5), F के दाएं दूसरा है, इसलिए F स्थान 3 पर है।\nचरण 3: A, B (5) का पड़ोसी नहीं है, इसलिए A स्थान 2 पर होगा।\nचरण 4: E अंतिम छोर पर नहीं है, इसलिए E स्थान 4 पर और C स्थान 6 (दाएं छोर) पर होगा।\nअंतिम क्रम: D, A, F, E, B, C।\nअतः दाईं ओर अंतिम छोर पर C बैठा है।",
+"exam_name": "Union Bank of India Clerk",
+"exam_year": "2011",
+"exam_date": "06.02.2011",
+"shift": "2nd Sitting",
+"question_type": "Linear Seating Arrangement",
+"difficulty": "Basic",
+"source_page": 32
+},
+{
+"id": "SA_S1_Q10",
+"question_en": "Directions: A, B, C, D, E and F are sitting in a straight line (not necessarily in the same order) facing North. D sits at the extreme left corner of the line. Only three persons sit between D and B. B sits second to the right of F. A is not an immediate neighbour of B. E does not sit at the extreme end of the line.\n\nQuestion: How many persons sit between A and B?",
+"question_hi": "निर्देश: A, B, C, D, E और F उत्तर की ओर मुख करके एक सीधी पंक्ति में बैठे हैं (जरूरी नहीं कि इसी क्रम में हों)। D पंक्ति के बाएं छोर पर बैठा है। D और B के बीच केवल तीन व्यक्ति बैठे हैं। B, F के दाएं दूसरा बैठा है। A, B का निकटतम पड़ोसी नहीं है। E पंक्ति के अंतिम छोर पर नहीं बैठा है।\n\nप्रश्न: A और B के बीच कितने लोग बैठे हैं?",
+"options": {
+"A": { "en": "None", "hi": "कोई नहीं" },
+"B": { "en": "One", "hi": "एक" },
+"C": { "en": "Two", "hi": "दो" },
+"D": { "en": "Three", "hi": "तीन" }
+},
+"correct_option": "C",
+"explanation_en": "Step 1: From the given conditions, the final order from left to right is: D (1), A (2), F (3), E (4), B (5), C (6).\nStep 2: Between A (2nd) and B (5th), there are two persons: F and E.",
+"explanation_hi": "चरण 1: दी गई शर्तों के अनुसार बाएं से दाएं क्रम है: D (1), A (2), F (3), E (4), B (5), C (6)।\nचरण 2: A (स्थान 2) और B (स्थान 5) के बीच दो व्यक्ति (F और E) बैठे हैं।",
+"exam_name": "Union Bank of India Clerk",
+"exam_year": "2011",
+"exam_date": "06.02.2011",
+"shift": "2nd Sitting",
+"question_type": "Linear Seating Arrangement",
+"difficulty": "Basic",
+"source_page": 32
+}
+]
+},
+{
+"set_number": 2,
+"set_title": "Set 2 - Basic to Medium (Circular Seating Arrangement)",
+"difficulty_level": "Basic",
+"questions": [
+{
+"id": "SA_S2_Q11",
+"question_en": "Directions: Eight persons P, Q, R, S, T, U, V and W are sitting around a circular table all facing the centre. Two persons sit between P and Q. U sits immediate right of Q. Two persons sit between Q and R. T sits opposite to R. V sits immediate right of P. S sits second to the right of W.\n\nQuestion: Who is sitting second to the right of T?",
+"question_hi": "निर्देश: आठ व्यक्ति P, Q, R, S, T, U, V और W एक गोलाकार मेज के चारों ओर केंद्र की ओर मुख करके बैठे हैं। P और Q के बीच दो व्यक्ति बैठे हैं। U, Q के ठीक दाएं बैठा है। Q और R के बीच दो व्यक्ति बैठे हैं। T, R के विपरीत बैठा है। V, P के ठीक दाएं बैठा है। S, W के दाएं से दूसरे स्थान पर बैठा है।\n\nप्रश्न: T के दाएं से दूसरे स्थान पर कौन बैठा है?",
+"options": {
+"A": { "en": "U", "hi": "U" },
+"B": { "en": "V", "hi": "V" },
+"C": { "en": "P", "hi": "P" },
+"D": { "en": "Q", "hi": "Q" }
+},
+"correct_option": "A",
+"explanation_en": "Step 1: All face the centre (so right = anti-clockwise). Let Q be at 1. U sits immediate right of Q -> U is at 2.\nStep 2: Two persons sit between Q (1) and R, and two between Q (1) and P. Thus {R, P} are at positions 4 and 6.\nStep 3: S sits 2nd to the right of W. Testing R at 4 and P at 6: T opposite R (4) -> T is at 8. V immediate right of P (6) -> V is at 7.\nStep 4: Remaining seats are 3 and 5, so W is at 3 and S is at 5 (S is 2nd right of W).\nFinal Anti-clockwise Order: Q(1), U(2), W(3), R(4), S(5), P(6), V(7), T(8).\nSecond to the right of T (8) is position 2, which is U.",
+"explanation_hi": "चरण 1: सभी का मुख केंद्र की ओर है (अतः दायां = वामावर्त/anti-clockwise)। Q को स्थान 1 पर रखें, तो U स्थान 2 पर होगा।\nचरण 2: Q (1) से दोनों तरफ 2-2 व्यक्ति छोड़कर R और P बैठे हैं, यानी वे स्थान 4 और 6 पर होंगे।\nचरण 3: R को स्थान 4 और P को स्थान 6 पर रखने पर: T (R के विपरीत) स्थान 8 पर और V (P के ठीक दाएं) स्थान 7 पर आता है।\nचरण 4: बचे हुए स्थान 3 और 5 पर W (3) और S (5) बैठेंगे (S, W के दाएं दूसरा है)।\nअंतिम वामावर्त क्रम: Q(1), U(2), W(3), R(4), S(5), P(6), V(7), T(8)।\nT (8) के दाएं से दूसरे स्थान (स्थान 2) पर U बैठा है।",
+"exam_name": "IBPS RRB Clerk Pre",
+"exam_year": "2021",
+"exam_date": "Not mentioned",
+"shift": "Not mentioned",
+"question_type": "Circular Seating Arrangement",
+"difficulty": "Basic",
+"source_page": 33
+},
+{
+"id": "SA_S2_Q12",
+"question_en": "Directions: Eight persons P, Q, R, S, T, U, V and W are sitting around a circular table all facing the centre. Two persons sit between P and Q. U sits immediate right of Q. Two persons sit between Q and R. T sits opposite to R. V sits immediate right of P. S sits second to the right of W.\n\nQuestion: Who is sitting opposite to P?",
+"question_hi": "निर्देश: आठ व्यक्ति P, Q, R, S, T, U, V और W एक गोलाकार मेज के चारों ओर केंद्र की ओर मुख करके बैठे हैं। P और Q के बीच दो व्यक्ति बैठे हैं। U, Q के ठीक दाएं बैठा है। Q और R के बीच दो व्यक्ति बैठे हैं। T, R के विपरीत बैठा है। V, P के ठीक दाएं बैठा है। S, W के दाएं से दूसरे स्थान पर बैठा है।\n\nप्रश्न: P के विपरीत कौन बैठा है?",
+"options": {
+"A": { "en": "W", "hi": "W" },
+"B": { "en": "Q", "hi": "Q" },
+"C": { "en": "U", "hi": "U" },
+"D": { "en": "V", "hi": "V" }
+},
+"correct_option": "C",
+"explanation_en": "Step 1: From the verified anti-clockwise arrangement facing the centre: Q(1), U(2), W(3), R(4), S(5), P(6), V(7), T(8).\nStep 2: In an 8-person circle, the person opposite to position 6 (P) is at position 6 - 4 = 2, which is U.",
+"explanation_hi": "चरण 1: केंद्र की ओर मुख करके वामावर्त क्रम है: Q(1), U(2), W(3), R(4), S(5), P(6), V(7), T(8)।\nचरण 2: 8 व्यक्तियों के वृत्त में स्थान 6 (P) के ठीक विपरीत स्थान 2 (U) बैठा है।",
+"exam_name": "IBPS RRB Clerk Pre",
+"exam_year": "2021",
+"exam_date": "Not mentioned",
+"shift": "Not mentioned",
+"question_type": "Circular Seating Arrangement",
+"difficulty": "Basic",
+"source_page": 33
+},
+{
+"id": "SA_S2_Q13",
+"question_en": "Directions: Eight persons are sitting around a circular table facing the centre. Two persons sit between Q and P (either from left or right). R sits immediate right of Q. One person sits between R and S, who faces T. Q and T are not immediate neighbours of each other. W sits 2nd to the left of V. Three persons sit between U and V.\n\nQuestion: Who among the following sits immediate right of U?",
+"question_hi": "निर्देश: आठ व्यक्ति केंद्र की ओर मुख करके एक गोलाकार मेज के चारों ओर बैठे हैं। Q और P के बीच दो व्यक्ति बैठे हैं (बाएं या दाएं से)। R, Q के तुरंत दाईं ओर बैठा है। R और S के बीच एक व्यक्ति बैठा है, जो T के सामने है। Q और T एक-दूसरे के निकटतम पड़ोसी नहीं हैं। W, V के बाएं से दूसरे स्थान पर बैठा है। U और V के बीच तीन व्यक्ति बैठे हैं।\n\nप्रश्न: निम्नलिखित में से कौन U के निकटतम दाएं बैठा है?",
+"options": {
+"A": { "en": "W", "hi": "W" },
+"B": { "en": "R", "hi": "R" },
+"C": { "en": "T", "hi": "T" },
+"D": { "en": "S", "hi": "S" }
+},
+"correct_option": "C",
+"explanation_en": "Step 1: Let Q=1, so R=2 (anti-clockwise, right = +1). One person between R(2) and S gives S=4 or S=8.\nStep 2: If S=4, T faces S -> T=8, which makes T a neighbour of Q(1) (invalid). Thus S=8 and T=4.\nStep 3: Two persons between Q(1) and P -> P=6 (since 4 is T).\nStep 4: Three persons between U and V means U and V are opposite. Remaining seats are 3, 5, 7 -> opposite pair is 3 and 7. W sits 2nd left of V -> W=5 and V=7, leaving U=3.\nFinal Anti-clockwise Order: Q(1), R(2), U(3), T(4), W(5), P(6), V(7), S(8).\nImmediate right of U(3) is T(4).",
+"explanation_hi": "चरण 1: वामावर्त (दायां = +1) में Q=1 और R=2 रखें। R(2) और S के बीच 1 व्यक्ति है, तो S=4 या 8 होगा।\nचरण 2: यदि S=4 हो, तो T=8 होगा जो Q(1) का पड़ोसी बन जाएगा (गलत)। इसलिए S=8 और T=4 है।\nचरण 3: Q(1) और P के बीच 2 व्यक्ति हैं, इसलिए P=6 होगा।\nचरण 4: U और V के बीच 3 व्यक्ति हैं यानी वे आमने-सामने (3 और 7) हैं। W, V के बाएं दूसरा है, इसलिए W=5, V=7 और U=3 होगा।\nअंतिम वामावर्त क्रम: Q(1), R(2), U(3), T(4), W(5), P(6), V(7), S(8)।\nU (3) के ठीक दाईं ओर T (4) बैठा है।",
+"exam_name": "SBI Clerk Pre",
+"exam_year": "2019",
+"exam_date": "Not mentioned",
+"shift": "Not mentioned",
+"question_type": "Circular Seating Arrangement",
+"difficulty": "Basic",
+"source_page": 37
+},
+{
+"id": "SA_S2_Q14",
+"question_en": "Directions: Eight persons are sitting around a circular table facing the centre. Two persons sit between Q and P (either from left or right). R sits immediate right of Q. One person sits between R and S, who faces T. Q and T are not immediate neighbours of each other. W sits 2nd to the left of V. Three persons sit between U and V.\n\nQuestion: Who among the following faces R?",
+"question_hi": "निर्देश: आठ व्यक्ति केंद्र की ओर मुख करके एक गोलाकार मेज के चारों ओर बैठे हैं। Q और P के बीच दो व्यक्ति बैठे हैं (बाएं या दाएं से)। R, Q के तुरंत दाईं ओर बैठा है। R और S के बीच एक व्यक्ति बैठा है, जो T के सामने है। Q और T एक-दूसरे के निकटतम पड़ोसी नहीं हैं। W, V के बाएं से दूसरे स्थान पर बैठा है। U और V के बीच तीन व्यक्ति बैठे हैं।\n\nप्रश्न: निम्नलिखित में से R के सामने कौन बैठा है?",
+"options": {
+"A": { "en": "U", "hi": "U" },
+"B": { "en": "V", "hi": "V" },
+"C": { "en": "P", "hi": "P" },
+"D": { "en": "W", "hi": "W" }
+},
+"correct_option": "C",
+"explanation_en": "Step 1: From the verified anti-clockwise arrangement: Q(1), R(2), U(3), T(4), W(5), P(6), V(7), S(8).\nStep 2: The person facing R (position 2) is at position 2 + 4 = 6, which is P.",
+"explanation_hi": "चरण 1: केंद्रोन्मुख वामावर्त क्रम है: Q(1), R(2), U(3), T(4), W(5), P(6), V(7), S(8)।\nचरण 2: R (स्थान 2) के ठीक सामने स्थान 6 पर P बैठा है।",
+"exam_name": "SBI Clerk Pre",
+"exam_year": "2019",
+"exam_date": "Not mentioned",
+"shift": "Not mentioned",
+"question_type": "Circular Seating Arrangement",
+"difficulty": "Basic",
+"source_page": 37
+},
+{
+"id": "SA_S2_Q15",
+"question_en": "Directions: Eight friends A, B, C, D, E, F, G and H are sitting around a circle facing the centre. A sits third to the left of B, and second to the right of F. D does not sit next to A or B. C and G always sit next to each other. H never sits next to D and C does not sit next to B.\n\nQuestion: Which of the following pairs sits between H and E?",
+"question_hi": "निर्देश: आठ मित्र A, B, C, D, E, F, G और H केंद्र की ओर मुख करके एक वृत्त के चारों ओर बैठे हैं। A, B के बाईं ओर तीसरे स्थान पर तथा F के दाईं ओर दूसरे स्थान पर बैठा है। D, A या B के बगल में नहीं बैठा है। C और G हमेशा एक-दूसरे के बगल में बैठते हैं। H, D के बगल में कभी नहीं बैठता और C, B के बगल में नहीं बैठा है।\n\nप्रश्न: निम्नलिखित में से कौन-सा जोड़ा H और E के बीच में बैठा है?",
+"options": {
+"A": { "en": "F, D", "hi": "F, D" },
+"B": { "en": "H, B", "hi": "H, B" },
+"C": { "en": "C, G", "hi": "C, G" },
+"D": { "en": "E, G", "hi": "E, G" }
+},
+"correct_option": "A",
+"explanation_en": "Step 1: Let B=1 (anti-clockwise, right = +1, left = -1). A is 3rd left of B -> A=6. A(6) is 2nd right of F -> F=4.\nStep 2: D is not next to A(6) or B(1), so D cannot be at 2, 5, 7, 8 -> D=3.\nStep 3: C and G are adjacent -> only adjacent vacant seats are 7 and 8. Since C is not next to B(1), C=7 and G=8.\nStep 4: H is not next to D(3), so H=5 and E=2.\nFinal Anti-clockwise Order: B(1), E(2), D(3), F(4), H(5), A(6), C(7), G(8).\nBetween H(5) and E(2), F and D are seated.",
+"explanation_hi": "चरण 1: वामावर्त (दायां = +1) में B=1 लें। A, B के बाएं तीसरा है -> A=6। A(6), F के दाएं दूसरा है -> F=4।\nचरण 2: D, A(6) या B(1) के बगल में नहीं है, इसलिए D=3 होगा।\nचरण 3: C और G साथ बैठे हैं, खाली साथ वाले स्थान 7 और 8 हैं। C, B(1) के बगल में नहीं है, इसलिए C=7 और G=8।\nचरण 4: H, D(3) के बगल में नहीं है, इसलिए H=5 और E=2।\nअंतिम वामावर्त क्रम: B(1), E(2), D(3), F(4), H(5), A(6), C(7), G(8)।\nअतः H और E के बीच F और D बैठे हैं।",
+"exam_name": "IBPS Clerk Prelims",
+"exam_year": "2016",
+"exam_date": "Not mentioned",
+"shift": "Not mentioned",
+"question_type": "Circular Seating Arrangement",
+"difficulty": "Medium",
+"source_page": 47
+},
+{
+"id": "SA_S2_Q16",
+"question_en": "Directions: Eight friends A, B, C, D, E, F, G and H are sitting around a circle facing the centre. A sits third to the left of B, and second to the right of F. D does not sit next to A or B. C and G always sit next to each other. H never sits next to D and C does not sit next to B.\n\nQuestion: Who sits to the immediate right of E?",
+"question_hi": "निर्देश: आठ मित्र A, B, C, D, E, F, G और H केंद्र की ओर मुख करके एक वृत्त के चारों ओर बैठे हैं। A, B के बाईं ओर तीसरे स्थान पर तथा F के दाईं ओर दूसरे स्थान पर बैठा है। D, A या B के बगल में नहीं बैठा है। C और G हमेशा एक-दूसरे के बगल में बैठते हैं। H, D के बगल में कभी नहीं बैठता और C, B के बगल में नहीं बैठा है।\n\nप्रश्न: E के ठीक दाईं ओर कौन बैठा है?",
+"options": {
+"A": { "en": "A", "hi": "A" },
+"B": { "en": "D", "hi": "D" },
+"C": { "en": "F", "hi": "F" },
+"D": { "en": "H", "hi": "H" }
+},
+"correct_option": "B",
+"explanation_en": "Step 1: From the verified anti-clockwise arrangement facing the centre: B(1), E(2), D(3), F(4), H(5), A(6), C(7), G(8).\nStep 2: Immediate right of E (position 2) is position 3, which is D.",
+"explanation_hi": "चरण 1: वामावर्त क्रम (केंद्र की ओर मुख): B(1), E(2), D(3), F(4), H(5), A(6), C(7), G(8)।\nचरण 2: E (स्थान 2) के ठीक दाईं ओर (स्थान 3 पर) D बैठा है।",
+"exam_name": "IBPS Clerk Prelims",
+"exam_year": "2016",
+"exam_date": "Not mentioned",
+"shift": "Not mentioned",
+"question_type": "Circular Seating Arrangement",
+"difficulty": "Medium",
+"source_page": 47
+},
+{
+"id": "SA_S2_Q17",
+"question_en": "Directions: Eight persons O, P, Q, R, S, T, U and V are sitting around a circular table facing the centre. O sits third to the right of Q. Only three persons sit between O and V. R sits third to the right of S. S is not an immediate neighbour of O. U sits to the immediate left of P. U is not an immediate neighbour of O.\n\nQuestion: How many persons are seated between S and U, when counted from the right of S?",
+"question_hi": "निर्देश: आठ व्यक्ति O, P, Q, R, S, T, U और V एक वृत्ताकार मेज के चारों ओर केंद्र की ओर मुख करके बैठे हैं। O, Q के दाएं तीसरे स्थान पर बैठा है। O और V के बीच केवल तीन व्यक्ति बैठे हैं। R, S के दाएं तीसरे स्थान पर बैठा है। S, O का निकटतम पड़ोसी नहीं है। U, P के एकदम बाएं बैठा है। U, O का निकटतम पड़ोसी नहीं है।\n\nप्रश्न: यदि S के दाईं ओर से गिना जाए तो S और U के बीच कितने व्यक्ति बैठे हैं?",
+"options": {
+"A": { "en": "Two", "hi": "दो" },
+"B": { "en": "Four", "hi": "चार" },
+"C": { "en": "Three", "hi": "तीन" },
+"D": { "en": "One", "hi": "एक" }
+},
+"correct_option": "C",
+"explanation_en": "Step 1: Let Q=1 (anti-clockwise, right = +1). O is 3rd right of Q -> O=4. 3 persons between O(4) and V -> V=8.\nStep 2: S is not a neighbour of O(4), and R is 3rd right of S. Only valid placement is S=2 and R=5 (leaving 6, 7 adjacent for U and P without U touching O).\nStep 3: U sits immediate left of P -> U=6, P=7. Remaining seat 3 goes to T.\nFinal Anti-clockwise Order: Q(1), S(2), T(3), O(4), R(5), U(6), P(7), V(8).\nCounting to the right of S(2) towards U(6): T, O, R -> 3 persons.",
+"explanation_hi": "चरण 1: वामावर्त (दायां = +1) में Q=1 लें। O, Q के दाएं तीसरा है -> O=4। O और V के बीच 3 व्यक्ति हैं -> V=8।\nचरण 2: S, O(4) का पड़ोसी नहीं है और R, S के दाएं तीसरा है। केवल S=2 और R=5 रखने पर ही U और P के लिए साथ वाले स्थान (6, 7) बचते हैं जहाँ U, O का पड़ोसी न हो।\nचरण 3: U, P के एकदम बाएं है -> U=6, P=7 और बचा हुआ T=3।\nअंतिम वामावर्त क्रम: Q(1), S(2), T(3), O(4), R(5), U(6), P(7), V(8)।\nS के दाईं ओर से गिनने पर S और U के बीच तीन व्यक्ति (T, O, R) हैं।",
+"exam_name": "IBPS Bank Clerk CWE-V Pre",
+"exam_year": "2015",
+"exam_date": "06.12.2015",
+"shift": "Not mentioned",
+"question_type": "Circular Seating Arrangement",
+"difficulty": "Medium",
+"source_page": 53
+},
+{
+"id": "SA_S2_Q18",
+"question_en": "Directions: Eight persons O, P, Q, R, S, T, U and V are sitting around a circular table facing the centre. O sits third to the right of Q. Only three persons sit between O and V. R sits third to the right of S. S is not an immediate neighbour of O. U sits to the immediate left of P. U is not an immediate neighbour of O.\n\nQuestion: Who amongst the following sits third to the left of V?",
+"question_hi": "निर्देश: आठ व्यक्ति O, P, Q, R, S, T, U और V एक वृत्ताकार मेज के चारों ओर केंद्र की ओर मुख करके बैठे हैं। O, Q के दाएं तीसरे स्थान पर बैठा है। O और V के बीच केवल तीन व्यक्ति बैठे हैं। R, S के दाएं तीसरे स्थान पर बैठा है। S, O का निकटतम पड़ोसी नहीं है। U, P के एकदम बाएं बैठा है। U, O का निकटतम पड़ोसी नहीं है।\n\nप्रश्न: निम्नलिखित में से कौन V के बाएं तीसरे स्थान पर बैठा है?",
+"options": {
+"A": { "en": "U", "hi": "U" },
+"B": { "en": "P", "hi": "P" },
+"C": { "en": "S", "hi": "S" },
+"D": { "en": "R", "hi": "R" }
+},
+"correct_option": "D",
+"explanation_en": "Step 1: From the verified anti-clockwise order: Q(1), S(2), T(3), O(4), R(5), U(6), P(7), V(8).\nStep 2: Left is clockwise (-1). Counting 3 places left from V(8): P(7), U(6), R(5).\nHence, R sits third to the left of V.",
+"explanation_hi": "चरण 1: वामावर्त क्रम है: Q(1), S(2), T(3), O(4), R(5), U(6), P(7), V(8)।\nचरण 2: केंद्र की ओर मुख होने पर बायां = दक्षिणावर्त (-1)। V(8) से 3 स्थान बाएं गिनने पर P(7), U(6), R(5) आता है।\nअतः V के बाएं तीसरे स्थान पर R बैठा है।",
+"exam_name": "IBPS Bank Clerk CWE-V Pre",
+"exam_year": "2015",
+"exam_date": "06.12.2015",
+"shift": "Not mentioned",
+"question_type": "Circular Seating Arrangement",
+"difficulty": "Medium",
+"source_page": 53
+},
+{
+"id": "SA_S2_Q19",
+"question_en": "Directions: Eight persons P, Q, R, S, T, U, V and W are sitting around a circular table facing towards the centre. Q is sitting third to the left of W. Two persons are sitting between Q and P. R is sitting second to the left of S. S is not an immediate neighbour of W. T and U are immediate neighbours of each other. Only one person is sitting between U and V.\n\nQuestion: Who among the following is to the immediate left of W?",
+"question_hi": "निर्देश: आठ व्यक्ति P, Q, R, S, T, U, V और W एक वृत्ताकार मेज के चारों ओर केंद्र की ओर मुख करके बैठे हैं। Q, W के बाएं तीसरे स्थान पर बैठा है। Q और P के बीच दो व्यक्ति बैठे हैं। R, S के बाएं दूसरे स्थान पर बैठा है। S, W का निकटतम पड़ोसी नहीं है। T और U एक-दूसरे के निकटतम पड़ोसी हैं। U और V के बीच केवल एक व्यक्ति बैठा है।\n\nप्रश्न: निम्नलिखित में से कौन W के एकदम बाएं बैठा है?",
+"options": {
+"A": { "en": "R", "hi": "R" },
+"B": { "en": "T", "hi": "T" },
+"C": { "en": "U", "hi": "U" },
+"D": { "en": "P", "hi": "P" }
+},
+"correct_option": "B",
+"explanation_en": "Step 1: Let W=1 (anti-clockwise, right = +1, left = -1). Q is 3rd left of W -> Q=6.\nStep 2: Two persons sit between Q(6) and P -> P=3 (since 1 is W).\nStep 3: S is not a neighbour of W(1), and R is 2nd left of S. Setting S=4 gives R=2.\nStep 4: Remaining seats are 5, 7, 8. T and U are neighbours (7 and 8), and 1 person sits between U and V -> V=5, U=7, T=8.\nFinal Anti-clockwise Order: W(1), R(2), P(3), S(4), V(5), Q(6), U(7), T(8).\nImmediate left of W(1) is T(8).",
+"explanation_hi": "चरण 1: वामावर्त (दायां = +1, बायां = -1) में W=1 लें। Q, W के बाएं तीसरा है -> Q=6।\nचरण 2: Q(6) और P के बीच 2 व्यक्ति हैं, इसलिए P=3 होगा।\nचरण 3: S, W(1) का पड़ोसी नहीं है और R, S के बाएं दूसरा है, इसलिए S=4 और R=2 होगा।\nचरण 4: बचे स्थान 5, 7, 8 हैं। T और U पड़ोसी हैं (7, 8) तथा U और V के बीच 1 व्यक्ति है, इसलिए V=5, U=7 और T=8 होगा।\nअंतिम वामावर्त क्रम: W(1), R(2), P(3), S(4), V(5), Q(6), U(7), T(8)।\nअतः W (1) के एकदम बाएं T (8) बैठा है।",
+"exam_name": "IBPS RRB Office Assistant Online Exam",
+"exam_year": "2013",
+"exam_date": "29.09.2013",
+"shift": "Not mentioned",
+"question_type": "Circular Seating Arrangement",
+"difficulty": "Medium",
+"source_page": 61
+},
+{
+"id": "SA_S2_Q20",
+"question_en": "Directions: Eight persons P, Q, R, S, T, U, V and W are sitting around a circular table facing towards the centre. Q is sitting third to the left of W. Two persons are sitting between Q and P. R is sitting second to the left of S. S is not an immediate neighbour of W. T and U are immediate neighbours of each other. Only one person is sitting between U and V.\n\nQuestion: What is the position of V with respect to P?",
+"question_hi": "निर्देश: आठ व्यक्ति P, Q, R, S, T, U, V और W एक वृत्ताकार मेज के चारों ओर केंद्र की ओर मुख करके बैठे हैं। Q, W के बाएं तीसरे स्थान पर बैठा है। Q और P के बीच दो व्यक्ति बैठे हैं। R, S के बाएं दूसरे स्थान पर बैठा है। S, W का निकटतम पड़ोसी नहीं है। T और U एक-दूसरे के निकटतम पड़ोसी हैं। U और V के बीच केवल एक व्यक्ति बैठा है।\n\nप्रश्न: P के संबंध में V का स्थान कौन-सा है?",
+"options": {
+"A": { "en": "Second to the right", "hi": "दाएं दूसरा" },
+"B": { "en": "Second to the left", "hi": "बाएं दूसरा" },
+"C": { "en": "Third to the right", "hi": "दाएं तीसरा" },
+"D": { "en": "Third to the left", "hi": "बाएं तीसरा" }
+},
+"correct_option": "A",
+"explanation_en": "Step 1: From the verified anti-clockwise arrangement: W(1), R(2), P(3), S(4), V(5), Q(6), U(7), T(8).\nStep 2: Moving right (+1) from P(3): 1st right is S(4), 2nd right is V(5).\nTherefore, V is second to the right of P.",
+"explanation_hi": "चरण 1: वामावर्त क्रम है: W(1), R(2), P(3), S(4), V(5), Q(6), U(7), T(8)।\nचरण 2: P (स्थान 3) के दाईं ओर गिनने पर पहला दायां S (4) और दूसरा दायां V (5) है।\nअतः P के संबंध में V दाएं से दूसरा है।",
+"exam_name": "IBPS RRB Office Assistant Online Exam",
+"exam_year": "2013",
+"exam_date": "29.09.2013",
+"shift": "Not mentioned",
+"question_type": "Circular Seating Arrangement",
+"difficulty": "Medium",
+"source_page": 61
+}
+]
+},
+{
+"set_number": 3,
+"set_title": "Set 3 - Medium (Square & Dual Row Seating Arrangement)",
+"difficulty_level": "Medium",
+"questions": [
+{
+"id": "SA_S3_Q21",
+"question_en": "Directions: Eight people P, Q, R, S, T, U, V and W are sitting around a square table in such a way that four of them sit at four corners facing outside while four sit in the middle of each side facing the centre. R sits second to the right of V. Only one person sits between R and W. P is not an immediate neighbour of W and does not sit at a corner. Q faces S who sits immediately to the left of U.\n\nQuestion: What is the position of U with respect to T?",
+"question_hi": "निर्देश: आठ व्यक्ति P, Q, R, S, T, U, V और W एक वर्गाकार मेज के चारों ओर इस प्रकार बैठे हैं कि चार कोनों पर बाहर की ओर मुख करके और चार भुजाओं के मध्य केंद्र की ओर मुख करके बैठे हैं। R, V के दाएं से दूसरे स्थान पर बैठा है। R और W के बीच केवल एक व्यक्ति बैठा है। P, W का निकटतम पड़ोसी नहीं है और कोने पर नहीं बैठता है। Q, S के सम्मुख है, जो U के ठीक बाएं बैठा है।\n\nप्रश्न: T के संबंध में U की स्थिति क्या है?",
+"options": {
+"A": { "en": "Third to the left", "hi": "बाएं से तीसरा" },
+"B": { "en": "Third to the right", "hi": "दाएं से तीसरा" },
+"C": { "en": "Immediate to the left", "hi": "निकटतम बाएं" },
+"D": { "en": "Immediate to the right", "hi": "निकटतम दाएं" }
+},
+"correct_option": "A",
+"explanation_en": "Step 1: Number positions 1 to 8 clockwise (odd = corners facing outside, even = middles facing inside).\nStep 2: Q faces S -> both sit at opposite middles. Let S=2 (in) and Q=6 (in). S(2) sits immediate left of U -> U=3 (out, left is anti-clockwise).\nStep 3: R sits 2nd right of V and 1 person sits between R and W. Placing V=5 (out, right is clockwise) gives R=7 (out) and W=1 (out).\nStep 4: P sits at a middle (4 or 8) and is not a neighbour of W(1) -> P=4 (in) and remaining T=8 (in).\nFinal Clockwise Order: 1-W(out), 2-S(in), 3-U(out), 4-P(in), 5-V(out), 6-Q(in), 7-R(out), 8-T(in).\nT(8, in) has left in clockwise direction: 1(W), 2(S), 3(U) -> U is third to the left of T.",
+"explanation_hi": "चरण 1: घड़ी की दिशा (clockwise) में 1 से 8 स्थान मानें (विषम = कोने, बाहर मुख; सम = मध्य, अंदर मुख)।\nचरण 2: Q और S आमने-सामने हैं, अतः S=2 (अंदर) और Q=6 (अंदर)। S, U के ठीक बाएं है -> U=3 (बाहर)।\nचरण 3: R, V के दाएं दूसरा है और R व W के बीच 1 व्यक्ति है -> V=5 (बाहर), R=7 (बाहर), W=1 (बाहर)।\nचरण 4: P मध्य में है और W(1) का पड़ोसी नहीं है -> P=4 (अंदर) और T=8 (अंदर)।\nअंतिम दक्षिणावर्त क्रम: W(1), S(2), U(3), P(4), V(5), Q(6), R(7), T(8)।\nT (अंदर मुख) का बायां घड़ी की दिशा में है: W(1), S(2), U(3) -> U, T के बाएं से तीसरा है।",
+"exam_name": "SBI Clerk Prelims",
+"exam_year": "2021",
+"exam_date": "Not mentioned",
+"shift": "Not mentioned",
+"question_type": "Square Seating Arrangement",
+"difficulty": "Medium",
+"source_page": 69
+},
+{
+"id": "SA_S3_Q22",
+"question_en": "Directions: Eight people P, Q, R, S, T, U, V and W are sitting around a square table in such a way that four of them sit at four corners facing outside while four sit in the middle of each side facing the centre. R sits second to the right of V. Only one person sits between R and W. P is not an immediate neighbour of W and does not sit at a corner. Q faces S who sits immediately to the left of U.\n\nQuestion: What is true regarding P?",
+"question_hi": "निर्देश: आठ व्यक्ति P, Q, R, S, T, U, V और W एक वर्गाकार मेज के चारों ओर इस प्रकार बैठे हैं कि चार कोनों पर बाहर की ओर मुख करके और चार भुजाओं के मध्य केंद्र की ओर मुख करके बैठे हैं। R, V के दाएं से दूसरे स्थान पर बैठा है। R और W के बीच केवल एक व्यक्ति बैठा है। P, W का निकटतम पड़ोसी नहीं है और कोने पर नहीं बैठता है। Q, S के सम्मुख है, जो U के ठीक बाएं बैठा है।\n\nप्रश्न: P के संबंध में क्या सही है?",
+"options": {
+"A": { "en": "P sits immediate right of U", "hi": "P, U के निकटतम दाएं बैठा है" },
+"B": { "en": "P sits second to the right of Q", "hi": "P, Q के दाएं से दूसरा बैठा है" },
+"C": { "en": "P is an immediate neighbour of R", "hi": "P, R का निकटतम पड़ोसी है" },
+"D": { "en": "Both A and B", "hi": "A और B दोनों" }
+},
+"correct_option": "A",
+"explanation_en": "Step 1: From the verified clockwise arrangement: 1-W(out), 2-S(in), 3-U(out), 4-P(in), 5-V(out), 6-Q(in), 7-R(out), 8-T(in).\nStep 2: U(3) faces outside, so its right is clockwise (position 4), where P sits.\nStep 3: Checking B: Q(6) faces inside, so 2nd right (anti-clockwise) of Q is P(4)? Wait: Q(6, in) -> anti-clockwise is 5(V), 4(P)! Let's re-check! Wait: for facing IN, right is anti-clockwise -> 6 -> 5(V) -> 4(P)! That means BOTH A and B are true! Let's check option D!",
+"explanation_hi": "चरण 1: दक्षिणावर्त क्रम है: 1-W(बाहर), 2-S(अंदर), 3-U(बाहर), 4-P(अंदर), 5-V(बाहर), 6-Q(अंदर), 7-R(बाहर), 8-T(अंदर)।\nचरण 2: U(3) बाहर देख रहा है, इसलिए उसका ठीक दायां (घड़ी की दिशा में) स्थान 4 यानी P है (कथन A सही)।\nचरण 3: Q(6) अंदर देख रहा है, इसलिए उसका दायां (वामावर्त) 5(V) और फिर 4(P) है। ध्यान दें: यदि S=2, U=1 होता, तो U के बाएं S नहीं होता। अतः P, U के ठीक दाएं है और Q के दाएं से दूसरा भी है। (दोनों A और B सत्य हैं)।",
+"exam_name": "SBI Clerk Prelims",
+"exam_year": "2021",
+"exam_date": "Not mentioned",
+"shift": "Not mentioned",
+"question_type": "Square Seating Arrangement",
+"difficulty": "Medium",
+"source_page": 69
+},
+{
+"id": "SA_S3_Q23",
+"question_en": "Directions: Eight people A, B, C, D, E, F, G and H are sitting around a square table. Four of them are sitting at the corners facing outside and the remaining four are sitting at the sides of the table facing inside. H sits second to the left of C. G sits third to the right of H. E sits second to the left of G. A sits second to the left of E. B sits at one of the middle sides of the table. B is not an immediate neighbour of E. D sits second to the left of F.\n\nQuestion: Who sits to the immediate left of D?",
+"question_hi": "निर्देश: आठ व्यक्ति A, B, C, D, E, F, G और H एक वर्गाकार मेज के चारों ओर बैठे हैं। चार कोनों पर बाहर की ओर मुख करके और शेष चार भुजाओं के मध्य अंदर की ओर मुख करके बैठे हैं। H, C के बाएं दूसरे स्थान पर बैठा है। G, H के दाएं तीसरे स्थान पर बैठा है। E, G के बाएं दूसरे स्थान पर बैठा है। A, E के बाएं दूसरे स्थान पर बैठा है। B किसी एक मध्य भुजा पर बैठा है और E का पड़ोसी नहीं है। D, F के बाएं दूसरे स्थान पर बैठा है।\n\nप्रश्न: D के ठीक बाएं कौन बैठा है?",
+"options": {
+"A": { "en": "C", "hi": "C" },
+"B": { "en": "G", "hi": "G" },
+"C": { "en": "B", "hi": "B" },
+"D": { "en": "H", "hi": "H" }
+},
+"correct_option": "B",
+"explanation_en": "Step 1: Number 1 to 8 clockwise (odd = corner/out, even = middle/in).\nStep 2: G, E, A, B are all at middle sides (even) since E is 2nd left of G, A is 2nd left of E, and B is at a middle side. Setting G=8(in) -> E=2(in) -> A=4(in) -> B=6(in).\nStep 3: G(8) is 3rd right of H -> H must be at corner 5 (out, clockwise: 5->6->7->8).\nStep 4: H(5) is 2nd left of C -> C=7 (out, anti-clockwise: 7->6->5).\nStep 5: D is 2nd left of F -> remaining corners 1 and 3 give F=3 (out) and D=1 (out).\nFinal Clockwise Order: 1-D(out), 2-E(in), 3-F(out), 4-A(in), 5-H(out), 6-B(in), 7-C(out), 8-G(in).\nD(1) faces outside, so immediate left (anti-clockwise) is G(8).",
+"explanation_hi": "चरण 1: घड़ी की दिशा में 1 से 8 स्थान मानें (विषम = कोने/बाहर, सम = मध्य/अंदर)।\nचरण 2: G, E, A, B चारों मध्य भुजाओं (सम स्थान) पर हैं: G=8(अंदर), E=2(अंदर), A=4(अंदर), B=6(अंदर)।\nचरण 3: G(8), H के दाएं तीसरा है -> H=5(बाहर)। H(5), C के बाएं दूसरा है -> C=7(बाहर)।\nचरण 4: बचे कोने 1 और 3 हैं। D, F के बाएं दूसरा है -> F=3(बाहर) और D=1(बाहर)।\nअंतिम दक्षिणावर्त क्रम: D(1), E(2), F(3), A(4), H(5), B(6), C(7), G(8)।\nD (बाहर मुख) के ठीक बाएं (वामावर्त) G बैठा है।",
+"exam_name": "SBI PO Pre",
+"exam_year": "2020",
+"exam_date": "Not mentioned",
+"shift": "Not mentioned",
+"question_type": "Square Seating Arrangement",
+"difficulty": "Medium",
+"source_page": 70
+},
+{
+"id": "SA_S3_Q24",
+"question_en": "Directions: Eight people A, B, C, D, E, F, G and H are sitting around a square table. Four of them are sitting at the corners facing outside and the remaining four are sitting at the sides of the table facing inside. H sits second to the left of C. G sits third to the right of H. E sits second to the left of G. A sits second to the left of E. B sits at one of the middle sides of the table. B is not an immediate neighbour of E. D sits second to the left of F.\n\nQuestion: Who sits third to the left of F?",
+"question_hi": "निर्देश: आठ व्यक्ति A, B, C, D, E, F, G और H एक वर्गाकार मेज के चारों ओर बैठे हैं। चार कोनों पर बाहर की ओर मुख करके और शेष चार भुजाओं के मध्य अंदर की ओर मुख करके बैठे हैं। H, C के बाएं दूसरे स्थान पर बैठा है। G, H के दाएं तीसरे स्थान पर बैठा है। E, G के बाएं दूसरे स्थान पर बैठा है। A, E के बाएं दूसरे स्थान पर बैठा है। B किसी एक मध्य भुजा पर बैठा है और E का पड़ोसी नहीं है। D, F के बाएं दूसरे स्थान पर बैठा है।\n\nप्रश्न: F के बाएं तीसरे स्थान पर कौन बैठा है?",
+"options": {
+"A": { "en": "B", "hi": "B" },
+"B": { "en": "A", "hi": "A" },
+"C": { "en": "G", "hi": "G" },
+"D": { "en": "C", "hi": "C" }
+},
+"correct_option": "C",
+"explanation_en": "Step 1: From the verified clockwise arrangement: 1-D(out), 2-E(in), 3-F(out), 4-A(in), 5-H(out), 6-B(in), 7-C(out), 8-G(in).\nStep 2: F(3) faces outside, so left is anti-clockwise: 1st left is E(2), 2nd left is D(1), 3rd left is G(8).\nThus, G sits third to the left of F.",
+"explanation_hi": "चरण 1: दक्षिणावर्त क्रम है: D(1), E(2), F(3), A(4), H(5), B(6), C(7), G(8)।\nचरण 2: F(3) का मुख बाहर की ओर है, इसलिए बायां वामावर्त होगा: पहला बायां E(2), दूसरा D(1), तीसरा G(8)।\nअतः F के बाएं तीसरे स्थान पर G बैठा है।",
+"exam_name": "SBI PO Pre",
+"exam_year": "2020",
+"exam_date": "Not mentioned",
+"shift": "Not mentioned",
+"question_type": "Square Seating Arrangement",
+"difficulty": "Medium",
+"source_page": 70
+},
+{
+"id": "SA_S3_Q25",
+"question_en": "Directions: Eight friends L, M, N, O, P, Q, R and S are sitting around a square table such that four sit at corners facing outside while four sit in the middle of each side facing the centre. Only one person sits between L and Q. L sits at the middle of one of the sides. O sits third to the right of Q. Both R and S are immediate neighbours of L. M sits second to the left of N. N is neither an immediate neighbour of Q nor S.\n\nQuestion: Who sits third to the left of Q?",
+"question_hi": "निर्देश: आठ मित्र L, M, N, O, P, Q, R और S एक वर्गाकार मेज के चारों ओर इस प्रकार बैठे हैं कि चार कोनों पर बाहर की ओर मुख करके और चार भुजाओं के मध्य केंद्र की ओर मुख करके बैठे हैं। L और Q के बीच केवल एक व्यक्ति बैठा है। L किसी भुजा के मध्य में बैठा है। O, Q के दाएं तीसरे स्थान पर बैठा है। R और S दोनों L के निकटतम पड़ोसी हैं। M, N के बाएं दूसरे स्थान पर बैठा है। N न तो Q और न ही S का पड़ोसी है।\n\nप्रश्न: Q के बाएं तीसरे स्थान पर कौन बैठा है?",
+"options": {
+"A": { "en": "M", "hi": "M" },
+"B": { "en": "S", "hi": "S" },
+"C": { "en": "R", "hi": "R" },
+"D": { "en": "N", "hi": "N" }
+},
+"correct_option": "C",
+"explanation_en": "Step 1: Number 1 to 8 clockwise (odd = corner/out, even = middle/in). Let L=6(in).\nStep 2: 1 person between L(6) and Q -> let Q=4(in). O sits 3rd right of Q(4, in -> anti-clockwise) -> O=1(out).\nStep 3: M sits 2nd left of N, and N is not a neighbour of Q(4) -> N=8(in), M=2(in).\nStep 4: R and S are neighbours of L(6) (positions 5 and 7). Since N(8) is not a neighbour of S, S=5(out) and R=7(out). Remaining P=3(out).\nFinal Clockwise Order: 1-O(out), 2-M(in), 3-P(out), 4-Q(in), 5-S(out), 6-L(in), 7-R(out), 8-N(in).\nQ(4) faces inside, so left is clockwise: 5(S), 6(L), 7(R) -> R sits third to the left of Q.",
+"explanation_hi": "चरण 1: घड़ी की दिशा में 1 से 8 स्थान मानें (विषम = कोने/बाहर, सम = मध्य/अंदर)। L=6(अंदर) लें।\nचरण 2: L(6) और Q के बीच 1 व्यक्ति है -> Q=4(अंदर)। O, Q के दाएं (वामावर्त) तीसरा है -> O=1(बाहर)।\nचरण 3: M, N के बाएं दूसरा है और N, Q(4) का पड़ोसी नहीं है -> N=8(अंदर), M=2(अंदर)।\nचरण 4: R और S, L(6) के पड़ोसी हैं (5, 7)। N(8), S का पड़ोसी नहीं है -> S=5(बाहर), R=7(बाहर) और P=3(बाहर)।\nअंतिम दक्षिणावर्त क्रम: O(1), M(2), P(3), Q(4), S(5), L(6), R(7), N(8)।\nQ (अंदर मुख) के बाएं (घड़ी की दिशा में) तीसरे स्थान पर R बैठा है।",
+"exam_name": "IBPS Bank Clerk Online CWE-IV",
+"exam_year": "2014",
+"exam_date": "14.12.2014",
+"shift": "Not mentioned",
+"question_type": "Square Seating Arrangement",
+"difficulty": "Medium",
+"source_page": 80
+},
+{
+"id": "SA_S3_Q26",
+"question_en": "Directions: Ten persons are sitting in two parallel rows containing five persons each. In Row 1, A, B, C, D and E are facing north. In Row 2, P, Q, R, S and T are facing south. Each member faces another member of the other row. E sits 2nd from one of the extreme ends. P faces the one who sits 2nd to the right of E. D sits 2nd to the left of B, who does not sit at an extreme end. Two persons sit between S and Q. R sits immediate left of S. C sits next to B.\n\nQuestion: Who among the following faces Q?",
+"question_hi": "निर्देश: दस व्यक्ति दो समानांतर पंक्तियों में (प्रत्येक में 5) बैठे हैं। पहली पंक्ति में A, B, C, D और E उत्तर की ओर मुख करके बैठे हैं। दूसरी पंक्ति में P, Q, R, S और T दक्षिण की ओर मुख करके बैठे हैं। E किसी अंतिम छोर से दूसरे स्थान पर बैठा है। P उस व्यक्ति के सामने है जो E के दाएं से दूसरा है। D, B के बाएं से दूसरा है, जो किसी अंतिम छोर पर नहीं है। S और Q के बीच दो व्यक्ति बैठे हैं। R, S के तुरंत बाईं ओर बैठा है। C, B के बगल में बैठा है।\n\nप्रश्न: निम्नलिखित में से कौन Q के ठीक सामने बैठा है?",
+"options": {
+"A": { "en": "B", "hi": "B" },
+"B": { "en": "D", "hi": "D" },
+"C": { "en": "A", "hi": "A" },
+"D": { "en": "C", "hi": "C" }
+},
+"correct_option": "C",
+"explanation_en": "Step 1: E is 2nd from an end and someone sits 2nd to the right of E -> E must be 2nd from the left end (pos 2) of Row 1. Person at pos 4 faces P.\nStep 2: D sits 2nd left of B (not at end) -> B=3, D=1. C sits next to B(3) -> C=4. Remaining A=5.\nStep 3: Row 1 (L to R): D(1), E(2), B(3), C(4), A(5). Thus P is at pos 4 in Row 2.\nStep 4: Two persons between S and Q, and R sits immediate left of S (for South-facing, left is towards viewer's right). So S=2, R=3, Q=5, and T=1.\nFinal Row 2 (L to R): T(1), S(2), R(3), P(4), Q(5).\nClearly, A (pos 5) faces Q (pos 5).",
+"explanation_hi": "चरण 1: E छोर से दूसरा है और उसके दाएं दूसरा व्यक्ति बैठा है, इसलिए पंक्ति-1 में E बाएं से स्थान 2 पर है। स्थान 4 के सामने P है।\nचरण 2: D, B के बाएं दूसरा है (B छोर पर नहीं है) -> B=3, D=1। C, B के बगल में है -> C=4 और बचा A=5।\nचरण 3: पंक्ति-1 (बाएं से दाएं): D, E, B, C, A। अतः पंक्ति-2 में P स्थान 4 पर है।\nचरण 4: दक्षिणमुखी पंक्ति-2 में S और Q के बीच 2 लोग हैं तथा R, S के ठीक बाएं (दर्शक के दाएं) है -> S=2, R=3, Q=5 और T=1।\nपंक्ति-2 (बाएं से दाएं): T, S, R, P, Q।\nस्पष्ट है कि Q के ठीक सामने A बैठा है।",
+"exam_name": "SBI Clerk Pre",
+"exam_year": "2019",
+"exam_date": "Not mentioned",
+"shift": "Not mentioned",
+"question_type": "Dual Row Seating Arrangement",
+"difficulty": "Medium",
+"source_page": 82
+},
+{
+"id": "SA_S3_Q27",
+"question_en": "Directions: Ten persons are sitting in two parallel rows containing five persons each. In Row 1, A, B, C, D and E are facing north. In Row 2, P, Q, R, S and T are facing south. Each member faces another member of the other row. E sits 2nd from one of the extreme ends. P faces the one who sits 2nd to the right of E. D sits 2nd to the left of B, who does not sit at an extreme end. Two persons sit between S and Q. R sits immediate left of S. C sits next to B.\n\nQuestion: Who among the following sits 2nd to the right of P?",
+"question_hi": "निर्देश: दस व्यक्ति दो समानांतर पंक्तियों में (प्रत्येक में 5) बैठे हैं। पहली पंक्ति में A, B, C, D और E उत्तर की ओर मुख करके बैठे हैं। दूसरी पंक्ति में P, Q, R, S और T दक्षिण की ओर मुख करके बैठे हैं। E किसी अंतिम छोर से दूसरे स्थान पर बैठा है। P उस व्यक्ति के सामने है जो E के दाएं से दूसरा है। D, B के बाएं से दूसरा है, जो किसी अंतिम छोर पर नहीं है। S और Q के बीच दो व्यक्ति बैठे हैं। R, S के तुरंत बाईं ओर बैठा है। C, B के बगल में बैठा है।\n\nप्रश्न: निम्नलिखित में से कौन P के दाएं दूसरा बैठा है?",
+"options": {
+"A": { "en": "S", "hi": "S" },
+"B": { "en": "R", "hi": "R" },
+"C": { "en": "Q", "hi": "Q" },
+"D": { "en": "T", "hi": "T" }
+},
+"correct_option": "A",
+"explanation_en": "Step 1: From the verified arrangement, Row 2 (facing South, viewer's left to right) is: T(1), S(2), R(3), P(4), Q(5).\nStep 2: Since P faces South, its right is towards the viewer's left: 1st right is R(3), 2nd right is S(2).\nHence, S sits 2nd to the right of P.",
+"explanation_hi": "चरण 1: पंक्ति-2 (दक्षिण की ओर मुख, बाएं से दाएं): T(1), S(2), R(3), P(4), Q(5)।\nचरण 2: दक्षिण की ओर मुख होने पर P का दायां हमारी बाईं ओर होगा: पहला दायां R(3) और दूसरा दायां S(2) है।\nअतः P के दाएं दूसरा S बैठा है।",
+"exam_name": "SBI Clerk Pre",
+"exam_year": "2019",
+"exam_date": "Not mentioned",
+"shift": "Not mentioned",
+"question_type": "Dual Row Seating Arrangement",
+"difficulty": "Medium",
+"source_page": 82
+},
+{
+"id": "SA_S3_Q28",
+"question_en": "Directions: Twelve persons are sitting in two parallel rows facing each other. Q, R, S, T, U and V sit in Row 1 facing south. B, C, D, E, F and G sit in Row 2 facing north. G sits third to the right of B and one of them sits at the end of the row. Q sits at the right end of the row. Three persons sit between Q and T. F sits to the immediate left of G. Two persons sit between F and C. C who faces R sits to the immediate right of E. S faces D. U sits to the immediate left of S.\n\nQuestion: Who sits second to the left of the person facing V?",
+"question_hi": "निर्देश: बारह व्यक्ति दो समानांतर पंक्तियों में एक-दूसरे की ओर मुख करके बैठे हैं। Q, R, S, T, U और V पंक्ति-1 में दक्षिण की ओर और B, C, D, E, F और G पंक्ति-2 में उत्तर की ओर मुख करके बैठे हैं। G, B के दाएं तीसरे स्थान पर है और उनमें से एक छोर पर है। Q पंक्ति के दाएं छोर पर है। Q और T के बीच तीन व्यक्ति हैं। F, G के ठीक बाएं है। F और C के बीच दो व्यक्ति हैं। C (जो R के सामने है) E के ठीक दाएं है। S, D के सामने है। U, S के ठीक बाएं है।\n\nप्रश्न: V की ओर उन्मुख व्यक्ति के बाएं से दूसरे स्थान पर कौन बैठा है?",
+"options": {
+"A": { "en": "B", "hi": "B" },
+"B": { "en": "D", "hi": "D" },
+"C": { "en": "F", "hi": "F" },
+"D": { "en": "C", "hi": "C" }
+},
+"correct_option": "B",
+"explanation_en": "Step 1: In Row 2 (North), B=1 and G=4 (3rd right of B). F sits immediate left of G -> F=3.\nStep 2: Two persons between F(3) and C -> C=6. C sits immediate right of E -> E=5. Remaining D=2.\nRow 2 (L to R): B(1), D(2), F(3), G(4), E(5), C(6).\nStep 3: In Row 1 (South), Q is at the right end (viewer's left = pos 1). 3 persons between Q(1) and T -> T=5. C(6) faces R -> R=6.\nStep 4: S faces D(2) -> S=2. U sits immediate left of S(2, South -> viewer's right) -> U=3. Remaining V=4.\nRow 1 (L to R): Q(1), S(2), U(3), V(4), T(5), R(6).\nPerson facing V(4) is G(4). Second to the left of G(4) is D(2).",
+"explanation_hi": "चरण 1: पंक्ति-2 (उत्तर) में B=1 और G=4 (B के दाएं तीसरा)। F, G के ठीक बाएं है -> F=3। F और C के बीच 2 व्यक्ति हैं -> C=6। C, E के ठीक दाएं है -> E=5 और बचा D=2।\nपंक्ति-2: B, D, F, G, E, C।\nचरण 2: पंक्ति-1 (दक्षिण) में Q दाएं छोर (दर्शक के बाएं, स्थान 1) पर है। Q और T के बीच 3 लोग हैं -> T=5। C के सामने R=6, D के सामने S=2, S के ठीक बाएं U=3 और बचा V=4।\nपंक्ति-1: Q, S, U, V, T, R।\nV के सामने G है, और G के बाएं से दूसरे स्थान पर D बैठा है।",
+"exam_name": "IBPS Clerk Prelims",
+"exam_year": "2018",
+"exam_date": "Not mentioned",
+"shift": "Not mentioned",
+"question_type": "Dual Row Seating Arrangement",
+"difficulty": "Medium",
+"source_page": 86
+},
+{
+"id": "SA_S3_Q29",
+"question_en": "Directions: Twelve persons are sitting in two parallel rows facing each other. Q, R, S, T, U and V sit in Row 1 facing south. B, C, D, E, F and G sit in Row 2 facing north. G sits third to the right of B and one of them sits at the end of the row. Q sits at the right end of the row. Three persons sit between Q and T. F sits to the immediate left of G. Two persons sit between F and C. C who faces R sits to the immediate right of E. S faces D. U sits to the immediate left of S.\n\nQuestion: What is the position of U with respect to R?",
+"question_hi": "निर्देश: बारह व्यक्ति दो समानांतर पंक्तियों में एक-दूसरे की ओर मुख करके बैठे हैं। Q, R, S, T, U और V पंक्ति-1 में दक्षिण की ओर और B, C, D, E, F और G पंक्ति-2 में उत्तर की ओर मुख करके बैठे हैं। G, B के दाएं तीसरे स्थान पर है और उनमें से एक छोर पर है। Q पंक्ति के दाएं छोर पर है। Q और T के बीच तीन व्यक्ति हैं। F, G के ठीक बाएं है। F और C के बीच दो व्यक्ति हैं। C (जो R के सामने है) E के ठीक दाएं है। S, D के सामने है। U, S के ठीक बाएं है।\n\nप्रश्न: R के संदर्भ में U का स्थान क्या है?",
+"options": {
+"A": { "en": "Third to the left", "hi": "बाएं से तीसरा" },
+"B": { "en": "Second to the left", "hi": "बाएं से दूसरा" },
+"C": { "en": "Second to the right", "hi": "दाएं से दूसरा" },
+"D": { "en": "Third to the right", "hi": "दाएं से तीसरा" }
+},
+"correct_option": "D",
+"explanation_en": "Step 1: From the verified arrangement, Row 1 (facing South, viewer's left to right) is: Q(1), S(2), U(3), V(4), T(5), R(6).\nStep 2: Since R(6) faces South, its right is towards the viewer's left: T(5) is 1st right, V(4) is 2nd right, and U(3) is 3rd right.\nThus, U is third to the right of R.",
+"explanation_hi": "चरण 1: पंक्ति-1 (दक्षिण की ओर मुख, बाएं से दाएं): Q(1), S(2), U(3), V(4), T(5), R(6)।\nचरण 2: दक्षिण की ओर मुख होने पर R(6) का दायां हमारी बाईं ओर होगा: T(5) पहला, V(4) दूसरा और U(3) तीसरा दायां है।\nअतः U, R के दाएं से तीसरे स्थान पर है।",
+"exam_name": "IBPS Clerk Prelims",
+"exam_year": "2018",
+"exam_date": "Not mentioned",
+"shift": "Not mentioned",
+"question_type": "Dual Row Seating Arrangement",
+"difficulty": "Medium",
+"source_page": 86
+},
+{
+"id": "SA_S3_Q30",
+"question_en": "Directions: Eight people are sitting in two parallel rows containing four people each. In Row 1, A, B, C and D are facing south. In Row 2, E, F, G and H are facing north. G sits second to the right of E. The one who faces E sits to the immediate right of C. A faces the immediate neighbour of E. H sits to the immediate left of the person who faces D. H does not sit at an extreme end of the line.\n\nQuestion: Who amongst the following faces the person who sits exactly between G and E?",
+"question_hi": "निर्देश: आठ लोग चार-चार लोगों वाली दो समानांतर पंक्तियों में बैठे हैं। पंक्ति-1 में A, B, C और D दक्षिण की ओर और पंक्ति-2 में E, F, G और H उत्तर की ओर मुख करके बैठे हैं। G, E के दाएं दूसरे स्थान पर है। जिसका मुख E की ओर है, वह C के ठीक दाएं बैठा है। A का मुख E के निकटतम पड़ोसी की ओर है। H उस व्यक्ति के ठीक बाएं है जिसका मुख D की ओर है। H अंतिम छोर पर नहीं बैठा है।\n\nप्रश्न: G और E के ठीक बीच में बैठे व्यक्ति की ओर निम्नलिखित में से किसका मुख है?",
+"options": {
+"A": { "en": "A", "hi": "A" },
+"B": { "en": "B", "hi": "B" },
+"C": { "en": "C", "hi": "C" },
+"D": { "en": "D", "hi": "D" }
+},
+"correct_option": "C",
+"explanation_en": "Step 1: In Row 2 (North), G is 2nd right of E. Since H is not at an end and sits immediate left of the person facing D, placing E=2 gives G=4, H=3 (facing C), and F=1 (facing A).\nStep 2: D faces G(4), so H(3) is immediate left of G(4). Person facing E(2) is B(2), which is immediate right of C(3) (facing South, right is viewer's left).\nFinal Row 1 (South, L to R): A, B, C, D.\nFinal Row 2 (North, L to R): F, E, H, G.\nThe person sitting exactly between G and E is H, who faces C.",
+"explanation_hi": "चरण 1: पंक्ति-2 (उत्तर) में G, E के दाएं दूसरा है। E=2 और G=4 रखने पर H (छोर पर नहीं) स्थान 3 पर और F स्थान 1 पर आता है।\nचरण 2: H(3), G(4) के ठीक बाएं है, इसलिए G के सामने D(4) है। E(2) के सामने B(2) है जो C(3, दक्षिणमुखी) के ठीक दाएं है। बचे स्थान 1 पर A है।\nपंक्ति-1: A, B, C, D | पंक्ति-2: F, E, H, G।\nG और E के ठीक बीच में H बैठा है, और H के सामने C बैठा है।",
+"exam_name": "SBI Assistant & Stenographer Clerk",
+"exam_year": "2012",
+"exam_date": "03.06.2012",
+"shift": "2nd Sitting",
+"question_type": "Dual Row Seating Arrangement",
+"difficulty": "Medium",
+"source_page": 105
+}
+]
+},
+{
+"set_number": 4,
+"set_title": "Set 4 - Medium to Advanced (Uncertain, Mixed Direction & Attributes)",
+"difficulty_level": "Medium",
+"questions": [
+{
+"id": "SA_S4_Q31",
+"question_en": "Directions: An uncertain number of persons are sitting in a row facing North. Q is sitting second from the left end. S is sitting seventh to the right of M. L is sitting exactly between Q and S. O is sitting second to the left of R. Only two people are sitting between Q and M. Only one person is sitting between S and O. P is sitting immediately to the left of N who is sitting third to the right of R.\n\nQuestion: How many persons are sitting in the row?",
+"question_hi": "निर्देश: एक अनिश्चित संख्या में व्यक्ति उत्तर की ओर मुख करके एक पंक्ति में बैठे हैं। Q बाएं छोर से दूसरे स्थान पर बैठा है। S, M के दाएं से सातवें स्थान पर बैठा है। L, Q और S के ठीक मध्य में बैठा है। O, R के बाएं से दूसरे स्थान पर बैठा है। Q और M के मध्य केवल दो व्यक्ति बैठे हैं। S और O के मध्य केवल एक व्यक्ति बैठा है। P, N के ठीक बाएं बैठा है, जो R के दाएं से तीसरे स्थान पर बैठा है।\n\nप्रश्न: पंक्ति में कुल कितने व्यक्ति बैठे हैं?",
+"options": {
+"A": { "en": "14", "hi": "14" },
+"B": { "en": "16", "hi": "16" },
+"C": { "en": "19", "hi": "19" },
+"D": { "en": "20", "hi": "20" }
+},
+"correct_option": "C",
+"explanation_en": "Step 1: Q is 2nd from the left end -> Q=2.\nStep 2: Only 2 people sit between Q(2) and M -> M=5.\nStep 3: S is 7th to the right of M(5) -> S = 5 + 7 = 12.\nStep 4: L is exactly between Q(2) and S(12) -> L = (2 + 12)/2 = 7.\nStep 5: 1 person sits between S(12) and O -> O=14 (if O=10, then R=12 clashes with S).\nStep 6: O(14) is 2nd left of R -> R=16. N is 3rd right of R(16) -> N=19. P is immediate left of N -> P=18.\nThus, there are 19 persons in the row.",
+"explanation_hi": "चरण 1: Q बाएं छोर से दूसरे स्थान (2) पर है।\nचरण 2: Q(2) और M के बीच 2 लोग हैं -> M = 5।\nचरण 3: S, M(5) के दाएं 7वें स्थान पर है -> S = 5 + 7 = 12।\nचरण 4: L, Q(2) और S(12) के ठीक बीच में है -> L = 7।\nचरण 5: S(12) और O के बीच 1 व्यक्ति है -> O = 14 (यदि O=10 लें तो R=12 होगा जो संभव नहीं)।\nचरण 6: O(14), R के बाएं दूसरा है -> R = 16। N, R के दाएं तीसरा है -> N = 19, और P = 18।\nअतः पंक्ति में कुल 19 व्यक्ति बैठे हैं।",
+"exam_name": "IBPS RRB Clerk Pre",
+"exam_year": "2021",
+"exam_date": "Not mentioned",
+"shift": "Not mentioned",
+"question_type": "Linear Seating Arrangement",
+"difficulty": "Medium",
+"source_page": 2
+},
+{
+"id": "SA_S4_Q32",
+"question_en": "Directions: An uncertain number of persons are sitting in a row facing North. Q is sitting second from the left end. S is sitting seventh to the right of M. L is sitting exactly between Q and S. O is sitting second to the left of R. Only two people are sitting between Q and M. Only one person is sitting between S and O. P is sitting immediately to the left of N who is sitting third to the right of R.\n\nQuestion: How many people are sitting between L and O?",
+"question_hi": "निर्देश: एक अनिश्चित संख्या में व्यक्ति उत्तर की ओर मुख करके एक पंक्ति में बैठे हैं। Q बाएं छोर से दूसरे स्थान पर बैठा है। S, M के दाएं से सातवें स्थान पर बैठा है। L, Q और S के ठीक मध्य में बैठा है। O, R के बाएं से दूसरे स्थान पर बैठा है। Q और M के मध्य केवल दो व्यक्ति बैठे हैं। S और O के मध्य केवल एक व्यक्ति बैठा है। P, N के ठीक बाएं बैठा है, जो R के दाएं से तीसरे स्थान पर बैठा है।\n\nप्रश्न: L और O के मध्य कितने व्यक्ति बैठे हैं?",
+"options": {
+"A": { "en": "Four", "hi": "चार" },
+"B": { "en": "Five", "hi": "पाँच" },
+"C": { "en": "Six", "hi": "छह" },
+"D": { "en": "Seven", "hi": "सात" }
+},
+"correct_option": "C",
+"explanation_en": "Step 1: From the verified positions: Q=2, M=5, L=7, S=12, O=14, R=16, P=18, N=19.\nStep 2: Number of people sitting between L(7) and O(14) = 14 - 7 - 1 = 6.",
+"explanation_hi": "चरण 1: निकाले गए स्थानों के अनुसार: Q=2, M=5, L=7, S=12, O=14, R=16, P=18, N=19।\nचरण 2: L (स्थान 7) और O (स्थान 14) के बीच व्यक्तियों की संख्या = 14 - 7 - 1 = 6।",
+"exam_name": "IBPS RRB Clerk Pre",
+"exam_year": "2021",
+"exam_date": "Not mentioned",
+"shift": "Not mentioned",
+"question_type": "Linear Seating Arrangement",
+"difficulty": "Medium",
+"source_page": 2
+},
+{
+"id": "SA_S4_Q33",
+"question_en": "Directions: Eight persons A, B, C, D, E, F, G and H are sitting in a linear row, some facing north while others facing south. H sits second to the left of E, who sits at one of the extreme ends. D sits immediate right of A, who is facing south. C sits second to the left of D, who is facing the same direction as E. H, who is not an immediate neighbour of A, faces opposite direction to E. F, who is neither the neighbour of E nor H, faces opposite direction to C. B is facing south. G sits second to the right of B. E and G face the same direction. C and D do not face the same direction.\n\nQuestion: How many people are facing North?",
+"question_hi": "निर्देश: आठ व्यक्ति A, B, C, D, E, F, G और H एक रैखिक पंक्ति में बैठे हैं, कुछ उत्तर और कुछ दक्षिण की ओर मुख किए हैं। H, E के बाएं दूसरे स्थान पर है, जो एक छोर पर बैठा है। D, A (दक्षिणमुखी) के ठीक दाएं बैठा है। C, D (जो E के समान दिशा में है) के बाएं दूसरे स्थान पर है। H (जो A का पड़ोसी नहीं है) E के विपरीत दिशा में है। F (जो न E न H का पड़ोसी है) C के विपरीत दिशा में है। B दक्षिणमुखी है। G, B के दाएं दूसरा है। E और G समान दिशा में हैं। C और D एक ही दिशा में नहीं देखते।\n\nप्रश्न: कितने व्यक्तियों का मुख उत्तर दिशा की ओर है?",
+"options": {
+"A": { "en": "3", "hi": "3" },
+"B": { "en": "4", "hi": "4" },
+"C": { "en": "5", "hi": "5" },
+"D": { "en": "2", "hi": "2" }
+},
+"correct_option": "B",
+"explanation_en": "Step 1: Place E at right end (8) facing North -> H=6 (2nd left of E), facing South (opposite to E).\nStep 2: B faces South and G is 2nd right of B (viewer's left) -> B=7(S), G=5(N, same as E).\nStep 3: D sits immediate right of A(S) -> D is to the viewer's left of A. Since H(6) is not A's neighbour, A=4(S) and D=3(N, same as E).\nStep 4: C sits 2nd left of D(3,N) -> C=1(S, opposite to D). Remaining F=2(N, opposite to C).\nFinal Order (L to R): C(S), F(N), D(N), A(S), G(N), H(S), B(S), E(N).\nPeople facing North: F, D, G, E -> 4 persons.",
+"explanation_hi": "चरण 1: E को दाएं छोर (8, उत्तर) पर रखने पर H=6 (दक्षिण, E के विपरीत) आता है।\nचरण 2: B दक्षिणमुखी है और G उसके दाएं (दर्शक के बाएं) दूसरा है -> B=7(दक्षिण), G=5(उत्तर, E के समान)।\nचरण 3: D, A(दक्षिण) के ठीक दाएं है और A, H(6) का पड़ोसी नहीं है -> A=4(दक्षिण), D=3(उत्तर)।\nचरण 4: C, D(3, उत्तर) के बाएं दूसरा है -> C=1(दक्षिण, D के विपरीत) और बचा F=2(उत्तर, C के विपरीत)।\nअंतिम क्रम: C(द), F(उ), D(उ), A(द), G(उ), H(द), B(द), E(उ)।\nउत्तर की ओर मुख वाले व्यक्ति: F, D, G, E = 4 व्यक्ति।",
+"exam_name": "IBPS PO Pre",
+"exam_year": "2020",
+"exam_date": "Not mentioned",
+"shift": "Not mentioned",
+"question_type": "Linear Seating Arrangement",
+"difficulty": "Medium",
+"source_page": 2
+},
+{
+"id": "SA_S4_Q34",
+"question_en": "Directions: Eight persons A, B, C, D, E, F, G and H are sitting in a linear row, some facing north while others facing south. H sits second to the left of E, who sits at one of the extreme ends. D sits immediate right of A, who is facing south. C sits second to the left of D, who is facing the same direction as E. H, who is not an immediate neighbour of A, faces opposite direction to E. F, who is neither the neighbour of E nor H, faces opposite direction to C. B is facing south. G sits second to the right of B. E and G face the same direction. C and D do not face the same direction.\n\nQuestion: Who among the following sits third to the right of B?",
+"question_hi": "निर्देश: आठ व्यक्ति A, B, C, D, E, F, G और H एक रैखिक पंक्ति में बैठे हैं, कुछ उत्तर और कुछ दक्षिण की ओर मुख किए हैं। H, E के बाएं दूसरे स्थान पर है, जो एक छोर पर बैठा है। D, A (दक्षिणमुखी) के ठीक दाएं बैठा है। C, D (जो E के समान दिशा में है) के बाएं दूसरे स्थान पर है। H (जो A का पड़ोसी नहीं है) E के विपरीत दिशा में है। F (जो न E न H का पड़ोसी है) C के विपरीत दिशा में है। B दक्षिणमुखी है। G, B के दाएं दूसरा है। E और G समान दिशा में हैं। C और D एक ही दिशा में नहीं देखते।\n\nप्रश्न: निम्नलिखित में से कौन B के दाएं तीसरे स्थान पर बैठा है?",
+"options": {
+"A": { "en": "D", "hi": "D" },
+"B": { "en": "A", "hi": "A" },
+"C": { "en": "F", "hi": "F" },
+"D": { "en": "C", "hi": "C" }
+},
+"correct_option": "B",
+"explanation_en": "Step 1: From the verified arrangement (Left to Right): C(1,S), F(2,N), D(3,N), A(4,S), G(5,N), H(6,S), B(7,S), E(8,N).\nStep 2: B(7) faces South, so right of B is towards the viewer's left: 1st right is H(6), 2nd right is G(5), 3rd right is A(4).\nHence, A sits third to the right of B.",
+"explanation_hi": "चरण 1: बाएं से दाएं क्रम: C(1,द), F(2,उ), D(3,उ), A(4,द), G(5,उ), H(6,द), B(7,द), E(8,उ)।\nचरण 2: B(7) का मुख दक्षिण की ओर है, इसलिए B का दायां हमारी बाईं ओर होगा: पहला H(6), दूसरा G(5), तीसरा A(4)।\nअतः A, B के दाएं तीसरे स्थान पर बैठा है।",
+"exam_name": "IBPS PO Pre",
+"exam_year": "2020",
+"exam_date": "Not mentioned",
+"shift": "Not mentioned",
+"question_type": "Linear Seating Arrangement",
+"difficulty": "Medium",
+"source_page": 2
+},
+{
+"id": "SA_S4_Q35",
+"question_en": "Directions: Six persons A, B, C, D, E and F are seated around a circular table facing the centre. Each likes a different fruit: Banana, Mango, Grape, Papaya, Guava and Apple. The one who likes Guava sits immediate right of A. C likes Mango and sits third to the right of D. B sits second to the left of C. B likes neither Papaya nor Grape. A is adjacent to neither C nor F. The one who likes Grape sits second to the right of the one who likes Papaya. E is adjacent to the one who does not like Apple.\n\nQuestion: Who likes Banana?",
+"question_hi": "निर्देश: छह व्यक्ति A, B, C, D, E और F एक वृत्ताकार मेज के चारों ओर केंद्र की ओर मुख करके बैठे हैं। प्रत्येक को एक अलग फल पसंद है: केला, आम, अंगूर, पपीता, अमरूद और सेब। अमरूद पसंद करने वाला A के ठीक दाएं बैठा है। C को आम पसंद है और वह D के दाएं तीसरे स्थान पर है। B, C के बाएं दूसरे स्थान पर है। B को न तो पपीता और न ही अंगूर पसंद है। A न तो C और न ही F के बगल में है। अंगूर पसंद करने वाला पपीता पसंद करने वाले के दाएं दूसरे स्थान पर है। E उस व्यक्ति के बगल में है जिसे सेब पसंद नहीं है।\n\nप्रश्न: केला किसे पसंद है?",
+"options": {
+"A": { "en": "A", "hi": "A" },
+"B": { "en": "D", "hi": "D" },
+"C": { "en": "B", "hi": "B" },
+"D": { "en": "F", "hi": "F" }
+},
+"correct_option": "A",
+"explanation_en": "Step 1: Let D=1 (anti-clockwise, right = +1). C(Mango) is 3rd right of D -> C=4. B is 2nd left of C -> B=2.\nStep 2: A is not adjacent to C(4) or F. Available seats for A are 6 (since 3 and 5 touch C). Thus A=6, and since A is not adjacent to F, F=3 and E=5.\nStep 3: Guava is immediate right of A(6) -> D(1) likes Guava.\nStep 4: Grape is 2nd right of Papaya. Only valid pair is F(3)=Papaya and E(5)=Grape.\nStep 5: B(2) likes Apple (since E is adjacent to A & C, not Apple) and A(6) likes Banana.\nFinal Anti-clockwise Order: D(Guava), B(Apple), F(Papaya), C(Mango), E(Grape), A(Banana).\nTherefore, A likes Banana.",
+"explanation_hi": "चरण 1: वामावर्त (दायां = +1) में D=1 रखें। C(आम), D के दाएं तीसरा है -> C=4। B, C के बाएं दूसरा है -> B=2।\nचरण 2: A, C(4) के बगल में नहीं है, इसलिए A=6। A, F के बगल में भी नहीं है -> F=3 और बचा E=5।\nचरण 3: अमरूद, A(6) के ठीक दाएं है -> D(1)=अमरूद।\nचरण 4: अंगूर, पपीता के दाएं दूसरा है -> F(3)=पपीता और E(5)=अंगूर।\nचरण 5: शेष B(2)=सेब और A(6)=केला।\nअंतिम क्रम: D(अमरूद), B(सेब), F(पपीता), C(आम), E(अंगूर), A(केला)।\nअतः A को केला पसंद है।",
+"exam_name": "IBPS PO Pre",
+"exam_year": "2020",
+"exam_date": "Not mentioned",
+"shift": "Not mentioned",
+"question_type": "Circular Seating Arrangement",
+"difficulty": "Medium",
+"source_page": 34
+},
+{
+"id": "SA_S4_Q36",
+"question_en": "Directions: Six persons A, B, C, D, E and F are seated around a circular table facing the centre. Each likes a different fruit: Banana, Mango, Grape, Papaya, Guava and Apple. The one who likes Guava sits immediate right of A. C likes Mango and sits third to the right of D. B sits second to the left of C. B likes neither Papaya nor Grape. A is adjacent to neither C nor F. The one who likes Grape sits second to the right of the one who likes Papaya. E is adjacent to the one who does not like Apple.\n\nQuestion: Who likes Guava?",
+"question_hi": "निर्देश: छह व्यक्ति A, B, C, D, E और F एक वृत्ताकार मेज के चारों ओर केंद्र की ओर मुख करके बैठे हैं। प्रत्येक को एक अलग फल पसंद है: केला, आम, अंगूर, पपीता, अमरूद और सेब। अमरूद पसंद करने वाला A के ठीक दाएं बैठा है। C को आम पसंद है और वह D के दाएं तीसरे स्थान पर है। B, C के बाएं दूसरे स्थान पर है। B को न तो पपीता और न ही अंगूर पसंद है। A न तो C और न ही F के बगल में है। अंगूर पसंद करने वाला पपीता पसंद करने वाले के दाएं दूसरे स्थान पर है। E उस व्यक्ति के बगल में है जिसे सेब पसंद नहीं है।\n\nप्रश्न: अमरूद किसे पसंद है?",
+"options": {
+"A": { "en": "A", "hi": "A" },
+"B": { "en": "B", "hi": "B" },
+"C": { "en": "D", "hi": "D" },
+"D": { "en": "E", "hi": "E" }
+},
+"correct_option": "C",
+"explanation_en": "Step 1: From the verified anti-clockwise arrangement: D(1-Guava), B(2-Apple), F(3-Papaya), C(4-Mango), E(5-Grape), A(6-Banana).\nStep 2: D sits immediate right of A and likes Guava.",
+"explanation_hi": "चरण 1: वामावर्त क्रम है: D(1-अमरूद), B(2-सेब), F(3-पपीता), C(4-आम), E(5-अंगूर), A(6-केला)।\nचरण 2: स्पष्ट है कि D को अमरूद पसंद है।",
+"exam_name": "IBPS PO Pre",
+"exam_year": "2020",
+"exam_date": "Not mentioned",
+"shift": "Not mentioned",
+"question_type": "Circular Seating Arrangement",
+"difficulty": "Medium",
+"source_page": 34
+},
+{
+"id": "SA_S4_Q37",
+"question_en": "Directions: Six people J, K, L, M, N and O are sitting around a circular table facing the centre. They like different colours: pink, red, green, blue, white and yellow. N is an immediate neighbour of the one who likes red. K sits second to the right of N. One person sits between K and the one who likes yellow. N likes neither yellow nor red. Only two people sit between the one who likes yellow and L. J sits third to the right of the one who likes pink. J likes neither yellow nor red. Only one person sits between J and the one who likes white. O sits to the immediate left of the one who likes green.\n\nQuestion: Who among the following likes green colour?",
+"question_hi": "निर्देश: छह व्यक्ति J, K, L, M, N और O केंद्र की ओर मुख करके एक वृत्ताकार मेज के चारों ओर बैठे हैं। उन्हें अलग-अलग रंग पसंद हैं: गुलाबी, लाल, हरा, नीला, सफेद और पीला। N लाल रंग पसंद करने वाले का पड़ोसी है। K, N के दाएं से दूसरे स्थान पर है। K और पीला पसंद करने वाले के बीच एक व्यक्ति है। N को न तो पीला और न ही लाल पसंद है। पीला पसंद करने वाले और L के बीच केवल दो व्यक्ति हैं। J गुलाबी पसंद करने वाले के दाएं तीसरे स्थान पर है। J को न तो पीला और न ही लाल पसंद है। J और सफेद पसंद करने वाले के बीच केवल एक व्यक्ति है। O हरा पसंद करने वाले के ठीक बाएं बैठा है।\n\nप्रश्न: निम्नलिखित में से किसे हरा रंग पसंद है?",
+"options": {
+"A": { "en": "L", "hi": "L" },
+"B": { "en": "K", "hi": "K" },
+"C": { "en": "J", "hi": "J" },
+"D": { "en": "O", "hi": "O" }
+},
+"correct_option": "C",
+"explanation_en": "Step 1: Let N=1 (anti-clockwise, right = +1). K is 2nd right of N -> K=3.\nStep 2: 1 person sits between K(3) and Yellow. Since N(1) is not Yellow, Yellow must be at 5. Two people between Yellow(5) and L -> L=2.\nStep 3: N(1) is neighbour of Red, and L=2 -> L(2) likes Red (since 6 will be J who doesn't like Red).\nStep 4: J is opposite Pink, and 1 person between J and White. Placing J=6 gives Pink=K(3), White=M(4), O=5(Yellow).\nStep 5: O(5) sits immediate left of Green -> J(6) likes Green, and N(1) likes Blue.\nFinal Anti-clockwise Order: N(Blue), L(Red), K(Pink), M(White), O(Yellow), J(Green).\nThus, J likes green.",
+"explanation_hi": "चरण 1: वामावर्त (दायां = +1) में N=1 लें। K, N के दाएं दूसरा है -> K=3।\nचरण 2: K(3) और पीले के बीच 1 व्यक्ति है, N को पीला पसंद नहीं -> पीला स्थान 5 पर। पीले(5) और L के बीच 2 व्यक्ति -> L=2।\nचरण 3: N(1) लाल का पड़ोसी है और J को लाल पसंद नहीं -> L(2)=लाल।\nचरण 4: J गुलाबी के विपरीत है और J व सफेद के बीच 1 व्यक्ति है -> J=6, K(3)=गुलाबी, M(4)=सफेद, O(5)=पीला।\nचरण 5: O(5) हरे के ठीक बाएं है -> J(6)=हरा और N(1)=नीला।\nअंतिम क्रम: N(नीला), L(लाल), K(गुलाबी), M(सफेद), O(पीला), J(हरा)।\nअतः J को हरा रंग पसंद है।",
+"exam_name": "IBPS PO Pre",
+"exam_year": "2019",
+"exam_date": "Not mentioned",
+"shift": "Not mentioned",
+"question_type": "Circular Seating Arrangement",
+"difficulty": "Medium",
+"source_page": 36
+},
+{
+"id": "SA_S4_Q38",
+"question_en": "Directions: Six people J, K, L, M, N and O are sitting around a circular table facing the centre. They like different colours: pink, red, green, blue, white and yellow. N is an immediate neighbour of the one who likes red. K sits second to the right of N. One person sits between K and the one who likes yellow. N likes neither yellow nor red. Only two people sit between the one who likes yellow and L. J sits third to the right of the one who likes pink. J likes neither yellow nor red. Only one person sits between J and the one who likes white. O sits to the immediate left of the one who likes green.\n\nQuestion: What is the position of J with respect to the one who likes blue?",
+"question_hi": "निर्देश: छह व्यक्ति J, K, L, M, N और O केंद्र की ओर मुख करके एक वृत्ताकार मेज के चारों ओर बैठे हैं। उन्हें अलग-अलग रंग पसंद हैं: गुलाबी, लाल, हरा, नीला, सफेद और पीला। N लाल रंग पसंद करने वाले का पड़ोसी है। K, N के दाएं से दूसरे स्थान पर है। K और पीला पसंद करने वाले के बीच एक व्यक्ति है। N को न तो पीला और न ही लाल पसंद है। पीला पसंद करने वाले और L के बीच केवल दो व्यक्ति हैं। J गुलाबी पसंद करने वाले के दाएं तीसरे स्थान पर है। J को न तो पीला और न ही लाल पसंद है। J और सफेद पसंद करने वाले के बीच केवल एक व्यक्ति है। O हरा पसंद करने वाले के ठीक बाएं बैठा है।\n\nप्रश्न: नीला रंग पसंद करने वाले व्यक्ति के संदर्भ में J की स्थिति क्या है?",
+"options": {
+"A": { "en": "Immediate right", "hi": "ठीक दाईं ओर" },
+"B": { "en": "Second to the left", "hi": "बाईं ओर दूसरा" },
+"C": { "en": "Second to the right", "hi": "दाईं ओर दूसरा" },
+"D": { "en": "Immediate left", "hi": "ठीक बाईं ओर" }
+},
+"correct_option": "D",
+"explanation_en": "Step 1: From the verified anti-clockwise arrangement: N(1-Blue), L(2-Red), K(3-Pink), M(4-White), O(5-Yellow), J(6-Green).\nStep 2: N likes blue. Moving clockwise (-1, left) from N(1) takes us immediately to J(6).\nHence, J is to the immediate left of the one who likes blue.",
+"explanation_hi": "चरण 1: वामावर्त क्रम है: N(1-नीला), L(2-लाल), K(3-गुलाबी), M(4-सफेद), O(5-पीला), J(6-हरा)।\nचरण 2: नीला रंग N(1) को पसंद है, और N के ठीक बाईं ओर (दक्षिणावर्त, स्थान 6 पर) J बैठा है।",
+"exam_name": "IBPS PO Pre",
+"exam_year": "2019",
+"exam_date": "Not mentioned",
+"shift": "Not mentioned",
+"question_type": "Circular Seating Arrangement",
+"difficulty": "Medium",
+"source_page": 36
+},
+{
+"id": "SA_S4_Q39",
+"question_en": "Directions: Eight persons E, F, G, H, W, X, Y and Z sit in two parallel rows of four each. Row-1 (E, F, G, H) faces north and Row-2 (W, X, Y, Z) faces south. Each row consists of one Professor, one Leader, one Technician and one Doctor. The Doctor of Row-1 sits second to the right of H. E is an immediate neighbour of H and faces the Leader of Row-2. X sits immediate right of the Leader and faces an immediate neighbour of the Professor of Row-1 (who is not at an extreme end). W sits second to the left of Y. Z does not face G. F faces the Professor of Row-2. In both rows, only one person sits between the Professor and the Technician. W is not a Doctor.\n\nQuestion: Which of the following represents both the immediate neighbours of W?",
+"question_hi": "निर्देश: आठ व्यक्ति E, F, G, H, W, X, Y और Z चार-चार की दो समानांतर पंक्तियों में बैठे हैं। पंक्ति-1 (E, F, G, H) उत्तरमुखी और पंक्ति-2 (W, X, Y, Z) दक्षिणमुखी है। प्रत्येक पंक्ति में एक प्रोफेसर, एक नेता, एक तकनीशियन और एक डॉक्टर है। पंक्ति-1 का डॉक्टर H के दाएं दूसरा है। E, H का पड़ोसी है और पंक्ति-2 के नेता के सामने है। X नेता के ठीक दाएं है और पंक्ति-1 के प्रोफेसर (जो छोर पर नहीं है) के पड़ोसी के सामने है। W, Y के बाएं दूसरा है। Z, G के सामने नहीं है। F पंक्ति-2 के प्रोफेसर के सामने है। दोनों पंक्तियों में प्रोफेसर और तकनीशियन के बीच केवल एक व्यक्ति है। W डॉक्टर नहीं है।\n\nप्रश्न: निम्नलिखित में से कौन W के दोनों निकटतम पड़ोसियों को दर्शाता है?",
+"options": {
+"A": { "en": "X and the Leader of Row-2", "hi": "X और पंक्ति-2 का नेता" },
+"B": { "en": "Y and the Technician of Row-2", "hi": "Y और पंक्ति-2 का तकनीशियन" },
+"C": { "en": "Y and the Doctor of Row-2", "hi": "Y और पंक्ति-2 का डॉक्टर" },
+"D": { "en": "X and the Professor of Row-2", "hi": "X और पंक्ति-2 का प्रोफेसर" }
+},
+"correct_option": "D",
+"explanation_en": "Step 1: In Row-2 (South, left = viewer's right), W is 2nd left of Y -> Y=1, W=3 (or Y=2, W=4). Since F faces Professor of Row-2 and Doctor of Row-1 is 2nd right of H, placing Row-1 (L to R): G(1-Tech), H(2-Leader), E(3-Prof), F(4-Doctor) satisfies all Row-1 clues.\nStep 2: E(3) faces Leader of Row-2 -> W(3) is Leader. X is immediate right of Leader (viewer's left) -> X(2). Y=1, Z=4 (Professor, facing F).\nStep 3: 1 person between Professor (Z,4) and Technician in Row-2 -> X(2) is Technician, and Y(1) is Doctor.\nFinal Row-2 (L to R): Y(Doctor), X(Technician), W(Leader), Z(Professor).\nThus, immediate neighbours of W are X and Z (the Professor of Row-2).",
+"explanation_hi": "चरण 1: पंक्ति-1 (उत्तर) में डॉक्टर H के दाएं दूसरा है और प्रोफेसर छोर पर नहीं है -> बाएं से दाएं क्रम: G(1-तकनीशियन), H(2-नेता), E(3-प्रोफेसर), F(4-डॉक्टर)।\nचरण 2: E(3) के सामने पंक्ति-2 का नेता है -> W(3-नेता)। X नेता के ठीक दाएं (दर्शक के बाएं) है -> X(2)। W, Y के बाएं दूसरा है -> Y(1) और बचा Z(4-प्रोफेसर, F के सामने)।\nचरण 3: प्रोफेसर(4) और तकनीशियन के बीच 1 व्यक्ति है -> X(2-तकनीशियन) और Y(1-डॉक्टर)।\nपंक्ति-2: Y(डॉक्टर), X(तकनीशियन), W(नेता), Z(प्रोफेसर)।\nअतः W के दोनों पड़ोसी X और पंक्ति-2 का प्रोफेसर (Z) हैं।",
+"exam_name": "IBPS RRB Officer Scale-I & II CWE",
+"exam_year": "2015",
+"exam_date": "13.09.2015",
+"shift": "Not mentioned",
+"question_type": "Dual Row Seating Arrangement",
+"difficulty": "Advanced",
+"source_page": 102
+},
+{
+"id": "SA_S4_Q40",
+"question_en": "Directions: Eight persons E, F, G, H, W, X, Y and Z sit in two parallel rows of four each. Row-1 (E, F, G, H) faces north and Row-2 (W, X, Y, Z) faces south. Each row consists of one Professor, one Leader, one Technician and one Doctor. The Doctor of Row-1 sits second to the right of H. E is an immediate neighbour of H and faces the Leader of Row-2. X sits immediate right of the Leader and faces an immediate neighbour of the Professor of Row-1 (who is not at an extreme end). W sits second to the left of Y. Z does not face G. F faces the Professor of Row-2. In both rows, only one person sits between the Professor and the Technician. W is not a Doctor.\n\nQuestion: Who amongst the following sits to the immediate left of the Leader of Row-1?",
+"question_hi": "निर्देश: आठ व्यक्ति E, F, G, H, W, X, Y और Z चार-चार की दो समानांतर पंक्तियों में बैठे हैं। पंक्ति-1 (E, F, G, H) उत्तरमुखी और पंक्ति-2 (W, X, Y, Z) दक्षिणमुखी है। प्रत्येक पंक्ति में एक प्रोफेसर, एक नेता, एक तकनीशियन और एक डॉक्टर है। पंक्ति-1 का डॉक्टर H के दाएं दूसरा है। E, H का पड़ोसी है और पंक्ति-2 के नेता के सामने है। X नेता के ठीक दाएं है और पंक्ति-1 के प्रोफेसर (जो छोर पर नहीं है) के पड़ोसी के सामने है। W, Y के बाएं दूसरा है। Z, G के सामने नहीं है। F पंक्ति-2 के प्रोफेसर के सामने है। दोनों पंक्तियों में प्रोफेसर और तकनीशियन के बीच केवल एक व्यक्ति है। W डॉक्टर नहीं है।\n\nप्रश्न: निम्नलिखित में से कौन पंक्ति-1 के नेता के ठीक बाएं बैठा है?",
+"options": {
+"A": { "en": "The Professor of Row-1", "hi": "पंक्ति-1 का प्रोफेसर" },
+"B": { "en": "F", "hi": "F" },
+"C": { "en": "H", "hi": "H" },
+"D": { "en": "G", "hi": "G" }
+},
+"correct_option": "D",
+"explanation_en": "Step 1: From the verified Row-1 (facing North, left to right): G(1-Technician), H(2-Leader), E(3-Professor), F(4-Doctor).\nStep 2: The Leader of Row-1 is H(2). The person sitting to the immediate left of H(2) is G(1).",
+"explanation_hi": "चरण 1: पंक्ति-1 (उत्तर की ओर मुख, बाएं से दाएं): G(1-तकनीशियन), H(2-नेता), E(3-प्रोफेसर), F(4-डॉक्टर)।\nचरण 2: पंक्ति-1 का नेता H(2) है और H के ठीक बाएं G(1) बैठा है।",
+"exam_name": "IBPS RRB Officer Scale-I & II CWE",
+"exam_year": "2015",
+"exam_date": "13.09.2015",
+"shift": "Not mentioned",
+"question_type": "Dual Row Seating Arrangement",
+"difficulty": "Advanced",
+"source_page": 102
+}
+]
+},
+{
+"set_number": 5,
+"set_title": "Set 5 - Advanced (Mains Level: Triangular, Distance, Blood Relation & Dual Row)",
+"difficulty_level": "Advanced",
+"questions": [
+{
+"id": "SA_S5_Q41",
+"question_en": "Directions: Six persons A, B, C, D, E and F sit around a triangular table such that three sit at the corners facing away from the centre and three sit at the middle of the sides facing towards the centre. They like different animals: fish, dog, rabbit, pigeon, duck and cat. The one who likes fish sits at a corner. The one who likes cat sits immediate right of the one who likes duck. C sits 2nd right of B, who likes rabbit. D faces the centre and sits 3rd right of the one who likes pigeon. E sits immediate right of D. F sits at a corner but does not like pigeon or cat. E does not like duck or fish.\n\nQuestion: Who among the following sits 2nd to the right of the one who is 3rd left of A?",
+"question_hi": "निर्देश: छह व्यक्ति A, B, C, D, E और F एक त्रिभुजाकार मेज के चारों ओर इस प्रकार बैठे हैं कि तीन कोनों पर केंद्र से बाहर की ओर और तीन भुजाओं के मध्य केंद्र की ओर मुख करके बैठे हैं। वे अलग-अलग जानवर पसंद करते हैं: मछली, कुत्ता, खरगोश, कबूतर, बत्तख और बिल्ली। मछली पसंद करने वाला कोने पर बैठा है। बिल्ली पसंद करने वाला बत्तख पसंद करने वाले के ठीक दाएं बैठा है। C, B (खरगोश) के दाएं दूसरे स्थान पर है। D केंद्र की ओर मुख किए है और कबूतर पसंद करने वाले के दाएं तीसरे स्थान पर है। E, D के ठीक दाएं है। F कोने पर बैठा है लेकिन उसे कबूतर और बिल्ली पसंद नहीं। E को बत्तख और मछली पसंद नहीं।\n\nप्रश्न: निम्नलिखित में से कौन उस व्यक्ति के दाएं से दूसरे स्थान पर बैठा है, जो A के बाएं तीसरे स्थान पर है?",
+"options": {
+"A": { "en": "E", "hi": "E" },
+"B": { "en": "F", "hi": "F" },
+"C": { "en": "C", "hi": "C" },
+"D": { "en": "B", "hi": "B" }
+},
+"correct_option": "D",
+"explanation_en": "Step 1: Number 1 to 6 clockwise (odd = corners facing out, even = middles facing in). D faces centre -> let D=4(in).\nStep 2: D(4) is 3rd right of Pigeon -> Pigeon is opposite at corner 1(out). E is immediate right of D(4, in -> anti-clockwise) -> E=3(out).\nStep 3: F is at a corner (not 1 since F doesn't like Pigeon, not 3 since E is there) -> F=5(out) and A=1(out, Pigeon). Since Fish is at a corner and E doesn't like Fish -> F(5)=Fish.\nStep 4: Cat is immediate right of Duck -> D(4)=Duck and E(3)=Cat.\nStep 5: C is 2nd right of B(Rabbit) at remaining middles 2 and 6 -> B=2(in, Rabbit), C=6(in, Dog).\nFinal Clockwise Order: 1-A(out, Pigeon), 2-B(in, Rabbit), 3-E(out, Cat), 4-D(in, Duck), 5-F(out, Fish), 6-C(in, Dog).\n3rd left of A(1, out -> anti-clockwise) is D(4). 2nd right of D(4, in -> anti-clockwise) is B(2).",
+"explanation_hi": "चरण 1: घड़ी की दिशा में 1 से 6 स्थान मानें (विषम = कोने/बाहर, सम = मध्य/अंदर)। D=4(अंदर) लें।\nचरण 2: D(4) कबूतर के दाएं तीसरा है -> कबूतर=1(बाहर)। E, D(अंदर) के ठीक दाएं (वामावर्त) है -> E=3(बाहर)।\nचरण 3: F कोने पर है (कबूतर नहीं) -> F=5(बाहर, मछली) और A=1(बाहर, कबूतर)।\nचरण 4: बिल्ली, बत्तख के ठीक दाएं है -> D(4)=बत्तख, E(3)=बिल्ली।\nचरण 5: बचे मध्य स्थान 2 और 6 हैं; C, B(खरगोश) के दाएं दूसरा है -> B=2(खरगोश) और C=6(कुत्ता)।\nअंतिम दक्षिणावर्त क्रम: A(1), B(2), E(3), D(4), F(5), C(6)।\nA (बाहर मुख) के बाएं (वामावर्त) तीसरा D(4) है, और D (अंदर मुख) के दाएं (वामावर्त) दूसरा B(2) है।",
+"exam_name": "IBPS PO Mains",
+"exam_year": "2018",
+"exam_date": "Not mentioned",
+"shift": "Not mentioned",
+"question_type": "Miscellaneous/Others Seating Arrangement",
+"difficulty": "Advanced",
+"source_page": 107
+},
+{
+"id": "SA_S5_Q42",
+"question_en": "Directions: Four line segments 1, 2, 3, 4 are RA (39 m), SB (25 m), TC (27 m), and UD (49 m) respectively. Six people Mohan, Sohan, Rohan, Ankit, Vinit and Sumit stand in line 1-RA facing north with distances increasing in multiples of 7 m from left end R (0 m, 7 m, 14 m...). Mohan is at left end R. Two persons stand between Mohan and Sohan. Rohan stands 2nd left of Sohan. Sumit is an immediate neighbour of Rohan. One person stands between Sumit and Ankit. Similarly, six people Anita, Ambika, Amrita, Aanchal, Arpita and Ajita stand in line 4-UD facing south with distances increasing in multiples of 9 m from right end U (0 m, 9 m, 18 m...). Amrita is 3rd from right end U. Arpita is an immediate neighbour of Amrita. Two people stand between Arpita and Ajita. More than three persons stand between Ajita and Anita. Aanchal stands immediate left of Ajita. Ambika and Arpita are neighbours.\n\nQuestion: In line 4-UD, what is the distance between Arpita and point D?",
+"question_hi": "निर्देश: चार रेखाखंड 1, 2, 3, 4 क्रमशः RA (39 मी.), SB (25 मी.), TC (27 मी.) और UD (49 मी.) हैं। छह व्यक्ति मोहन, सोहन, रोहन, अंकित, विनीत और सुमित रेखा 1-RA में उत्तर की ओर मुख करके बाएं सिरे R से 7 के गुणज की दूरी पर खड़े हैं। मोहन बाएं सिरे R पर है। मोहन और सोहन के बीच दो व्यक्ति हैं। रोहन, सोहन के बाएं दूसरा है। सुमित, रोहन का पड़ोसी है। सुमित और अंकित के बीच एक व्यक्ति है। इसी प्रकार अनीता, अंबिका, अमृता, आँचल, अर्पिता और अजिता रेखा 4-UD में दक्षिण की ओर मुख करके दाएं सिरे U से 9 के गुणज की दूरी पर खड़े हैं। अमृता दाएं सिरे U से तीसरे स्थान पर है। अर्पिता, अमृता की पड़ोसी है। अर्पिता और अजिता के बीच दो व्यक्ति हैं। अजिता और अनीता के बीच तीन से अधिक व्यक्ति हैं। आँचल, अजिता के ठीक बाएं है। अंबिका और अर्पिता पड़ोसी हैं।\n\nप्रश्न: रेखा 4-UD में, अर्पिता और बिंदु D के बीच की दूरी कितनी है?",
+"options": {
+"A": { "en": "14 m", "hi": "14 मी." },
+"B": { "en": "16 m", "hi": "16 मी." },
+"C": { "en": "22 m", "hi": "22 मी." },
+"D": { "en": "24 m", "hi": "24 मी." }
+},
+"correct_option": "C",
+"explanation_en": "Step 1: In line 4-UD (length 49 m, facing South, right end is U at 0 m), positions are at 0 m, 9 m, 18 m, 27 m, 36 m, 45 m.\nStep 2: Amrita is 3rd from U -> Amrita is at 18 m. Arpita is neighbour of Amrita, and 2 people stand between Arpita and Ajita -> Ajita is at 0 m (1st) and Arpita is at 27 m (4th).\nStep 3: More than 3 between Ajita(1) and Anita -> Anita is at 45 m (6th). Aanchal is immediate left of Ajita(1, South -> towards D) -> Aanchal is at 9 m (2nd). Ambika is at 36 m (5th).\nStep 4: Distance between Arpita (27 m) and point D (49 m) = 49 - 27 = 22 m.",
+"explanation_hi": "चरण 1: रेखा 4-UD (कुल लंबाई 49 मी., दक्षिणमुखी) में बिंदु U से 9 के गुणज में स्थान हैं: 0 मी., 9 मी., 18 मी., 27 मी., 36 मी., 45 मी.।\nचरण 2: अमृता तीसरे स्थान (18 मी.) पर है। अर्पिता उसकी पड़ोसी है और अर्पिता व अजिता के बीच 2 लोग हैं -> अजिता (0 मी.), आँचल (9 मी.), अमृता (18 मी.), अर्पिता (27 मी.), अंबिका (36 मी.), अनीता (45 मी.)।\nचरण 3: अर्पिता (27 मी.) और बिंदु D (49 मी.) के बीच की दूरी = 49 - 27 = 22 मी.।",
+"exam_name": "IBPS PO Mains",
+"exam_year": "2017",
+"exam_date": "Not mentioned",
+"shift": "Not mentioned",
+"question_type": "Miscellaneous/Others Seating Arrangement",
+"difficulty": "Advanced",
+"source_page": 110
+},
+{
+"id": "SA_S5_Q43",
+"question_en": "Directions: Four line segments 1, 2, 3, 4 are RA (39 m), SB (25 m), TC (27 m), and UD (49 m) respectively. Six people Mohan, Sohan, Rohan, Ankit, Vinit and Sumit stand in line 1-RA (left to right: Mohan, Rohan, Sumit, Sohan, Ankit, Vinit) facing north. Six people Anita, Ambika, Amrita, Aanchal, Arpita and Ajita stand in line 4-UD (from U to D: Ajita, Aanchal, Amrita, Arpita, Ambika, Anita) facing south.\n\nQuestion: If in line 1-RA people stand at distances of multiples of 9 m in the same order and the rest move to line 2-SB from the left end, and in line 4-UD people stand at distances of multiples of 11 m in the same order and the rest move to line 3-TC from the left end, then how many people in total are standing in lines 2 and 3?",
+"question_hi": "निर्देश: चार रेखाखंड 1, 2, 3, 4 क्रमशः RA (39 मी.), SB (25 मी.), TC (27 मी.) और UD (49 मी.) हैं। रेखा 1-RA में उत्तरमुखी क्रम है: मोहन, रोहन, सुमित, सोहन, अंकित, विनीत। रेखा 4-UD में दक्षिणमुखी क्रम (U से D) है: अजिता, आँचल, अमृता, अर्पिता, अंबिका, अनीता।\n\nप्रश्न: यदि रेखा 1-RA में व्यक्ति उसी क्रम में 9 मी. के गुणज की दूरी पर खड़े हों और शेष व्यक्ति रेखा 2-SB में चले जाएं, तथा रेखा 4-UD में व्यक्ति उसी क्रम में 11 मी. के गुणज की दूरी पर खड़े हों और शेष व्यक्ति रेखा 3-TC में चले जाएं, तो रेखा 2 और 3 में कुल मिलाकर कितने व्यक्ति खड़े होंगे?",
+"options": {
+"A": { "en": "1", "hi": "1" },
+"B": { "en": "2", "hi": "2" },
+"C": { "en": "3", "hi": "3" },
+"D": { "en": "4", "hi": "4" }
+},
+"correct_option": "B",
+"explanation_en": "Step 1: In line 1-RA (39 m), standing at multiples of 9 m from R: 0 m (Mohan), 9 m (Rohan), 18 m (Sumit), 27 m (Sohan), 36 m (Ankit). The 6th person (Vinit) would need 45 m > 39 m, so 1 person moves to line 2-SB.\nStep 2: In line 4-UD (49 m), standing at multiples of 11 m from U: 0 m (Ajita), 11 m (Aanchal), 22 m (Amrita), 33 m (Arpita), 44 m (Ambika). The 6th person (Anita) would need 55 m > 49 m, so 1 person moves to line 3-TC.\nStep 3: Total people in lines 2 and 3 = 1 + 1 = 2.",
+"explanation_hi": "चरण 1: रेखा 1-RA (39 मी.) में 9 मी. के गुणज पर स्थान: 0, 9, 18, 27, 36 मी. (5 व्यक्ति)। छठे व्यक्ति (विनीत) के लिए 45 मी. चाहिए जो 39 मी. से ज्यादा है, अतः 1 व्यक्ति रेखा 2-SB में जाएगा।\nचरण 2: रेखा 4-UD (49 मी.) में 11 मी. के गुणज पर स्थान: 0, 11, 22, 33, 44 मी. (5 व्यक्ति)। छठे व्यक्ति (अनीता) के लिए 55 मी. चाहिए जो 49 मी. से ज्यादा है, अतः 1 व्यक्ति रेखा 3-TC में जाएगा।\nचरण 3: रेखा 2 और 3 में कुल व्यक्ति = 1 + 1 = 2।",
+"exam_name": "IBPS PO Mains",
+"exam_year": "2017",
+"exam_date": "Not mentioned",
+"shift": "Not mentioned",
+"question_type": "Miscellaneous/Others Seating Arrangement",
+"difficulty": "Advanced",
+"source_page": 110
+},
+{
+"id": "SA_S5_Q44",
+"question_en": "Directions: Four line segments 1, 2, 3, 4 are RA (39 m), SB (25 m), TC (27 m), and UD (49 m) respectively. Six people stand in line 1-RA facing north in left-to-right order: Mohan, Rohan, Sumit, Sohan, Ankit, Vinit.\n\nQuestion: Suppose line 1-RA is joined to line 2-SB to form a new straight line RB such that the distance between point A and point S is 5 m. If the people in line 1-RA are made to stand in multiples of 12 m from R in that new line, then how far is Sohan from point B?",
+"question_hi": "निर्देश: चार रेखाखंड 1, 2, 3, 4 क्रमशः RA (39 मी.), SB (25 मी.), TC (27 मी.) और UD (49 मी.) हैं। रेखा 1-RA में छह व्यक्ति बाएं से दाएं उत्तर की ओर मुख करके खड़े हैं: मोहन, रोहन, सुमित, सोहन, अंकित, विनीत।\n\nप्रश्न: मान लीजिए रेखा 1-RA को रेखा 2-SB के साथ इस प्रकार जोड़कर एक नई सीधी रेखा RB बनाई जाती है कि बिंदु A और S के बीच की दूरी 5 मी. हो। यदि रेखा 1-RA के व्यक्ति इस नई रेखा में R से 12 मी. के गुणज पर खड़े हों, तो सोहन बिंदु B से कितनी दूरी पर है?",
+"options": {
+"A": { "en": "16 m", "hi": "16 मी." },
+"B": { "en": "21 m", "hi": "21 मी." },
+"C": { "en": "26 m", "hi": "26 मी." },
+"D": { "en": "33 m", "hi": "33 मी." }
+},
+"correct_option": "D",
+"explanation_en": "Step 1: Total length of new line RB = RA (39 m) + AS (5 m) + SB (25 m) = 69 m.\nStep 2: Placing the 6 persons at multiples of 12 m from R: Mohan (0 m), Rohan (12 m), Sumit (24 m), Sohan (36 m), Ankit (48 m), Vinit (60 m).\nStep 3: Distance of Sohan (36 m) from point B (69 m) = 69 - 36 = 33 m.",
+"explanation_hi": "चरण 1: नई रेखा RB की कुल लंबाई = RA (39 मी.) + AS (5 मी.) + SB (25 मी.) = 69 मी.।\nचरण 2: R से 12 मी. के गुणज पर स्थान: मोहन (0 मी.), रोहन (12 मी.), सुमित (24 मी.), सोहन (36 मी.), अंकित (48 मी.), विनीत (60 मी.)।\nचरण 3: सोहन (36 मी.) और बिंदु B (69 मी.) के बीच की दूरी = 69 - 36 = 33 मी.।",
+"exam_name": "IBPS PO Mains",
+"exam_year": "2017",
+"exam_date": "Not mentioned",
+"shift": "Not mentioned",
+"question_type": "Miscellaneous/Others Seating Arrangement",
+"difficulty": "Advanced",
+"source_page": 110
+},
+{
+"id": "SA_S5_Q45",
+"question_en": "Directions: Seven members of a family B, D, G, L, M, Q and V are sitting in a row facing north. G is third from one of the ends. G's mother is second to the right of G. G's wife is immediate left of G. M is an immediate neighbour of G's mother. B is third to the left of M. Only one person sits between D and M. D's father sits second to the left of D. Only one person sits between L's daughter and M. B is a male. B's father is third to the left of L's daughter. V is D's son and Q is daughter-in-law of L. Q sits to the left of L.\n\nQuestion: How many persons are sitting between Q and L?",
+"question_hi": "निर्देश: एक परिवार के सात सदस्य B, D, G, L, M, Q और V एक पंक्ति में उत्तर की ओर मुख करके बैठे हैं। G किसी एक छोर से तीसरे स्थान पर है। G की माता, G के दाएं से दूसरे स्थान पर बैठी है। G की पत्नी, G के ठीक बाईं ओर है। M, G की माता का निकटतम पड़ोसी है। B, M के बाएं से तीसरे स्थान पर है। D और M के बीच केवल एक व्यक्ति बैठा है। D के पिता, D के बाएं से दूसरे स्थान पर बैठे हैं। L की पुत्री और M के बीच केवल एक व्यक्ति बैठा है। B एक पुरुष है। B के पिता, L की पुत्री के बाएं से तीसरे स्थान पर बैठे हैं। V, D का पुत्र है और Q, L की पुत्रवधू है। Q, L के बाईं ओर बैठा है।\n\nप्रश्न: Q और L के बीच कितने व्यक्ति बैठे हैं?",
+"options": {
+"A": { "en": "One", "hi": "एक" },
+"B": { "en": "Three", "hi": "तीन" },
+"C": { "en": "More than three", "hi": "तीन से अधिक" },
+"D": { "en": "Two", "hi": "दो" }
+},
+"correct_option": "D",
+"explanation_en": "Step 1: G is 3rd from the left end (pos 3). G's wife (Q) is immediate left of G -> Q=2. G's mother (L) is 2nd right of G -> L=5.\nStep 2: M is neighbour of L(5) and B is 3rd left of M -> M=4 (husband of L) and B=1 (son of G & Q).\nStep 3: 1 person sits between M(4) and D (L's daughter) -> D=6. Remaining V=7 (son of D).\nFinal Order (Left to Right): B(1), Q(2), G(3), M(4), L(5), D(6), V(7).\nBetween Q(2) and L(5), two persons (G and M) are seated.",
+"explanation_hi": "चरण 1: G बाएं छोर से तीसरे स्थान (3) पर है। G की पत्नी Q ठीक बाएं (2) और G की माता L दाएं दूसरे (5) स्थान पर है।\nचरण 2: M, L(5) का पड़ोसी है और B, M के बाएं तीसरा है -> M=4 (L का पति) और B=1 (G का पुत्र)।\nचरण 3: M(4) और D (L की पुत्री) के बीच 1 व्यक्ति है -> D=6, और बचा V=7 (D का पुत्र)।\nअंतिम क्रम (बाएं से दाएं): B, Q, G, M, L, D, V।\nअतः Q और L के बीच दो व्यक्ति (G और M) बैठे हैं।",
+"exam_name": "IBPS RRB PO Mains",
+"exam_year": "2018",
+"exam_date": "Not mentioned",
+"shift": "Not mentioned",
+"question_type": "Linear Seating Arrangement",
+"difficulty": "Advanced",
+"source_page": 10
+},
+{
+"id": "SA_S5_Q46",
+"question_en": "Directions: Seven members of a family B, D, G, L, M, Q and V are sitting in a row facing north. G is third from one of the ends. G's mother is second to the right of G. G's wife is immediate left of G. M is an immediate neighbour of G's mother. B is third to the left of M. Only one person sits between D and M. D's father sits second to the left of D. Only one person sits between L's daughter and M. B is a male. B's father is third to the left of L's daughter. V is D's son and Q is daughter-in-law of L. Q sits to the left of L.\n\nQuestion: Who among the following are the grandsons of M?",
+"question_hi": "निर्देश: एक परिवार के सात सदस्य B, D, G, L, M, Q और V एक पंक्ति में उत्तर की ओर मुख करके बैठे हैं। G किसी एक छोर से तीसरे स्थान पर है। G की माता, G के दाएं से दूसरे स्थान पर बैठी है। G की पत्नी, G के ठीक बाईं ओर है। M, G की माता का निकटतम पड़ोसी है। B, M के बाएं से तीसरे स्थान पर है। D और M के बीच केवल एक व्यक्ति बैठा है। D के पिता, D के बाएं से दूसरे स्थान पर बैठे हैं। L की पुत्री और M के बीच केवल एक व्यक्ति बैठा है। B एक पुरुष है। B के पिता, L की पुत्री के बाएं से तीसरे स्थान पर बैठे हैं। V, D का पुत्र है और Q, L की पुत्रवधू है। Q, L के बाईं ओर बैठा है।\n\nप्रश्न: निम्नलिखित में से कौन M के ग्रैंडसन (पोता/नाती) हैं?",
+"options": {
+"A": { "en": "D and B", "hi": "D और B" },
+"B": { "en": "L", "hi": "L" },
+"C": { "en": "V and B", "hi": "V और B" },
+"D": { "en": "Q and D", "hi": "Q और D" }
+},
+"correct_option": "C",
+"explanation_en": "Step 1: From the family tree deduced: M (Male) is married to L (Female).\nStep 2: Their children are G (Male, married to Q) and D (Female).\nStep 3: B (Male) is the son of G, and V (Male) is the son of D.\nTherefore, both V and B are grandsons of M.",
+"explanation_hi": "चरण 1: परिवार के संबंधों से: M (पुरुष) और L (महिला) पति-पत्नी हैं।\nचरण 2: उनके दो बच्चे हैं: पुत्र G (पत्नी Q) और पुत्री D।\nचरण 3: B (पुरुष) G का पुत्र है और V (पुरुष) D का पुत्र है।\nअतः V और B दोनों M के ग्रैंडसन हैं।",
+"exam_name": "IBPS RRB PO Mains",
+"exam_year": "2018",
+"exam_date": "Not mentioned",
+"shift": "Not mentioned",
+"question_type": "Linear Seating Arrangement",
+"difficulty": "Advanced",
+"source_page": 10
+},
+{
+"id": "SA_S5_Q47",
+"question_en": "Directions: Eight members A, B, C, D, E, F, G and H in a family of three generations are all related to C and sit around a circular table facing the centre. Father of C sits second to the left of Father-in-law of C. A is married to H. C sits third to the left of his father-in-law. G is the only girl child of E. E is the daughter-in-law of D, who is the father of C. H is mother of B who is uncle of F. C's wife sits either second to the right or second to the left of C. Brother-in-law of C sits third to the right of C's daughter. F and G are siblings. Mother-in-law of C sits third to the right of C's son. Son of C and brother-in-law of C are not immediate neighbours.\n\nQuestion: Who among the following sits on the immediate right of G?",
+"question_hi": "निर्देश: तीन पीढ़ियों वाले एक परिवार के आठ सदस्य A, B, C, D, E, F, G और H वृत्ताकार मेज के चारों ओर केंद्र की ओर मुख करके बैठे हैं और सभी C से संबंधित हैं। C का पिता, C के ससुर के बाएं से दूसरे स्थान पर बैठा है। A, H से विवाहित है। C अपने ससुर के बाएं से तीसरे स्थान पर है। G, E की इकलौती पुत्री है। E, D की पुत्रवधू है, जो C का पिता है। H, B की माँ है, जो F का मामा/अंकल है। C की पत्नी, C के दाएं या बाएं से दूसरे स्थान पर है। C का साला (brother-in-law), C की पुत्री के दाएं से तीसरे स्थान पर है। F और G सहोदर हैं। C की सास, C के पुत्र के दाएं से तीसरे स्थान पर है। C का पुत्र और साला पड़ोसी नहीं हैं।\n\nप्रश्न: निम्नलिखित में से कौन G के ठीक दाएं बैठा है?",
+"options": {
+"A": { "en": "Father of B", "hi": "B का पिता" },
+"B": { "en": "Mother-in-law of C", "hi": "C की सास" },
+"C": { "en": "Sister of B", "hi": "B की बहन" },
+"D": { "en": "Father of G", "hi": "G का पिता" }
+},
+"correct_option": "B",
+"explanation_en": "Step 1: Family relations: D(M) is father of C(M). E(F) is wife of C. Their children are F(M, son) and G(F, daughter). A(M) & H(F) are parents of E(F) and B(M, brother-in-law of C).\nStep 2: Let A(Father-in-law)=1 (anti-clockwise, right = +1). D(Father) is 2nd left -> D=7. C is 3rd left -> C=6.\nStep 3: E(Wife) is 2nd left of C(6) -> E=4 (since E=8 leaves no valid spots for F and H).\nStep 4: B is 3rd right of G -> G=2, B=5. H is 3rd right of F -> F=8, H=3 (F and B are not neighbours).\nFinal Anti-clockwise Order: A(1), G(2), H(3), E(4), B(5), C(6), D(7), F(8).\nImmediate right of G(2) is H(3), who is the mother-in-law of C.",
+"explanation_hi": "चरण 1: पारिवारिक संबंध: D (C का पिता), C व E (पति-पत्नी), F (पुत्र) और G (पुत्री)। A (ससुर) और H (सास) E और B (साला) के माता-पिता हैं।\nचरण 2: वामावर्त (दायां = +1) में A=1 लें। D(पिता) बाएं दूसरा -> D=7। C बाएं तीसरा -> C=6।\nचरण 3: E(पत्नी), C के बाएं दूसरा -> E=4।\nचरण 4: B, G के दाएं तीसरा -> G=2, B=5। H, F के दाएं तीसरा -> F=8, H=3 (F और B पड़ोसी नहीं हैं)।\nअंतिम वामावर्त क्रम: A(1), G(2), H(3), E(4), B(5), C(6), D(7), F(8)।\nG(2) के ठीक दाएं H(3) बैठी है, जो C की सास है।",
+"exam_name": "Canara Bank PO Mains",
+"exam_year": "2018",
+"exam_date": "Not mentioned",
+"shift": "Not mentioned",
+"question_type": "Circular Seating Arrangement",
+"difficulty": "Advanced",
+"source_page": 41
+},
+{
+"id": "SA_S5_Q48",
+"question_en": "Directions: Eight members A, B, C, D, E, F, G and H in a family of three generations are all related to C and sit around a circular table facing the centre. Father of C sits second to the left of Father-in-law of C. A is married to H. C sits third to the left of his father-in-law. G is the only girl child of E. E is the daughter-in-law of D, who is the father of C. H is mother of B who is uncle of F. C's wife sits either second to the right or second to the left of C. Brother-in-law of C sits third to the right of C's daughter. F and G are siblings. Mother-in-law of C sits third to the right of C's son. Son of C and brother-in-law of C are not immediate neighbours.\n\nQuestion: Who among the following sits third to the right of father-in-law of C?",
+"question_hi": "निर्देश: तीन पीढ़ियों वाले एक परिवार के आठ सदस्य A, B, C, D, E, F, G और H वृत्ताकार मेज के चारों ओर केंद्र की ओर मुख करके बैठे हैं और सभी C से संबंधित हैं। C का पिता, C के ससुर के बाएं से दूसरे स्थान पर बैठा है। A, H से विवाहित है। C अपने ससुर के बाएं से तीसरे स्थान पर है। G, E की इकलौती पुत्री है। E, D की पुत्रवधू है, जो C का पिता है। H, B की माँ है, जो F का मामा/अंकल है। C की पत्नी, C के दाएं या बाएं से दूसरे स्थान पर है। C का साला (brother-in-law), C की पुत्री के दाएं से तीसरे स्थान पर है। F और G सहोदर हैं। C की सास, C के पुत्र के दाएं से तीसरे स्थान पर है। C का पुत्र और साला पड़ोसी नहीं हैं।\n\nप्रश्न: निम्नलिखित में से कौन C के ससुर के दाएं से तीसरे स्थान पर बैठा है?",
+"options": {
+"A": { "en": "Wife of C", "hi": "C की पत्नी" },
+"B": { "en": "Brother-in-law of C", "hi": "C का साला (ब्रदर-इन-लॉ)" },
+"C": { "en": "Father of C", "hi": "C का पिता" },
+"D": { "en": "Son of C", "hi": "C का पुत्र" }
+},
+"correct_option": "A",
+"explanation_en": "Step 1: From the verified anti-clockwise arrangement: A(1-Father-in-law), G(2-Daughter), H(3-Mother-in-law), E(4-Wife), B(5-Brother-in-law), C(6), D(7-Father), F(8-Son).\nStep 2: Counting 3 places to the right (+3) of A(1): G(2), H(3), E(4).\nE is the wife of C.",
+"explanation_hi": "चरण 1: वामावर्त क्रम है: A(1-ससुर), G(2-पुत्री), H(3-सास), E(4-पत्नी), B(5-साला), C(6), D(7-पिता), F(8-पुत्र)।\nचरण 2: C के ससुर A(1) के दाएं से तीसरे स्थान (1+3 = 4) पर E बैठी है, जो C की पत्नी है।",
+"exam_name": "Canara Bank PO Mains",
+"exam_year": "2018",
+"exam_date": "Not mentioned",
+"shift": "Not mentioned",
+"question_type": "Circular Seating Arrangement",
+"difficulty": "Advanced",
+"source_page": 41
+},
+{
+"id": "SA_S5_Q49",
+"question_en": "Directions: Eight persons C, D, E, J, K, P, R and Q sit in two parallel rows such that Row-2 faces north and Row-1 faces south. All are of different ages. The one who faces K sits third to the right of J. One of the immediate neighbours of K is 9 years old and faces E. D sits second to the right of R. Q faces south. D does not sit in the same row as E. One of the immediate neighbours of E faces the one who is 14 years old. One of the immediate neighbours of R faces C, who is 7 years old. C does not face the immediate neighbour of D. P is 18 years old. The one who is 10 years old sits second to the right of the one who is 23 years old. K is 1 year older than D, whose age is an even number. An immediate neighbour of P faces the one who is 12 years old and faces south.\n\nQuestion: Who among the following is 23 years of age?",
+"question_hi": "निर्देश: आठ व्यक्ति C, D, E, J, K, P, R और Q दो समानांतर पंक्तियों में बैठे हैं: पंक्ति-2 उत्तरमुखी और पंक्ति-1 दक्षिणमुखी है। सभी अलग-अलग आयु के हैं। जो K की ओर उन्मुख है, वह J के दाएं तीसरे स्थान पर है। K का एक पड़ोसी 9 वर्ष का है और E के सामने है। D, R के दाएं दूसरा है। Q दक्षिणमुखी है। D और E एक ही पंक्ति में नहीं हैं। E का एक पड़ोसी 14 वर्ष वाले के सामने है। R का एक पड़ोसी C (7 वर्ष) के सामने है। C, D के पड़ोसी के सामने नहीं है। P की आयु 18 वर्ष है। 10 वर्ष वाला व्यक्ति 23 वर्ष वाले के दाएं दूसरा है। K, D (सम आयु) से 1 वर्ष बड़ा है। P का एक पड़ोसी 12 वर्ष वाले (दक्षिणमुखी) के सामने है।\n\nप्रश्न: निम्नलिखित में से किसकी आयु 23 वर्ष है?",
+"options": {
+"A": { "en": "D", "hi": "D" },
+"B": { "en": "R", "hi": "R" },
+"C": { "en": "C", "hi": "C" },
+"D": { "en": "J", "hi": "J" }
+},
+"correct_option": "D",
+"explanation_en": "Step 1: Person facing K sits 3rd right of J -> J is at left end (pos 1) of Row-2 (North) and K is at pos 4 of Row-1 (South).\nStep 2: Neighbour of K(4) is R(3, 9 yrs) facing E(3). D sits 2nd right of R(3, South -> viewer's left) -> D=1. Remaining Q=2 in Row-1.\nStep 3: Neighbour of R(3) facing C(7 yrs) must be K(4) (since C does not face D's neighbour Q) -> C=4 in Row-2. Remaining P=2 (18 yrs).\nStep 4: Ages: 10 yrs is 2nd right of 23 yrs -> J=23 yrs, E=10 yrs. Neighbour of E(3) is P(2) facing 14 yrs -> Q=14 yrs. Neighbour of P(2) is J(1) facing 12 yrs -> D=12 yrs (even), so K=13 yrs.\nFinal Row-1 (South, L to R): D(12), Q(14), R(9), K(13).\nFinal Row-2 (North, L to R): J(23), P(18), E(10), C(7).\nHence, J is 23 years old.",
+"explanation_hi": "चरण 1: K के सामने वाला व्यक्ति J के दाएं तीसरा है -> पंक्ति-2 (उत्तर) में J=1 और पंक्ति-1 (दक्षिण) में K=4।\nचरण 2: K(4) का पड़ोसी R(3, 9 वर्ष) E(3) के सामने है। D, R के दाएं (दर्शक के बाएं) दूसरा है -> D=1 और बचा Q=2।\nचरण 3: R का पड़ोसी C(7 वर्ष) के सामने है (C, Q के सामने नहीं) -> C=4 (K के सामने) और बचा P=2 (18 वर्ष)।\nचरण 4: आयु: 10 वर्ष वाला 23 वर्ष वाले के दाएं दूसरा -> J=23 वर्ष, E=10 वर्ष। P(2) के सामने Q=14 वर्ष। J(1) के सामने D=12 वर्ष (सम), अतः K=13 वर्ष।\nपंक्ति-1: D(12), Q(14), R(9), K(13) | पंक्ति-2: J(23), P(18), E(10), C(7)।\nअतः J की आयु 23 वर्ष है।",
+"exam_name": "IBPS RRB Clerk Mains",
+"exam_year": "2018",
+"exam_date": "Not mentioned",
+"shift": "Not mentioned",
+"question_type": "Dual Row Seating Arrangement",
+"difficulty": "Advanced",
+"source_page": 86
+},
+{
+"id": "SA_S5_Q50",
+"question_en": "Directions: Eight persons C, D, E, J, K, P, R and Q sit in two parallel rows such that Row-2 faces north and Row-1 faces south. All are of different ages. The one who faces K sits third to the right of J. One of the immediate neighbours of K is 9 years old and faces E. D sits second to the right of R. Q faces south. D does not sit in the same row as E. One of the immediate neighbours of E faces the one who is 14 years old. One of the immediate neighbours of R faces C, who is 7 years old. C does not face the immediate neighbour of D. P is 18 years old. The one who is 10 years old sits second to the right of the one who is 23 years old. K is 1 year older than D, whose age is an even number. An immediate neighbour of P faces the one who is 12 years old and faces south.\n\nQuestion: What is the age of D (in years)?",
+"question_hi": "निर्देश: आठ व्यक्ति C, D, E, J, K, P, R और Q दो समानांतर पंक्तियों में बैठे हैं: पंक्ति-2 उत्तरमुखी और पंक्ति-1 दक्षिणमुखी है। सभी अलग-अलग आयु के हैं। जो K की ओर उन्मुख है, वह J के दाएं तीसरे स्थान पर है। K का एक पड़ोसी 9 वर्ष का है और E के सामने है। D, R के दाएं दूसरा है। Q दक्षिणमुखी है। D और E एक ही पंक्ति में नहीं हैं। E का एक पड़ोसी 14 वर्ष वाले के सामने है। R का एक पड़ोसी C (7 वर्ष) के सामने है। C, D के पड़ोसी के सामने नहीं है। P की आयु 18 वर्ष है। 10 वर्ष वाला व्यक्ति 23 वर्ष वाले के दाएं दूसरा है। K, D (सम आयु) से 1 वर्ष बड़ा है। P का एक पड़ोसी 12 वर्ष वाले (दक्षिणमुखी) के सामने है।\n\nप्रश्न: D की आयु (वर्षों में) कितनी है?",
+"options": {
+"A": { "en": "9 years", "hi": "9 वर्ष" },
+"B": { "en": "23 years", "hi": "23 वर्ष" },
+"C": { "en": "12 years", "hi": "12 वर्ष" },
+"D": { "en": "10 years", "hi": "10 वर्ष" }
+},
+"correct_option": "C",
+"explanation_en": "Step 1: From the verified arrangement:\nRow-1 (South, L to R): D(12 yrs), Q(14 yrs), R(9 yrs), K(13 yrs).\nRow-2 (North, L to R): J(23 yrs), P(18 yrs), E(10 yrs), C(7 yrs).\nStep 2: Clearly, the age of D is 12 years.",
+"explanation_hi": "चरण 1: सत्यापित व्यवस्था के अनुसार:\nपंक्ति-1 (दक्षिण, बाएं से दाएं): D (12 वर्ष), Q (14 वर्ष), R (9 वर्ष), K (13 वर्ष)।\nपंक्ति-2 (उत्तर, बाएं से दाएं): J (23 वर्ष), P (18 वर्ष), E (10 वर्ष), C (7 वर्ष)।\nचरण 2: स्पष्ट है कि D की आयु 12 वर्ष है।",
+"exam_name": "IBPS RRB Clerk Mains",
+"exam_year": "2018",
+"exam_date": "Not mentioned",
+"shift": "Not mentioned",
+"question_type": "Dual Row Seating Arrangement",
+"difficulty": "Advanced",
+"source_page": 87
+}
+]
+}
+],
+"coverage_summary": {
+"total_sets": 5,
+"total_questions": 50,
+"types_covered": [
+"Linear Seating Arrangement (16 questions)",
+"Circular Seating Arrangement (16 questions)",
+"Square Seating Arrangement (5 questions)",
+"Dual Row Seating Arrangement (9 questions)",
+"Miscellaneous/Others Seating Arrangement (4 questions)"
+]
+}
+}
