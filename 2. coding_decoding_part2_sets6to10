@@ -1,0 +1,1143 @@
+{
+"chapter": "Coding-Decoding (कूट लेखन)",
+"part": 2,
+"sets": [
+{
+"set_number": 6,
+"difficulty_level": "Medium",
+"questions": [
+{
+"id": "coding_s6_q1",
+"question_en": "In an artificial language: 'White Laptop Blue Pad' = 'qr ef ab kl'; 'Green Sky Colour Blue' = 'op uv ef st'; 'Blue Pad Laptop Green' = 'ef ab op kl'. How is 'Blue' coded?",
+"question_hi": "एक कूट भाषा में: 'White Laptop Blue Pad' = 'qr ef ab kl'; 'Green Sky Colour Blue' = 'op uv ef st'; 'Blue Pad Laptop Green' = 'ef ab op kl'। 'Blue' को कैसे कूटबद्ध किया गया है?",
+"options": {
+"A": { "en": "qr", "hi": "qr" },
+"B": { "en": "ab", "hi": "ab" },
+"C": { "en": "ef", "hi": "ef" },
+"D": { "en": "kl", "hi": "kl" }
+},
+"correct_option": "C",
+"explanation_en": "'Blue' is the only word common to all three statements, and 'ef' is the only code common to all three.",
+"explanation_hi": "तीनों कथनों में केवल 'Blue' शब्द कॉमन है और कोड में केवल 'ef' कॉमन है।",
+"exam_name": "IBPS RRB Clerk Mains",
+"exam_year": "2020",
+"exam_date": "Not mentioned",
+"shift": "Not mentioned",
+"coding_type": "Coded Coding",
+"question_type": "Chinese / Substitutional Coding",
+"difficulty": "Medium",
+"source_page": 15
+},
+{
+"id": "coding_s6_q2",
+"question_en": "Based on: 'White Laptop Blue Pad' = 'qr ef ab kl'; 'Green Sky Colour Blue' = 'op uv ef st'; 'Blue Pad Laptop Green' = 'ef ab op kl'. What does the code 'ab kl' mean?",
+"question_hi": "दिए गए कूट के अनुसार: 'White Laptop Blue Pad' = 'qr ef ab kl'; 'Green Sky Colour Blue' = 'op uv ef st'; 'Blue Pad Laptop Green' = 'ef ab op kl'। कूट 'ab kl' का क्या अर्थ है?",
+"options": {
+"A": { "en": "Laptop Pad", "hi": "Laptop Pad" },
+"B": { "en": "Green Pad", "hi": "Green Pad" },
+"C": { "en": "Blue Laptop", "hi": "Blue Laptop" },
+"D": { "en": "Cannot be determined", "hi": "निर्धारित नहीं किया जा सकता" }
+},
+"correct_option": "A",
+"explanation_en": "Blue = ef, Green = op. In statement (3) 'Blue Pad Laptop Green' = 'ef ab op kl', removing ef and op leaves 'ab kl' for 'Laptop Pad'.",
+"explanation_hi": "Blue = ef और Green = op है। तीसरे कथन में इन्हें हटाने पर 'ab kl' का अर्थ 'Laptop Pad' बचता है।",
+"exam_name": "IBPS RRB Clerk Mains",
+"exam_year": "2020",
+"exam_date": "Not mentioned",
+"shift": "Not mentioned",
+"coding_type": "Coded Coding",
+"question_type": "Chinese / Substitutional Coding",
+"difficulty": "Medium",
+"source_page": 15
+},
+{
+"id": "coding_s6_q3",
+"question_en": "In an artificial language: 'Square Love On Black' = 'dl ap xy bc'; 'Square Floor On Black' = 'dl uv bc ap'; 'Love Wings Beauty Nice' = 'sq xy om rz'; 'Wings Beauty Floor Black' = 'sq rz uv bc'. How is 'Love' coded?",
+"question_hi": "एक कृत्रिम भाषा में: 'Square Love On Black' = 'dl ap xy bc'; 'Square Floor On Black' = 'dl uv bc ap'; 'Love Wings Beauty Nice' = 'sq xy om rz'; 'Wings Beauty Floor Black' = 'sq rz uv bc'। 'Love' को किस प्रकार कूटबद्ध किया गया है?",
+"options": {
+"A": { "en": "bc", "hi": "bc" },
+"B": { "en": "xy", "hi": "xy" },
+"C": { "en": "rz", "hi": "rz" },
+"D": { "en": "ap", "hi": "ap" }
+},
+"correct_option": "B",
+"explanation_en": "Comparing statements (1) and (3), the only common word is 'Love' and the only common code is 'xy'.",
+"explanation_hi": "कथन 1 और 3 में केवल 'Love' कॉमन है और कोड में 'xy' कॉमन है।",
+"exam_name": "IBPS PO Pre",
+"exam_year": "2020",
+"exam_date": "Not mentioned",
+"shift": "Not mentioned",
+"coding_type": "Coded Coding",
+"question_type": "Chinese / Substitutional Coding",
+"difficulty": "Medium",
+"source_page": 15
+},
+{
+"id": "coding_s6_q4",
+"question_en": "Based on: 'Square Love On Black' = 'dl ap xy bc'; 'Square Floor On Black' = 'dl uv bc ap'; 'Love Wings Beauty Nice' = 'sq xy om rz'; 'Wings Beauty Floor Black' = 'sq rz uv bc'. What is the code for 'Black Floor'?",
+"question_hi": "दिए गए कूट के अनुसार: 'Square Love On Black' = 'dl ap xy bc'; 'Square Floor On Black' = 'dl uv bc ap'; 'Love Wings Beauty Nice' = 'sq xy om rz'; 'Wings Beauty Floor Black' = 'sq rz uv bc'। 'Black Floor' के लिए क्या कूट है?",
+"options": {
+"A": { "en": "bc uv", "hi": "bc uv" },
+"B": { "en": "xy uv", "hi": "xy uv" },
+"C": { "en": "bc dl", "hi": "bc dl" },
+"D": { "en": "ap uv", "hi": "ap uv" }
+},
+"correct_option": "A",
+"explanation_en": "'Black' appears in (1), (2), and (4) -> bc. 'Floor' appears in (2) and (4) along with Black -> uv. Hence, 'Black Floor' = 'bc uv'.",
+"explanation_hi": "कथन 1, 2 और 4 में 'Black' के लिए 'bc' है। कथन 2 और 4 में 'Floor' के लिए 'uv' है। अतः 'Black Floor' का कूट 'bc uv' होगा।",
+"exam_name": "IBPS PO Pre",
+"exam_year": "2020",
+"exam_date": "Not mentioned",
+"shift": "Not mentioned",
+"coding_type": "Coded Coding",
+"question_type": "Chinese / Substitutional Coding",
+"difficulty": "Medium",
+"source_page": 16
+},
+{
+"id": "coding_s6_q5",
+"question_en": "In a certain code language: 'Square disturb on down' = 'dl ta ap ea'; 'Square wall on disturb' = 'dl ap ta uv'; 'down wings inner beauty' = 'xy df ss ea'; 'disturb beauty wall down' = 'ta ss uv ea'. How is 'beauty' coded?",
+"question_hi": "एक निश्चित कूट भाषा में: 'Square disturb on down' = 'dl ta ap ea'; 'Square wall on disturb' = 'dl ap ta uv'; 'down wings inner beauty' = 'xy df ss ea'; 'disturb beauty wall down' = 'ta ss uv ea'। 'beauty' को किस प्रकार कूटबद्ध किया गया है?",
+"options": {
+"A": { "en": "ss", "hi": "ss" },
+"B": { "en": "xy", "hi": "xy" },
+"C": { "en": "df", "hi": "df" },
+"D": { "en": "ea", "hi": "ea" }
+},
+"correct_option": "A",
+"explanation_en": "From (1), (3), (4), 'down' = ea. Comparing (3) and (4), the remaining common word is 'beauty' and common code is 'ss'.",
+"explanation_hi": "कथन 1, 3, 4 से 'down' = ea है। कथन 3 और 4 में बचा कॉमन शब्द 'beauty' है जिसका कूट 'ss' है।",
+"exam_name": "IBPS RRB PO Pre",
+"exam_year": "2020",
+"exam_date": "Not mentioned",
+"shift": "Not mentioned",
+"coding_type": "Coded Coding",
+"question_type": "Chinese / Substitutional Coding",
+"difficulty": "Medium",
+"source_page": 16
+},
+{
+"id": "coding_s6_q6",
+"question_en": "Based on: 'Square disturb on down' = 'dl ta ap ea'; 'Square wall on disturb' = 'dl ap ta uv'; 'down wings inner beauty' = 'xy df ss ea'; 'disturb beauty wall down' = 'ta ss uv ea'. Code 'ea' represents which word?",
+"question_hi": "दिए गए कूट के अनुसार: 'Square disturb on down' = 'dl ta ap ea'; 'Square wall on disturb' = 'dl ap ta uv'; 'down wings inner beauty' = 'xy df ss ea'; 'disturb beauty wall down' = 'ta ss uv ea'। कूट 'ea' किस शब्द को दर्शाता है?",
+"options": {
+"A": { "en": "Down", "hi": "Down" },
+"B": { "en": "Disturb", "hi": "Disturb" },
+"C": { "en": "Inner", "hi": "Inner" },
+"D": { "en": "Beauty", "hi": "Beauty" }
+},
+"correct_option": "A",
+"explanation_en": "The code 'ea' appears in statements (1), (3), and (4), where the only common word is 'down'.",
+"explanation_hi": "कूट 'ea' कथन 1, 3 और 4 में आता है और इन तीनों में केवल 'down' शब्द कॉमन है।",
+"exam_name": "IBPS RRB PO Pre",
+"exam_year": "2020",
+"exam_date": "Not mentioned",
+"shift": "Not mentioned",
+"coding_type": "Coded Coding",
+"question_type": "Chinese / Substitutional Coding",
+"difficulty": "Medium",
+"source_page": 16
+},
+{
+"id": "coding_s6_q7",
+"question_en": "In a code language: 'Coming from the village' = '543 721 689 384'; 'the innocent village people' = '827 543 962 721'; 'village heat for people' = '235 827 721 475'. If 'people for money' = '827 235 735', what is the code for 'money heat village'?",
+"question_hi": "एक कूट भाषा में: 'Coming from the village' = '543 721 689 384'; 'the innocent village people' = '827 543 962 721'; 'village heat for people' = '235 827 721 475'। यदि 'people for money' = '827 235 735' है, तो 'money heat village' का कूट क्या होगा?",
+"options": {
+"A": { "en": "735 475 721", "hi": "735 475 721" },
+"B": { "en": "735 235 543", "hi": "735 235 543" },
+"C": { "en": "543 721 827", "hi": "543 721 827" },
+"D": { "en": "235 827 475", "hi": "235 827 475" }
+},
+"correct_option": "A",
+"explanation_en": "village = 721 (in all 3); people = 827 (in 2 & 3). From 'people for money' = '827 235 735', 'for' = 235 and 'money' = 735. Thus 'heat' = 475. So 'money heat village' = '735 475 721'.",
+"explanation_hi": "village = 721, people = 827, for = 235, money = 735 और heat = 475 है। इसलिए 'money heat village' का कूट '735 475 721' होगा।",
+"exam_name": "SBI PO Prelims",
+"exam_year": "2018",
+"exam_date": "Not mentioned",
+"shift": "Not mentioned",
+"coding_type": "Coded Coding",
+"question_type": "Word-to-Number Chinese Coding",
+"difficulty": "Medium",
+"source_page": 18
+},
+{
+"id": "coding_s6_q8",
+"question_en": "Based on: 'Coming from the village' = '543 721 689 384'; 'the innocent village people' = '827 543 962 721'; 'village heat for people' = '235 827 721 475'. What is the code for 'village'?",
+"question_hi": "दिए गए कूट के अनुसार: 'Coming from the village' = '543 721 689 384'; 'the innocent village people' = '827 543 962 721'; 'village heat for people' = '235 827 721 475'। 'village' के लिए क्या कूट होगा?",
+"options": {
+"A": { "en": "543", "hi": "543" },
+"B": { "en": "721", "hi": "721" },
+"C": { "en": "235", "hi": "235" },
+"D": { "en": "475", "hi": "475" }
+},
+"correct_option": "B",
+"explanation_en": "'village' is the only word present in all three sentences, and '721' is the only number common to all three codes.",
+"explanation_hi": "'village' तीनों कथनों में कॉमन है और तीनों कोड में केवल '721' कॉमन है।",
+"exam_name": "SBI PO Prelims",
+"exam_year": "2018",
+"exam_date": "Not mentioned",
+"shift": "Not mentioned",
+"coding_type": "Coded Coding",
+"question_type": "Word-to-Number Chinese Coding",
+"difficulty": "Medium",
+"source_page": 18
+},
+{
+"id": "coding_s6_q9",
+"question_en": "Based on: 'Coming from the village' = '543 721 689 384'; 'the innocent village people' = '827 543 962 721'; 'village heat for people' = '235 827 721 475'. What is the code for 'the'?",
+"question_hi": "दिए गए कूट के अनुसार: 'Coming from the village' = '543 721 689 384'; 'the innocent village people' = '827 543 962 721'; 'village heat for people' = '235 827 721 475'। 'the' का क्या कूट होगा?",
+"options": {
+"A": { "en": "543", "hi": "543" },
+"B": { "en": "962", "hi": "962" },
+"C": { "en": "721", "hi": "721" },
+"D": { "en": "235", "hi": "235" }
+},
+"correct_option": "A",
+"explanation_en": "Statements (1) and (2) share 'the' and 'village'. Since 'village' = 721, 'the' must be coded as 543.",
+"explanation_hi": "कथन 1 और 2 में 'the' और 'village' कॉमन हैं। चूंकि 'village' = 721 है, इसलिए 'the' का कूट 543 होगा।",
+"exam_name": "SBI PO Prelims",
+"exam_year": "2018",
+"exam_date": "Not mentioned",
+"shift": "Not mentioned",
+"coding_type": "Coded Coding",
+"question_type": "Word-to-Number Chinese Coding",
+"difficulty": "Medium",
+"source_page": 18
+},
+{
+"id": "coding_s6_q10",
+"question_en": "In a certain code, 'ring a bell' is written as '5 8 2', 'did not ring' is written as '3 5 9', and 'not a reason' is written as '7 2 9'. What is the code for 'bell'?",
+"question_hi": "एक खास कोड में 'ring a bell' को '5 8 2', 'did not ring' को '3 5 9' और 'not a reason' को '7 2 9' लिखा जाता है। 'bell' के लिए क्या कोड होगा?",
+"options": {
+"A": { "en": "5", "hi": "5" },
+"B": { "en": "8", "hi": "8" },
+"C": { "en": "2", "hi": "2" },
+"D": { "en": "7", "hi": "7" }
+},
+"correct_option": "B",
+"explanation_en": "From (1) & (2), 'ring' = 5. From (1) & (3), 'a' = 2. In 'ring a bell' = '5 8 2', the remaining digit '8' is the code for 'bell'.",
+"explanation_hi": "कथन 1 व 2 से 'ring' = 5, और 1 व 3 से 'a' = 2। अतः पहले कथन '5 8 2' में 'bell' का कोड 8 होगा।",
+"exam_name": "Indian Overseas Bank Clerk Exam",
+"exam_year": "2011",
+"exam_date": "29.05.2011",
+"shift": "Not mentioned",
+"coding_type": "Coded Coding",
+"question_type": "Word-to-Number Chinese Coding",
+"difficulty": "Medium",
+"source_page": 39
+}
+]
+},
+{
+"set_number": 7,
+"difficulty_level": "Hard",
+"questions": [
+{
+"id": "coding_s7_q1",
+"question_en": "In a code language: 'training is always necessary' = 'god asb byo mnp'; 'teacher perception always right' = 'mnp den coh hen'; 'teacher can stop training' = 'byo coh vyo rho'; 'stop bad perception necessary' = 'den puk asb vyo'. What is the code for 'right'?",
+"question_hi": "एक निश्चित कूट भाषा में: 'training is always necessary' = 'god asb byo mnp'; 'teacher perception always right' = 'mnp den coh hen'; 'teacher can stop training' = 'byo coh vyo rho'; 'stop bad perception necessary' = 'den puk asb vyo'। 'right' के लिए कूट क्या है?",
+"options": {
+"A": { "en": "mnp", "hi": "mnp" },
+"B": { "en": "hen", "hi": "hen" },
+"C": { "en": "den", "hi": "den" },
+"D": { "en": "coh", "hi": "coh" }
+},
+"correct_option": "B",
+"explanation_en": "always = mnp (1&2), teacher = coh (2&3), perception = den (2&4). In statement (2), the only remaining code 'hen' represents 'right'.",
+"explanation_hi": "always = mnp, teacher = coh, perception = den है। दूसरे कथन में बचा कूट 'hen' शब्द 'right' के लिए है।",
+"exam_name": "IBPS Clerk Pre",
+"exam_year": "2019",
+"exam_date": "Not mentioned",
+"shift": "Not mentioned",
+"coding_type": "Coded Coding",
+"question_type": "Chinese / Substitutional Coding",
+"difficulty": "Hard",
+"source_page": 17
+},
+{
+"id": "coding_s7_q2",
+"question_en": "Based on: 'training is always necessary' = 'god asb byo mnp'; 'teacher perception always right' = 'mnp den coh hen'; 'teacher can stop training' = 'byo coh vyo rho'; 'stop bad perception necessary' = 'den puk asb vyo'. What does 'hen god puk' mean?",
+"question_hi": "दिए गए कूट के अनुसार: 'training is always necessary' = 'god asb byo mnp'; 'teacher perception always right' = 'mnp den coh hen'; 'teacher can stop training' = 'byo coh vyo rho'; 'stop bad perception necessary' = 'den puk asb vyo'। 'hen god puk' का क्या अर्थ है?",
+"options": {
+"A": { "en": "is right training", "hi": "is right training" },
+"B": { "en": "bad is right", "hi": "bad is right" },
+"C": { "en": "training is bad", "hi": "training is bad" },
+"D": { "en": "training right bad", "hi": "training right bad" }
+},
+"correct_option": "B",
+"explanation_en": "hen = right, god = is (left in statement 1), puk = bad (left in statement 4). Therefore, 'hen god puk' means 'bad is right'.",
+"explanation_hi": "hen = right, god = is, puk = bad। अतः 'hen god puk' का अर्थ 'bad is right' होगा।",
+"exam_name": "IBPS Clerk Pre",
+"exam_year": "2019",
+"exam_date": "Not mentioned",
+"shift": "Not mentioned",
+"coding_type": "Coded Coding",
+"question_type": "Chinese / Substitutional Coding",
+"difficulty": "Hard",
+"source_page": 17
+},
+{
+"id": "coding_s7_q3",
+"question_en": "Based on: 'training is always necessary' = 'god asb byo mnp'; 'teacher perception always right' = 'mnp den coh hen'; 'teacher can stop training' = 'byo coh vyo rho'; 'stop bad perception necessary' = 'den puk asb vyo'. How would 'teacher is always linguist' be written?",
+"question_hi": "दिए गए कूट के अनुसार: 'training is always necessary' = 'god asb byo mnp'; 'teacher perception always right' = 'mnp den coh hen'; 'teacher can stop training' = 'byo coh vyo rho'; 'stop bad perception necessary' = 'den puk asb vyo'। 'teacher is always linguist' को कैसे लिखा जाएगा?",
+"options": {
+"A": { "en": "god coh pa mnp", "hi": "god coh pa mnp" },
+"B": { "en": "byo asb mnp coh", "hi": "byo asb mnp coh" },
+"C": { "en": "mnp god coh vyo", "hi": "mnp god coh vyo" },
+"D": { "en": "god vyo den asb", "hi": "god vyo den asb" }
+},
+"correct_option": "A",
+"explanation_en": "teacher = coh, is = god, always = mnp. 'linguist' is a new word, so it must take a new code not used above ('pa'). Thus, 'god coh pa mnp' is correct.",
+"explanation_hi": "teacher = coh, is = god, always = mnp है। 'linguist' एक नया शब्द है, इसलिए इसका नया कोड 'pa' होगा। अतः 'god coh pa mnp' सही है।",
+"exam_name": "IBPS Clerk Pre",
+"exam_year": "2019",
+"exam_date": "Not mentioned",
+"shift": "Not mentioned",
+"coding_type": "Coded Coding",
+"question_type": "Possible / New-Word Coding",
+"difficulty": "Hard",
+"source_page": 17
+},
+{
+"id": "coding_s7_q4",
+"question_en": "In a code language: 'millenials are driving growth' = 'sm fi jq zh'; 'growth of several industries' = 'ro el pa fi'; 'several self driving cars' = 'dg pa sm hy'; 'industries experts are hopeful' = 'jo ks nt el'. What is the code for 'driving'?",
+"question_hi": "एक कूट भाषा में: 'millenials are driving growth' = 'sm fi jq zh'; 'growth of several industries' = 'ro el pa fi'; 'several self driving cars' = 'dg pa sm hy'; 'industries experts are hopeful' = 'jo ks nt el'। 'driving' के लिए कूट क्या है?",
+"options": {
+"A": { "en": "jq", "hi": "jq" },
+"B": { "en": "fi", "hi": "fi" },
+"C": { "en": "el", "hi": "el" },
+"D": { "en": "sm", "hi": "sm" }
+},
+"correct_option": "D",
+"explanation_en": "Comparing statements (1) and (3), the only common word is 'driving' and the only common code is 'sm'.",
+"explanation_hi": "कथन 1 और 3 में केवल 'driving' शब्द कॉमन है और कोड में 'sm' कॉमन है।",
+"exam_name": "IBPS PO Pre",
+"exam_year": "2019",
+"exam_date": "Not mentioned",
+"shift": "Not mentioned",
+"coding_type": "Coded Coding",
+"question_type": "Chinese / Substitutional Coding",
+"difficulty": "Hard",
+"source_page": 17
+},
+{
+"id": "coding_s7_q5",
+"question_en": "Based on: 'millenials are driving growth' = 'sm fi jq zh'; 'growth of several industries' = 'ro el pa fi'; 'several self driving cars' = 'dg pa sm hy'; 'industries experts are hopeful' = 'jq ks nt el'. What does 'pa jq' stand for?",
+"question_hi": "दिए गए कूट के अनुसार: 'millenials are driving growth' = 'sm fi jq zh'; 'growth of several industries' = 'ro el pa fi'; 'several self driving cars' = 'dg pa sm hy'; 'industries experts are hopeful' = 'jq ks nt el'। 'pa jq' किसके लिए है?",
+"options": {
+"A": { "en": "several experts", "hi": "several experts" },
+"B": { "en": "are several", "hi": "are several" },
+"C": { "en": "industries self", "hi": "industries self" },
+"D": { "en": "cars are", "hi": "cars are" }
+},
+"correct_option": "B",
+"explanation_en": "From (2) & (3), 'several' = pa. From (1) & (4), 'are' = jq. Hence, 'pa jq' stands for 'are several'.",
+"explanation_hi": "कथन 2 व 3 से 'several' = pa, और कथन 1 व 4 से 'are' = jq। अतः 'pa jq' का अर्थ 'are several' है।",
+"exam_name": "IBPS PO Pre",
+"exam_year": "2019",
+"exam_date": "Not mentioned",
+"shift": "Not mentioned",
+"coding_type": "Coded Coding",
+"question_type": "Chinese / Substitutional Coding",
+"difficulty": "Hard",
+"source_page": 17
+},
+{
+"id": "coding_s7_q6",
+"question_en": "In a code language: 'Get details for venue' = 'fe wi mo rs'; 'Venue book required details' = 'rs gt rd wi'; 'Details required book guest' = 'wi gt rd ra'; 'Guest get more venue' = 'ra fe gk rs'. What is the code for 'details'?",
+"question_hi": "एक कूट भाषा में: 'Get details for venue' = 'fe wi mo rs'; 'Venue book required details' = 'rs gt rd wi'; 'Details required book guest' = 'wi gt rd ra'; 'Guest get more venue' = 'ra fe gk rs'। 'details' के लिए क्या कूट है?",
+"options": {
+"A": { "en": "fe", "hi": "fe" },
+"B": { "en": "mo", "hi": "mo" },
+"C": { "en": "wi", "hi": "wi" },
+"D": { "en": "ra", "hi": "ra" }
+},
+"correct_option": "C",
+"explanation_en": "'details' is common to statements (1), (2), and (3), while 'venue' (rs) is in (1), (2), and (4). Thus 'details' = wi.",
+"explanation_hi": "'details' कथन 1, 2 और 3 में है और इन तीनों में केवल 'wi' कॉमन है।",
+"exam_name": "IBPS PO Prelims",
+"exam_year": "2018",
+"exam_date": "Not mentioned",
+"shift": "Not mentioned",
+"coding_type": "Coded Coding",
+"question_type": "Chinese / Substitutional Coding",
+"difficulty": "Hard",
+"source_page": 19
+},
+{
+"id": "coding_s7_q7",
+"question_en": "Based on: 'Get details for venue' = 'fe wi mo rs'; 'Venue book required details' = 'rs gt rd wi'; 'Details required book guest' = 'wi gt rd ra'; 'Guest get more venue' = 'ra fe gk rs'. What is the code for 'guest venue'?",
+"question_hi": "दिए गए कूट के अनुसार: 'Get details for venue' = 'fe wi mo rs'; 'Venue book required details' = 'rs gt rd wi'; 'Details required book guest' = 'wi gt rd ra'; 'Guest get more venue' = 'ra fe gk rs'। 'guest venue' के लिए क्या कूट है?",
+"options": {
+"A": { "en": "gt gk", "hi": "gt gk" },
+"B": { "en": "fe mo", "hi": "fe mo" },
+"C": { "en": "rs ra", "hi": "rs ra" },
+"D": { "en": "gt ra", "hi": "gt ra" }
+},
+"correct_option": "C",
+"explanation_en": "From (3) & (4), 'guest' = ra. From (1), (2) & (4), 'venue' = rs. Hence, 'guest venue' = 'rs ra'.",
+"explanation_hi": "कथन 3 व 4 से 'guest' = ra और कथन 1, 2, 4 से 'venue' = rs है। अतः 'guest venue' का कूट 'rs ra' होगा।",
+"exam_name": "IBPS PO Prelims",
+"exam_year": "2018",
+"exam_date": "Not mentioned",
+"shift": "Not mentioned",
+"coding_type": "Coded Coding",
+"question_type": "Chinese / Substitutional Coding",
+"difficulty": "Hard",
+"source_page": 19
+},
+{
+"id": "coding_s7_q8",
+"question_en": "In a code language: 'card win team time' = 'la ta ja sa'; 'fight game play card' = 'ja pa ra da'; 'in win team fight' = 'da ta fa la'. What is the code for 'time'?",
+"question_hi": "एक कूट भाषा में: 'card win team time' = 'la ta ja sa'; 'fight game play card' = 'ja pa ra da'; 'in win team fight' = 'da ta fa la'। 'time' के लिए क्या कूट है?",
+"options": {
+"A": { "en": "sa", "hi": "sa" },
+"B": { "en": "da", "hi": "da" },
+"C": { "en": "ja", "hi": "ja" },
+"D": { "en": "la", "hi": "la" }
+},
+"correct_option": "A",
+"explanation_en": "card = ja (1&2), win/team = la/ta (1&3). The only remaining code in statement (1) is 'sa', which stands for 'time'.",
+"explanation_hi": "card = ja और win/team = la/ta है। पहले कथन में बचा कूट 'sa' शब्द 'time' के लिए है।",
+"exam_name": "IBPS RRB PO Prelims",
+"exam_year": "2017",
+"exam_date": "Not mentioned",
+"shift": "Not mentioned",
+"coding_type": "Coded Coding",
+"question_type": "Chinese / Substitutional Coding",
+"difficulty": "Hard",
+"source_page": 19
+},
+{
+"id": "coding_s7_q9",
+"question_en": "Based on: 'card win team time' = 'la ta ja sa'; 'fight game play card' = 'ja pa ra da'; 'in win team fight' = 'da ta fa la'. How can 'card fight in' be coded?",
+"question_hi": "दिए गए कूट के अनुसार: 'card win team time' = 'la ta ja sa'; 'fight game play card' = 'ja pa ra da'; 'in win team fight' = 'da ta fa la'। 'card fight in' को किस रूप में कूटबद्ध किया जा सकता है?",
+"options": {
+"A": { "en": "sa ja ra", "hi": "sa ja ra" },
+"B": { "en": "fa ja da", "hi": "fa ja da" },
+"C": { "en": "da ra ta", "hi": "da ra ta" },
+"D": { "en": "Cannot be determined", "hi": "निर्धारित नहीं किया जा सकता" }
+},
+"correct_option": "B",
+"explanation_en": "card = ja (1&2), fight = da (2&3), in = fa (remaining in 3). Therefore, 'card fight in' = 'fa ja da'.",
+"explanation_hi": "card = ja, fight = da और in = fa है। अतः 'card fight in' का कूट 'fa ja da' होगा।",
+"exam_name": "IBPS RRB PO Prelims",
+"exam_year": "2017",
+"exam_date": "Not mentioned",
+"shift": "Not mentioned",
+"coding_type": "Coded Coding",
+"question_type": "Chinese / Substitutional Coding",
+"difficulty": "Hard",
+"source_page": 19
+},
+{
+"id": "coding_s7_q10",
+"question_en": "Based on: 'card win team time' = 'la ta ja sa'; 'fight game play card' = 'ja pa ra da'; 'in win team fight' = 'da ta fa la'. If 'game in risk' is coded as 'pa fa xa', what will be the code for 'risk card fight'?",
+"question_hi": "दिए गए कूट के अनुसार: 'card win team time' = 'la ta ja sa'; 'fight game play card' = 'ja pa ra da'; 'in win team fight' = 'da ta fa la'। यदि 'game in risk' को 'pa fa xa' लिखा जाता है, तो 'risk card fight' को किस प्रकार लिखा जाएगा?",
+"options": {
+"A": { "en": "ja sa da", "hi": "ja sa da" },
+"B": { "en": "ja da ra", "hi": "ja da ra" },
+"C": { "en": "sa da fa", "hi": "sa da fa" },
+"D": { "en": "xa ja da", "hi": "xa ja da" }
+},
+"correct_option": "D",
+"explanation_en": "in = fa, game = pa -> so risk = xa. Also card = ja and fight = da. Hence 'risk card fight' = 'xa ja da'.",
+"explanation_hi": "in = fa और game = pa है, इसलिए risk = xa होगा। चूंकि card = ja और fight = da है, अतः 'risk card fight' = 'xa ja da'।",
+"exam_name": "IBPS RRB PO Prelims",
+"exam_year": "2017",
+"exam_date": "Not mentioned",
+"shift": "Not mentioned",
+"coding_type": "Coded Coding",
+"question_type": "Possible / New-Word Coding",
+"difficulty": "Hard",
+"source_page": 20
+}
+]
+},
+{
+"set_number": 8,
+"difficulty_level": "Hard",
+"questions": [
+{
+"id": "coding_s8_q1",
+"question_en": "Table: T=©, G=#, E=%, L=9, P=7, I=4, C=, B=\u0024, R=1, A=8, Q=2, M=6, U=3, H=@, J=5. Conditions: (I) If both 1st and last letters are vowels, interchange their codes. (II) If 1st letter is consonant and last is vowel, code both as the consonant. Find the code for: ERHBMT",
+"question_hi": "तालिका: T=©, G=#, E=%, L=9, P=7, I=4, C=, B=\u0024, R=1, A=8, Q=2, M=6, U=3, H=@, J=5। शर्तें: (I) यदि पहला व अंतिम दोनों स्वर हैं, तो उनके कूट आपस में बदलें। (II) यदि पहला व्यंजन व अंतिम स्वर है, तो दोनों को व्यंजन का कूट दें। 'ERHBMT' का कूट ज्ञात करें।",
+"options": {
+"A": { "en": "%1@\u00246©", "hi": "%1@\u00246©" },
+"B": { "en": "%1\u0024@6©", "hi": "%1\u0024@6©" },
+"C": { "en": "1\u0024@6©%", "hi": "1\u0024@6©%" },
+"D": { "en": "@%1\u00246©", "hi": "@%1\u00246©" }
+},
+"correct_option": "A",
+"explanation_en": "First letter E (vowel) and last letter T (consonant) -> neither condition applies. Direct codes: E=%, R=1, H=@, B=\u0024, M=6, T=© -> %1@\u00246©.",
+"explanation_hi": "पहला अक्षर E (स्वर) और अंतिम T (व्यंजन) है, अतः कोई शर्त लागू नहीं होती। सीधा कूट: E=%, R=1, H=@, B=\u0024, M=6, T=© -> %1@\u00246©।",
+"exam_name": "IBPS RRB Clerk Prelims",
+"exam_year": "2016",
+"exam_date": "Not mentioned",
+"shift": "Not mentioned",
+"coding_type": "Symbolic Coding",
+"question_type": "Conditional Table Coding",
+"difficulty": "Hard",
+"source_page": 41
+},
+{
+"id": "coding_s8_q2",
+"question_en": "Using the table (T=©, G=#, E=%, L=9, P=7, I=4, C=, B=\u0024, R=1, A=8, Q=2, M=6, U=3, H=@, J=5) and conditions: (I) Both 1st & last vowels -> interchange codes; (II) 1st consonant & last vowel -> code both as consonant. Find the code for: PQGALE",
+"question_hi": "तालिका (T=©, G=#, E=%, L=9, P=7, I=4, C=, B=\u0024, R=1, A=8, Q=2, M=6, U=3, H=@, J=5) व शर्तों (I: पहला व अंतिम स्वर -> बदलें; II: पहला व्यंजन व अंतिम स्वर -> दोनों को व्यंजन का कूट) के अनुसार 'PQGALE' का कूट क्या होगा?",
+"options": {
+"A": { "en": "72#89%", "hi": "72#89%" },
+"B": { "en": "72#897", "hi": "72#897" },
+"C": { "en": "72%#97", "hi": "72%#97" },
+"D": { "en": "27#892", "hi": "27#892" }
+},
+"correct_option": "B",
+"explanation_en": "1st letter P (consonant) and last letter E (vowel) -> Condition II applies, so both P and E are coded as P (7). Result: 7 2 # 8 9 7.",
+"explanation_hi": "पहला अक्षर P (व्यंजन) व अंतिम E (स्वर) है, अतः शर्त II लागू होगी और दोनों को P का कूट (7) मिलेगा। उत्तर: 72#897।",
+"exam_name": "IBPS RRB Clerk Prelims",
+"exam_year": "2016",
+"exam_date": "Not mentioned",
+"shift": "Not mentioned",
+"coding_type": "Symbolic Coding",
+"question_type": "Conditional Table Coding",
+"difficulty": "Hard",
+"source_page": 41
+},
+{
+"id": "coding_s8_q3",
+"question_en": "Using the table (T=©, G=#, E=%, L=9, P=7, I=4, C=, B=\u0024, R=1, A=8, Q=2, M=6, U=3, H=@, J=5) and conditions: (I) Both 1st & last vowels -> interchange codes; (II) 1st consonant & last vowel -> code both as consonant. Find the code for: EMTAHA",
+"question_hi": "तालिका (T=©, G=#, E=%, L=9, P=7, I=4, C=, B=\u0024, R=1, A=8, Q=2, M=6, U=3, H=@, J=5) व शर्तों (I: पहला व अंतिम स्वर -> बदलें; II: पहला व्यंजन व अंतिम स्वर -> व्यंजन का कूट) के अनुसार 'EMTAHA' का कूट क्या होगा?",
+"options": {
+"A": { "en": "8©68@8", "hi": "8©68@8" },
+"B": { "en": "36©#83", "hi": "36©#83" },
+"C": { "en": "86©8@3", "hi": "86©8@3" },
+"D": { "en": "86©8@%", "hi": "86©8@%" }
+},
+"correct_option": "D",
+"explanation_en": "Both 1st (E=%) and last (A=8) are vowels -> Condition I applies, so their codes interchange: first becomes 8, last becomes %. Middle M=6, T=©, A=8, H=@. Code: 86©8@%.",
+"explanation_hi": "पहला अक्षर E (%) और अंतिम A (8) दोनों स्वर हैं, अतः शर्त I से इनके कूट आपस में बदलेंगे। मध्य अक्षर M=6, T=©, A=8, H=@। अतः उत्तर 86©8@% होगा।",
+"exam_name": "IBPS RRB Clerk Prelims",
+"exam_year": "2016",
+"exam_date": "Not mentioned",
+"shift": "Not mentioned",
+"coding_type": "Symbolic Coding",
+"question_type": "Conditional Table Coding",
+"difficulty": "Hard",
+"source_page": 41
+},
+{
+"id": "coding_s8_q4",
+"question_en": "Using the table (T=©, G=#, E=%, L=9, P=7, I=4, C=, B=\u0024, R=1, A=8, Q=2, M=6, U=3, H=@, J=5) and conditions: (I) Both 1st & last vowels -> interchange; (II) 1st consonant & last vowel -> both coded as consonant. Find the code for: BQRLHA",
+"question_hi": "तालिका (T=©, G=#, E=%, L=9, P=7, I=4, C=, B=\u0024, R=1, A=8, Q=2, M=6, U=3, H=@, J=5) व शर्तों (I: पहला व अंतिम स्वर -> बदलें; II: पहला व्यंजन व अंतिम स्वर -> व्यंजन का कूट) के अनुसार 'BQRLHA' का कूट क्या होगा?",
+"options": {
+"A": { "en": "8219@\u0024", "hi": "8219@\u0024" },
+"B": { "en": "\u0024219@8", "hi": "\u0024219@8" },
+"C": { "en": "\u0024219@\u0024", "hi": "\u0024219@\u0024" },
+"D": { "en": "82198@", "hi": "82198@" }
+},
+"correct_option": "C",
+"explanation_en": "1st letter B (consonant, \u0024) and last letter A (vowel) -> Condition II applies, so both are coded as \u0024. Middle Q=2, R=1, L=9, H=@ -> \u0024219@\u0024.",
+"explanation_hi": "पहला अक्षर B (व्यंजन, \u0024) और अंतिम A (स्वर) है, अतः शर्त II से दोनों को \u0024 कूट मिलेगा। मध्य अक्षरों के साथ उत्तर: \u0024219@\u0024।",
+"exam_name": "IBPS RRB Clerk Prelims",
+"exam_year": "2016",
+"exam_date": "Not mentioned",
+"shift": "Not mentioned",
+"coding_type": "Symbolic Coding",
+"question_type": "Conditional Table Coding",
+"difficulty": "Hard",
+"source_page": 42
+},
+{
+"id": "coding_s8_q5",
+"question_en": "Table: L=3, F=7, J=#, T=\u0024, A=4, H=9, I=1, M=8, R=2, E=@, K=6, D=%, U=©, B=, P=5. Conditions: (1) 1st consonant & last vowel -> interchange codes. (2) Both 1st & last vowels -> code both as +. (3) Both 1st & last consonants with 2+ vowels between -> code both as 8. (4) 1st vowel & last consonant -> code both as consonant. Find code for: EFHKLB",
+"question_hi": "तालिका: L=3, F=7, J=#, T=\u0024, A=4, H=9, I=1, M=8, R=2, E=@, K=6, D=%, U=©, B=, P=5। शर्तें: (1) पहला व्यंजन व अंतिम स्वर -> कूट बदलें; (2) दोनों स्वर -> दोनों +; (3) दोनों व्यंजन व बीच में 2+ स्वर -> दोनों 8; (4) पहला स्वर व अंतिम व्यंजन -> दोनों को व्यंजन का कूट। 'EFHKLB' का कूट क्या होगा?",
+"options": {
+"A": { "en": "@7963*", "hi": "@7963*" },
+"B": { "en": "7963", "hi": "7963" },
+"C": { "en": "@7963@", "hi": "@7963@" },
+"D": { "en": "7\u002463@", "hi": "7\u002463@" }
+},
+"correct_option": "B",
+"explanation_en": "1st letter E (vowel) and last letter B (consonant, ) -> Condition (4) applies, so both are coded as . Middle: F=7, H=9, K=6, L=3 -> 7963.",
+"explanation_hi": "पहला अक्षर E (स्वर) व अंतिम B (व्यंजन, ) है, अतः शर्त 4 से दोनों का कूट * होगा। मध्य अक्षर F=7, H=9, K=6, L=3। उत्तर: 7963।",
+"exam_name": "SBI Clerk Mains",
+"exam_year": "2016",
+"exam_date": "Not mentioned",
+"shift": "Not mentioned",
+"coding_type": "Symbolic Coding",
+"question_type": "Conditional Table Coding",
+"difficulty": "Hard",
+"source_page": 42
+},
+{
+"id": "coding_s8_q6",
+"question_en": "Using the table (L=3, F=7, J=#, T=\u0024, A=4, H=9, I=1, M=8, R=2, E=@, K=6, D=%, U=©, B=, P=5) and conditions (2: Both 1st & last vowels -> code both as +). Find the code for: UPJTRA",
+"question_hi": "तालिका (L=3, F=7, J=#, T=\u0024, A=4, H=9, I=1, M=8, R=2, E=@, K=6, D=%, U=©, B=, P=5) व शर्त (2: पहला व अंतिम दोनों स्वर -> दोनों का कूट +) के अनुसार 'UPJTRA' का कूट क्या होगा?",
+"options": {
+"A": { "en": "45#\u00242©", "hi": "45#\u00242©" },
+"B": { "en": "©5#\u002424", "hi": "©5#\u002424" },
+"C": { "en": "©5#\u00242©", "hi": "©5#\u00242©" },
+"D": { "en": "+5#\u00242+", "hi": "+5#\u00242+" }
+},
+"correct_option": "D",
+"explanation_en": "Both 1st (U) and last (A) are vowels -> Condition (2) codes both as +. Middle: P=5, J=#, T=\u0024, R=2 -> +5#\u00242+.",
+"explanation_hi": "पहला (U) और अंतिम (A) दोनों स्वर हैं, अतः शर्त 2 से दोनों का कूट + होगा। मध्य अक्षर P=5, J=#, T=\u0024, R=2। उत्तर: +5#\u00242+।",
+"exam_name": "SBI Clerk Mains",
+"exam_year": "2016",
+"exam_date": "Not mentioned",
+"shift": "Not mentioned",
+"coding_type": "Symbolic Coding",
+"question_type": "Conditional Table Coding",
+"difficulty": "Hard",
+"source_page": 42
+},
+{
+"id": "coding_s8_q7",
+"question_en": "Using the table (L=3, F=7, J=#, T=\u0024, A=4, H=9, I=1, M=8, R=2, E=@, K=6, D=%, U=©, B=, P=5) and condition (1: 1st consonant & last vowel -> interchange their codes). Find the code for: HLEKBI",
+"question_hi": "तालिका (L=3, F=7, J=#, T=\u0024, A=4, H=9, I=1, M=8, R=2, E=@, K=6, D=%, U=©, B=, P=5) व शर्त (1: पहला व्यंजन व अंतिम स्वर -> कूट आपस में बदलें) के अनुसार 'HLEKBI' का कूट क्या होगा?",
+"options": {
+"A": { "en": "13@69", "hi": "13@69" },
+"B": { "en": "93@61", "hi": "93@61" },
+"C": { "en": "13@61", "hi": "13@61" },
+"D": { "en": "93@69", "hi": "93@69" }
+},
+"correct_option": "A",
+"explanation_en": "1st letter H (consonant, 9) and last letter I (vowel, 1) -> Condition (1) interchanges their codes (1 at start, 9 at end). Middle: L=3, E=@, K=6, B= -> 13@69.",
+"explanation_hi": "पहला अक्षर H (9) व्यंजन व अंतिम I (1) स्वर है, अतः शर्त 1 से कूट बदलेंगे। मध्य अक्षर L=3, E=@, K=6, B=। उत्तर: 13@6*9।",
+"exam_name": "SBI Clerk Mains",
+"exam_year": "2016",
+"exam_date": "Not mentioned",
+"shift": "Not mentioned",
+"coding_type": "Symbolic Coding",
+"question_type": "Conditional Table Coding",
+"difficulty": "Hard",
+"source_page": 42
+},
+{
+"id": "coding_s8_q8",
+"question_en": "Table: P=β, I=5, R=4, S=#, E=3, J=8, L=@, O=7, D=2, N=1, X=\u0024, A=6, B=π, C=9, K=Ω. Conditions: (i) Both 1st & 5th vowels -> interchange; (ii) No vowel -> interchange 1st & last; (iii) 3rd vowel & 4th consonant -> code 4th as 2nd. Find code for: JDRALS",
+"question_hi": "तालिका: P=β, I=5, R=4, S=#, E=3, J=8, L=@, O=7, D=2, N=1, X=\u0024, A=6, B=π, C=9, K=Ω। शर्तें: (i) पहला व पांचवां स्वर -> बदलें; (ii) कोई स्वर नहीं -> पहला व अंतिम बदलें; (iii) तीसरा स्वर व चौथा व्यंजन -> चौथे को दूसरे का कूट दें। 'JDRALS' का कूट ज्ञात करें।",
+"options": {
+"A": { "en": "8246@#", "hi": "8246@#" },
+"B": { "en": "8246#@", "hi": "8246#@" },
+"C": { "en": "8264@#", "hi": "8264@#" },
+"D": { "en": "8@426#", "hi": "8@426#" }
+},
+"correct_option": "A",
+"explanation_en": "In JDRALS, 1st=J (cons), 3rd=R (cons), 4th=A (vowel) -> no condition applies. Direct codes: J=8, D=2, R=4, A=6, L=@, S=# -> 8246@#.",
+"explanation_hi": "JDRALS में कोई भी शर्त लागू नहीं होती। सीधा कूट: J=8, D=2, R=4, A=6, L=@, S=# -> 8246@#।",
+"exam_name": "UCO Bank Clerk Exam",
+"exam_year": "2011",
+"exam_date": "23.01.2011",
+"shift": "1st Sitting",
+"coding_type": "Symbolic Coding",
+"question_type": "Conditional Table Coding",
+"difficulty": "Hard",
+"source_page": 44
+},
+{
+"id": "coding_s8_q9",
+"question_en": "Using the table (P=β, I=5, R=4, S=#, E=3, J=8, L=@, O=7, D=2, N=1, X=\u0024, A=6, B=π, C=9, K=Ω) and condition (i: Both 1st & 5th vowels -> interchange their codes). Find the code for: ORNKEL",
+"question_hi": "तालिका (P=β, I=5, R=4, S=#, E=3, J=8, L=@, O=7, D=2, N=1, X=\u0024, A=6, B=π, C=9, K=Ω) व शर्त (i: पहला व पांचवां दोनों स्वर -> कूट बदलें) के अनुसार 'ORNKEL' का कूट क्या होगा?",
+"options": {
+"A": { "en": "31427@", "hi": "31427@" },
+"B": { "en": "37421@", "hi": "37421@" },
+"C": { "en": "741Ω3@", "hi": "741Ω3@" },
+"D": { "en": "341Ω7@", "hi": "341Ω7@" }
+},
+"correct_option": "D",
+"explanation_en": "1st letter O (7) and 5th letter E (3) are both vowels -> Condition (i) interchanges their codes (3 at 1st, 7 at 5th). Direct codes for others: R=4, N=1, K=Ω, L=@ -> 341Ω7@.",
+"explanation_hi": "पहला अक्षर O (7) व पांचवां E (3) दोनों स्वर हैं, अतः शर्त (i) से इनके कूट बदलेंगे। बाकी अक्षरों (R=4, N=1, K=Ω, L=@) के साथ उत्तर: 341Ω7@।",
+"exam_name": "UCO Bank Clerk Exam",
+"exam_year": "2011",
+"exam_date": "23.01.2011",
+"shift": "1st Sitting",
+"coding_type": "Symbolic Coding",
+"question_type": "Conditional Table Coding",
+"difficulty": "Hard",
+"source_page": 44
+},
+{
+"id": "coding_s8_q10",
+"question_en": "Using the table (P=β, I=5, R=4, S=#, E=3, J=8, L=@, O=7, D=2, N=1, X=\u0024, A=6, B=π, C=9, K=Ω) and condition (iii: 3rd element vowel & 4th consonant -> code 4th as 2nd). Find the code for: RXISCN",
+"question_hi": "तालिका (P=β, I=5, R=4, S=#, E=3, J=8, L=@, O=7, D=2, N=1, X=\u0024, A=6, B=π, C=9, K=Ω) व शर्त (iii: तीसरा स्वर व चौथा व्यंजन -> चौथे को दूसरे का कूट दें) के अनुसार 'RXISCN' का कूट क्या होगा?",
+"options": {
+"A": { "en": "\u002445\u002491", "hi": "\u002445\u002491" },
+"B": { "en": "4\u00249\u002451", "hi": "4\u00249\u002451" },
+"C": { "en": "4\u00245\u002491", "hi": "4\u00245\u002491" },
+"D": { "en": "4\u0024\u0024951", "hi": "4\u0024\u0024951" }
+},
+"correct_option": "C",
+"explanation_en": "3rd element I (vowel) and 4th element S (consonant) -> Condition (iii) codes S as the 2nd element X (\u0024). Thus R=4, X=\u0024, I=5, S=\u0024, C=9, N=1 -> 4\u00245\u002491.",
+"explanation_hi": "तीसरा अक्षर I (स्वर) और चौथा S (व्यंजन) है, अतः शर्त (iii) से S को दूसरे अक्षर X (\u0024) का कूट मिलेगा। उत्तर: 4\u00245\u002491।",
+"exam_name": "UCO Bank Clerk Exam",
+"exam_year": "2011",
+"exam_date": "23.01.2011",
+"shift": "1st Sitting",
+"coding_type": "Symbolic Coding",
+"question_type": "Conditional Table Coding",
+"difficulty": "Hard",
+"source_page": 44
+}
+]
+},
+{
+"set_number": 9,
+"difficulty_level": "Hard",
+"questions": [
+{
+"id": "coding_s9_q1",
+"question_en": "Triangle (▲) represents 1 and Circle (●) represents 0. If ▲ appears in unit's place its value is 1; in 10's place its value doubles to 2, and so on (e.g., ▲●▲ = 4+0+1 = 5). How will you represent '13' in this code language?",
+"question_hi": "त्रिभुज (▲) का मान 1 और वृत्त (●) का मान 0 है। यदि ▲ इकाई स्थान पर है तो मान 1, दहाई पर दोगुना होकर 2 और इसी प्रकार आगे बढ़ता है (जैसे ▲●▲ = 4+0+1 = 5)। इस कूटभाषा में '13' को कैसे प्रदर्शित करेंगे?",
+"options": {
+"A": { "en": "▲▲●▲", "hi": "▲▲●▲" },
+"B": { "en": "▲●▲▲", "hi": "▲●▲▲" },
+"C": { "en": "▲▲▲●", "hi": "▲▲▲●" },
+"D": { "en": "●▲▲▲", "hi": "●▲▲▲" }
+},
+"correct_option": "A",
+"explanation_en": "Convert 13 into binary (place values 8, 4, 2, 1): 13 = 8 + 4 + 0 + 1 = 1101. Replacing 1 with ▲ and 0 with ● gives ▲▲●▲.",
+"explanation_hi": "13 को बाइनरी (स्थान मान 8, 4, 2, 1) में बदलें: 13 = 8 + 4 + 0 + 1 = 1101। 1 के लिए ▲ और 0 के लिए ● रखने पर ▲▲●▲ बनेगा।",
+"exam_name": "SBI Clerk Mains",
+"exam_year": "2016",
+"exam_date": "Not mentioned",
+"shift": "Not mentioned",
+"coding_type": "Coded Coding",
+"question_type": "Binary Symbol Coding",
+"difficulty": "Hard",
+"source_page": 31
+},
+{
+"id": "coding_s9_q2",
+"question_en": "In the binary symbol language where Triangle (▲) = 1 and Circle (●) = 0 with place values doubling from right to left (1, 2, 4, 8, 16...), what will be the value of ▲▲●▲▲?",
+"question_hi": "बाइनरी प्रतीक कूटभाषा में जहाँ त्रिभुज (▲) = 1 और वृत्त (●) = 0 है तथा दाएं से बाएं स्थान मान दोगुना (1, 2, 4, 8, 16...) होता है, तो ▲▲●▲▲ का मान क्या होगा?",
+"options": {
+"A": { "en": "19", "hi": "19" },
+"B": { "en": "20", "hi": "20" },
+"C": { "en": "22", "hi": "22" },
+"D": { "en": "27", "hi": "27" }
+},
+"correct_option": "D",
+"explanation_en": "▲▲●▲▲ corresponds to binary 11011. Calculating decimal value: 16 + 8 + 0 + 2 + 1 = 27.",
+"explanation_hi": "▲▲●▲▲ का बाइनरी रूप 11011 है। इसका मान: 16 + 8 + 0 + 2 + 1 = 27 होगा।",
+"exam_name": "SBI Clerk Mains",
+"exam_year": "2016",
+"exam_date": "Not mentioned",
+"shift": "Not mentioned",
+"coding_type": "Coded Coding",
+"question_type": "Binary Symbol Coding",
+"difficulty": "Hard",
+"source_page": 31
+},
+{
+"id": "coding_s9_q3",
+"question_en": "Table: 9=X, 4=P, &=J, 5=H, %=B, 3=D, #=K, 7=F, 6=S, @=T, 8=N, +=G, 2=R, \u0024=L. Conditions: (i) 1st symbol & last number -> interchange; (ii) Both 1st & last symbols -> code last as 1st; (iii) Only one symbol in group -> code it as A. Find code for: 28%956",
+"question_hi": "तालिका: 9=X, 4=P, &=J, 5=H, %=B, 3=D, #=K, 7=F, 6=S, @=T, 8=N, +=G, 2=R, \u0024=L। शर्तें: (i) पहला प्रतीक व अंतिम अंक -> बदलें; (ii) दोनों प्रतीक -> अंतिम को पहले का कूट दें; (iii) समूह में केवल एक प्रतीक -> उसे A कूट दें। '28%956' का कूट क्या होगा?",
+"options": {
+"A": { "en": "RNBXHS", "hi": "RNBXHS" },
+"B": { "en": "RNAXSH", "hi": "RNAXSH" },
+"C": { "en": "RNBXSH", "hi": "RNBXSH" },
+"D": { "en": "RNAXHS", "hi": "RNAXHS" }
+},
+"correct_option": "D",
+"explanation_en": "There is only one symbol (%) in 28%956 -> Condition (iii) codes % as A. Direct codes for digits: 2=R, 8=N, 9=X, 5=H, 6=S -> RNAXHS.",
+"explanation_hi": "समूह में केवल एक प्रतीक (%) है, अतः शर्त (iii) से % को A कूट मिलेगा। अंकों के कूट (2=R, 8=N, 9=X, 5=H, 6=S) रखने पर उत्तर RNAXHS होगा।",
+"exam_name": "IBPS Bank Clerk CWE-II",
+"exam_year": "2012",
+"exam_date": "15.12.2012",
+"shift": "Not mentioned",
+"coding_type": "Symbolic Coding",
+"question_type": "Conditional Table Coding",
+"difficulty": "Hard",
+"source_page": 44
+},
+{
+"id": "coding_s9_q4",
+"question_en": "Using the table (9=X, 4=P, &=J, 5=H, %=B, 3=D, #=K, 7=F, 6=S, @=T, 8=N, +=G, 2=R, \u0024=L) and condition (i: 1st element symbol & last number -> interchange their codes). Find the code for: @62+74",
+"question_hi": "तालिका (9=X, 4=P, &=J, 5=H, %=B, 3=D, #=K, 7=F, 6=S, @=T, 8=N, +=G, 2=R, \u0024=L) व शर्त (i: पहला प्रतीक व अंतिम अंक -> कूट बदलें) के अनुसार '@62+74' का कूट क्या होगा?",
+"options": {
+"A": { "en": "PSRGFT", "hi": "PSRGFT" },
+"B": { "en": "TSRFGP", "hi": "TSRFGP" },
+"C": { "en": "PSRFGT", "hi": "PSRFGT" },
+"D": { "en": "PRSGFT", "hi": "PRSGFT" }
+},
+"correct_option": "A",
+"explanation_en": "1st element @ (symbol, T) and last element 4 (number, P) -> Condition (i) interchanges them (P first, T last). Middle: 6=S, 2=R, +=G, 7=F -> PSRGFT.",
+"explanation_hi": "पहला तत्व @ (T) प्रतीक और अंतिम 4 (P) अंक है, अतः शर्त (i) से P पहले और T अंत में आएगा। मध्य तत्वों (6=S, 2=R, +=G, 7=F) के साथ उत्तर PSRGFT होगा।",
+"exam_name": "IBPS Bank Clerk CWE-II",
+"exam_year": "2012",
+"exam_date": "15.12.2012",
+"shift": "Not mentioned",
+"coding_type": "Symbolic Coding",
+"question_type": "Conditional Table Coding",
+"difficulty": "Hard",
+"source_page": 44
+},
+{
+"id": "coding_s9_q5",
+"question_en": "Using the table (9=X, 4=P, &=J, 5=H, %=B, 3=D, #=K, 7=F, 6=S, @=T, 8=N, +=G, 2=R, \u0024=L) and condition (ii: Both 1st & last symbols -> code last as 1st). Find the code for: +5963%",
+"question_hi": "तालिका (9=X, 4=P, &=J, 5=H, %=B, 3=D, #=K, 7=F, 6=S, @=T, 8=N, +=G, 2=R, \u0024=L) व शर्त (ii: पहला व अंतिम दोनों प्रतीक -> अंतिम को पहले का कूट दें) के अनुसार '+5963%' का कूट क्या होगा?",
+"options": {
+"A": { "en": "GHXSDG", "hi": "GHXSDG" },
+"B": { "en": "GSHXDB", "hi": "GSHXDB" },
+"C": { "en": "GHXDSG", "hi": "GHXDSG" },
+"D": { "en": "GHSXDB", "hi": "GHSXDB" }
+},
+"correct_option": "A",
+"explanation_en": "Both 1st (+) and last (%) are symbols -> Condition (ii) codes % as + (G). Middle: 5=H, 9=X, 6=S, 3=D -> GHXSDG.",
+"explanation_hi": "पहला (+) और अंतिम (%) दोनों प्रतीक हैं, अतः शर्त (ii) से अंतिम को भी G कूट मिलेगा। मध्य अंकों के साथ उत्तर: GHXSDG।",
+"exam_name": "IBPS Bank Clerk CWE-II",
+"exam_year": "2012",
+"exam_date": "15.12.2012",
+"shift": "Not mentioned",
+"coding_type": "Symbolic Coding",
+"question_type": "Conditional Table Coding",
+"difficulty": "Hard",
+"source_page": 45
+},
+{
+"id": "coding_s9_q6",
+"question_en": "Table: #=P, 7=T, \u0024=D, 2=W, %=V, &=C, 4=Z, 5=A, @=L, 8=Y, 6=S, 9=E, ©=G, +=R, 3=H. Conditions: (i) 3rd even number & last symbol -> code 3rd as symbol; (ii) Odd number between two symbols -> code odd as 'O'; (iii) No even numbers -> interchange 1st & 3rd. Find code for: %96&4\u0024",
+"question_hi": "तालिका: #=P, 7=T, \u0024=D, 2=W, %=V, &=C, 4=Z, 5=A, @=L, 8=Y, 6=S, 9=E, ©=G, +=R, 3=H। शर्तें: (i) तीसरा सम अंक व अंतिम प्रतीक -> तीसरे को प्रतीक का कूट; (ii) दो प्रतीकों के बीच विषम अंक -> 'O'; (iii) कोई सम अंक नहीं -> पहला व तीसरा बदलें। '%96&4\u0024' का कूट क्या होगा?",
+"options": {
+"A": { "en": "VESCZD", "hi": "VESCZD" },
+"B": { "en": "VEDCZD", "hi": "VEDCZD" },
+"C": { "en": "EVDCZD", "hi": "EVDCZD" },
+"D": { "en": "VEDZCD", "hi": "VEDZCD" }
+},
+"correct_option": "B",
+"explanation_en": "3rd element is 6 (even) and last element is \u0024 (symbol, D) -> Condition (i) codes 6 as D. Direct codes for others: %=V, 9=E, &=C, 4=Z, \u0024=D -> VEDCZD.",
+"explanation_hi": "तीसरा तत्व 6 (सम) व अंतिम \u0024 (प्रतीक, D) है, अतः शर्त (i) से 6 का कूट D होगा। बाकी कूट रखने पर उत्तर VEDCZD प्राप्त होगा।",
+"exam_name": "Bank of Baroda Clerk Exam",
+"exam_year": "2011",
+"exam_date": "17.04.2011",
+"shift": "2nd Sitting",
+"coding_type": "Symbolic Coding",
+"question_type": "Conditional Table Coding",
+"difficulty": "Hard",
+"source_page": 45
+},
+{
+"id": "coding_s9_q7",
+"question_en": "Using the table (#=P, 7=T, \u0024=D, 2=W, %=V, &=C, 4=Z, 5=A, @=L, 8=Y, 6=S, 9=E, ©=G, +=R, 3=H) and conditions (i, ii, iii above). Find the code for: 2\u0024%53+",
+"question_hi": "पिछली तालिका (#=P, 7=T, \u0024=D, 2=W, %=V, &=C, 4=Z, 5=A, @=L, 8=Y, 6=S, 9=E, ©=G, +=R, 3=H) व शर्तों के अनुसार '2\u0024%53+' का कूट क्या होगा?",
+"options": {
+"A": { "en": "WDVHAR", "hi": "WDVHAR" },
+"B": { "en": "WVDAHR", "hi": "WVDAHR" },
+"C": { "en": "WDVAHG", "hi": "WDVAHG" },
+"D": { "en": "WDVAHR", "hi": "WDVAHR" }
+},
+"correct_option": "D",
+"explanation_en": "3rd element is % (not even), no odd number is between two symbols, and 2 is even -> no condition applies. Direct codes: 2=W, \u0024=D, %=V, 5=A, 3=H, +=R -> WDVAHR.",
+"explanation_hi": "इसमें कोई भी शर्त लागू नहीं होती। सीधा कूट रखने पर: 2=W, \u0024=D, %=V, 5=A, 3=H, +=R -> WDVAHR।",
+"exam_name": "Bank of Baroda Clerk Exam",
+"exam_year": "2011",
+"exam_date": "17.04.2011",
+"shift": "2nd Sitting",
+"coding_type": "Symbolic Coding",
+"question_type": "Conditional Table Coding",
+"difficulty": "Hard",
+"source_page": 45
+},
+{
+"id": "coding_s9_q8",
+"question_en": "Using the table (#=P, 7=T, \u0024=D, 2=W, %=V, &=C, 4=Z, 5=A, @=L, 8=Y, 6=S, 9=E, ©=G, +=R, 3=H) and condition (ii: Odd number between two symbols -> code it as 'O'). Find the code for: @7#29%",
+"question_hi": "तालिका (#=P, 7=T, \u0024=D, 2=W, %=V, &=C, 4=Z, 5=A, @=L, 8=Y, 6=S, 9=E, ©=G, +=R, 3=H) व शर्त (ii: दो प्रतीकों के बीच विषम अंक -> 'O') के अनुसार '@7#29%' का कूट क्या होगा?",
+"options": {
+"A": { "en": "LOWPEV", "hi": "LOWPEV" },
+"B": { "en": "LTPWEV", "hi": "LTPWEV" },
+"C": { "en": "LOPVEW", "hi": "LOPVEW" },
+"D": { "en": "LOPWEV", "hi": "LOPWEV" }
+},
+"correct_option": "D",
+"explanation_en": "7 is an odd number immediately between symbols @ and # -> Condition (ii) codes 7 as O. Direct codes for others: @=L, #=P, 2=W, 9=E, %=V -> LOPWEV.",
+"explanation_hi": "विषम अंक 7 दो प्रतीकों (@ और #) के बीच है, अतः शर्त (ii) से 7 का कूट 'O' होगा। बाकी कूट रखने पर LOPWEV बनता है।",
+"exam_name": "Bank of Baroda Clerk Exam",
+"exam_year": "2011",
+"exam_date": "17.04.2011",
+"shift": "2nd Sitting",
+"coding_type": "Symbolic Coding",
+"question_type": "Conditional Table Coding",
+"difficulty": "Hard",
+"source_page": 45
+},
+{
+"id": "coding_s9_q9",
+"question_en": "Table: %=E, 6=Q, β=H, 9=W, 4=R, @=P, 7=M, 3=B, #=F, 5=I, 8=U, \u0024=T, *=K, 2=A, ©=C. Conditions: (i) Odd number immediately followed by symbol -> interchange 1st & last; (ii) 1st even & last perfect square -> code last as 1st; (iii) Both 1st & last symbols -> code 5th as '='. Find code for: 2%8#39",
+"question_hi": "तालिका: %=E, 6=Q, β=H, 9=W, 4=R, @=P, 7=M, 3=B, #=F, 5=I, 8=U, \u0024=T, *=K, 2=A, ©=C। शर्तें: (i) विषम अंक के तुरंत बाद प्रतीक -> पहला व अंतिम बदलें; (ii) पहला सम व अंतिम पूर्ण वर्ग -> अंतिम को पहले का कूट; (iii) दोनों प्रतीक -> पांचवां '='। '2%8#39' का कूट क्या होगा?",
+"options": {
+"A": { "en": "WETFBW", "hi": "WETFBW" },
+"B": { "en": "AEFTBA", "hi": "AEFTBA" },
+"C": { "en": "AETFBW", "hi": "AETFBW" },
+"D": { "en": "AEUFBA", "hi": "AEUFBA" }
+},
+"correct_option": "D",
+"explanation_en": "1st element is 2 (even, A) and last element is 9 (perfect square) -> Condition (ii) codes 9 as A. Direct codes: %=E, 8=U, #=F, 3=B -> AEUFBA.",
+"explanation_hi": "पहला तत्व 2 (सम, A) व अंतिम 9 (पूर्ण वर्ग) है, अतः शर्त (ii) से 9 का कूट A होगा। बाकी कूट रखने पर AEUFBA प्राप्त होगा।",
+"exam_name": "Andhra Bank Clerk Exam",
+"exam_year": "2011",
+"exam_date": "15.05.2011",
+"shift": "Not mentioned",
+"coding_type": "Symbolic Coding",
+"question_type": "Conditional Table Coding",
+"difficulty": "Hard",
+"source_page": 46
+},
+{
+"id": "coding_s9_q10",
+"question_en": "Using the table (%=E, 6=Q, β=H, 9=W, 4=R, @=P, 7=M, 3=B, #=F, 5=I, 8=U, \u0024=T, *=K, 2=A, ©=C) and condition (iii: Both 1st & last symbols -> code 5th element as '='). Find the code for: @94%2©",
+"question_hi": "तालिका (%=E, 6=Q, β=H, 9=W, 4=R, @=P, 7=M, 3=B, #=F, 5=I, 8=U, \u0024=T, *=K, 2=A, ©=C) व शर्त (iii: पहला व अंतिम दोनों प्रतीक -> पांचवें तत्व को '=' कूट दें) के अनुसार '@94%2©' का कूट क्या होगा?",
+"options": {
+"A": { "en": "PWREAC", "hi": "PWREAC" },
+"B": { "en": "PWRE=C", "hi": "PWRE=C" },
+"C": { "en": "PRWE=C", "hi": "PRWE=C" },
+"D": { "en": "CWREAP", "hi": "CWREAP" }
+},
+"correct_option": "B",
+"explanation_en": "Both 1st (@) and last (©) are symbols -> Condition (iii) codes the 5th element (2) as '='. Others: @=P, 9=W, 4=R, %=E, ©=C -> PWRE=C.",
+"explanation_hi": "पहला (@) व अंतिम (©) दोनों प्रतीक हैं, अतः शर्त (iii) से पांचवें तत्व (2) का कूट '=' होगा। बाकी कूट रखने पर PWRE=C प्राप्त होगा।",
+"exam_name": "Andhra Bank Clerk Exam",
+"exam_year": "2011",
+"exam_date": "15.05.2011",
+"shift": "Not mentioned",
+"coding_type": "Symbolic Coding",
+"question_type": "Conditional Table Coding",
+"difficulty": "Hard",
+"source_page": 46
+}
+]
+},
+{
+"set_number": 10,
+"difficulty_level": "Advanced",
+"questions": [
+{
+"id": "coding_s10_q1",
+"question_en": "In a certain code language: 'Almost result for decide' = 'VF#9 IH@26 GT#38 GC#21'; 'its total now stopped' = 'WV@23 DP@37 OV@32 HK@28'; 'projection for better furniture' = 'MR#30 IH@24 ID#20 VH@11'. What is the possible code for 'system'?",
+"question_hi": "एक निश्चित कूट भाषा में: 'Almost result for decide' = 'VF#9 IH@26 GT#38 GC#21'; 'its total now stopped' = 'WV@23 DP@37 OV@32 HK@28'; 'projection for better furniture' = 'MR#30 IH@24 ID#20 VH@11'। 'system' के लिए संभावित कूट क्या होगा?",
+"options": {
+"A": { "en": "NT@26", "hi": "NT@26" },
+"B": { "en": "UM#18", "hi": "UM#18" },
+"C": { "en": "TG@28", "hi": "TG@28" },
+"D": { "en": "NU#32", "hi": "NU#32" }
+},
+"correct_option": "D",
+"explanation_en": "Rule: 1st letter = opposite of last letter; 2nd letter = 1st letter + 2; Symbol = # (even length) / @ (odd length); Number = sum of place values of 1st and last letters. For 'system' (6 letters, even -> #): opposite of m = N; s(19)+2 = U; 19+13 = 32 -> NU#32.",
+"explanation_hi": "नियम: पहला अक्षर = अंतिम अक्षर का विपरीत; दूसरा अक्षर = पहला अक्षर + 2; प्रतीक = # (सम अक्षर संख्या) / @ (विषम); संख्या = पहले व अंतिम अक्षर के मान का योग। 'system' (6 अक्षर -> #): m का विपरीत N, s+2 = U, 19+13 = 32 -> NU#32।",
+"exam_name": "IBPS RRB PO Mains",
+"exam_year": "2020",
+"exam_date": "Not mentioned",
+"shift": "Not mentioned",
+"coding_type": "Based on Conditions",
+"question_type": "New-Pattern Letter-Symbol-Number Coding",
+"difficulty": "Advanced",
+"source_page": 47
+},
+{
+"id": "coding_s10_q2",
+"question_en": "Based on the new-pattern code ('Almost result for decide' = 'VF#9 IH@26 GT#38 GC#21'; 'its total now stopped' = 'WV@23 DP@37 OV@32 HK@28'), what is the code for 'random movie'?",
+"question_hi": "दिए गए नए पैटर्न के कूट ('Almost result for decide' = 'VF#9 IH@26 GT#38 GC#21'; 'its total now stopped' = 'WV@23 DP@37 OV@32 HK@28') के अनुसार 'random movie' के लिए क्या कूट होगा?",
+"options": {
+"A": { "en": "TN@19, CV#22", "hi": "TN@19, CV#22" },
+"B": { "en": "MU@23, ZS#22", "hi": "MU@23, ZS#22" },
+"C": { "en": "NT#31, VO@18", "hi": "NT#31, VO@18" },
+"D": { "en": "TO#29, XU@24", "hi": "TO#29, XU@24" }
+},
+"correct_option": "C",
+"explanation_en": "'random' (6 letters -> #): opposite of m = N, r+2 = T, 18+13 = 31 -> NT#31. 'movie' (5 letters -> @): opposite of e = V, m+2 = O, 13+5 = 18 -> VO@18.",
+"explanation_hi": "'random' (6 अक्षर -> #): m का विपरीत N, r+2 = T, 18+13 = 31 -> NT#31। 'movie' (5 अक्षर -> @): e का विपरीत V, m+2 = O, 13+5 = 18 -> VO@18।",
+"exam_name": "IBPS RRB PO Mains",
+"exam_year": "2020",
+"exam_date": "Not mentioned",
+"shift": "Not mentioned",
+"coding_type": "Based on Conditions",
+"question_type": "New-Pattern Letter-Symbol-Number Coding",
+"difficulty": "Advanced",
+"source_page": 48
+},
+{
+"id": "coding_s10_q3",
+"question_en": "Based on the same new-pattern code ('Almost' = 'GC#21', 'result' = 'GT#38', 'decide' = 'VF#9'), what is the code for 'tickets booking'?",
+"question_hi": "उसी नए पैटर्न के कूट ('Almost' = 'GC#21', 'result' = 'GT#38', 'decide' = 'VF#9') के अनुसार 'tickets booking' के लिए क्या कूट होगा?",
+"options": {
+"A": { "en": "RH#32, JK#9", "hi": "RH#32, JK#9" },
+"B": { "en": "JH@36, DR@5", "hi": "JH@36, DR@5" },
+"C": { "en": "HV@39, TD@9", "hi": "HV@39, TD@9" },
+"D": { "en": "VH#32, ER#22", "hi": "VH#32, ER#22" }
+},
+"correct_option": "C",
+"explanation_en": "'tickets' (7 letters -> @): opposite of s = H, t+2 = V, 20+19 = 39 -> HV@39. 'booking' (7 letters -> @): opposite of g = T, b+2 = D, 2+7 = 9 -> TD@9.",
+"explanation_hi": "'tickets' (7 अक्षर -> @): s का विपरीत H, t+2 = V, 20+19 = 39 -> HV@39। 'booking' (7 अक्षर -> @): g का विपरीत T, b+2 = D, 2+7 = 9 -> TD@9।",
+"exam_name": "IBPS RRB PO Mains",
+"exam_year": "2020",
+"exam_date": "Not mentioned",
+"shift": "Not mentioned",
+"coding_type": "Based on Conditions",
+"question_type": "New-Pattern Letter-Symbol-Number Coding",
+"difficulty": "Advanced",
+"source_page": 48
+},
+{
+"id": "coding_s10_q4",
+"question_en": "Each consonant is assigned 1-7 cyclically (B=1, C=2.. J=7; K=1.. R=7; S=1.. Z=7). Conditions: (I) Vowels before M -> ''; (II) Vowels after M -> '\u0024\u0024'; (III) Consonant number immediately preceding a vowel -> '#1'; (IV) Consonant number immediately following a vowel -> '@#'. What is the code for 'PROM'?",
+"question_hi": "प्रत्येक व्यंजन को चक्रीय रूप से 1-7 अंक दिए जाते हैं (B=1.. J=7; K=1.. R=7; S=1.. Z=7)। शर्तें: (I) M से पहले के स्वर -> ''; (II) M के बाद के स्वर -> '\u0024\u0024'; (III) स्वर से ठीक पहले का अंक -> '#1'; (IV) स्वर के ठीक बाद का अंक -> '@#'। 'PROM' के लिए कूट क्या है?",
+"options": {
+"A": { "en": "5#1\u0024\u0024@#", "hi": "5#1\u0024\u0024@#" },
+"B": { "en": "2#1\u0024\u0024@#", "hi": "2#1\u0024\u0024@#" },
+"C": { "en": "4#1\u0024\u0024@#", "hi": "4#1\u0024\u0024@#" },
+"D": { "en": "6#1\u0024\u0024@#", "hi": "6#1\u0024\u0024@#" }
+},
+"correct_option": "A",
+"explanation_en": "Base consonant codes: P=5, R=7, M=3. Applying conditions to P-R-O-M: P stays 5; R precedes vowel O -> #1; O is after M -> \u0024\u0024; M follows vowel O -> @#. Result: 5#1\u0024\u0024@#.",
+"explanation_hi": "व्यंजन के अंक: P=5, R=7, M=3। शर्तें लगाने पर: P=5, स्वर O से पहले R -> #1, O (M के बाद) -> \u0024\u0024, और O के बाद M -> @#। उत्तर: 5#1\u0024\u0024@#।",
+"exam_name": "SBI Clerk Mains",
+"exam_year": "2018",
+"exam_date": "Not mentioned",
+"shift": "Not mentioned",
+"coding_type": "Based on Conditions",
+"question_type": "Consonant-Number Conditional Coding",
+"difficulty": "Advanced",
+"source_page": 49
+},
+{
+"id": "coding_s10_q5",
+"question_en": "In a coded language: 'tradition festival iconic' = '8X 9J 6XJ'; 'aesthetic recreate vibe' = '8E 9VJ 4W'; 'creative emerging shine' = '8NO 5K 8C'. What is the code for 'during autumn'?",
+"question_hi": "एक कूट भाषा में: 'tradition festival iconic' = '8X 9J 6XJ'; 'aesthetic recreate vibe' = '8E 9VJ 4W'; 'creative emerging shine' = '8NO 5K 8C'। 'during autumn' का कूट क्या हो सकता है?",
+"options": {
+"A": { "en": "6M 7FN", "hi": "6M 7FN" },
+"B": { "en": "6M 6FN", "hi": "6M 6FN" },
+"C": { "en": "6K 6FN", "hi": "6K 6FN" },
+"D": { "en": "6K 6EM", "hi": "6K 6EM" }
+},
+"correct_option": "C",
+"explanation_en": "Rule: If word starts with consonant -> [length] + [opposite of 2nd-last letter minus 2]. For 'during' (6 letters, 2nd-last=n): opposite of n is M(13), 13-2=11(K) -> 6K. If word starts with vowel -> [length] + [opposite of 2nd letter] + [2nd-last letter + 1]. For 'autumn' (6 letters): 2nd=u (opposite F), 2nd-last=m (+1=N) -> 6FN.",
+"explanation_hi": "नियम: व्यंजन से शुरू शब्द -> [अक्षर संख्या] + [अंतिम से दूसरे अक्षर का विपरीत - 2] -> during (6, n का विपरीत M - 2 = K) = 6K। स्वर से शुरू शब्द -> [संख्या] + [दूसरे अक्षर का विपरीत] + [अंतिम से दूसरा + 1] -> autumn (6, u का विपरीत F, m+1=N) = 6FN। उत्तर: 6K 6FN।",
+"exam_name": "SBI PO Mains",
+"exam_year": "2018",
+"exam_date": "Not mentioned",
+"shift": "Not mentioned",
+"coding_type": "Based on Conditions",
+"question_type": "New-Pattern Letter-Number Coding",
+"difficulty": "Advanced",
+"source_page": 49
+},
+{
+"id": "coding_s10_q6",
+"question_en": "Using the same coded language ('tradition festival iconic' = '8X 9J 6XJ'; 'aesthetic recreate vibe' = '8E 9VJ 4W'), what is the code for 'Impulse Response'?",
+"question_hi": "उसी कूट भाषा ('tradition festival iconic' = '8X 9J 6XJ'; 'aesthetic recreate vibe' = '8E 9VJ 4W') में 'Impulse Response' का कूट क्या हो सकता है?",
+"options": {
+"A": { "en": "7NT 7F", "hi": "7NT 7F" },
+"B": { "en": "8T 7NR", "hi": "8T 7NR" },
+"C": { "en": "8F 7MT", "hi": "8F 7MT" },
+"D": { "en": "7NT 8F", "hi": "7NT 8F" }
+},
+"correct_option": "D",
+"explanation_en": "'Impulse' starts with vowel (7 letters): 2nd=m (opposite N), 2nd-last=s (+1=T) -> 7NT. 'Response' starts with consonant (8 letters): 2nd-last=s (opposite H=8, 8-2=6=F) -> 8F. Combined: 7NT 8F.",
+"explanation_hi": "'Impulse' स्वर से शुरू (7 अक्षर): m का विपरीत N, s+1=T -> 7NT। 'Response' व्यंजन से शुरू (8 अक्षर): s का विपरीत H(8)-2=F -> 8F। उत्तर: 7NT 8F।",
+"exam_name": "SBI PO Mains",
+"exam_year": "2018",
+"exam_date": "Not mentioned",
+"shift": "Not mentioned",
+"coding_type": "Based on Conditions",
+"question_type": "New-Pattern Letter-Number Coding",
+"difficulty": "Advanced",
+"source_page": 49
+},
+{
+"id": "coding_s10_q7",
+"question_en": "In a code language: 'give solution for problem' = '*N8 #R3 %M7 @E4'; 'pure fruit sell plants' = '@T5 %E4 *L4 #S6'; 'pet sensed ghostly farm' = '#M4 *D6 @Y7 %T3'. What is the code for 'ghostly'?",
+"question_hi": "एक कूट भाषा में: 'give solution for problem' = '*N8 #R3 %M7 @E4'; 'pure fruit sell plants' = '@T5 %E4 *L4 #S6'; 'pet sensed ghostly farm' = '#M4 *D6 @Y7 %T3'। 'ghostly' के लिए क्या कूट होगा?",
+"options": {
+"A": { "en": "#Y6", "hi": "#Y6" },
+"B": { "en": "@Y7", "hi": "@Y7" },
+"C": { "en": "%D7", "hi": "%D7" },
+"D": { "en": "*E4", "hi": "*E4" }
+},
+"correct_option": "B",
+"explanation_en": "Each code consists of [Symbol + Last letter of word + Number of letters in word]. In 'pet sensed ghostly farm', 'ghostly' ends with 'Y' and has 7 letters, matching '@Y7'.",
+"explanation_hi": "प्रत्येक कूट में [प्रतीक + शब्द का अंतिम अक्षर + कुल अक्षरों की संख्या] है। 'ghostly' का अंतिम अक्षर Y है और इसमें 7 अक्षर हैं, अतः इसका कूट '@Y7' है।",
+"exam_name": "IBPS PO Mains",
+"exam_year": "2016",
+"exam_date": "Not mentioned",
+"shift": "Not mentioned",
+"coding_type": "Based on Conditions",
+"question_type": "New-Pattern Letter-Symbol-Number Coding",
+"difficulty": "Advanced",
+"source_page": 51
+},
+{
+"id": "coding_s10_q8",
+"question_en": "A 3x5 matrix has rows @ (multiples of 7 from 28: 28,35,42,49,56), % (multiples of 11: 11,22,33,44,55), # (multiples of 13: 13,26,39,52,65) and columns A-E. Rules: (1) All even -> sum; (2) Odd followed by even -> delete ones place & multiply tens digits; (3) Two primes -> delete tens & multiply ones; (4) Else sum. Bulbs: <85=P, 85-110=Q, 111-210=R, >210=S. If X = #C %D #A #E, which bulb blinks?",
+"question_hi": "एक 3x5 मैट्रिक्स में पंक्तियाँ @ (28 से 7 के गुणज: 28,35,42,49,56), % (11 के गुणज: 11,22,33,44,55), # (13 के गुणज: 13,26,39,52,65) और कॉलम A-E हैं। नियम: (1) सभी सम -> योग; (2) विषम के बाद सम -> इकाई अंक हटाकर दहाई अंकों का गुणन; (3) 2 अभाज्य -> दहाई हटाकर इकाई का गुणन; (4) अन्यथा योग। बल्ब: <85=P, 85-110=Q, 111-210=R, >210=S। यदि X = #C %D #A #E है, तो कौन-सा बल्ब ब्लिंक करेगा?",
+"options": {
+"A": { "en": "S", "hi": "S" },
+"B": { "en": "Q", "hi": "Q" },
+"C": { "en": "P", "hi": "P" },
+"D": { "en": "R", "hi": "R" }
+},
+"correct_option": "C",
+"explanation_en": "Values of X = #C %D #A #E are 39, 44, 13, 65. Since odd (39) is followed by even (44), Rule (2) applies: multiply tens digits = 3 x 4 x 1 x 6 = 72. Since 72 < 85, bulb P blinks.",
+"explanation_hi": "X = #C %D #A #E के मान 39, 44, 13, 65 हैं। विषम (39) के बाद सम (44) आने पर नियम 2 लगेगा: दहाई अंकों का गुणन = 3 x 4 x 1 x 6 = 72। चूंकि 72 < 85 है, अतः बल्ब P ब्लिंक करेगा।",
+"exam_name": "SBI PO Mains",
+"exam_year": "2018",
+"exam_date": "Not mentioned",
+"shift": "Not mentioned",
+"coding_type": "Miscellaneous",
+"question_type": "Matrix Signal Coding",
+"difficulty": "Advanced",
+"source_page": 52
+},
+{
+"id": "coding_s10_q9",
+"question_en": "Using the same 3x5 matrix (@: 28,35,42,49,56; %: 11,22,33,44,55; #: 13,26,39,52,65 for columns A-E) and rules (all even -> sum; Bulbs: <85=P, 85-110=Q, 111-210=R, >210=S), if X = @A @C #D %B, which bulb blinks?",
+"question_hi": "उसी 3x5 मैट्रिक्स (@: 28,35,42,49,56; %: 11,22,33,44,55; #: 13,26,39,52,65) व नियमों (सभी सम -> योग; बल्ब: <85=P, 85-110=Q, 111-210=R, >210=S) के अनुसार, यदि X = @A @C #D %B है, तो कौन-सा बल्ब ब्लिंक करेगा?",
+"options": {
+"A": { "en": "S", "hi": "S" },
+"B": { "en": "Q", "hi": "Q" },
+"C": { "en": "P", "hi": "P" },
+"D": { "en": "R", "hi": "R" }
+},
+"correct_option": "D",
+"explanation_en": "Values of X = @A @C #D %B are 28, 42, 52, 22. All four numbers are even, so Rule (1) applies: 28 + 42 + 52 + 22 = 144. Since 144 lies in 111-210, bulb R blinks.",
+"explanation_hi": "X = @A @C #D %B के मान 28, 42, 52, 22 हैं। सभी संख्याएं सम हैं, अतः नियम 1 से योग = 28 + 42 + 52 + 22 = 144। चूंकि 144 (111-210) की सीमा में है, इसलिए बल्ब R ब्लिंक करेगा।",
+"exam_name": "SBI PO Mains",
+"exam_year": "2018",
+"exam_date": "Not mentioned",
+"shift": "Not mentioned",
+"coding_type": "Miscellaneous",
+"question_type": "Matrix Signal Coding",
+"difficulty": "Advanced",
+"source_page": 52
+},
+{
+"id": "coding_s10_q10",
+"question_en": "Four triangles contain: T1=(i,e), T2=(61), T3=(e,u), T4=(58). Rules: For T2, if digit difference < 5, change each digit to previous digit; For T4, if digit difference > 2, change each digit to previous digit (otherwise keep unchanged). What is the sum of all digits obtained in Triangle 2 and Triangle 4?",
+"question_hi": "चार त्रिभुजों में मान हैं: T1=(i,e), T2=(61), T3=(e,u), T4=(58)। नियम: T2 में यदि अंकों का अंतर 5 से कम हो, तो प्रत्येक अंक को पिछले अंक से बदलें; T4 में यदि अंकों का अंतर 2 से अधिक हो, तो प्रत्येक अंक को पिछले अंक से बदलें (अन्यथा यथावत रखें)। त्रिभुज 2 और त्रिभुज 4 में प्राप्त सभी अंकों का योग कितना है?",
+"options": {
+"A": { "en": "17", "hi": "17" },
+"B": { "en": "18", "hi": "18" },
+"C": { "en": "19", "hi": "19" },
+"D": { "en": "20", "hi": "20" }
+},
+"correct_option": "B",
+"explanation_en": "In T2 (61): difference = 6 - 1 = 5 (not < 5), so it remains 61. In T4 (58): difference = 8 - 5 = 3 (> 2), so each digit decreases by 1 -> 47. Sum of all digits = 6 + 1 + 4 + 7 = 18.",
+"explanation_hi": "T2 (61) में अंतर 6 - 1 = 5 है (5 से कम नहीं), अतः यह 61 ही रहेगा। T4 (58) में अंतर 8 - 5 = 3 (> 2) है, अतः प्रत्येक अंक -1 होकर 47 बनेगा। सभी अंकों का योग = 6 + 1 + 4 + 7 = 18।",
+"exam_name": "IBPS Clerk Mains",
+"exam_year": "2017",
+"exam_date": "Not mentioned",
+"shift": "Not mentioned",
+"coding_type": "Miscellaneous",
+"question_type": "Diagram / Triangle Operation Coding",
+"difficulty": "Advanced",
+"source_page": 55
+}
+]
+}
+],
+"coverage_summary": {
+"part": 2,
+"sets_included": [6, 7, 8, 9, 10],
+"total_questions_in_part": 50,
+"combined_total_sets": 10,
+"combined_total_questions": 100
+}
+}
