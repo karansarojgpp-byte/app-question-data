@@ -1,0 +1,1141 @@
+{
+"chapter": "Coding-Decoding (कूट लेखन)",
+"part": 1,
+"sets": [
+{
+"set_number": 1,
+"difficulty_level": "Basic",
+"questions": [
+{
+"id": "coding_s1_q1",
+"question_en": "If '3265' is the input, output will be '6532'. Similarly, for input '7489', output will be '9874'. So, what will be the output of input '8154'?",
+"question_hi": "यदि इनपुट '3265' है, तो आउटपुट '6532' होगा। उसी प्रकार इनपुट '7489' के लिए आउटपुट '9874' होगा। अतः इनपुट '8154' का आउटपुट क्या होगा?",
+"options": {
+"A": { "en": "8451", "hi": "8451" },
+"B": { "en": "5481", "hi": "5481" },
+"C": { "en": "8541", "hi": "8541" },
+"D": { "en": "4581", "hi": "4581" }
+},
+"correct_option": "C",
+"explanation_en": "Each input's digits are arranged in descending order: 3265 -> 6532, 7489 -> 9874. Arranging the digits of 8154 in descending order gives 8541.",
+"explanation_hi": "प्रत्येक संख्या के अंकों को घटते क्रम (अवरोही क्रम) में लिखा गया है: 3265 -> 6532, 7489 -> 9874। इसी प्रकार 8154 के अंकों को घटते क्रम में लिखने पर 8541 मिलेगा।",
+"exam_name": "SBI PO Prelims",
+"exam_year": "2018",
+"exam_date": "Not mentioned",
+"shift": "Not mentioned",
+"coding_type": "Direct Coding",
+"question_type": "Digit Rearrangement",
+"difficulty": "Basic",
+"source_page": 1
+},
+{
+"id": "coding_s1_q2",
+"question_en": "If in a code language, LAUNCH is written as NCWPEJ and MARGIN is written as OCTIKP, how will WONDER be written in that code language?",
+"question_hi": "एक कूट भाषा में, LAUNCH को NCWPEJ लिखा जाता है और MARGIN को OCTIKP लिखा जाता है, तो इस कूट भाषा में WONDER को किस प्रकार लिखा जाएगा?",
+"options": {
+"A": { "en": "PQYFGT", "hi": "PQYFGT" },
+"B": { "en": "YQPFGT", "hi": "YQPFGT" },
+"C": { "en": "YQPGFT", "hi": "YQPGFT" },
+"D": { "en": "YQPTGF", "hi": "YQPTGF" }
+},
+"correct_option": "B",
+"explanation_en": "Every letter shifts forward by +2: W(+2)=Y, O(+2)=Q, N(+2)=P, D(+2)=F, E(+2)=G, R(+2)=T. Hence, WONDER is coded as YQPFGT.",
+"explanation_hi": "हर अक्षर में +2 जोड़ा जा रहा है: W(+2)=Y, O(+2)=Q, N(+2)=P, D(+2)=F, E(+2)=G, R(+2)=T। इसलिए WONDER का कूट YQPFGT होगा।",
+"exam_name": "IBPS Clerk Prelims",
+"exam_year": "2016",
+"exam_date": "Not mentioned",
+"shift": "Not mentioned",
+"coding_type": "Direct Coding",
+"question_type": "Letter Shifting",
+"difficulty": "Basic",
+"source_page": 3
+},
+{
+"id": "coding_s1_q3",
+"question_en": "In a certain coding system, PAPER is written as PERPA and SUBJECT is written as JECTSUB, what should be the code for COUNCIL?",
+"question_hi": "एक निश्चित कूट प्रणाली में PAPER को PERPA के रूप में लिखा जाता है और SUBJECT को JECTSUB के रूप में लिखा जाता है, तो COUNCIL के लिए क्या कूट होना चाहिए?",
+"options": {
+"A": { "en": "NCILCOU", "hi": "NCILCOU" },
+"B": { "en": "LICNOUC", "hi": "LICNOUC" },
+"C": { "en": "NCOUCIL", "hi": "NCOUCIL" },
+"D": { "en": "NLICUOC", "hi": "NLICUOC" }
+},
+"correct_option": "A",
+"explanation_en": "The word is split into two parts and swapped: PA|PER -> PER|PA, SUB|JECT -> JECT|SUB. Splitting COUNCIL as COU|NCIL and swapping gives NCILCOU.",
+"explanation_hi": "शब्द को दो भागों में बांटकर आपस में बदल दिया गया है: PA|PER -> PER|PA, SUB|JECT -> JECT|SUB। इसी तरह COU|NCIL को बदलने पर NCILCOU प्राप्त होगा।",
+"exam_name": "SBI Clerk Prelims",
+"exam_year": "2016",
+"exam_date": "Not mentioned",
+"shift": "Not mentioned",
+"coding_type": "Direct Coding",
+"question_type": "Letter Rearrangement",
+"difficulty": "Basic",
+"source_page": 3
+},
+{
+"id": "coding_s1_q4",
+"question_en": "In a certain code language, COMBINE is written as XLNYRMV. How will TOWARDS be written in that code language?",
+"question_hi": "एक निश्चित कूट भाषा में COMBINE को XLNYRMV के रूप में लिखा जाता है। उस कूट भाषा में TOWARDS को किस प्रकार लिखा जाएगा?",
+"options": {
+"A": { "en": "FLDZIWJ", "hi": "FLDZIWJ" },
+"B": { "en": "GLDZIWH", "hi": "GLDZIWH" },
+"C": { "en": "GLEZJWH", "hi": "GLEZJWH" },
+"D": { "en": "FLEZIWH", "hi": "FLEZIWH" }
+},
+"correct_option": "B",
+"explanation_en": "Each letter is replaced by its opposite letter in the alphabet (sum = 27): C->X, O->L, M->N, etc. Opposites of T, O, W, A, R, D, S are G, L, D, Z, I, W, H.",
+"explanation_hi": "प्रत्येक अक्षर को अंग्रेजी वर्णमाला के विपरीत अक्षर से बदला गया है। T, O, W, A, R, D, S के विपरीत अक्षर क्रमशः G, L, D, Z, I, W, H हैं। अतः उत्तर GLDZIWH होगा।",
+"exam_name": "SBI Clerk Prelims",
+"exam_year": "2016",
+"exam_date": "Not mentioned",
+"shift": "Not mentioned",
+"coding_type": "Direct Coding",
+"question_type": "Opposite Letter Coding",
+"difficulty": "Basic",
+"source_page": 3
+},
+{
+"id": "coding_s1_q5",
+"question_en": "In a certain code, FUEL is written as \u0024%#6 and KITE is written as @&#. How is LIFE written in that code?",
+"question_hi": "एक निश्चित कूटभाषा में 'FUEL' को \u0024%#6 तथा 'KITE' को @&# लिखा जाता है। उसी कूटभाषा में 'LIFE' को कैसे लिखा जाएगा?",
+"options": {
+"A": { "en": "6%\u0024#", "hi": "6%\u0024#" },
+"B": { "en": "6\u0024%#", "hi": "6\u0024%#" },
+"C": { "en": "6*\u0024#", "hi": "6*\u0024#" },
+"D": { "en": "6%#", "hi": "6%#" }
+},
+"correct_option": "C",
+"explanation_en": "Direct symbol substitution: F=\u0024, U=%, E=#, L=6, K=@, I=, T=&. Picking codes for L, I, F, E gives 6\u0024#.",
+"explanation_hi": "सीधा अक्षर-प्रतीक कूट है: L=6, I=, F=\u0024, E=#। इसलिए LIFE का कूट 6\u0024# होगा।",
+"exam_name": "NABARD Officer Grade 'A' Online Exam",
+"exam_year": "2015",
+"exam_date": "01.03.2015",
+"shift": "Not mentioned",
+"coding_type": "Direct Coding",
+"question_type": "Direct Symbol Substitution",
+"difficulty": "Basic",
+"source_page": 4
+},
+{
+"id": "coding_s1_q6",
+"question_en": "In a certain code language, SPRAY is coded as RQQBX and LIONS is coded as KJNOR. In the same code language, how will TANKS be coded?",
+"question_hi": "एक निश्चित कोड भाषा में SPRAY को RQQBX तथा LIONS को KJNOR लिखा जाता है। उसी कोड भाषा में TANKS को किस प्रकार लिखा जाएगा?",
+"options": {
+"A": { "en": "RCLMQ", "hi": "RCLMQ" },
+"B": { "en": "RBMKQ", "hi": "RBMKQ" },
+"C": { "en": "SBMKT", "hi": "SBMKT" },
+"D": { "en": "SBMLR", "hi": "SBMLR" }
+},
+"correct_option": "D",
+"explanation_en": "Letters follow alternating -1, +1, -1, +1, -1 shifts. For TANKS: T(-1)=S, A(+1)=B, N(-1)=M, K(+1)=L, S(-1)=R -> SBMLR.",
+"explanation_hi": "अक्षरों में बारी-बारी से -1, +1, -1, +1, -1 का पैटर्न है। TANKS के लिए: T(-1)=S, A(+1)=B, N(-1)=M, K(+1)=L, S(-1)=R -> SBMLR।",
+"exam_name": "IBPS Bank Clerk CWE-V (Preliminary)",
+"exam_year": "2015",
+"exam_date": "05.12.2015",
+"shift": "Not mentioned",
+"coding_type": "Direct Coding",
+"question_type": "Letter Shifting",
+"difficulty": "Basic",
+"source_page": 4
+},
+{
+"id": "coding_s1_q7",
+"question_en": "In a certain code language, DEALT is coded as FDCKV and HOPES is coded as JNRDU. In the same code language, how will CHALK be coded?",
+"question_hi": "एक निश्चित कोड भाषा में, DEALT को FDCKV तथा HOPES को JNRDU लिखा जाता है। उसी कोड भाषा में CHALK किस प्रकार लिखा जाएगा?",
+"options": {
+"A": { "en": "EFGJM", "hi": "EFGJM" },
+"B": { "en": "EGCKM", "hi": "EGCKM" },
+"C": { "en": "BFCKU", "hi": "BFCKU" },
+"D": { "en": "EGCJL", "hi": "EGCJL" }
+},
+"correct_option": "B",
+"explanation_en": "Alternating shifts of +2, -1, +2, -1, +2 are applied. For CHALK: C(+2)=E, H(-1)=G, A(+2)=C, L(-1)=K, K(+2)=M -> EGCKM.",
+"explanation_hi": "पैटर्न +2, -1, +2, -1, +2 है। CHALK के लिए: C(+2)=E, H(-1)=G, A(+2)=C, L(-1)=K, K(+2)=M -> EGCKM।",
+"exam_name": "IBPS Bank Clerk CWE-V (Preliminary)",
+"exam_year": "2015",
+"exam_date": "06.12.2015",
+"shift": "Not mentioned",
+"coding_type": "Direct Coding",
+"question_type": "Letter Shifting",
+"difficulty": "Basic",
+"source_page": 5
+},
+{
+"id": "coding_s1_q8",
+"question_en": "In a certain code, 'DEVOTE' is coded as 'GBYLWB' and 'MOSTLY' is coded as 'PLVQOV'. How will TENURE be coded in the same code?",
+"question_hi": "एक निश्चित कोड में 'DEVOTE' को 'GBYLWB' तथा 'MOSTLY' को 'PLVQOV' लिखा जाता है। उसी कोड भाषा में TENURE किस प्रकार लिखा जाएगा?",
+"options": {
+"A": { "en": "RUBWBQ", "hi": "RUBWBQ" },
+"B": { "en": "WBQRUB", "hi": "WBQRUB" },
+"C": { "en": "WHQXUH", "hi": "WHQXUH" },
+"D": { "en": "XUHWHQ", "hi": "XUHWHQ" }
+},
+"correct_option": "B",
+"explanation_en": "Letters follow alternating +3, -3, +3, -3, +3, -3. For TENURE: T(+3)=W, E(-3)=B, N(+3)=Q, U(-3)=R, R(+3)=U, E(-3)=B -> WBQRUB.",
+"explanation_hi": "अक्षरों में बारी-बारी से +3 और -3 हो रहा है। TENURE के लिए: T(+3)=W, E(-3)=B, N(+3)=Q, U(-3)=R, R(+3)=U, E(-3)=B -> WBQRUB।",
+"exam_name": "Not mentioned",
+"exam_year": "Not mentioned",
+"exam_date": "Not mentioned",
+"shift": "Not mentioned",
+"coding_type": "Direct Coding",
+"question_type": "Letter Shifting",
+"difficulty": "Basic",
+"source_page": 6
+},
+{
+"id": "coding_s1_q9",
+"question_en": "In a certain code language, 'TONIC' is coded as 'CINOT' and 'SCALE' is coded as 'ACELS'. In the same code language, 'PLANK' will be coded as:",
+"question_hi": "किसी खास कोड भाषा में 'TONIC' को 'CINOT' और 'SCALE' को 'ACELS' कोड करते हैं। इसी कोड में 'PLANK' को क्या कोड किया जाएगा?",
+"options": {
+"A": { "en": "KNALP", "hi": "KNALP" },
+"B": { "en": "AKNLP", "hi": "AKNLP" },
+"C": { "en": "AKLNP", "hi": "AKLNP" },
+"D": { "en": "AKPNL", "hi": "AKPNL" }
+},
+"correct_option": "C",
+"explanation_en": "The letters of each word are arranged in English alphabetical order: TONIC -> CINOT, SCALE -> ACELS. Sorting PLANK alphabetically gives AKLNP.",
+"explanation_hi": "प्रत्येक शब्द के अक्षरों को अंग्रेजी वर्णमाला के बढ़ते क्रम में सजाया गया है। PLANK के अक्षरों को वर्णमाला क्रम में रखने पर AKLNP बनेगा।",
+"exam_name": "SBI Associates Clerk Exam",
+"exam_year": "2012",
+"exam_date": "07.10.2012",
+"shift": "1st Sitting",
+"coding_type": "Direct Coding",
+"question_type": "Letter Rearrangement",
+"difficulty": "Basic",
+"source_page": 8
+},
+{
+"id": "coding_s1_q10",
+"question_en": "In a certain code, 'OUTER' is coded as 'MSRCP' and 'STICK' is coded as 'QRGAI'. In the same code, 'WHOLE' will be coded as:",
+"question_hi": "किसी खास कोड में 'OUTER' को 'MSRCP' और 'STICK' को 'QRGAI' कोड करते हैं। इसी कोड में 'WHOLE' को किस रूप में कोड किया जाएगा?",
+"options": {
+"A": { "en": "UFMCJ", "hi": "UFMCJ" },
+"B": { "en": "YJQNG", "hi": "YJQNG" },
+"C": { "en": "UFMJC", "hi": "UFMJC" },
+"D": { "en": "UFJMC", "hi": "UFJMC" }
+},
+"correct_option": "C",
+"explanation_en": "Every letter decreases by -2: W(-2)=U, H(-2)=F, O(-2)=M, L(-2)=J, E(-2)=C -> UFMJC.",
+"explanation_hi": "प्रत्येक अक्षर में -2 किया गया है: W(-2)=U, H(-2)=F, O(-2)=M, L(-2)=J, E(-2)=C। अतः सही कूट UFMJC होगा।",
+"exam_name": "Punjab National Bank Clerk Exam",
+"exam_year": "2011",
+"exam_date": "19.06.2011",
+"shift": "1st Sitting",
+"coding_type": "Direct Coding",
+"question_type": "Letter Shifting",
+"difficulty": "Basic",
+"source_page": 10
+}
+]
+},
+{
+"set_number": 2,
+"difficulty_level": "Basic",
+"questions": [
+{
+"id": "coding_s2_q1",
+"question_en": "In a certain code language, 'ANT' is written as '731', 'SAW' is written as '574' and 'EAR' is written as '871'. How will 'ANSWER' be written in that code language?",
+"question_hi": "एक निश्चित कूट भाषा में, 'ANT' को '731', 'SAW' को '574' तथा 'EAR' को '871' लिखा जाता है। उसी कूट भाषा में 'ANSWER' को कैसे कूट किया जाएगा?",
+"options": {
+"A": { "en": "735841", "hi": "735841" },
+"B": { "en": "753841", "hi": "753841" },
+"C": { "en": "743861", "hi": "743861" },
+"D": { "en": "735481", "hi": "735481" }
+},
+"correct_option": "D",
+"explanation_en": "Direct digit mapping: A=7, N=3, T=1, S=5, W=4, E=8, R=1. Mapping A-N-S-W-E-R gives 735481.",
+"explanation_hi": "सीधा अक्षर-अंक कूट है: A=7, N=3, S=5, W=4, E=8, R=1। इसलिए ANSWER का कूट 735481 होगा।",
+"exam_name": "RBI Assistant Prelims",
+"exam_year": "2017",
+"exam_date": "Not mentioned",
+"shift": "Not mentioned",
+"coding_type": "Direct Coding",
+"question_type": "Direct Number Substitution",
+"difficulty": "Basic",
+"source_page": 2
+},
+{
+"id": "coding_s2_q2",
+"question_en": "In a certain code language, 'lu ja ka hu' means 'will you meet us' and 'lu ka hu pa' means 'will you sold us'. Then what is the code for 'meet' in this code language?",
+"question_hi": "एक निश्चित कूट भाषा में 'lu ja ka hu' का अर्थ 'will you meet us' और 'lu ka hu pa' का अर्थ 'will you sold us' है, तो इस कूट भाषा में 'meet' का कूट क्या होगा?",
+"options": {
+"A": { "en": "ja", "hi": "ja" },
+"B": { "en": "lu", "hi": "lu" },
+"C": { "en": "ka", "hi": "ka" },
+"D": { "en": "hu", "hi": "hu" }
+},
+"correct_option": "A",
+"explanation_en": "Comparing both statements, 'will you us' is common and corresponds to 'lu ka hu'. The remaining word 'meet' in the first statement must be coded as 'ja'.",
+"explanation_hi": "दोनों कथनों में 'will you us' कॉमन है जिसके लिए 'lu ka hu' आया है। पहले कथन में बचा हुआ शब्द 'meet' का कूट 'ja' होगा।",
+"exam_name": "SBI Clerk Prelims",
+"exam_year": "2016",
+"exam_date": "Not mentioned",
+"shift": "Not mentioned",
+"coding_type": "Direct Coding",
+"question_type": "Chinese / Substitutional Coding",
+"difficulty": "Basic",
+"source_page": 3
+},
+{
+"id": "coding_s2_q3",
+"question_en": "In a certain code language, 'play the music' is coded as '934', 'live music concert' is coded as '542', and 'play guitar live' is coded as '238'. What will be the code for 'guitar'?",
+"question_hi": "एक निश्चित कोड भाषा में 'play the music' को '934', 'live music concert' को '542' तथा 'play guitar live' को '238' लिखा जाता है। दी गई कोड भाषा में 'guitar' का कोड क्या होगा?",
+"options": {
+"A": { "en": "Either '3' or '9'", "hi": "या तो '3' या '9'" },
+"B": { "en": "8", "hi": "8" },
+"C": { "en": "2", "hi": "2" },
+"D": { "en": "3", "hi": "3" }
+},
+"correct_option": "B",
+"explanation_en": "From (1) & (3), 'play' = 3. From (2) & (3), 'live' = 2. In statement (3) 'play guitar live' = '238', the remaining digit for 'guitar' is 8.",
+"explanation_hi": "पहले और तीसरे कथन से 'play' = 3। दूसरे और तीसरे से 'live' = 2। अतः तीसरे कथन 'play guitar live' = 238 में 'guitar' का कूट 8 होगा।",
+"exam_name": "IBPS Bank Clerk CWE-V (Preliminary)",
+"exam_year": "2015",
+"exam_date": "05.12.2015",
+"shift": "Not mentioned",
+"coding_type": "Direct Coding",
+"question_type": "Chinese / Substitutional Coding",
+"difficulty": "Basic",
+"source_page": 4
+},
+{
+"id": "coding_s2_q4",
+"question_en": "In a certain code language, 'very good dancers' is coded as '325', 'good bike stunts' is coded as '734', and 'dancers doing stunts' is coded as '792'. What will be the code for 'doing'?",
+"question_hi": "एक निश्चित कोड भाषा में 'very good dancers' को '325', 'good bike stunts' को '734' और 'dancers doing stunts' को '792' लिखा जाता है। उसी कोड भाषा में 'doing' का कोड क्या होगा?",
+"options": {
+"A": { "en": "Either '2' or '7'", "hi": "या तो '2' या '7'" },
+"B": { "en": "2", "hi": "2" },
+"C": { "en": "7", "hi": "7" },
+"D": { "en": "9", "hi": "9" }
+},
+"correct_option": "D",
+"explanation_en": "From (1) & (3), 'dancers' = 2. From (2) & (3), 'stunts' = 7. In statement (3) 'dancers doing stunts' = '792', the remaining digit '9' is the code for 'doing'.",
+"explanation_hi": "पहले और तीसरे कथन से 'dancers' = 2। दूसरे और तीसरे से 'stunts' = 7। अतः तीसरे कथन '792' में बचा अंक 9 'doing' का कोड है।",
+"exam_name": "IBPS Bank Clerk CWE-V (Preliminary)",
+"exam_year": "2015",
+"exam_date": "06.12.2015",
+"shift": "Not mentioned",
+"coding_type": "Direct Coding",
+"question_type": "Chinese / Substitutional Coding",
+"difficulty": "Basic",
+"source_page": 5
+},
+{
+"id": "coding_s2_q5",
+"question_en": "In a certain code language, 'in the college' is written as '471', 'was in the' is written as '451', 'come to college' is written as '730', and 'college was fun' is written as '579'. What does '7' stand for?",
+"question_hi": "एक निश्चित कूट भाषा में 'in the college' को '471', 'was in the' को '451', 'come to college' को '730' तथा 'college was fun' को '579' लिखा जाता है। उस कूट भाषा में '7' का क्या अर्थ है?",
+"options": {
+"A": { "en": "in", "hi": "in" },
+"B": { "en": "the", "hi": "the" },
+"C": { "en": "college", "hi": "college" },
+"D": { "en": "fun", "hi": "fun" }
+},
+"correct_option": "C",
+"explanation_en": "The word 'college' appears in statements 1, 3, and 4, and the only digit common to '471', '730', and '579' is 7. Therefore, '7' stands for 'college'.",
+"explanation_hi": "शब्द 'college' पहले, तीसरे और चौथे कथन में है, और इनके कोड (471, 730, 579) में केवल '7' कॉमन है। अतः '7' का अर्थ 'college' है।",
+"exam_name": "LIC AAO Exam",
+"exam_year": "2013",
+"exam_date": "12.05.2013",
+"shift": "Not mentioned",
+"coding_type": "Direct Coding",
+"question_type": "Chinese / Substitutional Coding",
+"difficulty": "Basic",
+"source_page": 6
+},
+{
+"id": "coding_s2_q6",
+"question_en": "In a certain code language, 'LIVES' is written as '21&95' and 'LATER' is written as '2%498'. How will 'REAL' be written in that code language?",
+"question_hi": "एक निश्चित कोड भाषा में 'LIVES' को '21&95' लिखा जाता है तथा 'LATER' को '2%498' लिखा जाता है। उसी कोड भाषा में 'REAL' किस प्रकार लिखा जाएगा?",
+"options": {
+"A": { "en": "49%1", "hi": "49%1" },
+"B": { "en": "89&2", "hi": "89&2" },
+"C": { "en": "89%2", "hi": "89%2" },
+"D": { "en": "59%2", "hi": "59%2" }
+},
+"correct_option": "C",
+"explanation_en": "Direct substitution: L=2, I=1, V=&, E=9, S=5, A=%, T=4, R=8. Thus, R-E-A-L is coded as 89%2.",
+"explanation_hi": "सीधा कूट है: R=8, E=9, A=%, L=2। अतः REAL को 89%2 लिखा जाएगा।",
+"exam_name": "IBPS RRBs Office Assistant Online Exam",
+"exam_year": "2013",
+"exam_date": "29.09.2013",
+"shift": "Not mentioned",
+"coding_type": "Direct Coding",
+"question_type": "Direct Symbol Substitution",
+"difficulty": "Basic",
+"source_page": 6
+},
+{
+"id": "coding_s2_q7",
+"question_en": "In a certain code, 'JUDICIAL' is written as 'JDUICILA'. How will 'GLORIOUS' be written in the same code?",
+"question_hi": "एक निश्चित कोड में 'JUDICIAL' को 'JDUICILA' लिखा जाता है। 'GLORIOUS' को इसी कोड में कैसे लिखा जाएगा?",
+"options": {
+"A": { "en": "GOTOSRSU", "hi": "GOTOSRSU" },
+"B": { "en": "GLOOTRSU", "hi": "GLOOTRSU" },
+"C": { "en": "GOUICILA", "hi": "GOUICILA" },
+"D": { "en": "GOLRIOSU", "hi": "GOLRIOSU" }
+},
+"correct_option": "D",
+"explanation_en": "Keep the 1st letter fixed, swap 2nd & 3rd, keep 4th, 5th, 6th fixed, and swap 7th & 8th: J|UD|ICI|AL -> J|DU|ICI|LA. Applying to GLORIOUS: G|LO|RIO|US -> G|OL|RIO|SU = GOLRIOSU.",
+"explanation_hi": "पहला, चौथा, पांचवां और छठा अक्षर स्थिर रहता है; दूसरे-तीसरे और सातवें-आठवें अक्षर आपस में बदलते हैं। GLORIOUS -> G|OL|RIO|SU = GOLRIOSU।",
+"exam_name": "GIC Assistant Exam",
+"exam_year": "2013",
+"exam_date": "14.07.2013",
+"shift": "1st Sitting",
+"coding_type": "Direct Coding",
+"question_type": "Letter Rearrangement",
+"difficulty": "Basic",
+"source_page": 7
+},
+{
+"id": "coding_s2_q8",
+"question_en": "In a certain code, MAN is written as SANM and WORD is written as SORDW. How would SALE be written in the code?",
+"question_hi": "एक निश्चित कोड में MAN को SANM और WORD को SORDW लिखा जाता है, तो SALE को उसी कोड में कैसे लिखा जाएगा?",
+"options": {
+"A": { "en": "SALES", "hi": "SALES" },
+"B": { "en": "LESAS", "hi": "LESAS" },
+"C": { "en": "SEALS", "hi": "SEALS" },
+"D": { "en": "LEASS", "hi": "LEASS" }
+},
+"correct_option": "A",
+"explanation_en": "Move the 1st letter to the end and place 'S' at the beginning: MAN -> S + AN + M = SANM; WORD -> S + ORD + W = SORDW. For SALE -> S + ALE + S = SALES.",
+"explanation_hi": "पहले अक्षर को अंत में ले जाकर शुरुआत में 'S' जोड़ा गया है: MAN -> SANM, WORD -> SORDW। इसी तरह SALE -> S + ALE + S = SALES बनेगा।",
+"exam_name": "GIC Assistant Exam",
+"exam_year": "2013",
+"exam_date": "14.07.2013",
+"shift": "1st Sitting",
+"coding_type": "Direct Coding",
+"question_type": "Letter Rearrangement",
+"difficulty": "Basic",
+"source_page": 7
+},
+{
+"id": "coding_s2_q9",
+"question_en": "In a certain code, 'BASKET' is written as '5\u00243%#1' and 'TRIED' is written as '14*#2'. How is 'SKIRT' written in that code?",
+"question_hi": "एक निश्चित कोड में 'BASKET' को '5\u00243%#1' लिखा जाता है और 'TRIED' को '14*#2' लिखा जाता है। उस कोड में 'SKIRT' कैसे लिखा जाएगा?",
+"options": {
+"A": { "en": "3%41", "hi": "3%41" },
+"B": { "en": "3%41", "hi": "3%41" },
+"C": { "en": "3%#41", "hi": "3%#41" },
+"D": { "en": "3#4%1", "hi": "3#4%1" }
+},
+"correct_option": "A",
+"explanation_en": "Direct substitution: S=3, K=%, I=*, R=4, T=1. Combining them for SKIRT gives 3%41.",
+"explanation_hi": "सीधा कूट है: S=3, K=%, I=, R=4, T=1। इसलिए SKIRT को 3%*41 लिखा जाएगा।",
+"exam_name": "IBPS Specialist Officer CWE Exam",
+"exam_year": "2012",
+"exam_date": "11.03.2012",
+"shift": "Not mentioned",
+"coding_type": "Direct Coding",
+"question_type": "Direct Symbol Substitution",
+"difficulty": "Basic",
+"source_page": 9
+},
+{
+"id": "coding_s2_q10",
+"question_en": "In a certain code, ROBUST is written as '593127' and BONE is written as '3964'. How is SORE written in that code?",
+"question_hi": "एक खास कोड में 'ROBUST' को '593127' लिखा जाता है तथा 'BONE' को '3964' लिखा जाता है। उस कोड में 'SORE' कैसे लिखा जाएगा?",
+"options": {
+"A": { "en": "2934", "hi": "2934" },
+"B": { "en": "2594", "hi": "2594" },
+"C": { "en": "2954", "hi": "2954" },
+"D": { "en": "3954", "hi": "3954" }
+},
+"correct_option": "C",
+"explanation_en": "Direct substitution: R=5, O=9, B=3, U=1, S=2, T=7, N=6, E=4. Thus, S-O-R-E is coded as 2954.",
+"explanation_hi": "सीधा अंक कूट है: S=2, O=9, R=5, E=4। इसलिए SORE का कूट 2954 होगा।",
+"exam_name": "IBPS Bank Clerk CWE",
+"exam_year": "2011",
+"exam_date": "27.11.2011",
+"shift": "West Zone, 2nd Sitting",
+"coding_type": "Direct Coding",
+"question_type": "Direct Number Substitution",
+"difficulty": "Basic",
+"source_page": 10
+}
+]
+},
+{
+"set_number": 3,
+"difficulty_level": "Medium",
+"questions": [
+{
+"id": "coding_s3_q1",
+"question_en": "In a certain code language, 'FRIED' is written as 'QEJCD' and 'PLANT' is written as 'KOBSM'. How is 'SHOWN' written in that code language?",
+"question_hi": "एक निश्चित कूट भाषा में 'FRIED' को 'QEJCD' और 'PLANT' को 'KOBSM' के रूप में लिखा जाता है, तो उस कूट भाषा में 'SHOWN' को कैसे लिखा जाएगा?",
+"options": {
+"A": { "en": "RGPVM", "hi": "RGPVM" },
+"B": { "en": "VMPRG", "hi": "VMPRG" },
+"C": { "en": "GRPMV", "hi": "GRPMV" },
+"D": { "en": "TIPXO", "hi": "TIPXO" }
+},
+"correct_option": "C",
+"explanation_en": "Swap 1st & 2nd letters with -1, shift middle letter by +1, and swap 4th & 5th letters with -1. For SHOWN: (H-1=G, S-1=R), (O+1=P), (N-1=M, W-1=V) -> GRPMV.",
+"explanation_hi": "पहले-दूसरे अक्षर को क्रॉस करके -1, बीच के अक्षर में +1, और चौथे-पांचवें अक्षर को क्रॉस करके -1 किया गया है। SHOWN -> (G,R) (P) (M,V) = GRPMV।",
+"exam_name": "IBPS RRB Clerk Pre",
+"exam_year": "2021",
+"exam_date": "Not mentioned",
+"shift": "Not mentioned",
+"coding_type": "Direct Coding",
+"question_type": "Cross Letter Shifting",
+"difficulty": "Medium",
+"source_page": 1
+},
+{
+"id": "coding_s3_q2",
+"question_en": "In a certain code, CHAMPION is written as NBIDMNHO. How is ELECTRON written in the same code?",
+"question_hi": "एक निश्चित कूटभाषा में, CHAMPION को NBIDMNHO के रूप में लिखा जाता है। इस कूटभाषा में ELECTRON को किस रूप में लिखा जाएगा?",
+"options": {
+"A": { "en": "FMDFMNQS", "hi": "FMDFMNQS" },
+"B": { "en": "BDKDMNQS", "hi": "BDKDMNQS" },
+"C": { "en": "DFMFOPSU", "hi": "DFMFOPSU" },
+"D": { "en": "DFMFMNQS", "hi": "DFMFMNQS" }
+},
+"correct_option": "D",
+"explanation_en": "Split into 4+4. First half (CHAM): reverse MAHC, apply +1 -> NBID. Second half (PION): reverse NOIP, apply -1 -> MNHO. For ELECTRON: ELEC -> CELE (+1) -> DFMF; TRON -> NORT (-1) -> MNQS -> DFMFMNQS.",
+"explanation_hi": "शब्द को 4-4 के दो हिस्सों में बांटें। पहले हिस्से को उलटकर +1 और दूसरे हिस्से को उलटकर -1 करें। ELEC -> CELE (+1) = DFMF; TRON -> NORT (-1) = MNQS। अतः उत्तर DFMFMNQS होगा।",
+"exam_name": "IBPS RRB Clerk Mains",
+"exam_year": "2017",
+"exam_date": "Not mentioned",
+"shift": "Not mentioned",
+"coding_type": "Direct Coding",
+"question_type": "Cross Letter Shifting",
+"difficulty": "Medium",
+"source_page": 2
+},
+{
+"id": "coding_s3_q3",
+"question_en": "In a certain code language, FRAME is written as QEBDL and BLOCK is written as KAPJB. How is PRIDE written in that code language?",
+"question_hi": "एक निश्चित कोड में FRAME को QEBDL लिखा जाता है तथा BLOCK को KAPJB लिखा जाता है। उसी कोड में PRIDE किस प्रकार लिखा जाएगा?",
+"options": {
+"A": { "en": "SQHFE", "hi": "SQHFE" },
+"B": { "en": "QSHEF", "hi": "QSHEF" },
+"C": { "en": "OQJCD", "hi": "OQJCD" },
+"D": { "en": "QOJDC", "hi": "QOJDC" }
+},
+"correct_option": "D",
+"explanation_en": "Cross-swap 1st & 2nd with -1, middle +1, cross-swap 4th & 5th with -1. For PRIDE: (R-1=Q, P-1=O), (I+1=J), (E-1=D, D-1=C) -> QOJDC.",
+"explanation_hi": "पहले-दूसरे अक्षर को क्रॉस करके -1, बीच के अक्षर में +1, और अंतिम दो अक्षरों को क्रॉस करके -1 किया गया है। PRIDE -> QOJDC।",
+"exam_name": "United India Insurance AO Exam",
+"exam_year": "2013",
+"exam_date": "26.05.2013",
+"shift": "Not mentioned",
+"coding_type": "Direct Coding",
+"question_type": "Cross Letter Shifting",
+"difficulty": "Medium",
+"source_page": 6
+},
+{
+"id": "coding_s3_q4",
+"question_en": "In a certain code language, BRIDGE is written as DUKGIH and NUMBER is written as PXOEGU. How will CUSTOM be written in the same code language?",
+"question_hi": "एक निश्चित कूटभाषा में BRIDGE को DUKGIH तथा NUMBER को PXOEGU लिखा जाता है। उसी कूट भाषा में CUSTOM को किस प्रकार लिखा जाएगा?",
+"options": {
+"A": { "en": "EWUVQO", "hi": "EWUVQO" },
+"B": { "en": "EXUWQP", "hi": "EXUWQP" },
+"C": { "en": "FXVWRP", "hi": "FXVWRP" },
+"D": { "en": "EZUYQR", "hi": "EZUYQR" }
+},
+"correct_option": "B",
+"explanation_en": "Alternating +2, +3, +2, +3, +2, +3 pattern. For CUSTOM: C(+2)=E, U(+3)=X, S(+2)=U, T(+3)=W, O(+2)=Q, M(+3)=P -> EXUWQP.",
+"explanation_hi": "बारी-बारी से +2 और +3 का पैटर्न है। CUSTOM के लिए: C(+2)=E, U(+3)=X, S(+2)=U, T(+3)=W, O(+2)=Q, M(+3)=P -> EXUWQP।",
+"exam_name": "RBI Assistant Exam",
+"exam_year": "2013",
+"exam_date": "21.07.2013",
+"shift": "Not mentioned",
+"coding_type": "Direct Coding",
+"question_type": "Letter Shifting",
+"difficulty": "Medium",
+"source_page": 7
+},
+{
+"id": "coding_s3_q5",
+"question_en": "In a certain code language, 'DRINK' is coded as 'JMHQC' and 'BLOTS' is coded as 'RSNKA'. In the same code language, 'HONEY' will be coded as:",
+"question_hi": "एक खास कोड भाषा में 'DRINK' को 'JMHQC' और 'BLOTS' को 'RSNKA' लिखा जाता है। उसी कोड भाषा में 'HONEY' को कैसे लिखा जाएगा?",
+"options": {
+"A": { "en": "XDMOG", "hi": "XDMOG" },
+"B": { "en": "GNMDX", "hi": "GNMDX" },
+"C": { "en": "XDMNG", "hi": "XDMNG" },
+"D": { "en": "DXMGN", "hi": "DXMGN" }
+},
+"correct_option": "C",
+"explanation_en": "Reverse the word and subtract 1 from each letter: HONEY -> reverse YENOH -> Y(-1)=X, E(-1)=D, N(-1)=M, O(-1)=N, H(-1)=G -> XDMNG.",
+"explanation_hi": "शब्द को उलटकर प्रत्येक अक्षर से -1 घटाया गया है। HONEY को उलटने पर YENOH, और -1 करने पर XDMNG प्राप्त होगा।",
+"exam_name": "SBI Associates Clerk Exam",
+"exam_year": "2012",
+"exam_date": "14.10.2012",
+"shift": "2nd Sitting",
+"coding_type": "Direct Coding",
+"question_type": "Reverse Letter Shifting",
+"difficulty": "Medium",
+"source_page": 8
+},
+{
+"id": "coding_s3_q6",
+"question_en": "In a certain code, IDEAS is written as HEDBR and WOULD is written as VPTMC. How will RIGHT be written in the same code?",
+"question_hi": "एक खास कोड में 'IDEAS' को HEDBR और WOULD को VPTMC लिखा जाता है। उसी कोड में RIGHT को कैसे लिखा जाएगा?",
+"options": {
+"A": { "en": "QJHIS", "hi": "QJHIS" },
+"B": { "en": "QJFGS", "hi": "QJFGS" },
+"C": { "en": "QJFIU", "hi": "QJFIU" },
+"D": { "en": "QJFIS", "hi": "QJFIS" }
+},
+"correct_option": "D",
+"explanation_en": "Alternating -1, +1, -1, +1, -1 pattern. For RIGHT: R(-1)=Q, I(+1)=J, G(-1)=F, H(+1)=I, T(-1)=S -> QJFIS.",
+"explanation_hi": "बारी-बारी से -1, +1, -1, +1, -1 का पैटर्न है। RIGHT के लिए: R(-1)=Q, I(+1)=J, G(-1)=F, H(+1)=I, T(-1)=S -> QJFIS।",
+"exam_name": "SBI Assistant & Stenographer Clerk Exam",
+"exam_year": "2012",
+"exam_date": "03.06.2012",
+"shift": "1st Sitting",
+"coding_type": "Direct Coding",
+"question_type": "Letter Shifting",
+"difficulty": "Medium",
+"source_page": 8
+},
+{
+"id": "coding_s3_q7",
+"question_en": "In a certain code, PAUSE is written as OBVTD and SHIFT is written as RIJGS. How will THINK be written in the same code?",
+"question_hi": "एक खास कोड में PAUSE को OBVTD और SHIFT को RIJGS लिखा जाता है। उसी कोड में THINK कैसे लिखा जाएगा?",
+"options": {
+"A": { "en": "UGHML", "hi": "UGHML" },
+"B": { "en": "SIJOJ", "hi": "SIJOJ" },
+"C": { "en": "SILOJ", "hi": "SILOJ" },
+"D": { "en": "SIJQJ", "hi": "SIJQJ" }
+},
+"correct_option": "B",
+"explanation_en": "First and last letters shift by -1, while the three middle letters shift by +1. For THINK: T(-1)=S, H(+1)=I, I(+1)=J, N(+1)=O, K(-1)=J -> SIJOJ.",
+"explanation_hi": "पहले और अंतिम अक्षर में -1 तथा बीच के तीनों अक्षरों में +1 किया गया है। THINK -> T(-1)=S, H(+1)=I, I(+1)=J, N(+1)=O, K(-1)=J -> SIJOJ।",
+"exam_name": "SBI Assistant & Stenographer Clerk Exam",
+"exam_year": "2012",
+"exam_date": "03.06.2012",
+"shift": "1st Sitting",
+"coding_type": "Direct Coding",
+"question_type": "Letter Shifting",
+"difficulty": "Medium",
+"source_page": 8
+},
+{
+"id": "coding_s3_q8",
+"question_en": "In a certain code, 'SHINE' is coded as 'FOJIT' and 'AFTER' is coded as 'SFUGB'. How will 'PRICE' be coded in the same code?",
+"question_hi": "एक निश्चित कूट भाषा में 'SHINE' को 'FOJIT' तथा 'AFTER' को 'SFUGB' लिखा जाता है। उसी कूट भाषा में 'PRICE' किस प्रकार लिखा जाएगा?",
+"options": {
+"A": { "en": "QSJDF", "hi": "QSJDF" },
+"B": { "en": "FDSJQ", "hi": "FDSJQ" },
+"C": { "en": "FDJSQ", "hi": "FDJSQ" },
+"D": { "en": "FSJDQ", "hi": "FSJDQ" }
+},
+"correct_option": "C",
+"explanation_en": "Reverse the word and add +1 to every letter: PRICE -> reverse ECIRP -> E(+1)=F, C(+1)=D, I(+1)=J, R(+1)=S, P(+1)=Q -> FDJSQ.",
+"explanation_hi": "शब्द को उलटकर प्रत्येक अक्षर में +1 जोड़ा गया है। PRICE को उलटने पर ECIRP, और +1 करने पर FDJSQ प्राप्त होता है।",
+"exam_name": "Union Bank of India Clerk Exam",
+"exam_year": "2011",
+"exam_date": "06.02.2011",
+"shift": "2nd Sitting",
+"coding_type": "Direct Coding",
+"question_type": "Reverse Letter Shifting",
+"difficulty": "Medium",
+"source_page": 9
+},
+{
+"id": "coding_s3_q9",
+"question_en": "In a certain code language, 'PLUS' is coded as 'SULQ' and 'MASK' is coded as 'KSAN'. How will 'FLIP' be coded in the same code language?",
+"question_hi": "एक निश्चित कूटभाषा में 'PLUS' को 'SULQ' और 'MASK' को 'KSAN' लिखा जाता है। उसी कूटभाषा में 'FLIP' किस प्रकार लिखा जाएगा?",
+"options": {
+"A": { "en": "PILG", "hi": "PILG" },
+"B": { "en": "PILE", "hi": "PILE" },
+"C": { "en": "GLIP", "hi": "GLIP" },
+"D": { "en": "ELIP", "hi": "ELIP" }
+},
+"correct_option": "A",
+"explanation_en": "Reverse the word and add +1 only to the last letter (originally the first letter): FLIP -> reverse PILF -> F(+1)=G -> PILG.",
+"explanation_hi": "शब्द को उलटकर केवल अंतिम अक्षर में +1 जोड़ा गया है। FLIP को उलटने पर PILF, और F+1=G करने पर PILG बनता है।",
+"exam_name": "Allahabad Bank Clerk Exam",
+"exam_year": "2011",
+"exam_date": "08.05.2011",
+"shift": "1st Sitting",
+"coding_type": "Direct Coding",
+"question_type": "Reverse Letter Shifting",
+"difficulty": "Medium",
+"source_page": 10
+},
+{
+"id": "coding_s3_q10",
+"question_en": "In a certain code, 'FETCH' is coded as 'GBSDE' and 'DRIVE' is coded as 'DUHQC'. In the same code, 'GROUND' will be coded as:",
+"question_hi": "एक निश्चित कूट भाषा में 'FETCH' को 'GBSDE' तथा 'DRIVE' को 'DUHQC' लिखा जाता है। उसी कोड में 'GROUND' का कोड क्या होगा?",
+"options": {
+"A": { "en": "HSPVOE", "hi": "HSPVOE" },
+"B": { "en": "FQNTMC", "hi": "FQNTMC" },
+"C": { "en": "CMNTMC", "hi": "CMNTMC" },
+"D": { "en": "CMTNQF", "hi": "CMTNQF" }
+},
+"correct_option": "D",
+"explanation_en": "Reverse the word and subtract -1 from each letter: GROUND -> reverse DNUORG -> D(-1)=C, N(-1)=M, U(-1)=T, O(-1)=N, R(-1)=Q, G(-1)=F -> CMTNQF.",
+"explanation_hi": "शब्द को उलटकर प्रत्येक अक्षर से -1 घटाया गया है। GROUND को उलटने पर DNUORG, और -1 करने पर CMTNQF बनता है।",
+"exam_name": "Corporation Bank Clerk Exam",
+"exam_year": "2011",
+"exam_date": "12.06.2011",
+"shift": "Not mentioned",
+"coding_type": "Direct Coding",
+"question_type": "Reverse Letter Shifting",
+"difficulty": "Medium",
+"source_page": 10
+}
+]
+},
+{
+"set_number": 4,
+"difficulty_level": "Medium",
+"questions": [
+{
+"id": "coding_s4_q1",
+"question_en": "If 'BEST MIND' is coded as '%&#© Ω®€μ', 'BROWN DOME' is coded as '%∞¥£€ μ¥Ω&', 'CLUB MONTH' is coded as 'ΣφΔ% Ω¥€©ψ', then how is 'WORD STEM HOUR' coded?",
+"question_hi": "यदि 'BEST MIND' को '%&#© Ω®€μ', 'BROWN DOME' को '%∞¥£€ μ¥Ω&', और 'CLUB MONTH' को 'ΣφΔ% Ω¥€©ψ' कूट किया जाता है, तो 'WORD STEM HOUR' का कूट क्या होगा?",
+"options": {
+"A": { "en": "£¥∞μ© ψΔ∞", "hi": "£¥∞μ© ψΔ∞" },
+"B": { "en": "£ØμΩ #©&Ω \u0024Δο", "hi": "£ØμΩ #©&Ω \u0024Δο" },
+"C": { "en": "#©&Ω \u0024Δο∞ £¥∞μ", "hi": "#©&Ω \u0024Δο∞ £¥∞μ" },
+"D": { "en": "£¥∞μ #©&Ω ψ¥Δ∞", "hi": "£¥∞μ #©&Ω ψ¥Δ∞" }
+},
+"correct_option": "D",
+"explanation_en": "Direct letter-to-symbol mapping: W=£, O=¥, R=∞, D=μ -> WORD = £¥∞μ; S=#, T=©, E=&, M=Ω -> STEM = #©&Ω; H=ψ, O=¥, U=Δ, R=∞ -> HOUR = ψ¥Δ∞.",
+"explanation_hi": "सीधा अक्षर-प्रतीक कूट है: WORD = £¥∞μ, STEM = #©&Ω, HOUR = ψ¥Δ∞। अतः सही उत्तर विकल्प D है।",
+"exam_name": "IBPS PO Mains",
+"exam_year": "2018",
+"exam_date": "Not mentioned",
+"shift": "Not mentioned",
+"coding_type": "Direct Coding",
+"question_type": "Direct Symbol Substitution",
+"difficulty": "Medium",
+"source_page": 1
+},
+{
+"id": "coding_s4_q2",
+"question_en": "If in a certain code, (10, 23, 52) is written as (5, 11, 26) and (61, 18, 47) is written as (30, 9, 23), then how can (3616, 25, 11) be coded?",
+"question_hi": "यदि एक निश्चित कूट में (10, 23, 52) को (5, 11, 26) और (61, 18, 47) को (30, 9, 23) लिखा जाता है, तो (3616, 25, 11) को किस प्रकार कूटबद्ध किया जाएगा?",
+"options": {
+"A": { "en": "187, 12, 5", "hi": "187, 12, 5" },
+"B": { "en": "188, 13, 5", "hi": "188, 13, 5" },
+"C": { "en": "1808, 13, 6", "hi": "1808, 13, 6" },
+"D": { "en": "1808, 12, 5", "hi": "1808, 12, 5" }
+},
+"correct_option": "D",
+"explanation_en": "Even numbers are divided by 2; odd numbers have 1 subtracted and then divided by 2. So: 3616/2 = 1808, (25-1)/2 = 12, (11-1)/2 = 5 -> (1808, 12, 5).",
+"explanation_hi": "सम संख्या को 2 से भाग दें, और विषम संख्या में से 1 घटाकर 2 से भाग दें: 3616/2 = 1808, (25-1)/2 = 12, (11-1)/2 = 5। उत्तर: 1808, 12, 5।",
+"exam_name": "IBPS RRB Clerk Mains",
+"exam_year": "2018",
+"exam_date": "Not mentioned",
+"shift": "Not mentioned",
+"coding_type": "Direct Coding",
+"question_type": "Number Operation Coding",
+"difficulty": "Medium",
+"source_page": 1
+},
+{
+"id": "coding_s4_q3",
+"question_en": "In a certain code, numbers from (0-9) are coded as four alphabets i.e. '0389' is coded as 'AACD' and '146' is coded as 'ABA', then how is '257' coded?",
+"question_hi": "एक निश्चित कूट में, (0-9) की संख्याओं को चार अक्षरों के रूप में कूटबद्ध किया जाता है, अर्थात् '0389' को 'AACD' तथा '146' को 'ABA' के रूप में कूटबद्ध किया जाता है, तो '257' कैसे कूटबद्ध किया जाएगा?",
+"options": {
+"A": { "en": "CBA", "hi": "CBA" },
+"B": { "en": "CDA", "hi": "CDA" },
+"C": { "en": "BAC", "hi": "BAC" },
+"D": { "en": "BCB", "hi": "BCB" }
+},
+"correct_option": "D",
+"explanation_en": "Digits 0-9 follow progressive letter groups: (0)=A, (1,2)=AB, (3,4,5)=ABC, (6,7,8,9)=ABCD. Thus 2=B, 5=C, 7=B -> BCB.",
+"explanation_hi": "0 से 9 तक के अंकों का कूट बढ़ते समूह में है: (0)=A, (1,2)=AB, (3,4,5)=ABC, (6,7,8,9)=ABCD। इसलिए 2=B, 5=C, 7=B -> BCB होगा।",
+"exam_name": "IBPS Clerk Mains",
+"exam_year": "2018",
+"exam_date": "Not mentioned",
+"shift": "Not mentioned",
+"coding_type": "Direct Coding",
+"question_type": "Number-to-Letter Pattern",
+"difficulty": "Medium",
+"source_page": 2
+},
+{
+"id": "coding_s4_q4",
+"question_en": "In a certain code language, JANUARY is written as ZSBTOBK. How is OCTOBER written in that code language?",
+"question_hi": "एक निश्चित कूट भाषा में JANUARY को ZSBTOBK के रूप में लिखा जाता है। उस कूट भाषा में OCTOBER को किस प्रकार लिखा जाएगा?",
+"options": {
+"A": { "en": "SFCPUDP", "hi": "SFCPUDP" },
+"B": { "en": "SFCNUDP", "hi": "SFCNUDP" },
+"C": { "en": "SCFNDUP", "hi": "SCFNDUP" },
+"D": { "en": "FSCNUDP", "hi": "FSCNUDP" }
+},
+"correct_option": "B",
+"explanation_en": "Reverse the word, shift the middle (4th) letter by -1, and shift all other letters by +1. OCTOBER reversed is REBOTCO -> R(+1)=S, E(+1)=F, B(+1)=C, O(-1)=N, T(+1)=U, C(+1)=D, O(+1)=P -> SFCNUDP.",
+"explanation_hi": "शब्द को उलटकर बीच के चौथे अक्षर में -1 और बाकी सभी अक्षरों में +1 करें। OCTOBER को उलटने पर REBOTCO -> SFCNUDP बनता है।",
+"exam_name": "IBPS RRB Clerk Prelims",
+"exam_year": "2016",
+"exam_date": "Not mentioned",
+"shift": "Not mentioned",
+"coding_type": "Direct Coding",
+"question_type": "Reverse Letter Shifting",
+"difficulty": "Medium",
+"source_page": 4
+},
+{
+"id": "coding_s4_q5",
+"question_en": "In a certain code, PARTICLE is written as USBQFMDJ and GENERATE is written as FOFHFUBS. How is DOCUMENT written in that code?",
+"question_hi": "एक निश्चित कोड भाषा में PARTICLE को USBQFMDJ तथा GENERATE को FOFHFUBS लिखा जाता है। उसी कोड भाषा में DOCUMENT किस प्रकार लिखा जाएगा?",
+"options": {
+"A": { "en": "VDEPUONF", "hi": "VDEPUONF" },
+"B": { "en": "VDPENFUQ", "hi": "VDPENFUQ" },
+"C": { "en": "VDPEUOFN", "hi": "VDPEUOFN" },
+"D": { "en": "PEUVDNOF", "hi": "PEUVDNOF" }
+},
+"correct_option": "C",
+"explanation_en": "Divide the 8-letter word into two halves of 4 letters each, reverse each half, and add +1 to every letter: DOCU -> UCOD (+1) = VDPE; MENT -> TNEM (+1) = UOFN. Combined: VDPEUOFN.",
+"explanation_hi": "8 अक्षरों को 4-4 के दो भागों में बांटें, दोनों भागों को उलटकर प्रत्येक अक्षर में +1 जोड़ें: DOCU -> UCOD (+1) = VDPE; MENT -> TNEM (+1) = UOFN। उत्तर: VDPEUOFN।",
+"exam_name": "IBPS Bank PO/MT CWE-V Main Exam",
+"exam_year": "2015",
+"exam_date": "31.10.2015",
+"shift": "Not mentioned",
+"coding_type": "Direct Coding",
+"question_type": "Cross Letter Shifting",
+"difficulty": "Medium",
+"source_page": 5
+},
+{
+"id": "coding_s4_q6",
+"question_en": "In a certain code language, 'PARTY' is coded as 'JYHFA' and 'CHART' is coded as 'WRYHF', then how will 'CROWS' be coded in the same code language?",
+"question_hi": "एक निश्चित कोड भाषा में 'PARTY' को 'JYHFA' तथा 'CHART' को 'WRYHF' लिखा जाता है। उसी कोड भाषा में 'CROWS' किस प्रकार लिखा जाएगा?",
+"options": {
+"A": { "en": "WHKCG", "hi": "WHKCG" },
+"B": { "en": "XHLCH", "hi": "XHLCH" },
+"C": { "en": "WIKDG", "hi": "WIKDG" },
+"D": { "en": "XJLDF", "hi": "XJLDF" }
+},
+"correct_option": "A",
+"explanation_en": "Each letter and its coded letter sum to 26 in alphabetical positions (e.g., P(16)+J(10)=26). For CROWS: C(3)->W(23), R(18)->H(8), O(15)->K(11), W(23)->C(3), S(19)->G(7) -> WHKCG.",
+"explanation_hi": "प्रत्येक अक्षर और उसके कोड का स्थानीय मान का योग 26 है। CROWS के लिए: C(3)->W(23), R(18)->H(8), O(15)->K(11), W(23)->C(3), S(19)->G(7) -> WHKCG।",
+"exam_name": "IBPS RRBs Office Assistant CWE-IV Exam",
+"exam_year": "2013",
+"exam_date": "01.12.2013",
+"shift": "Not mentioned",
+"coding_type": "Direct Coding",
+"question_type": "Position Sum Coding",
+"difficulty": "Medium",
+"source_page": 6
+},
+{
+"id": "coding_s4_q7",
+"question_en": "In a certain code, 'TEAMWORK' is written as 'NBFUJQNV' and 'SOME' is written as 'PTDL'. How is 'PERSON' written in that code?",
+"question_hi": "एक निश्चित कोड में 'TEAMWORK' को 'NBFUJQNV' तथा 'SOME' को 'PTDL' लिखा जाता है। उसी कोड भाषा में 'PERSON' किस प्रकार लिखा जाएगा?",
+"options": {
+"A": { "en": "QDOOPT", "hi": "QDOOPT" },
+"B": { "en": "QDOMNR", "hi": "QDOMNR" },
+"C": { "en": "SFQMNR", "hi": "SFQMNR" },
+"D": { "en": "SFQOPT", "hi": "SFQOPT" }
+},
+"correct_option": "C",
+"explanation_en": "Split the word into two equal halves. Reverse the first half and add +1; reverse the second half and subtract -1. PERSON -> PER (REP +1 = SFQ) and SON (NOS -1 = MNR) -> SFQMNR.",
+"explanation_hi": "शब्द को दो बराबर हिस्सों में बांटें। पहले हिस्से को उलटकर +1 और दूसरे हिस्से को उलटकर -1 करें। PER -> REP (+1) = SFQ; SON -> NOS (-1) = MNR। अतः उत्तर SFQMNR है।",
+"exam_name": "IBPS Specialist Officer CWE Exam",
+"exam_year": "2012",
+"exam_date": "11.03.2012",
+"shift": "Not mentioned",
+"coding_type": "Direct Coding",
+"question_type": "Cross Letter Shifting",
+"difficulty": "Medium",
+"source_page": 9
+},
+{
+"id": "coding_s4_q8",
+"question_en": "In a certain code, 'TWICE' is written as '34\u00245δ' and 'WEARS' is written as '4δ29%'. How is 'SEAT' written in that code?",
+"question_hi": "एक खास कोड में 'TWICE' को '34\u00245δ' और 'WEARS' को '4δ29%' लिखा जाता है। उस कोड में 'SEAT' कैसे लिखा जाएगा?",
+"options": {
+"A": { "en": "%2δ3", "hi": "%2δ3" },
+"B": { "en": "%δ23", "hi": "%δ23" },
+"C": { "en": "%\u002423", "hi": "%\u002423" },
+"D": { "en": "%2\u00243", "hi": "%2\u00243" }
+},
+"correct_option": "B",
+"explanation_en": "Direct substitution: T=3, W=4, I=\u0024, C=5, E=δ, A=2, R=9, S=%. Thus, S-E-A-T is coded as %δ23.",
+"explanation_hi": "सीधा कूट है: S=%, E=δ, A=2, T=3। अतः SEAT का कूट %δ23 होगा।",
+"exam_name": "IBPS Bank Clerk CWE",
+"exam_year": "2011",
+"exam_date": "27.11.2011",
+"shift": "North Zone, 2nd Sitting",
+"coding_type": "Direct Coding",
+"question_type": "Direct Symbol Substitution",
+"difficulty": "Medium",
+"source_page": 11
+},
+{
+"id": "coding_s4_q9",
+"question_en": "In a certain code, 'BUILT' is written as '5#32@' and 'TRIBE' is written as '@935©'. How is 'RULE' written in that code?",
+"question_hi": "एक खास कोड में 'BUILT' को '5#32@' और 'TRIBE' को '@935©' लिखा जाता है। उस कोड में 'RULE' कैसे लिखा जाएगा?",
+"options": {
+"A": { "en": "9#2©", "hi": "9#2©" },
+"B": { "en": "95#©", "hi": "95#©" },
+"C": { "en": "@#3©", "hi": "@#3©" },
+"D": { "en": "@2#©", "hi": "@2#©" }
+},
+"correct_option": "A",
+"explanation_en": "Direct substitution: B=5, U=#, I=3, L=2, T=@, R=9, E=©. Mapping R-U-L-E gives 9#2©.",
+"explanation_hi": "सीधा कूट है: R=9, U=#, L=2, E=©। इसलिए RULE को 9#2© लिखा जाएगा।",
+"exam_name": "IBPS Bank Clerk CWE",
+"exam_year": "2011",
+"exam_date": "27.11.2011",
+"shift": "Eastern Zone, 1st Sitting",
+"coding_type": "Direct Coding",
+"question_type": "Direct Symbol Substitution",
+"difficulty": "Medium",
+"source_page": 11
+},
+{
+"id": "coding_s4_q10",
+"question_en": "In a certain code, GRANT is written as UOBSH and PRIDE is written as FEJSQ. How is SOLD written in that code?",
+"question_hi": "एक खास कोड में 'GRANT' को 'UOBSH' और 'PRIDE' को 'FEJSQ' लिखा जाता है। उस कोड में 'SOLD' कैसे लिखा जाएगा?",
+"options": {
+"A": { "en": "EPMT", "hi": "EPMT" },
+"B": { "en": "TPME", "hi": "TPME" },
+"C": { "en": "EMPT", "hi": "EMPT" },
+"D": { "en": "CKNR", "hi": "CKNR" }
+},
+"correct_option": "C",
+"explanation_en": "Reverse the word and add +1 to every letter: SOLD -> reverse DLOS -> D(+1)=E, L(+1)=M, O(+1)=P, S(+1)=T -> EMPT.",
+"explanation_hi": "शब्द को उलटकर प्रत्येक अक्षर में +1 जोड़ा गया है। SOLD को उलटने पर DLOS और +1 करने पर EMPT बनता है।",
+"exam_name": "IBPS Bank Clerk CWE",
+"exam_year": "2011",
+"exam_date": "04.12.2011",
+"shift": "Eastern Zone, 1st Sitting",
+"coding_type": "Direct Coding",
+"question_type": "Reverse Letter Shifting",
+"difficulty": "Medium",
+"source_page": 12
+}
+]
+},
+{
+"set_number": 5,
+"difficulty_level": "Medium",
+"questions": [
+{
+"id": "coding_s5_q1",
+"question_en": "In a certain code language, 'economic growth registered' is written as 've jo qi', 'growth is expected' is written as 'qi lo mn', and 'registered expected number' is written as 'lo ve pr'. What is the code for 'economic'?",
+"question_hi": "एक निश्चित कूट भाषा में 'economic growth registered' को 've jo qi', 'growth is expected' को 'qi lo mn' और 'registered expected number' को 'lo ve pr' लिखा जाता है, तो 'economic' के लिए क्या कूट है?",
+"options": {
+"A": { "en": "lo", "hi": "lo" },
+"B": { "en": "pr", "hi": "pr" },
+"C": { "en": "qi", "hi": "qi" },
+"D": { "en": "jo", "hi": "jo" }
+},
+"correct_option": "D",
+"explanation_en": "From (1) & (2), 'growth' = qi. From (1) & (3), 'registered' = ve. In statement (1) 've jo qi', the remaining code for 'economic' is 'jo'.",
+"explanation_hi": "कथन 1 व 2 से 'growth' = qi, कथन 1 व 3 से 'registered' = ve। अतः पहले कथन में बचे शब्द 'economic' का कूट 'jo' होगा।",
+"exam_name": "SBI PO Prelims",
+"exam_year": "2017",
+"exam_date": "Not mentioned",
+"shift": "Not mentioned",
+"coding_type": "Coded Coding",
+"question_type": "Chinese / Substitutional Coding",
+"difficulty": "Medium",
+"source_page": 2
+},
+{
+"id": "coding_s5_q2",
+"question_en": "In a certain code language, 'notification of the Indian government' is written as 'doo see mo nee ti', 'government notification published' is written as 'see jo mo', 'published by authority' is written as 'jo pi ga', and 'notification of authority' is written as 'pi see ti'. What is the code for 'government notification by authority'?",
+"question_hi": "एक निश्चित कूट में 'notification of the Indian government' को 'doo see mo nee ti', 'government notification published' को 'see jo mo', 'published by authority' को 'jo pi ga' और 'notification of authority' को 'pi see ti' लिखा जाता है। 'government notification by authority' के लिए कौन-सा कूट है?",
+"options": {
+"A": { "en": "see ga pi mo", "hi": "see ga pi mo" },
+"B": { "en": "mo pi see nee", "hi": "mo pi see nee" },
+"C": { "en": "ga pi mo ti", "hi": "ga pi mo ti" },
+"D": { "en": "jo mo pi ga", "hi": "jo mo pi ga" }
+},
+"correct_option": "A",
+"explanation_en": "Common eliminations give: notification = see, published = jo, government = mo, authority = pi, by = ga. Hence 'government notification by authority' = 'see ga pi mo'.",
+"explanation_hi": "कॉमन शब्दों को मिलाने पर: notification = see, published = jo, government = mo, authority = pi, by = ga। अतः सही कूट 'see ga pi mo' है।",
+"exam_name": "RBI Assistant Prelims",
+"exam_year": "2017",
+"exam_date": "Not mentioned",
+"shift": "Not mentioned",
+"coding_type": "Coded Coding",
+"question_type": "Chinese / Substitutional Coding",
+"difficulty": "Medium",
+"source_page": 3
+},
+{
+"id": "coding_s5_q3",
+"question_en": "In a certain language, 'to be polite' is coded as 'fa so la', 'she is polite' is coded as 'so me pa', and 'to have manners' is coded as 'na la ma'. Which of the following is the code for 'be'?",
+"question_hi": "किसी खास भाषा में 'to be polite' को 'fa so la', 'she is polite' को 'so me pa' और 'to have manners' को 'na la ma' के रूप में कोड करते हैं। इस भाषा में 'be' के लिए कोड क्या है?",
+"options": {
+"A": { "en": "so", "hi": "so" },
+"B": { "en": "fa", "hi": "fa" },
+"C": { "en": "la", "hi": "la" },
+"D": { "en": "me", "hi": "me" }
+},
+"correct_option": "B",
+"explanation_en": "From (1) & (2), 'polite' = so. From (1) & (3), 'to' = la. In statement (1) 'fa so la', the remaining code for 'be' is 'fa'.",
+"explanation_hi": "कथन 1 व 2 से 'polite' = so, और 1 व 3 से 'to' = la। इसलिए पहले कथन में 'be' का कोड 'fa' होगा।",
+"exam_name": "SBI & SBI Associates Clerk Exam",
+"exam_year": "2011",
+"exam_date": "16.01.2011",
+"shift": "2nd Sitting",
+"coding_type": "Coded Coding",
+"question_type": "Chinese / Substitutional Coding",
+"difficulty": "Basic",
+"source_page": 13
+},
+{
+"id": "coding_s5_q4",
+"question_en": "In a certain code language: 'focus on economic development' = 'vl no py su'; 'greater growth more development' = 'wr ea vl om'; 'more focus is important' = 'su ta nx ea'; 'economic growth is important' = 'ta py om nx'. What is the code for 'economic'?",
+"question_hi": "एक निश्चित कूट भाषा में: 'focus on economic development' = 'vl no py su'; 'greater growth more development' = 'wr ea vl om'; 'more focus is important' = 'su ta nx ea'; 'economic growth is important' = 'ta py om nx'। 'economic' के लिए कूट क्या है?",
+"options": {
+"A": { "en": "no", "hi": "no" },
+"B": { "en": "py", "hi": "py" },
+"C": { "en": "nx", "hi": "nx" },
+"D": { "en": "ta", "hi": "ta" }
+},
+"correct_option": "B",
+"explanation_en": "Comparing statements (1) and (4), the only common word is 'economic' and the only common code is 'py'.",
+"explanation_hi": "कथन 1 और 4 की तुलना करने पर केवल 'economic' शब्द कॉमन है और कोड में केवल 'py' कॉमन है।",
+"exam_name": "SBI Clerk Prelims",
+"exam_year": "2021",
+"exam_date": "Not mentioned",
+"shift": "Not mentioned",
+"coding_type": "Coded Coding",
+"question_type": "Chinese / Substitutional Coding",
+"difficulty": "Medium",
+"source_page": 14
+},
+{
+"id": "coding_s5_q5",
+"question_en": "Based on the code: 'focus on economic development' = 'vl no py su'; 'greater growth more development' = 'wr ea vl om'; 'more focus is important' = 'su ta nx ea'; 'economic growth is important' = 'ta py om nx'. 'su' is the code for which word?",
+"question_hi": "दिए गए कूट के आधार पर: 'focus on economic development' = 'vl no py su'; 'greater growth more development' = 'wr ea vl om'; 'more focus is important' = 'su ta nx ea'; 'economic growth is important' = 'ta py om nx'। 'su' किस शब्द का कूट है?",
+"options": {
+"A": { "en": "more", "hi": "more" },
+"B": { "en": "development", "hi": "development" },
+"C": { "en": "focus", "hi": "focus" },
+"D": { "en": "on", "hi": "on" }
+},
+"correct_option": "C",
+"explanation_en": "Comparing statements (1) and (3), the only common word is 'focus' and the only common code is 'su'.",
+"explanation_hi": "कथन 1 और 3 में केवल 'focus' शब्द कॉमन है और कोड में 'su' कॉमन है। अतः 'su' का अर्थ 'focus' है।",
+"exam_name": "SBI Clerk Prelims",
+"exam_year": "2021",
+"exam_date": "Not mentioned",
+"shift": "Not mentioned",
+"coding_type": "Coded Coding",
+"question_type": "Chinese / Substitutional Coding",
+"difficulty": "Medium",
+"source_page": 14
+},
+{
+"id": "coding_s5_q6",
+"question_en": "Based on the code: 'focus on economic development' = 'vl no py su'; 'greater growth more development' = 'wr ea vl om'; 'more focus is important' = 'su ta nx ea'; 'economic growth is important' = 'ta py om nx'. What is the code for 'growth is important'?",
+"question_hi": "दिए गए कूट के आधार पर: 'focus on economic development' = 'vl no py su'; 'greater growth more development' = 'wr ea vl om'; 'more focus is important' = 'su ta nx ea'; 'economic growth is important' = 'ta py om nx'। 'growth is important' के लिए कूट क्या है?",
+"options": {
+"A": { "en": "om ta py", "hi": "om ta py" },
+"B": { "en": "om ta nx", "hi": "om ta nx" },
+"C": { "en": "wr ta nx", "hi": "wr ta nx" },
+"D": { "en": "ea nx py", "hi": "ea nx py" }
+},
+"correct_option": "B",
+"explanation_en": "From statement (4) 'economic growth is important' = 'ta py om nx'. Since 'economic' = 'py', the remaining three words 'growth is important' are coded as 'om ta nx'.",
+"explanation_hi": "चौथे कथन 'ta py om nx' में से 'economic' (py) को हटा देने पर 'growth is important' के लिए 'om ta nx' बचता है।",
+"exam_name": "SBI Clerk Prelims",
+"exam_year": "2021",
+"exam_date": "Not mentioned",
+"shift": "Not mentioned",
+"coding_type": "Coded Coding",
+"question_type": "Chinese / Substitutional Coding",
+"difficulty": "Medium",
+"source_page": 14
+},
+{
+"id": "coding_s5_q7",
+"question_en": "Based on the code: 'focus on economic development' = 'vl no py su'; 'greater growth more development' = 'wr ea vl om'; 'more focus is important' = 'su ta nx ea'; 'economic growth is important' = 'ta py om nx'. What is the code for 'greater'?",
+"question_hi": "दिए गए कूट के आधार पर: 'focus on economic development' = 'vl no py su'; 'greater growth more development' = 'wr ea vl om'; 'more focus is important' = 'su ta nx ea'; 'economic growth is important' = 'ta py om nx'। 'greater' के लिए कूट क्या है?",
+"options": {
+"A": { "en": "wr", "hi": "wr" },
+"B": { "en": "ea", "hi": "ea" },
+"C": { "en": "vl", "hi": "vl" },
+"D": { "en": "om", "hi": "om" }
+},
+"correct_option": "A",
+"explanation_en": "In statement (2): development = vl, more = ea, growth = om. The only remaining code 'wr' stands for 'greater'.",
+"explanation_hi": "दूसरे कथन में development = vl, more = ea, growth = om है। बचा हुआ कूट 'wr' शब्द 'greater' के लिए है।",
+"exam_name": "SBI Clerk Prelims",
+"exam_year": "2021",
+"exam_date": "Not mentioned",
+"shift": "Not mentioned",
+"coding_type": "Coded Coding",
+"question_type": "Chinese / Substitutional Coding",
+"difficulty": "Medium",
+"source_page": 14
+},
+{
+"id": "coding_s5_q8",
+"question_en": "In a certain code language: 'possible on three puzzle' = 'dy no sm su'; 'greater growth mandatory puzzle' = 'ze ea dy om'; 'mandatory possible is important' = 'su ta nx ea'; 'three growth is important' = 'ta sm om nx'. What is the code for 'possible'?",
+"question_hi": "एक निश्चित कूट भाषा में: 'possible on three puzzle' = 'dy no sm su'; 'greater growth mandatory puzzle' = 'ze ea dy om'; 'mandatory possible is important' = 'su ta nx ea'; 'three growth is important' = 'ta sm om nx'। 'possible' के लिए कूट क्या है?",
+"options": {
+"A": { "en": "no", "hi": "no" },
+"B": { "en": "sm", "hi": "sm" },
+"C": { "en": "dy", "hi": "dy" },
+"D": { "en": "su", "hi": "su" }
+},
+"correct_option": "D",
+"explanation_en": "Comparing statements (1) and (3), the only common word is 'possible' and the only common code is 'su'.",
+"explanation_hi": "कथन 1 और 3 में केवल 'possible' शब्द कॉमन है और कोड में 'su' कॉमन है।",
+"exam_name": "IBPS RRB PO Pre",
+"exam_year": "2021",
+"exam_date": "Not mentioned",
+"shift": "Not mentioned",
+"coding_type": "Coded Coding",
+"question_type": "Chinese / Substitutional Coding",
+"difficulty": "Medium",
+"source_page": 14
+},
+{
+"id": "coding_s5_q9",
+"question_en": "Using the code: 'possible on three puzzle' = 'dy no sm su'; 'greater growth mandatory puzzle' = 'ze ea dy om'; 'mandatory possible is important' = 'su ta nx ea'; 'three growth is important' = 'ta sm om nx'. If 'the three hard puzzle' is coded as 'dy hx sm ar', what could be the code for 'the hard'?",
+"question_hi": "दिए गए कूट के अनुसार: 'possible on three puzzle' = 'dy no sm su'; 'greater growth mandatory puzzle' = 'ze ea dy om'; 'mandatory possible is important' = 'su ta nx ea'; 'three growth is important' = 'ta sm om nx'। यदि 'the three hard puzzle' का कूट 'dy hx sm ar' है, तो 'the hard' का कूट क्या हो सकता है?",
+"options": {
+"A": { "en": "hx ar", "hi": "hx ar" },
+"B": { "en": "dy ar", "hi": "dy ar" },
+"C": { "en": "hx sm", "hi": "hx sm" },
+"D": { "en": "ze ar", "hi": "ze ar" }
+},
+"correct_option": "A",
+"explanation_en": "From the main statements, 'puzzle' = dy and 'three' = sm. Removing 'dy' and 'sm' from 'dy hx sm ar' leaves 'hx ar' for 'the hard'.",
+"explanation_hi": "मुख्य कथनों से 'puzzle' = dy और 'three' = sm है। अतः 'dy hx sm ar' में से dy और sm हटाने पर 'the hard' का कूट 'hx ar' बचता है।",
+"exam_name": "IBPS RRB PO Pre",
+"exam_year": "2021",
+"exam_date": "Not mentioned",
+"shift": "Not mentioned",
+"coding_type": "Coded Coding",
+"question_type": "Chinese / Substitutional Coding",
+"difficulty": "Medium",
+"source_page": 14
+},
+{
+"id": "coding_s5_q10",
+"question_en": "Using the code: 'possible on three puzzle' = 'dy no sm su'; 'greater growth mandatory puzzle' = 'ze ea dy om'; 'mandatory possible is important' = 'su ta nx ea'; 'three growth is important' = 'ta sm om nx'. 'om' is the code for which word?",
+"question_hi": "दिए गए कूट के अनुसार: 'possible on three puzzle' = 'dy no sm su'; 'greater growth mandatory puzzle' = 'ze ea dy om'; 'mandatory possible is important' = 'su ta nx ea'; 'three growth is important' = 'ta sm om nx'। निम्नलिखित में से किसके लिए कूट 'om' है?",
+"options": {
+"A": { "en": "three", "hi": "three" },
+"B": { "en": "growth", "hi": "growth" },
+"C": { "en": "is", "hi": "is" },
+"D": { "en": "important", "hi": "important" }
+},
+"correct_option": "B",
+"explanation_en": "Comparing statements (2) and (4), the only common word is 'growth' and the only common code is 'om'.",
+"explanation_hi": "कथन 2 और 4 में केवल 'growth' शब्द कॉमन है और कोड में 'om' कॉमन है।",
+"exam_name": "IBPS RRB PO Pre",
+"exam_year": "2021",
+"exam_date": "Not mentioned",
+"shift": "Not mentioned",
+"coding_type": "Coded Coding",
+"question_type": "Chinese / Substitutional Coding",
+"difficulty": "Medium",
+"source_page": 14
+}
+]
+}
+],
+"part_summary": {
+"part": 1,
+"sets_included": [1, 2, 3, 4, 5],
+"total_questions": 50
+}
+}
