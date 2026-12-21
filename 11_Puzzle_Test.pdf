@@ -1,0 +1,1801 @@
+{
+  "title": "Reasoning PYQ Bank - Puzzle Test (5 Sets, 50 Questions)",
+  "source_pdf": "11_Puzzle_Test.pdf",
+  "sets": [
+    {
+      "set_number": 1,
+      "difficulty": "Basic",
+      "question_ids": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ]
+    },
+    {
+      "set_number": 2,
+      "difficulty": "Basic",
+      "question_ids": [
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20
+      ]
+    },
+    {
+      "set_number": 3,
+      "difficulty": "Medium",
+      "question_ids": [
+        21,
+        22,
+        23,
+        24,
+        25,
+        26,
+        27,
+        28,
+        29,
+        30
+      ]
+    },
+    {
+      "set_number": 4,
+      "difficulty": "Medium",
+      "question_ids": [
+        31,
+        32,
+        33,
+        34,
+        35,
+        36,
+        37,
+        38,
+        39,
+        40
+      ]
+    },
+    {
+      "set_number": 5,
+      "difficulty": "Advanced",
+      "question_ids": [
+        41,
+        42,
+        43,
+        44,
+        45,
+        46,
+        47,
+        48,
+        49,
+        50
+      ]
+    }
+  ],
+  "questions": [
+    {
+      "id": 1,
+      "set_number": 1,
+      "question_en": "Seven persons A, B, C, D, E, F and G belong to different cities Kolkata, Mumbai, Chennai, Pune, Lucknow, Ahmedabad and Delhi (not necessarily in the same order). D belongs to Pune. Neither A nor F belongs to Kolkata. B belongs to Ahmedabad. C does not belong to Kolkata and Lucknow. G belongs to Mumbai. A does not belong to Lucknow and Chennai. Which of the following statements is true?",
+      "question_hi": "सात व्यक्ति A, B, C, D, E, F और G अलग-अलग शहरों कोलकाता, मुंबई, चेन्नई, पुणे, लखनऊ, अहमदाबाद और दिल्ली से संबंधित हैं (जरूरी नहीं इसी क्रम में)। D, पुणे से संबंधित है। न तो A और न ही F, कोलकाता से है। B, अहमदाबाद से है। C, कोलकाता और लखनऊ से नहीं है। G, मुंबई से है। A, लखनऊ और चेन्नई से नहीं है। निम्नलिखित में से कौन-सा कथन सत्य है?",
+      "options": {
+        "A": {
+          "en": "A belongs to Chennai",
+          "hi": "A चेन्नई से संबंधित है"
+        },
+        "B": {
+          "en": "G belongs to Delhi",
+          "hi": "G दिल्ली से संबंधित है"
+        },
+        "C": {
+          "en": "E belongs to Kolkata",
+          "hi": "E कोलकाता से संबंधित है"
+        },
+        "D": {
+          "en": "F belongs to Pune",
+          "hi": "F पुणे से संबंधित है"
+        }
+      },
+      "correct_option": "C",
+      "explanation_en": "Step 1: Fixed cities: D-Pune, B-Ahmedabad, G-Mumbai. Step 2: Remaining cities are Kolkata, Chennai, Lucknow, Delhi for A, C, E, F. Step 3: Neither A, F nor C belongs to Kolkata, so E belongs to Kolkata. Step 4: Neither C nor A belongs to Lucknow, so F belongs to Lucknow. Step 5: A does not belong to Chennai, so C belongs to Chennai and A belongs to Delhi. Therefore, 'E belongs to Kolkata' is true.",
+      "explanation_hi": "चरण 1: निश्चित शहर: D-पुणे, B-अहमदाबाद, G-मुंबई। चरण 2: बचे हुए शहर हैं कोलकाता, चेन्नई, लखनऊ और दिल्ली (A, C, E, F के लिए)। चरण 3: A, F और C कोलकाता से नहीं हैं, इसलिए E कोलकाता से है। चरण 4: C और A लखनऊ से नहीं हैं, इसलिए F लखनऊ से है। चरण 5: A चेन्नई से नहीं है, इसलिए C चेन्नई से और A दिल्ली से है। अतः 'E कोलकाता से संबंधित है' सत्य है।",
+      "exam_name": "IBPS Clerk Prelims",
+      "exam_year": "2018",
+      "exam_date": "Not mentioned",
+      "shift": "Not mentioned",
+      "question_type": "Tabulation based puzzle",
+      "difficulty": "Basic",
+      "source_page": 8
+    },
+    {
+      "id": 2,
+      "set_number": 1,
+      "question_en": "Based on the same city arrangement (A-Delhi, B-Ahmedabad, C-Chennai, D-Pune, E-Kolkata, F-Lucknow, G-Mumbai): F belongs to which of the following cities?",
+      "question_hi": "उसी शहर व्यवस्था (A, B, C, D, E, F, G के सात शहरों) के आधार पर: F निम्नलिखित में से किस शहर से संबंधित है?",
+      "options": {
+        "A": {
+          "en": "Chennai",
+          "hi": "चेन्नई"
+        },
+        "B": {
+          "en": "Mumbai",
+          "hi": "मुंबई"
+        },
+        "C": {
+          "en": "Delhi",
+          "hi": "दिल्ली"
+        },
+        "D": {
+          "en": "Lucknow",
+          "hi": "लखनऊ"
+        }
+      },
+      "correct_option": "D",
+      "explanation_en": "After placing D-Pune, B-Ahmedabad, G-Mumbai and E-Kolkata, neither A nor C belongs to Lucknow. Thus, F belongs to Lucknow.",
+      "explanation_hi": "D-पुणे, B-अहमदाबाद, G-मुंबई और E-कोलकाता तय होने के बाद A और C लखनऊ से नहीं हैं। इसलिए F लखनऊ से संबंधित है।",
+      "exam_name": "IBPS Clerk Prelims",
+      "exam_year": "2018",
+      "exam_date": "Not mentioned",
+      "shift": "Not mentioned",
+      "question_type": "Tabulation based puzzle",
+      "difficulty": "Basic",
+      "source_page": 8
+    },
+    {
+      "id": 3,
+      "set_number": 1,
+      "question_en": "Based on the city puzzle of A, B, C, D, E, F, G: Which of the following combinations is true?",
+      "question_hi": "A, B, C, D, E, F, G की शहर पहेली के आधार पर: निम्नलिखित में से कौन-सा संयोजन सत्य है?",
+      "options": {
+        "A": {
+          "en": "A-Delhi",
+          "hi": "A-दिल्ली"
+        },
+        "B": {
+          "en": "D-Pune",
+          "hi": "D-पुणे"
+        },
+        "C": {
+          "en": "E-Kolkata",
+          "hi": "E-कोलकाता"
+        },
+        "D": {
+          "en": "All are correct",
+          "hi": "सभी सही हैं"
+        }
+      },
+      "correct_option": "D",
+      "explanation_en": "From the solved table: A-Delhi, B-Ahmedabad, C-Chennai, D-Pune, E-Kolkata, F-Lucknow, G-Mumbai. All three given pairs (A-Delhi, D-Pune, E-Kolkata) are correct.",
+      "explanation_hi": "हल की गई तालिका के अनुसार: A-दिल्ली, B-अहमदाबाद, C-चेन्नई, D-पुणे, E-कोलकाता, F-लखनऊ, G-मुंबई। इसलिए दिए गए तीनों युग्म सही हैं।",
+      "exam_name": "IBPS Clerk Prelims",
+      "exam_year": "2018",
+      "exam_date": "Not mentioned",
+      "shift": "Not mentioned",
+      "question_type": "Tabulation based puzzle",
+      "difficulty": "Basic",
+      "source_page": 8
+    },
+    {
+      "id": 4,
+      "set_number": 1,
+      "question_en": "Based on the city puzzle of A, B, C, D, E, F, G: A belongs to which of the following cities?",
+      "question_hi": "A, B, C, D, E, F, G की शहर पहेली के आधार पर: A निम्नलिखित में से किस शहर से संबंधित है?",
+      "options": {
+        "A": {
+          "en": "Delhi",
+          "hi": "दिल्ली"
+        },
+        "B": {
+          "en": "Mumbai",
+          "hi": "मुंबई"
+        },
+        "C": {
+          "en": "Kolkata",
+          "hi": "कोलकाता"
+        },
+        "D": {
+          "en": "Chennai",
+          "hi": "चेन्नई"
+        }
+      },
+      "correct_option": "A",
+      "explanation_en": "A does not belong to Kolkata, Lucknow, or Chennai, while Pune, Ahmedabad, and Mumbai are taken by D, B, and G. Hence, A belongs to Delhi.",
+      "explanation_hi": "A कोलकाता, लखनऊ या चेन्नई से नहीं है, और पुणे, अहमदाबाद व मुंबई क्रमशः D, B, G के पास हैं। इसलिए A दिल्ली से संबंधित है।",
+      "exam_name": "IBPS Clerk Prelims",
+      "exam_year": "2018",
+      "exam_date": "Not mentioned",
+      "shift": "Not mentioned",
+      "question_type": "Tabulation based puzzle",
+      "difficulty": "Basic",
+      "source_page": 8
+    },
+    {
+      "id": 5,
+      "set_number": 1,
+      "question_en": "Eight persons A, B, C, D, E, F, G and H belong to different countries P, Q, R, S, T, U, V and W. A does not belong to P and U. D does not belong to P and Q. C belongs to T. Neither D, B nor G belongs to S. F does not belong to R and Q. Neither G nor B belongs to P and V. H belongs to U. A does not belong to V. F does not belong to P. B and D do not belong to R and V. Which combination is incorrect?",
+      "question_hi": "आठ व्यक्ति A, B, C, D, E, F, G और H अलग-अलग देशों P, Q, R, S, T, U, V और W से संबंधित हैं। A, P और U से नहीं है। D, P और Q से नहीं है। C, T से है। D, B, G में से कोई भी S से नहीं है। F, R और Q से नहीं है। न तो G और न ही B, P और V से हैं। H, U से है। A, V से नहीं है। F, P से नहीं है। B और D, R और V से नहीं हैं। कौन-सा संयोजन असत्य है?",
+      "options": {
+        "A": {
+          "en": "B-Q",
+          "hi": "B-Q"
+        },
+        "B": {
+          "en": "F-V",
+          "hi": "F-V"
+        },
+        "C": {
+          "en": "D-W",
+          "hi": "D-W"
+        },
+        "D": {
+          "en": "A-P",
+          "hi": "A-P"
+        }
+      },
+      "correct_option": "D",
+      "explanation_en": "Step 1: C-T and H-U are fixed. Step 2: P cannot be A, D, G, B, F -> so E-P. Step 3: V cannot be G, A, B, D -> so F-V. Step 4: R cannot be F, B, D -> so G-R. Step 5: S cannot be D, B, G -> so A-S. Step 6: D cannot be Q -> so B-Q and D-W. Thus A-P is incorrect (A belongs to S).",
+      "explanation_hi": "चरण 1: C-T और H-U तय हैं। चरण 2: P न तो A, D, G, B, F का है -> इसलिए E-P। चरण 3: V न तो G, A, B, D का है -> इसलिए F-V। चरण 4: R न तो F, B, D का है -> इसलिए G-R। चरण 5: S न तो D, B, G का है -> इसलिए A-S। चरण 6: D, Q से नहीं है -> इसलिए B-Q और D-W। अतः A-P असत्य है (A देश S से है)।",
+      "exam_name": "SBI PO Prelims",
+      "exam_year": "2018",
+      "exam_date": "Not mentioned",
+      "shift": "Not mentioned",
+      "question_type": "Tabulation based puzzle",
+      "difficulty": "Basic",
+      "source_page": 7
+    },
+    {
+      "id": 6,
+      "set_number": 1,
+      "question_en": "From the same 8-person country puzzle (A-S, B-Q, C-T, D-W, E-P, F-V, G-R, H-U): Who among the following belongs to country Q?",
+      "question_hi": "उसी 8-व्यक्ति देश पहेली के आधार पर: निम्नलिखित में से कौन देश Q से संबंधित है?",
+      "options": {
+        "A": {
+          "en": "D",
+          "hi": "D"
+        },
+        "B": {
+          "en": "B",
+          "hi": "B"
+        },
+        "C": {
+          "en": "E",
+          "hi": "E"
+        },
+        "D": {
+          "en": "G",
+          "hi": "G"
+        }
+      },
+      "correct_option": "B",
+      "explanation_en": "From the solved table (A-S, B-Q, C-T, D-W, E-P, F-V, G-R, H-U), B belongs to country Q.",
+      "explanation_hi": "तालिका के अनुसार (A-S, B-Q, C-T, D-W, E-P, F-V, G-R, H-U), B देश Q से संबंधित है।",
+      "exam_name": "SBI PO Prelims",
+      "exam_year": "2018",
+      "exam_date": "Not mentioned",
+      "shift": "Not mentioned",
+      "question_type": "Tabulation based puzzle",
+      "difficulty": "Basic",
+      "source_page": 7
+    },
+    {
+      "id": 7,
+      "set_number": 1,
+      "question_en": "From the same 8-person country puzzle (A-S, B-Q, C-T, D-W, E-P, F-V, G-R, H-U): Who among the following belongs to country W?",
+      "question_hi": "उसी 8-व्यक्ति देश पहेली के आधार पर: निम्नलिखित में से कौन देश W से संबंधित है?",
+      "options": {
+        "A": {
+          "en": "D",
+          "hi": "D"
+        },
+        "B": {
+          "en": "E",
+          "hi": "E"
+        },
+        "C": {
+          "en": "F",
+          "hi": "F"
+        },
+        "D": {
+          "en": "H",
+          "hi": "H"
+        }
+      },
+      "correct_option": "A",
+      "explanation_en": "Since all other countries are assigned (A-S, B-Q, C-T, E-P, F-V, G-R, H-U), D belongs to country W.",
+      "explanation_hi": "अन्य सभी देशों के तय होने के बाद D के लिए देश W बचता है। अतः D, देश W से संबंधित है।",
+      "exam_name": "SBI PO Prelims",
+      "exam_year": "2018",
+      "exam_date": "Not mentioned",
+      "shift": "Not mentioned",
+      "question_type": "Tabulation based puzzle",
+      "difficulty": "Basic",
+      "source_page": 7
+    },
+    {
+      "id": 8,
+      "set_number": 1,
+      "question_en": "Seven people A, B, C, D, E, F and G live on seven different floors of a building (bottommost = 1, topmost = 7). A does not live on the topmost floor. B lives immediately below F. C lives on an even-numbered floor. Three people live between F and C. The number of people between F and D equals the number between D and C. More than four people live between E and G. B lives below G. Who lives on the sixth floor?",
+      "question_hi": "सात व्यक्ति A, B, C, D, E, F और G एक सात मंजिला इमारत में अलग-अलग मंजिलों पर रहते हैं (निचली = 1, ऊपरी = 7)। A सबसे ऊपरी मंजिल पर नहीं रहता। B, F के ठीक नीचे रहता है। C एक सम संख्या वाली मंजिल पर रहता है। F और C के बीच तीन व्यक्ति रहते हैं। F और D के बीच रहने वाले व्यक्तियों की संख्या D और C के बीच के बराबर है। E और G के बीच चार से अधिक व्यक्ति रहते हैं। B, G के नीचे रहता है। छठी मंजिल पर कौन रहता है?",
+      "options": {
+        "A": {
+          "en": "G",
+          "hi": "G"
+        },
+        "B": {
+          "en": "F",
+          "hi": "F"
+        },
+        "C": {
+          "en": "A",
+          "hi": "A"
+        },
+        "D": {
+          "en": "B",
+          "hi": "B"
+        }
+      },
+      "correct_option": "B",
+      "explanation_en": "Step 1: C is on an even floor (2, 4, or 6) with 3 people between F and C -> if C=2, F=6; if C=6, F=2 (impossible if B is below F and G above B with >4 between E and G). Step 2: Placing C=2, F=6 gives B=5. Step 3: D is midway between F(6) and C(2), so D=4. Step 4: More than 4 people between E and G forces G=7 and E=1 (since B is below G). Step 5: Remaining person A=3. Final order (7 to 1): G, F, B, D, A, C, E. So F lives on the 6th floor.",
+      "explanation_hi": "चरण 1: C सम मंजिल पर है और F व C के बीच 3 लोग हैं। C=2 पर F=6 और B=5 होगा। चरण 2: D, F(6) और C(2) के ठीक बीच है, इसलिए D=4। चरण 3: E और G के बीच 4 से अधिक लोग हैं और B, G के नीचे है, इसलिए G=7 और E=1। चरण 4: बचा हुआ व्यक्ति A=3। क्रम (7 से 1): G, F, B, D, A, C, E। अतः छठी मंजिल पर F रहता है।",
+      "exam_name": "IBPS RRB Clerk Pre",
+      "exam_year": "2021",
+      "exam_date": "Not mentioned",
+      "shift": "Not mentioned",
+      "question_type": "Floor based puzzle",
+      "difficulty": "Basic",
+      "source_page": 35
+    },
+    {
+      "id": 9,
+      "set_number": 1,
+      "question_en": "From the same 7-floor puzzle (7:G, 6:F, 5:B, 4:D, 3:A, 2:C, 1:E): How many people live between G and B?",
+      "question_hi": "उसी 7-मंजिला पहेली के आधार पर: G और B के बीच कितने लोग रहते हैं?",
+      "options": {
+        "A": {
+          "en": "Three",
+          "hi": "तीन"
+        },
+        "B": {
+          "en": "Four",
+          "hi": "चार"
+        },
+        "C": {
+          "en": "Two",
+          "hi": "दो"
+        },
+        "D": {
+          "en": "One",
+          "hi": "एक"
+        }
+      },
+      "correct_option": "D",
+      "explanation_en": "G lives on floor 7 and B lives on floor 5. Only F (floor 6) lives between them, so there is 1 person.",
+      "explanation_hi": "G मंजिल 7 पर और B मंजिल 5 पर रहता है। उनके बीच केवल F (मंजिल 6) है, इसलिए 1 व्यक्ति रहता है।",
+      "exam_name": "IBPS RRB Clerk Pre",
+      "exam_year": "2021",
+      "exam_date": "Not mentioned",
+      "shift": "Not mentioned",
+      "question_type": "Floor based puzzle",
+      "difficulty": "Basic",
+      "source_page": 35
+    },
+    {
+      "id": 10,
+      "set_number": 1,
+      "question_en": "From the same 7-floor puzzle (7:G, 6:F, 5:B, 4:D, 3:A, 2:C, 1:E): Four of the five are alike in a certain way. Find the odd one out.",
+      "question_hi": "उसी 7-मंजिला पहेली के आधार पर: नीचे दिए गए विकल्पों में से बेजोड़ (अलग) व्यक्ति ज्ञात कीजिए।",
+      "options": {
+        "A": {
+          "en": "B",
+          "hi": "B"
+        },
+        "B": {
+          "en": "A",
+          "hi": "A"
+        },
+        "C": {
+          "en": "C",
+          "hi": "C"
+        },
+        "D": {
+          "en": "E",
+          "hi": "E"
+        }
+      },
+      "correct_option": "C",
+      "explanation_en": "B(5), A(3), and E(1) live on odd-numbered floors, while C(2) lives on an even-numbered floor.",
+      "explanation_hi": "B(5), A(3) और E(1) विषम मंजिलों पर रहते हैं, जबकि C(2) सम संख्या वाली मंजिल पर रहता है।",
+      "exam_name": "IBPS RRB Clerk Pre",
+      "exam_year": "2021",
+      "exam_date": "Not mentioned",
+      "shift": "Not mentioned",
+      "question_type": "Floor based puzzle",
+      "difficulty": "Basic",
+      "source_page": 35
+    },
+    {
+      "id": 11,
+      "set_number": 2,
+      "question_en": "Five friends P, Q, R, S and T travelled separately from Goa to Chennai, Kolkata, Delhi, Hyderabad and Mangalore by bus, train, aeroplane, car and boat. The person who travelled to Delhi did not travel by boat. R travelled to Mangalore by car and S travelled by boat. Q travelled to Kolkata by aeroplane and T travelled by train. Goa is not connected by bus to Delhi and Chennai. S travelled to ___ by ___?",
+      "question_hi": "पाँच मित्र P, Q, R, S और T गोवा से अलग-अलग चेन्नई, कोलकाता, दिल्ली, हैदराबाद और मैंगलोर की यात्रा बस, ट्रेन, विमान, कार और नाव से करते हैं। दिल्ली जाने वाले ने नाव से यात्रा नहीं की। R ने मैंगलोर की यात्रा कार से और S ने नाव से की। Q ने विमान से कोलकाता और T ने ट्रेन से यात्रा की। गोवा, दिल्ली और चेन्नई से बस द्वारा नहीं जुड़ा है। S ने ___ की यात्रा ___ से की?",
+      "options": {
+        "A": {
+          "en": "Hyderabad, train",
+          "hi": "हैदराबाद, ट्रेन"
+        },
+        "B": {
+          "en": "Chennai, boat",
+          "hi": "चेन्नई, नाव"
+        },
+        "C": {
+          "en": "Chennai, train",
+          "hi": "चेन्नई, ट्रेन"
+        },
+        "D": {
+          "en": "Delhi, boat",
+          "hi": "दिल्ली, नाव"
+        }
+      },
+      "correct_option": "B",
+      "explanation_en": "Step 1: Fixed: R-Mangalore-Car, Q-Kolkata-Aeroplane, S-Boat, T-Train -> so P takes Bus. Step 2: Goa is not connected by bus to Delhi or Chennai, so P(Bus) goes to Hyderabad. Step 3: Delhi is not by boat, so T(Train) goes to Delhi, and S(Boat) goes to Chennai.",
+      "explanation_hi": "चरण 1: R-मैंगलोर-कार, Q-कोलकाता-विमान, S-नाव, T-ट्रेन -> तो P बस से गया। चरण 2: गोवा बस से दिल्ली या चेन्नई नहीं जुड़ा है, इसलिए P(बस) हैदराबाद गया। चरण 3: दिल्ली नाव से नहीं है, इसलिए T(ट्रेन) दिल्ली और S(नाव) चेन्नई गया।",
+      "exam_name": "SBI & SBI Associates Clerk Exam",
+      "exam_year": "2011",
+      "exam_date": "16.01.2011",
+      "shift": "1st Sitting",
+      "question_type": "Tabulation based puzzle",
+      "difficulty": "Basic",
+      "source_page": 26
+    },
+    {
+      "id": 12,
+      "set_number": 2,
+      "question_en": "From the same Goa travel puzzle (P-Hyderabad-Bus, Q-Kolkata-Aeroplane, R-Mangalore-Car, S-Chennai-Boat, T-Delhi-Train): Who travelled to Delhi?",
+      "question_hi": "उसी गोवा यात्रा पहेली के आधार पर: दिल्ली की यात्रा किसने की?",
+      "options": {
+        "A": {
+          "en": "T",
+          "hi": "T"
+        },
+        "B": {
+          "en": "R",
+          "hi": "R"
+        },
+        "C": {
+          "en": "S",
+          "hi": "S"
+        },
+        "D": {
+          "en": "P",
+          "hi": "P"
+        }
+      },
+      "correct_option": "A",
+      "explanation_en": "From the solved table, T travelled to Delhi by train.",
+      "explanation_hi": "तालिका के अनुसार T ने ट्रेन से दिल्ली की यात्रा की।",
+      "exam_name": "SBI & SBI Associates Clerk Exam",
+      "exam_year": "2011",
+      "exam_date": "16.01.2011",
+      "shift": "1st Sitting",
+      "question_type": "Tabulation based puzzle",
+      "difficulty": "Basic",
+      "source_page": 27
+    },
+    {
+      "id": 13,
+      "set_number": 2,
+      "question_en": "From the same Goa travel puzzle: Q : Kolkata in the same way as S : ?",
+      "question_hi": "उसी गोवा यात्रा पहेली के आधार पर: Q : कोलकाता उसी प्रकार जैसे S : ?",
+      "options": {
+        "A": {
+          "en": "Hyderabad",
+          "hi": "हैदराबाद"
+        },
+        "B": {
+          "en": "Chennai",
+          "hi": "चेन्नई"
+        },
+        "C": {
+          "en": "Mangalore",
+          "hi": "मैंगलोर"
+        },
+        "D": {
+          "en": "Delhi",
+          "hi": "दिल्ली"
+        }
+      },
+      "correct_option": "B",
+      "explanation_en": "Q is paired with its destination Kolkata. Similarly, S's destination is Chennai.",
+      "explanation_hi": "Q अपने गंतव्य कोलकाता से संबंधित है, उसी प्रकार S अपने गंतव्य चेन्नई से संबंधित है।",
+      "exam_name": "SBI & SBI Associates Clerk Exam",
+      "exam_year": "2011",
+      "exam_date": "16.01.2011",
+      "shift": "1st Sitting",
+      "question_type": "Tabulation based puzzle",
+      "difficulty": "Basic",
+      "source_page": 27
+    },
+    {
+      "id": 14,
+      "set_number": 2,
+      "question_en": "From the same Goa travel puzzle: Which combination of place and transport is correct?",
+      "question_hi": "उसी गोवा यात्रा पहेली के आधार पर: स्थान और परिवहन का कौन-सा संयोजन सही है?",
+      "options": {
+        "A": {
+          "en": "Kolkata - Bus",
+          "hi": "कोलकाता - बस"
+        },
+        "B": {
+          "en": "Delhi - Aeroplane",
+          "hi": "दिल्ली - विमान"
+        },
+        "C": {
+          "en": "Mangalore - Train",
+          "hi": "मैंगलोर - ट्रेन"
+        },
+        "D": {
+          "en": "Chennai - Boat",
+          "hi": "चेन्नई - नाव"
+        }
+      },
+      "correct_option": "D",
+      "explanation_en": "S travelled to Chennai by boat. The other three pairs do not match the solved arrangement.",
+      "explanation_hi": "S ने नाव से चेन्नई की यात्रा की। बाकी तीनों संयोजन गलत हैं।",
+      "exam_name": "SBI & SBI Associates Clerk Exam",
+      "exam_year": "2011",
+      "exam_date": "16.01.2011",
+      "shift": "1st Sitting",
+      "question_type": "Tabulation based puzzle",
+      "difficulty": "Basic",
+      "source_page": 27
+    },
+    {
+      "id": 15,
+      "set_number": 2,
+      "question_en": "Six friends Hetal, Jayshree, Rohini, Meena, Nidhi and Swati stay in Dadar, Matunga, Mulund, Vikhroli, Thane and Kanjurmarg, and have hobbies singing, dancing, drawing, travelling, cooking and reading. Hetal stays in Vikhroli and her hobby is neither dancing nor reading. The one whose hobby is travelling stays in Mulund. Jayshree's hobby is drawing and she does not stay in Dadar or Matunga. Meena stays in Kanjurmarg and her hobby is cooking. Rohini likes reading, and she and Nidhi do not stay in Matunga. What is Swati's hobby?",
+      "question_hi": "छह सहेलियां हेतल, जयश्री, रोहिणी, मीना, निधि और स्वाति दादर, माटुंगा, मुलुन्ड, विक्रोली, ठाणे और कांजूरमार्ग में रहती हैं और उनके शौक गायन, नृत्य, चित्रकारी, यात्रा करना, खाना पकाना और पढ़ना हैं। हेतल विक्रोली में रहती है और उसका शौक न तो नृत्य और न ही पढ़ना है। यात्रा करने वाली मुलुन्ड में रहती है। जयश्री का शौक चित्रकारी है और वह दादर या माटुंगा में नहीं रहती। मीना कांजूरमार्ग में रहती है और उसका शौक खाना पकाना है। रोहिणी को पढ़ना पसंद है तथा वह और निधि माटुंगा में नहीं रहतीं। स्वाति का शौक क्या है?",
+      "options": {
+        "A": {
+          "en": "Singing",
+          "hi": "गायन"
+        },
+        "B": {
+          "en": "Dancing",
+          "hi": "नृत्य"
+        },
+        "C": {
+          "en": "Reading",
+          "hi": "पढ़ना"
+        },
+        "D": {
+          "en": "Travelling",
+          "hi": "यात्रा करना"
+        }
+      },
+      "correct_option": "B",
+      "explanation_en": "Step 1: Meena=Kanjurmarg/Cooking. Step 2: Neither Rohini nor Nidhi stays in Matunga, and Jayshree doesn't either -> so Swati=Matunga. Step 3: Travelling=Mulund -> Nidhi=Mulund/Travelling. Step 4: Jayshree doesn't stay in Dadar -> Jayshree=Thane/Drawing, Rohini=Dadar/Reading. Step 5: Hetal doesn't like dancing -> Hetal=Vikhroli/Singing, leaving Swati=Matunga/Dancing.",
+      "explanation_hi": "चरण 1: मीना=कांजूरमार्ग/खाना पकाना। चरण 2: रोहिणी, निधि और जयश्री माटुंगा में नहीं रहतीं -> इसलिए स्वाति=माटुंगा। चरण 3: निधि=मुलुन्ड/यात्रा करना। चरण 4: जयश्री=ठाणे/चित्रकारी, रोहिणी=दादर/पढ़ना। चरण 5: हेतल=विक्रोली/गायन, अतः स्वाति=माटुंगा/नृत्य।",
+      "exam_name": "IBPS Bank Clerk Online CWE-IV",
+      "exam_year": "2014",
+      "exam_date": "07.12.2014",
+      "shift": "Not mentioned",
+      "question_type": "Tabulation based puzzle",
+      "difficulty": "Basic",
+      "source_page": 23
+    },
+    {
+      "id": 16,
+      "set_number": 2,
+      "question_en": "From the same 6-friend hobby puzzle: Whose hobby is singing?",
+      "question_hi": "उसी 6-सहेलियां शौक पहेली के आधार पर: किसका शौक गायन है?",
+      "options": {
+        "A": {
+          "en": "Nidhi",
+          "hi": "निधि"
+        },
+        "B": {
+          "en": "Rohini",
+          "hi": "रोहिणी"
+        },
+        "C": {
+          "en": "Swati",
+          "hi": "स्वाति"
+        },
+        "D": {
+          "en": "Hetal",
+          "hi": "हेतल"
+        }
+      },
+      "correct_option": "D",
+      "explanation_en": "Hetal stays in Vikhroli and her hobby is singing.",
+      "explanation_hi": "हेतल विक्रोली में रहती है और उसका शौक गायन है।",
+      "exam_name": "IBPS Bank Clerk Online CWE-IV",
+      "exam_year": "2014",
+      "exam_date": "07.12.2014",
+      "shift": "Not mentioned",
+      "question_type": "Tabulation based puzzle",
+      "difficulty": "Basic",
+      "source_page": 24
+    },
+    {
+      "id": 17,
+      "set_number": 2,
+      "question_en": "From the same 6-friend hobby puzzle: Whose hobby is travelling?",
+      "question_hi": "उसी 6-सहेलियां शौक पहेली के आधार पर: यात्रा करना किसका शौक है?",
+      "options": {
+        "A": {
+          "en": "Hetal",
+          "hi": "हेतल"
+        },
+        "B": {
+          "en": "Swati",
+          "hi": "स्वाति"
+        },
+        "C": {
+          "en": "Nidhi",
+          "hi": "निधि"
+        },
+        "D": {
+          "en": "Rohini",
+          "hi": "रोहिणी"
+        }
+      },
+      "correct_option": "C",
+      "explanation_en": "Nidhi stays in Mulund and her hobby is travelling.",
+      "explanation_hi": "निधि मुलुन्ड में रहती है और उसका शौक यात्रा करना है।",
+      "exam_name": "IBPS Bank Clerk Online CWE-IV",
+      "exam_year": "2014",
+      "exam_date": "07.12.2014",
+      "shift": "Not mentioned",
+      "question_type": "Tabulation based puzzle",
+      "difficulty": "Basic",
+      "source_page": 24
+    },
+    {
+      "id": 18,
+      "set_number": 2,
+      "question_en": "Eight people A, B, C, D, E, F, G and H live on eight floors (bottom = 1, top = 8). F lives on an odd-numbered floor above the fourth floor. Only three people live between F and H. The number of people above H equals the number below A. Three people live between A and C. G lives on an odd-numbered floor immediately above B. Only two people live between G and D. More than one person lives between D and E. How many people live between A and H?",
+      "question_hi": "आठ व्यक्ति A, B, C, D, E, F, G और H आठ अलग-अलग मंजिलों पर रहते हैं (निचली = 1, ऊपरी = 8)। F चौथी मंजिल के ऊपर विषम मंजिल पर रहता है। F और H के बीच केवल तीन व्यक्ति हैं। H के ऊपर रहने वालों की संख्या A के नीचे के बराबर है। A और C के बीच तीन व्यक्ति हैं। G, B के ठीक ऊपर विषम मंजिल पर रहता है। G और D के बीच केवल दो व्यक्ति हैं। D और E के बीच एक से अधिक व्यक्ति हैं। A और H के बीच कितने व्यक्ति रहते हैं?",
+      "options": {
+        "A": {
+          "en": "Four",
+          "hi": "चार"
+        },
+        "B": {
+          "en": "One",
+          "hi": "एक"
+        },
+        "C": {
+          "en": "None",
+          "hi": "कोई नहीं"
+        },
+        "D": {
+          "en": "Two",
+          "hi": "दो"
+        }
+      },
+      "correct_option": "D",
+      "explanation_en": "Step 1: F is on floor 5 or 7. If F=7, H=3 (5 people above H -> 5 below A -> A=6). Step 2: 3 people between A(6) and C -> C=2. Step 3: G immediately above B with G odd -> G=5, B=4. Step 4: 2 people between G(5) and D -> D=8. Step 5: Remaining E=1 (more than 1 between D and E). Final order (8 to 1): D, F, A, G, B, H, C, E. Between A(6) and H(3) live G and B (2 people).",
+      "explanation_hi": "चरण 1: F=7 पर H=3, A=6। चरण 2: A(6) और C के बीच 3 लोग -> C=2। चरण 3: G विषम और B के ठीक ऊपर -> G=5, B=4। चरण 4: G(5) और D के बीच 2 लोग -> D=8। चरण 5: बचा E=1। क्रम (8 से 1): D, F, A, G, B, H, C, E। A(6) और H(3) के बीच दो व्यक्ति (G और B) हैं।",
+      "exam_name": "IBPS Clerk Pre",
+      "exam_year": "2020",
+      "exam_date": "Not mentioned",
+      "shift": "Not mentioned",
+      "question_type": "Floor based puzzle",
+      "difficulty": "Basic",
+      "source_page": 36
+    },
+    {
+      "id": 19,
+      "set_number": 2,
+      "question_en": "From the same 8-floor puzzle (8:D, 7:F, 6:A, 5:G, 4:B, 3:H, 2:C, 1:E): How many people live above B?",
+      "question_hi": "उसी 8-मंजिला पहेली के आधार पर: B के ऊपर कितने व्यक्ति रहते हैं?",
+      "options": {
+        "A": {
+          "en": "Three",
+          "hi": "तीन"
+        },
+        "B": {
+          "en": "One",
+          "hi": "एक"
+        },
+        "C": {
+          "en": "More than three",
+          "hi": "तीन से अधिक"
+        },
+        "D": {
+          "en": "Two",
+          "hi": "दो"
+        }
+      },
+      "correct_option": "C",
+      "explanation_en": "B lives on floor 4. Above B live G(5), A(6), F(7), and D(8) — 4 people (more than three).",
+      "explanation_hi": "B मंजिल 4 पर है। उसके ऊपर G(5), A(6), F(7) और D(8) अर्थात् चार (तीन से अधिक) व्यक्ति रहते हैं।",
+      "exam_name": "IBPS Clerk Pre",
+      "exam_year": "2020",
+      "exam_date": "Not mentioned",
+      "shift": "Not mentioned",
+      "question_type": "Floor based puzzle",
+      "difficulty": "Basic",
+      "source_page": 36
+    },
+    {
+      "id": 20,
+      "set_number": 2,
+      "question_en": "From the same 8-floor puzzle (8:D, 7:F, 6:A, 5:G, 4:B, 3:H, 2:C, 1:E): Who lives exactly between H and E?",
+      "question_hi": "उसी 8-मंजिला पहेली के आधार पर: H और E के ठीक बीच में कौन रहता है?",
+      "options": {
+        "A": {
+          "en": "G",
+          "hi": "G"
+        },
+        "B": {
+          "en": "C",
+          "hi": "C"
+        },
+        "C": {
+          "en": "A",
+          "hi": "A"
+        },
+        "D": {
+          "en": "F",
+          "hi": "F"
+        }
+      },
+      "correct_option": "B",
+      "explanation_en": "H lives on floor 3 and E lives on floor 1. C (floor 2) lives exactly between them.",
+      "explanation_hi": "H मंजिल 3 पर और E मंजिल 1 पर है। इन दोनों के ठीक बीच में C (मंजिल 2) रहता है।",
+      "exam_name": "IBPS Clerk Pre",
+      "exam_year": "2020",
+      "exam_date": "Not mentioned",
+      "shift": "Not mentioned",
+      "question_type": "Floor based puzzle",
+      "difficulty": "Basic",
+      "source_page": 36
+    },
+    {
+      "id": 21,
+      "set_number": 3,
+      "question_en": "Eight people M, N, O, P, Q, R, S and T enrolled in BSc, BCom and BA (min 2, max 3 per course) and like Blue, Black, White, Yellow, Grey, Green, Pink and Silver. O likes Green and is not in BA/BCom. P is in BSc and does not like Silver, Black, or White. T likes Blue and is not in BSc/BA; T's course has 2 more people. M is in BA and does not like Black, Silver, or Blue. N likes Black and is not with P or T. Q likes Grey and is with P. White and Silver are in BCom. One BA student likes Yellow. R likes White and is not with N or P. Who likes White colour?",
+      "question_hi": "आठ व्यक्ति M, N, O, P, Q, R, S और T ने बीएससी, बीकॉम और बीए में नामांकन किया (हर पाठ्यक्रम में न्यूनतम 2, अधिकतम 3) और उन्हें नीला, काला, सफेद, पीला, ग्रे, हरा, गुलाबी और सिल्वर पसंद हैं। O को हरा पसंद है और वह बीए/बीकॉम में नहीं है। P बीएससी में है और उसे सिल्वर, काला, सफेद पसंद नहीं है। T को नीला पसंद है और वह बीएससी/बीए में नहीं है; उसके पाठ्यक्रम में 2 और व्यक्ति हैं। M बीए में है और उसे काला, सिल्वर, नीला पसंद नहीं है। N को काला पसंद है और वह P व T के साथ नहीं है। Q को ग्रे पसंद है और वह P के साथ है। सफेद और सिल्वर वाले बीकॉम में हैं। बीए के एक व्यक्ति को पीला पसंद है। R को सफेद पसंद है और वह N व P के साथ नहीं है। किसे सफेद रंग पसंद है?",
+      "options": {
+        "A": {
+          "en": "R",
+          "hi": "R"
+        },
+        "B": {
+          "en": "T",
+          "hi": "T"
+        },
+        "C": {
+          "en": "O",
+          "hi": "O"
+        },
+        "D": {
+          "en": "P",
+          "hi": "P"
+        }
+      },
+      "correct_option": "A",
+      "explanation_en": "The condition directly states 'R likes White'. Completing the table: BA: M(Yellow), N(Black); BSc: O(Green), P(Pink), Q(Grey); BCom: R(White), S(Silver), T(Blue).",
+      "explanation_hi": "शर्त में सीधे दिया गया है 'R को सफेद रंग पसंद है'। पूरी तालिका: बीए: M(पीला), N(काला); बीएससी: O(हरा), P(गुलाबी), Q(ग्रे); बीकॉम: R(सफेद), S(सिल्वर), T(नीला)।",
+      "exam_name": "IBPS RRB Clerk Mains",
+      "exam_year": "2020",
+      "exam_date": "Not mentioned",
+      "shift": "Not mentioned",
+      "question_type": "Tabulation based puzzle",
+      "difficulty": "Medium",
+      "source_page": 2
+    },
+    {
+      "id": 22,
+      "set_number": 3,
+      "question_en": "From the same 8-people course & colour puzzle: Who enrolled in BA?",
+      "question_hi": "उसी 8-व्यक्ति पाठ्यक्रम एवं रंग पहेली के आधार पर: बीए (BA) में कौन नामांकित हैं?",
+      "options": {
+        "A": {
+          "en": "S and M",
+          "hi": "S और M"
+        },
+        "B": {
+          "en": "M, N and Q",
+          "hi": "M, N और Q"
+        },
+        "C": {
+          "en": "M and N",
+          "hi": "M और N"
+        },
+        "D": {
+          "en": "P, T and R",
+          "hi": "P, T और R"
+        }
+      },
+      "correct_option": "C",
+      "explanation_en": "BSc has O, P, Q (3 people). BCom has T, R, S (3 people). The remaining 2 people M and N are enrolled in BA.",
+      "explanation_hi": "बीएससी में O, P, Q (3), बीकॉम में T, R, S (3) और बचे हुए 2 व्यक्ति M व N बीए में नामांकित हैं।",
+      "exam_name": "IBPS RRB Clerk Mains",
+      "exam_year": "2020",
+      "exam_date": "Not mentioned",
+      "shift": "Not mentioned",
+      "question_type": "Tabulation based puzzle",
+      "difficulty": "Medium",
+      "source_page": 2
+    },
+    {
+      "id": 23,
+      "set_number": 3,
+      "question_en": "From the same 8-people course & colour puzzle: M likes which colour?",
+      "question_hi": "उसी 8-व्यक्ति पाठ्यक्रम एवं रंग पहेली के आधार पर: M को कौन-सा रंग पसंद है?",
+      "options": {
+        "A": {
+          "en": "Grey",
+          "hi": "ग्रे"
+        },
+        "B": {
+          "en": "Green",
+          "hi": "हरा"
+        },
+        "C": {
+          "en": "Black",
+          "hi": "काला"
+        },
+        "D": {
+          "en": "Yellow",
+          "hi": "पीला"
+        }
+      },
+      "correct_option": "D",
+      "explanation_en": "BA contains M and N. N likes Black, and one of the people in BA likes Yellow, so M likes Yellow.",
+      "explanation_hi": "बीए में M और N हैं। N को काला पसंद है और बीए के एक व्यक्ति को पीला पसंद है, इसलिए M को पीला रंग पसंद है।",
+      "exam_name": "IBPS RRB Clerk Mains",
+      "exam_year": "2020",
+      "exam_date": "Not mentioned",
+      "shift": "Not mentioned",
+      "question_type": "Tabulation based puzzle",
+      "difficulty": "Medium",
+      "source_page": 2
+    },
+    {
+      "id": 24,
+      "set_number": 3,
+      "question_en": "From the same 8-people course & colour puzzle: Which pair is correct?",
+      "question_hi": "उसी 8-व्यक्ति पाठ्यक्रम एवं रंग पहेली के आधार पर: निम्न में से कौन-सा युग्म सही है?",
+      "options": {
+        "A": {
+          "en": "M-Yellow-BCom",
+          "hi": "M-पीला-बीकॉम"
+        },
+        "B": {
+          "en": "P-Pink-BCom",
+          "hi": "P-गुलाबी-बीकॉम"
+        },
+        "C": {
+          "en": "O-Green-BA",
+          "hi": "O-हरा-बीए"
+        },
+        "D": {
+          "en": "Q-Grey-BSc",
+          "hi": "Q-ग्रे-बीएससी"
+        }
+      },
+      "correct_option": "D",
+      "explanation_en": "Q likes Grey and enrolled with P in BSc, so Q-Grey-BSc is the only correct pair.",
+      "explanation_hi": "Q को ग्रे रंग पसंद है और वह P के साथ बीएससी में नामांकित है। अतः 'Q-ग्रे-बीएससी' सही है।",
+      "exam_name": "IBPS RRB Clerk Mains",
+      "exam_year": "2020",
+      "exam_date": "Not mentioned",
+      "shift": "Not mentioned",
+      "question_type": "Tabulation based puzzle",
+      "difficulty": "Medium",
+      "source_page": 2
+    },
+    {
+      "id": 25,
+      "set_number": 3,
+      "question_en": "Nine persons A to I hold positions CL (junior-most), AM, MG, DGM, GM, CGM, HOD, ED, CEO (senior-most). I is senior to HOD. Two ranks are between I and F. Three ranks are between F and G (G is not senior-most). Persons senior to G equal persons junior to H. D is just junior to H. C is just senior to E. More than two persons are junior to E. B is not least junior. How many persons are senior to C?",
+      "question_hi": "नौ व्यक्ति A से I तक CL (सबसे जूनियर), AM, MG, DGM, GM, CGM, HOD, ED, CEO (सबसे सीनियर) पदों पर हैं। I, HOD से सीनियर है। I और F के बीच दो पद हैं। F और G (सबसे सीनियर नहीं) के बीच तीन पद हैं। G से सीनियर व्यक्ति = H से जूनियर व्यक्ति। D, H से ठीक जूनियर है। C, E से ठीक सीनियर है। E से दो से अधिक व्यक्ति जूनियर हैं। B सबसे जूनियर नहीं है। C से कितने व्यक्ति सीनियर हैं?",
+      "options": {
+        "A": {
+          "en": "One",
+          "hi": "एक"
+        },
+        "B": {
+          "en": "Three",
+          "hi": "तीन"
+        },
+        "C": {
+          "en": "None",
+          "hi": "कोई नहीं"
+        },
+        "D": {
+          "en": "Four",
+          "hi": "चार"
+        }
+      },
+      "correct_option": "D",
+      "explanation_en": "Senior-most to junior-most: CEO(I), ED(H), HOD(D), CGM(F), GM(C), DGM(E), MG(B), AM(G), CL(A). Check: I>HOD, 2 between I&F (H,D), 3 between F&G (C,E,B), senior to G(7)=junior to H(7), D just below H, C just above E, 3 junior to E (>2), B not CL. Thus 4 persons (I, H, D, F) are senior to C.",
+      "explanation_hi": "सीनियर से जूनियर क्रम: CEO(I), ED(H), HOD(D), CGM(F), GM(C), DGM(E), MG(B), AM(G), CL(A)। अतः C से चार व्यक्ति (I, H, D, F) सीनियर हैं।",
+      "exam_name": "IBPS PO Pre",
+      "exam_year": "2020",
+      "exam_date": "Not mentioned",
+      "shift": "Not mentioned",
+      "question_type": "Tabulation based puzzle",
+      "difficulty": "Medium",
+      "source_page": 3
+    },
+    {
+      "id": 26,
+      "set_number": 3,
+      "question_en": "From the same 9-person designation puzzle: Who is the DGM?",
+      "question_hi": "उसी 9-व्यक्ति पद पहेली के आधार पर: निम्नलिखित में से कौन DGM है?",
+      "options": {
+        "A": {
+          "en": "F",
+          "hi": "F"
+        },
+        "B": {
+          "en": "E",
+          "hi": "E"
+        },
+        "C": {
+          "en": "C",
+          "hi": "C"
+        },
+        "D": {
+          "en": "A",
+          "hi": "A"
+        }
+      },
+      "correct_option": "B",
+      "explanation_en": "From the solved hierarchy (I-CEO, H-ED, D-HOD, F-CGM, C-GM, E-DGM, B-MG, G-AM, A-CL), E is the DGM.",
+      "explanation_hi": "हल की गई तालिका के अनुसार E, DGM के पद पर है।",
+      "exam_name": "IBPS PO Pre",
+      "exam_year": "2020",
+      "exam_date": "Not mentioned",
+      "shift": "Not mentioned",
+      "question_type": "Tabulation based puzzle",
+      "difficulty": "Medium",
+      "source_page": 3
+    },
+    {
+      "id": 27,
+      "set_number": 3,
+      "question_en": "From the same 9-person designation puzzle: How many ranks are there between D and C?",
+      "question_hi": "उसी 9-व्यक्ति पद पहेली के आधार पर: D और C के बीच कितने पद हैं?",
+      "options": {
+        "A": {
+          "en": "Three",
+          "hi": "तीन"
+        },
+        "B": {
+          "en": "Five",
+          "hi": "पाँच"
+        },
+        "C": {
+          "en": "Four",
+          "hi": "चार"
+        },
+        "D": {
+          "en": "One",
+          "hi": "एक"
+        }
+      },
+      "correct_option": "D",
+      "explanation_en": "D is HOD and C is GM. Only F (CGM) sits between them, so there is 1 rank.",
+      "explanation_hi": "D (HOD) और C (GM) के बीच केवल एक पद F (CGM) है।",
+      "exam_name": "IBPS PO Pre",
+      "exam_year": "2020",
+      "exam_date": "Not mentioned",
+      "shift": "Not mentioned",
+      "question_type": "Tabulation based puzzle",
+      "difficulty": "Medium",
+      "source_page": 3
+    },
+    {
+      "id": 28,
+      "set_number": 3,
+      "question_en": "Six people live on six floors (ground = 1, top = 6), each liking a different colour. The one liking Pink lives on an even floor. Three people live between R and Pink. Two people live between Red and R (R does not like Blue). One person lives between Red and Y (Y is not adjacent to R). Two people live between Y and H (H does not like Blue or Brown). E lives immediately below P (P does not like Green). Three people live between K and Black. Who likes Brown?",
+      "question_hi": "छह व्यक्ति छह मंजिलों पर रहते हैं (भूतल = 1, शीर्ष = 6) और उन्हें अलग-अलग रंग पसंद हैं। गुलाबी पसंद करने वाला सम मंजिल पर है। R और गुलाबी के बीच तीन लोग हैं। लाल और R (नीला पसंद नहीं) के बीच दो लोग हैं। लाल और Y (R के पास नहीं) के बीच एक व्यक्ति है। Y और H (नीला और भूरा पसंद नहीं) के बीच दो लोग हैं। E, P (हरा पसंद नहीं) के ठीक नीचे है। K और काला के बीच तीन लोग हैं। भूरा रंग किसे पसंद है?",
+      "options": {
+        "A": {
+          "en": "P",
+          "hi": "P"
+        },
+        "B": {
+          "en": "K",
+          "hi": "K"
+        },
+        "C": {
+          "en": "R",
+          "hi": "R"
+        },
+        "D": {
+          "en": "E",
+          "hi": "E"
+        }
+      },
+      "correct_option": "C",
+      "explanation_en": "Final arrangement (6 to 1): 6-R(Brown), 5-K(Blue), 4-H(Green), 3-P(Red), 2-E(Pink), 1-Y(Black). Thus, R likes Brown.",
+      "explanation_hi": "अंतिम व्यवस्था (6 से 1): 6-R(भूरा), 5-K(नीला), 4-H(हरा), 3-P(लाल), 2-E(गुलाबी), 1-Y(काला)। अतः R को भूरा रंग पसंद है।",
+      "exam_name": "IBPS RRB Clerk Mains",
+      "exam_year": "2020",
+      "exam_date": "Not mentioned",
+      "shift": "Not mentioned",
+      "question_type": "Floor based puzzle",
+      "difficulty": "Medium",
+      "source_page": 37
+    },
+    {
+      "id": 29,
+      "set_number": 3,
+      "question_en": "From the same 6-floor colour puzzle: H likes which colour?",
+      "question_hi": "उसी 6-मंजिला रंग पहेली के आधार पर: H को कौन-सा रंग पसंद है?",
+      "options": {
+        "A": {
+          "en": "Blue",
+          "hi": "नीला"
+        },
+        "B": {
+          "en": "Green",
+          "hi": "हरा"
+        },
+        "C": {
+          "en": "Red",
+          "hi": "लाल"
+        },
+        "D": {
+          "en": "Pink",
+          "hi": "गुलाबी"
+        }
+      },
+      "correct_option": "B",
+      "explanation_en": "From the table (6-R Brown, 5-K Blue, 4-H Green, 3-P Red, 2-E Pink, 1-Y Black), H likes Green.",
+      "explanation_hi": "व्यवस्था के अनुसार H मंजिल 4 पर रहता है और उसे हरा रंग पसंद है।",
+      "exam_name": "IBPS RRB Clerk Mains",
+      "exam_year": "2020",
+      "exam_date": "Not mentioned",
+      "shift": "Not mentioned",
+      "question_type": "Floor based puzzle",
+      "difficulty": "Medium",
+      "source_page": 37
+    },
+    {
+      "id": 30,
+      "set_number": 3,
+      "question_en": "From the same 6-floor colour puzzle: How many people live between H and the one who likes Brown?",
+      "question_hi": "उसी 6-मंजिला रंग पहेली के आधार पर: H और भूरा रंग पसंद करने वाले के बीच कितने व्यक्ति रहते हैं?",
+      "options": {
+        "A": {
+          "en": "Three",
+          "hi": "तीन"
+        },
+        "B": {
+          "en": "One",
+          "hi": "एक"
+        },
+        "C": {
+          "en": "None",
+          "hi": "कोई नहीं"
+        },
+        "D": {
+          "en": "Two",
+          "hi": "दो"
+        }
+      },
+      "correct_option": "B",
+      "explanation_en": "R (Brown) is on floor 6 and H is on floor 4. Only K (floor 5) lives between them, so 1 person.",
+      "explanation_hi": "R (भूरा) मंजिल 6 पर और H मंजिल 4 पर है। उनके बीच केवल K (मंजिल 5) अर्थात् 1 व्यक्ति रहता है।",
+      "exam_name": "IBPS RRB Clerk Mains",
+      "exam_year": "2020",
+      "exam_date": "Not mentioned",
+      "shift": "Not mentioned",
+      "question_type": "Floor based puzzle",
+      "difficulty": "Medium",
+      "source_page": 37
+    },
+    {
+      "id": 31,
+      "set_number": 4,
+      "question_en": "Six employees J, K, L, M, N and P hold posts Clerk (junior-most), PO, AM, MG, DGM, GM (senior-most) and belong to Gwalior, Mangalore, Cuttack, Kochi, Shimla and Thrissur. Only two persons are junior to M (Kochi). N is senior to M but junior to Cuttack. J is immediate senior to Thrissur. Gwalior is immediate junior to L. J is not from Cuttack. Junior-most is from Shimla. K is not from Mangalore. Who is the DGM?",
+      "question_hi": "छह कर्मचारी J, K, L, M, N और P अलग-अलग पदों क्लर्क (कनिष्ठतम), पीओ, एएम, एमजी, डीजीएम, जीएम (वरिष्ठतम) पर हैं और ग्वालियर, मैंगलोर, कटक, कोच्चि, शिमला व तृश्शूर से हैं। M (कोच्चि) से केवल दो व्यक्ति कनिष्ठ हैं। N, M से वरिष्ठ लेकिन कटक वाले से कनिष्ठ है। J, तृश्शूर वाले से ठीक वरिष्ठ है। ग्वालियर वाला L से ठीक कनिष्ठ है। J कटक से नहीं है। कनिष्ठतम शिमला से है। K मैंगलोर से नहीं है। डीजीएम कौन है?",
+      "options": {
+        "A": {
+          "en": "J",
+          "hi": "J"
+        },
+        "B": {
+          "en": "K",
+          "hi": "K"
+        },
+        "C": {
+          "en": "L",
+          "hi": "L"
+        },
+        "D": {
+          "en": "M",
+          "hi": "M"
+        }
+      },
+      "correct_option": "A",
+      "explanation_en": "From senior-most to junior-most: GM-L(Cuttack), DGM-J(Gwalior), MG-N(Thrissur), AM-M(Kochi), PO-P(Mangalore), Clerk-K(Shimla). Thus J is DGM.",
+      "explanation_hi": "वरिष्ठ से कनिष्ठ क्रम: GM-L(कटक), DGM-J(ग्वालियर), MG-N(तृश्शूर), AM-M(कोच्चि), PO-P(मैंगलोर), Clerk-K(शिमला)। अतः J डीजीएम है।",
+      "exam_name": "IBPS RRB Clerk Mains",
+      "exam_year": "2018",
+      "exam_date": "Not mentioned",
+      "shift": "Not mentioned",
+      "question_type": "Tabulation based puzzle",
+      "difficulty": "Medium",
+      "source_page": 5
+    },
+    {
+      "id": 32,
+      "set_number": 4,
+      "question_en": "From the same 6-employee post & city puzzle: GM of the company belongs to which city?",
+      "question_hi": "उसी 6-कर्मचारी पद एवं शहर पहेली के आधार पर: कंपनी का जीएम किस शहर से संबंधित है?",
+      "options": {
+        "A": {
+          "en": "Mangalore",
+          "hi": "मैंगलोर"
+        },
+        "B": {
+          "en": "Gwalior",
+          "hi": "ग्वालियर"
+        },
+        "C": {
+          "en": "Thrissur",
+          "hi": "तृश्शूर"
+        },
+        "D": {
+          "en": "Cuttack",
+          "hi": "कटक"
+        }
+      },
+      "correct_option": "D",
+      "explanation_en": "L is the GM and belongs to Cuttack.",
+      "explanation_hi": "कंपनी का जीएम (L) कटक शहर से संबंधित है।",
+      "exam_name": "IBPS RRB Clerk Mains",
+      "exam_year": "2018",
+      "exam_date": "Not mentioned",
+      "shift": "Not mentioned",
+      "question_type": "Tabulation based puzzle",
+      "difficulty": "Medium",
+      "source_page": 5
+    },
+    {
+      "id": 33,
+      "set_number": 4,
+      "question_en": "From the same 6-employee post & city puzzle: How many persons are senior to the one who belongs to Mangalore?",
+      "question_hi": "उसी 6-कर्मचारी पद एवं शहर पहेली के आधार पर: मैंगलोर से संबंधित व्यक्ति से कितने व्यक्ति वरिष्ठ हैं?",
+      "options": {
+        "A": {
+          "en": "One",
+          "hi": "एक"
+        },
+        "B": {
+          "en": "Two",
+          "hi": "दो"
+        },
+        "C": {
+          "en": "Three",
+          "hi": "तीन"
+        },
+        "D": {
+          "en": "Four",
+          "hi": "चार"
+        }
+      },
+      "correct_option": "D",
+      "explanation_en": "P (PO) is from Mangalore. Above him are M, N, J, and L — four persons.",
+      "explanation_hi": "मैंगलोर से संबंधित व्यक्ति P (PO) है। उससे ऊपर M, N, J और L अर्थात् चार व्यक्ति वरिष्ठ हैं।",
+      "exam_name": "IBPS RRB Clerk Mains",
+      "exam_year": "2018",
+      "exam_date": "Not mentioned",
+      "shift": "Not mentioned",
+      "question_type": "Tabulation based puzzle",
+      "difficulty": "Medium",
+      "source_page": 5
+    },
+    {
+      "id": 34,
+      "set_number": 4,
+      "question_en": "From the same 6-employee post & city puzzle: P belongs to which city?",
+      "question_hi": "उसी 6-कर्मचारी पद एवं शहर पहेली के आधार पर: P किस शहर से संबंधित है?",
+      "options": {
+        "A": {
+          "en": "Mangalore",
+          "hi": "मैंगलोर"
+        },
+        "B": {
+          "en": "Gwalior",
+          "hi": "ग्वालियर"
+        },
+        "C": {
+          "en": "Thrissur",
+          "hi": "तृश्शूर"
+        },
+        "D": {
+          "en": "Cuttack",
+          "hi": "कटक"
+        }
+      },
+      "correct_option": "A",
+      "explanation_en": "Since K is not from Mangalore and all other cities are taken, P belongs to Mangalore.",
+      "explanation_hi": "K मैंगलोर से नहीं है और बाकी शहर तय हैं, इसलिए P मैंगलोर से संबंधित है।",
+      "exam_name": "IBPS RRB Clerk Mains",
+      "exam_year": "2018",
+      "exam_date": "Not mentioned",
+      "shift": "Not mentioned",
+      "question_type": "Tabulation based puzzle",
+      "difficulty": "Medium",
+      "source_page": 5
+    },
+    {
+      "id": 35,
+      "set_number": 4,
+      "question_en": "Seven people Meena, Maya, Monika, Monalisha, Mamta, Meenakshi and Madhuri have weekly offs from Sunday to Saturday and like Indian, Italian, Mexican, Chinese, Spanish, Continental and Thai cuisines. Maya likes Thai (Thursday). Monalisha likes Italian and is not off on Sunday. Mamta is off on Saturday and Madhuri on Tuesday. Meenakshi likes Continental; Monday off likes Mexican. Monika does not like Spanish and is off on Wednesday. The one who likes Indian is not off on Tuesday or Wednesday. What cuisine does Madhuri like?",
+      "question_hi": "सात व्यक्ति मीना, माया, मोनिका, मोनालिसा, ममता, मीनाक्षी और माधुरी का साप्ताहिक अवकाश रविवार से शनिवार तक अलग-अलग दिन है और उन्हें इंडियन, इटेलियन, मेक्सिकन, चाइनीज, स्पेनिश, कॉन्टिनेंटल व थाई पसंद है। माया को थाई (गुरुवार) पसंद है। मोनालिसा को इटेलियन पसंद है और रविवार को अवकाश नहीं है। ममता का शनिवार और माधुरी का मंगलवार को अवकाश है। मीनाक्षी को कॉन्टिनेंटल पसंद है; सोमवार को अवकाश वाला मेक्सिकन पसंद करता है। मोनिका को स्पेनिश पसंद नहीं और बुधवार को अवकाश है। इंडियन पसंद करने वाले का मंगलवार या बुधवार को अवकाश नहीं है। माधुरी को कौन-सा व्यंजन पसंद है?",
+      "options": {
+        "A": {
+          "en": "Continental",
+          "hi": "कॉन्टिनेंटल"
+        },
+        "B": {
+          "en": "Indian",
+          "hi": "इंडियन"
+        },
+        "C": {
+          "en": "Italian",
+          "hi": "इटेलियन"
+        },
+        "D": {
+          "en": "Spanish",
+          "hi": "स्पेनिश"
+        }
+      },
+      "correct_option": "D",
+      "explanation_en": "Schedule: Mon-Meena(Mexican), Tue-Madhuri(Spanish), Wed-Monika(Chinese), Thu-Maya(Thai), Fri-Monalisha(Italian), Sat-Mamta(Indian), Sun-Meenakshi(Continental). So Madhuri likes Spanish.",
+      "explanation_hi": "तालिका: सोम-मीना(मेक्सिकन), मंगल-माधुरी(स्पेनिश), बुध-मोनिका(चाइनीज), गुरु-माया(थाई), शुक्र-मोनालिसा(इटेलियन), शनि-ममता(इंडियन), रवि-मीनाक्षी(कॉन्टिनेंटल)। अतः माधुरी को स्पेनिश फूड पसंद है।",
+      "exam_name": "RBI Assistant Mains",
+      "exam_year": "2017",
+      "exam_date": "Not mentioned",
+      "shift": "Not mentioned",
+      "question_type": "Tabulation based puzzle",
+      "difficulty": "Medium",
+      "source_page": 10
+    },
+    {
+      "id": 36,
+      "set_number": 4,
+      "question_en": "From the same weekly-off & cuisine puzzle: On which day does Meena have her weekly off?",
+      "question_hi": "उसी साप्ताहिक अवकाश एवं व्यंजन पहेली के आधार पर: मीना का साप्ताहिक अवकाश किस दिन होता है?",
+      "options": {
+        "A": {
+          "en": "Tuesday",
+          "hi": "मंगलवार"
+        },
+        "B": {
+          "en": "Friday",
+          "hi": "शुक्रवार"
+        },
+        "C": {
+          "en": "Monday",
+          "hi": "सोमवार"
+        },
+        "D": {
+          "en": "Sunday",
+          "hi": "रविवार"
+        }
+      },
+      "correct_option": "C",
+      "explanation_en": "Meena likes Mexican cuisine and has her weekly off on Monday.",
+      "explanation_hi": "मीना को मेक्सिकन फूड पसंद है और उसका अवकाश सोमवार को होता है।",
+      "exam_name": "RBI Assistant Mains",
+      "exam_year": "2017",
+      "exam_date": "Not mentioned",
+      "shift": "Not mentioned",
+      "question_type": "Tabulation based puzzle",
+      "difficulty": "Medium",
+      "source_page": 10
+    },
+    {
+      "id": 37,
+      "set_number": 4,
+      "question_en": "From the same weekly-off & cuisine puzzle: Who likes Chinese cuisine?",
+      "question_hi": "उसी साप्ताहिक अवकाश एवं व्यंजन पहेली के आधार पर: चाइनीज व्यंजन किसे पसंद है?",
+      "options": {
+        "A": {
+          "en": "Monika",
+          "hi": "मोनिका"
+        },
+        "B": {
+          "en": "Monalisha",
+          "hi": "मोनालिसा"
+        },
+        "C": {
+          "en": "Madhuri",
+          "hi": "माधुरी"
+        },
+        "D": {
+          "en": "Meena",
+          "hi": "मीना"
+        }
+      },
+      "correct_option": "A",
+      "explanation_en": "Monika (Wednesday off) does not like Spanish or Indian, so she likes Chinese cuisine.",
+      "explanation_hi": "मोनिका (बुधवार अवकाश) को स्पेनिश या इंडियन पसंद नहीं, इसलिए उसे चाइनीज व्यंजन पसंद है।",
+      "exam_name": "RBI Assistant Mains",
+      "exam_year": "2017",
+      "exam_date": "Not mentioned",
+      "shift": "Not mentioned",
+      "question_type": "Tabulation based puzzle",
+      "difficulty": "Medium",
+      "source_page": 10
+    },
+    {
+      "id": 38,
+      "set_number": 4,
+      "question_en": "Ten persons A to J live in a 5-storey building (ground = 1, top = 5), each floor having Flat-1 (west) and Flat-2 (east). B lives on floor 2 and E lives to the west of B. Two floors gap between B and G. I lives to the east of H. G does not live in the same flat number as H. Two floors gap between D and F. A lives to the west of D but not on ground floor. J lives above C in the same flat number. Who lives in Flat-1 of Floor-3?",
+      "question_hi": "दस व्यक्ति A से J तक एक 5 मंजिला इमारत (भूतल = 1, ऊपरी = 5) में रहते हैं। प्रत्येक मंजिल पर फ्लैट-1 (पश्चिम) और फ्लैट-2 (पूर्व) हैं। B मंजिल 2 पर रहता है और E, B के पश्चिम में है। B और G के बीच 2 मंजिल का अंतर है। I, H के पूर्व में है। G और H समान फ्लैट संख्या में नहीं हैं। D और F के बीच 2 मंजिल का अंतर है। A, D के पश्चिम में है लेकिन भूतल पर नहीं। J, C से ऊपर समान फ्लैट संख्या में है। मंजिल-3 के फ्लैट-1 में कौन रहता है?",
+      "options": {
+        "A": {
+          "en": "E",
+          "hi": "E"
+        },
+        "B": {
+          "en": "C",
+          "hi": "C"
+        },
+        "C": {
+          "en": "H",
+          "hi": "H"
+        },
+        "D": {
+          "en": "F",
+          "hi": "F"
+        }
+      },
+      "correct_option": "C",
+      "explanation_en": "Layout (Flat-1 | Flat-2): Floor 5: J|G, Floor 4: A|D, Floor 3: H|I, Floor 2: E|B, Floor 1: C|F. So H lives in Flat-1 of Floor-3.",
+      "explanation_hi": "व्यवस्था (फ्लैट-1 | फ्लैट-2): मंजिल 5: J|G, मंजिल 4: A|D, मंजिल 3: H|I, मंजिल 2: E|B, मंजिल 1: C|F। अतः मंजिल-3 के फ्लैट-1 में H रहता है।",
+      "exam_name": "SBI PO Prelims",
+      "exam_year": "2018",
+      "exam_date": "Not mentioned",
+      "shift": "Not mentioned",
+      "question_type": "Floor based puzzle",
+      "difficulty": "Medium",
+      "source_page": 41
+    },
+    {
+      "id": 39,
+      "set_number": 4,
+      "question_en": "From the same 5-floor, 2-flat puzzle (5:J|G, 4:A|D, 3:H|I, 2:E|B, 1:C|F): Who lives to the east of C?",
+      "question_hi": "उसी 5-मंजिला, 2-फ्लैट पहेली के आधार पर: C के पूर्व में कौन रहता है?",
+      "options": {
+        "A": {
+          "en": "E",
+          "hi": "E"
+        },
+        "B": {
+          "en": "G",
+          "hi": "G"
+        },
+        "C": {
+          "en": "D",
+          "hi": "D"
+        },
+        "D": {
+          "en": "F",
+          "hi": "F"
+        }
+      },
+      "correct_option": "D",
+      "explanation_en": "On Floor 1, C lives in Flat-1 and F lives in Flat-2 (to the east of C).",
+      "explanation_hi": "मंजिल 1 पर C फ्लैट-1 में और F फ्लैट-2 (C के पूर्व) में रहता है।",
+      "exam_name": "SBI PO Prelims",
+      "exam_year": "2018",
+      "exam_date": "Not mentioned",
+      "shift": "Not mentioned",
+      "question_type": "Floor based puzzle",
+      "difficulty": "Medium",
+      "source_page": 41
+    },
+    {
+      "id": 40,
+      "set_number": 4,
+      "question_en": "From the same 5-floor, 2-flat puzzle (5:J|G, 4:A|D, 3:H|I, 2:E|B, 1:C|F): How many floors gap is there between J and E?",
+      "question_hi": "उसी 5-मंजिला, 2-फ्लैट पहेली के आधार पर: J और E के मध्य कितनी मंजिल का अंतर है?",
+      "options": {
+        "A": {
+          "en": "One",
+          "hi": "एक"
+        },
+        "B": {
+          "en": "Two",
+          "hi": "दो"
+        },
+        "C": {
+          "en": "None",
+          "hi": "कोई नहीं"
+        },
+        "D": {
+          "en": "Three",
+          "hi": "तीन"
+        }
+      },
+      "correct_option": "B",
+      "explanation_en": "J lives on Floor 5 and E lives on Floor 2. Floors 4 and 3 lie between them, so there is a 2-floor gap.",
+      "explanation_hi": "J मंजिल 5 पर और E मंजिल 2 पर रहता है। उनके बीच मंजिल 4 और 3 हैं, अर्थात् 2 मंजिलों का अंतर है।",
+      "exam_name": "SBI PO Prelims",
+      "exam_year": "2018",
+      "exam_date": "Not mentioned",
+      "shift": "Not mentioned",
+      "question_type": "Floor based puzzle",
+      "difficulty": "Medium",
+      "source_page": 41
+    },
+    {
+      "id": 41,
+      "set_number": 5,
+      "question_en": "Five movies Go Goa, Chandni-Chowk to China, London Dreams, Chennai Express and Mumbai Metro play in Golden, Diamond, Platinum, Deluxe and Galaxy halls with ratings 1 to 5 stars at 9am, 12pm, 3pm, 6pm and 9pm. Chandni-Chowk to China is not in Diamond or Galaxy. Go Goa is not at 6pm or 9pm; Chennai Express is at 12 noon. Mumbai Metro is not 1 or 4 star and plays in Diamond. London Dreams and Chennai Express are neither in Golden/Platinum nor 2 or 4 star. 5-star plays at 9pm in Deluxe. 3-star plays in Galaxy. 4-star plays immediately after Mumbai Metro. Movie 'Go Goa' is rated as?",
+      "question_hi": "पाँच फिल्में गो गोवा, चाँदनी चौक टू चाइना, लन्दन ड्रीम्स, चेन्नई एक्सप्रेस और मुंबई मेट्रो पाँच हॉलों गोल्डन, डायमंड, प्लैटिनम, डीलक्स और गैलेक्सी में 1 से 5 स्टार रेटिंग और सुबह 9, दोपहर 12, दोपहर 3, शाम 6 व रात 9 बजे चलती हैं। चाँदनी चौक टू चाइना डायमंड/गैलेक्सी में नहीं है। गो गोवा शाम 6 या रात 9 बजे नहीं है; चेन्नई एक्सप्रेस दोपहर 12 बजे है। मुंबई मेट्रो 1 या 4 स्टार नहीं और डायमंड में है। लन्दन ड्रीम्स और चेन्नई एक्सप्रेस न तो गोल्डन/प्लैटिनम में हैं और न 2/4 स्टार। 5 स्टार वाली रात 9 बजे डीलक्स में, 3 स्टार वाली गैलेक्सी में। 4 स्टार वाली मुंबई मेट्रो के ठीक बाद चलती है। 'गो गोवा' की रेटिंग क्या है?",
+      "options": {
+        "A": {
+          "en": "One star",
+          "hi": "एक स्टार"
+        },
+        "B": {
+          "en": "Two star",
+          "hi": "दो स्टार"
+        },
+        "C": {
+          "en": "Three star",
+          "hi": "तीन स्टार"
+        },
+        "D": {
+          "en": "Four star",
+          "hi": "चार स्टार"
+        }
+      },
+      "correct_option": "A",
+      "explanation_en": "Schedule: 9am-Go Goa (1★, Golden/Platinum), 12pm-Chennai Express (3★, Galaxy), 3pm-Mumbai Metro (2★, Diamond), 6pm-Chandni Chowk to China (4★, Golden/Platinum), 9pm-London Dreams (5★, Deluxe). So Go Goa is rated 1 star.",
+      "explanation_hi": "समय-सारणी: 9am-गो गोवा (1★, गोल्डन/प्लैटिनम), 12pm-चेन्नई एक्सप्रेस (3★, गैलेक्सी), 3pm-मुंबई मेट्रो (2★, डायमंड), 6pm-चाँदनी चौक टू चाइना (4★, गोल्डन/प्लैटिनम), 9pm-लन्दन ड्रीम्स (5★, डीलक्स)। अतः गो गोवा 1 स्टार फिल्म है।",
+      "exam_name": "IBPS RRB Clerk Mains",
+      "exam_year": "2017",
+      "exam_date": "Not mentioned",
+      "shift": "Not mentioned",
+      "question_type": "Tabulation based puzzle",
+      "difficulty": "Advanced",
+      "source_page": 11
+    },
+    {
+      "id": 42,
+      "set_number": 5,
+      "question_en": "From the same 5-movie PVR puzzle: Which of the following statements is true?",
+      "question_hi": "उसी 5-फिल्म पीवीआर पहेली के आधार पर: निम्न में से कौन-सा कथन सत्य है?",
+      "options": {
+        "A": {
+          "en": "Two star rated movie is played in Deluxe hall",
+          "hi": "दो स्टार वाली फिल्म डीलक्स हॉल में दिखाई जाती है"
+        },
+        "B": {
+          "en": "Mumbai Metro is played at 3pm",
+          "hi": "मुंबई मेट्रो दोपहर 3 बजे दिखाई जाती है"
+        },
+        "C": {
+          "en": "Chennai Express is five star rated movie",
+          "hi": "चेन्नई एक्सप्रेस पांच स्टार वाली फिल्म है"
+        },
+        "D": {
+          "en": "Chandni-Chowk to China is played in Platinum hall",
+          "hi": "चाँदनी चौक टू चाइना प्लैटिनम हॉल में दिखाई जाती है"
+        }
+      },
+      "correct_option": "B",
+      "explanation_en": "Mumbai Metro (2-star, Diamond hall) plays at 3pm, immediately before the 4-star movie at 6pm. Platinum/Golden for Chandni-Chowk to China is uncertain.",
+      "explanation_hi": "मुंबई मेट्रो (2 स्टार, डायमंड हॉल) दोपहर 3 बजे दिखाई जाती है (4 स्टार फिल्म के ठीक पहले)। अतः विकल्प B निश्चित रूप से सत्य है।",
+      "exam_name": "IBPS RRB Clerk Mains",
+      "exam_year": "2017",
+      "exam_date": "Not mentioned",
+      "shift": "Not mentioned",
+      "question_type": "Tabulation based puzzle",
+      "difficulty": "Advanced",
+      "source_page": 11
+    },
+    {
+      "id": 43,
+      "set_number": 5,
+      "question_en": "From the same 5-movie PVR puzzle: Which matching is correct?",
+      "question_hi": "उसी 5-फिल्म पीवीआर पहेली के आधार पर: निम्न में से कौन-सा मेल सही है?",
+      "options": {
+        "A": {
+          "en": "London Dreams - four star",
+          "hi": "लन्दन ड्रीम्स - चार स्टार"
+        },
+        "B": {
+          "en": "Go Goa - five star",
+          "hi": "गो गोवा - पांच स्टार"
+        },
+        "C": {
+          "en": "Mumbai Metro - 6pm",
+          "hi": "मुंबई मेट्रो - शाम 6 बजे"
+        },
+        "D": {
+          "en": "Chennai Express - Galaxy hall",
+          "hi": "चेन्नई एक्सप्रेस - गैलेक्सी हॉल"
+        }
+      },
+      "correct_option": "D",
+      "explanation_en": "Chennai Express is the 3-star movie playing in Galaxy hall at 12 noon.",
+      "explanation_hi": "चेन्नई एक्सप्रेस (3 स्टार) दोपहर 12 बजे गैलेक्सी हॉल में दिखाई जाती है।",
+      "exam_name": "IBPS RRB Clerk Mains",
+      "exam_year": "2017",
+      "exam_date": "Not mentioned",
+      "shift": "Not mentioned",
+      "question_type": "Tabulation based puzzle",
+      "difficulty": "Advanced",
+      "source_page": 11
+    },
+    {
+      "id": 44,
+      "set_number": 5,
+      "question_en": "Five friends P, Q, R, S, T participated in a car race covering 27, 29, 31, 33, 35 km with shirt colours black, blue, brown, green, red, called one by one. Q and the 5th driver covered >30 km and neither wore blue. R wore green and drove immediately before the 1st-rank holder. The 4th driver wore red and drove 2 km less than the 2nd driver. T drove 1st and did not get last rank. The one after P wore brown. S did not cover 31 or 35 km. Black did not cover 31 km. Blue did not get 2nd or 4th rank. R's rank equals the driving position of 27 km. S's rank is not lower than red's. P did not drive 2nd. Who is in brown shirt?",
+      "question_hi": "पाँच मित्र P, Q, R, S, T कार रेसिंग में 27, 29, 31, 33, 35 किमी दूरी तय करते हैं और काला, नीला, भूरा, हरा, लाल कमीज पहनते हैं। Q और 5वें क्रम वाले ने >30 किमी चलाया और दोनों नीली कमीज में नहीं। R की कमीज हरी है और वह रैंक 1 के ठीक पहले चलाता है। 4था ड्राइवर लाल कमीज में है और दूसरे ड्राइवर से 2 किमी कम चलाता है। T पहले क्रम पर चलाता है और अंतिम रैंक नहीं पाता। P के ठीक बाद वाला भूरे में है। S ने 31 या 35 किमी नहीं चलाया। काला 31 किमी नहीं। नीला रैंक 2 या 4 नहीं। R की रैंक 27 किमी वाले के क्रम के बराबर है। S की रैंक लाल से नीचे नहीं। P दूसरे क्रम पर नहीं है। भूरे रंग की कमीज में कौन है?",
+      "options": {
+        "A": {
+          "en": "S",
+          "hi": "S"
+        },
+        "B": {
+          "en": "T",
+          "hi": "T"
+        },
+        "C": {
+          "en": "Q",
+          "hi": "Q"
+        },
+        "D": {
+          "en": "P",
+          "hi": "P"
+        }
+      },
+      "correct_option": "A",
+      "explanation_en": "Driving order table (Order | Person | Distance | Shirt | Rank): 1|T|31|Blue|3, 2|R|29|Green|4, 3|Q|35|Black|1, 4|P|27|Red|5, 5|S|33|Brown|2. So S is in brown shirt.",
+      "explanation_hi": "ड्राइविंग क्रम (क्रम | व्यक्ति | दूरी | कमीज | रैंक): 1|T|31|नीला|3, 2|R|29|हरा|4, 3|Q|35|काला|1, 4|P|27|लाल|5, 5|S|33|भूरा|2। अतः S भूरे रंग की कमीज में है।",
+      "exam_name": "IBPS PO Mains",
+      "exam_year": "2016",
+      "exam_date": "Not mentioned",
+      "shift": "Not mentioned",
+      "question_type": "Tabulation based puzzle",
+      "difficulty": "Advanced",
+      "source_page": 15
+    },
+    {
+      "id": 45,
+      "set_number": 5,
+      "question_en": "From the same 5-friend car racing puzzle: Who got the first rank?",
+      "question_hi": "उसी 5-मित्र कार रेसिंग पहेली के आधार पर: पहली रैंक किसे प्राप्त हुई?",
+      "options": {
+        "A": {
+          "en": "Q",
+          "hi": "Q"
+        },
+        "B": {
+          "en": "P",
+          "hi": "P"
+        },
+        "C": {
+          "en": "R",
+          "hi": "R"
+        },
+        "D": {
+          "en": "S",
+          "hi": "S"
+        }
+      },
+      "correct_option": "A",
+      "explanation_en": "R drove 2nd and immediately before rank 1, so the 3rd driver Q got the first rank.",
+      "explanation_hi": "R (दूसरा क्रम) रैंक 1 वाले के ठीक पहले चलाता है, इसलिए तीसरा ड्राइवर Q पहली रैंक प्राप्त करता है।",
+      "exam_name": "IBPS PO Mains",
+      "exam_year": "2016",
+      "exam_date": "Not mentioned",
+      "shift": "Not mentioned",
+      "question_type": "Tabulation based puzzle",
+      "difficulty": "Advanced",
+      "source_page": 15
+    },
+    {
+      "id": 46,
+      "set_number": 5,
+      "question_en": "From the same 5-friend car racing puzzle: Which correctly shows the driving positions of P, Q, R, S, T respectively?",
+      "question_hi": "उसी 5-मित्र कार रेसिंग पहेली के आधार पर: क्रमशः P, Q, R, S, T के ड्राइव करने के सही क्रम को कौन दर्शाता है?",
+      "options": {
+        "A": {
+          "en": "4 3 2 5 1",
+          "hi": "4 3 2 5 1"
+        },
+        "B": {
+          "en": "4 3 2 1 5",
+          "hi": "4 3 2 1 5"
+        },
+        "C": {
+          "en": "3 4 2 5 1",
+          "hi": "3 4 2 5 1"
+        },
+        "D": {
+          "en": "4 2 3 1 5",
+          "hi": "4 2 3 1 5"
+        }
+      },
+      "correct_option": "A",
+      "explanation_en": "Driving positions: P=4, Q=3, R=2, S=5, T=1 -> 4 3 2 5 1.",
+      "explanation_hi": "ड्राइव करने का क्रम: P=4, Q=3, R=2, S=5, T=1 -> 4 3 2 5 1।",
+      "exam_name": "IBPS PO Mains",
+      "exam_year": "2016",
+      "exam_date": "Not mentioned",
+      "shift": "Not mentioned",
+      "question_type": "Tabulation based puzzle",
+      "difficulty": "Advanced",
+      "source_page": 15
+    },
+    {
+      "id": 47,
+      "set_number": 5,
+      "question_en": "Seven persons P, Q, R, S, T, U and V live on eight floors (ground = 1, top = 8), with one vacant floor. V lives on floor 5. P lives below U. Two persons live between V and T. Neither R nor U lives on floor 6. Q does not live on floor 3. S lives immediately below T. R lives above U. Q does not live on an even floor. More than one person lives between U and R. Who lives on floor 8?",
+      "question_hi": "सात व्यक्ति P, Q, R, S, T, U और V एक आठ मंजिला इमारत (भूतल = 1, शीर्ष = 8) पर रहते हैं और एक तल खाली है। V पाँचवें तल पर है। P, U के नीचे है। V और T के बीच दो व्यक्ति हैं। न तो R और न ही U तल 6 पर हैं। Q तल 3 पर नहीं है। S, T के ठीक नीचे है। R, U के ऊपर है। Q सम तल पर नहीं है। U और R के बीच एक से अधिक व्यक्ति हैं। तल संख्या 8 पर कौन रहता है?",
+      "options": {
+        "A": {
+          "en": "R",
+          "hi": "R"
+        },
+        "B": {
+          "en": "P",
+          "hi": "P"
+        },
+        "C": {
+          "en": "S",
+          "hi": "S"
+        },
+        "D": {
+          "en": "T",
+          "hi": "T"
+        }
+      },
+      "correct_option": "A",
+      "explanation_en": "Final arrangement (8 to 1): 8-R, 7-Q, 6-Vacant, 5-V, 4-U, 3-P, 2-T, 1-S. Check: 2 persons between V(5) and T(2) are U(4) and P(3); more than 1 person between R(8) and U(4) are Q(7) and V(5). Thus R lives on floor 8.",
+      "explanation_hi": "अंतिम व्यवस्था (8 से 1): 8-R, 7-Q, 6-खाली तल, 5-V, 4-U, 3-P, 2-T, 1-S। अतः तल संख्या 8 पर R रहता है।",
+      "exam_name": "IBPS RRB Clerk Mains",
+      "exam_year": "2016",
+      "exam_date": "Not mentioned",
+      "shift": "Not mentioned",
+      "question_type": "Floor based puzzle",
+      "difficulty": "Advanced",
+      "source_page": 49
+    },
+    {
+      "id": 48,
+      "set_number": 5,
+      "question_en": "From the same 8-floor vacant puzzle (8:R, 7:Q, 6:Vacant, 5:V, 4:U, 3:P, 2:T, 1:S): Who lives immediately below P?",
+      "question_hi": "उसी खाली तल वाली 8-मंजिला पहेली के आधार पर: P के ठीक नीचे कौन रहता है?",
+      "options": {
+        "A": {
+          "en": "S",
+          "hi": "S"
+        },
+        "B": {
+          "en": "V",
+          "hi": "V"
+        },
+        "C": {
+          "en": "T",
+          "hi": "T"
+        },
+        "D": {
+          "en": "Q",
+          "hi": "Q"
+        }
+      },
+      "correct_option": "C",
+      "explanation_en": "P lives on floor 3 and T lives immediately below him on floor 2.",
+      "explanation_hi": "P तल 3 पर है और उसके ठीक नीचे तल 2 पर T रहता है।",
+      "exam_name": "IBPS RRB Clerk Mains",
+      "exam_year": "2016",
+      "exam_date": "Not mentioned",
+      "shift": "Not mentioned",
+      "question_type": "Floor based puzzle",
+      "difficulty": "Advanced",
+      "source_page": 50
+    },
+    {
+      "id": 49,
+      "set_number": 5,
+      "question_en": "From the same 8-floor vacant puzzle (8:R, 7:Q, 6:Vacant, 5:V, 4:U, 3:P, 2:T, 1:S): Who lives on floor number 7?",
+      "question_hi": "उसी खाली तल वाली 8-मंजिला पहेली के आधार पर: तल संख्या 7 पर कौन रहता है?",
+      "options": {
+        "A": {
+          "en": "S",
+          "hi": "S"
+        },
+        "B": {
+          "en": "The floor is vacant",
+          "hi": "तल खाली है"
+        },
+        "C": {
+          "en": "The person immediately above vacant floor",
+          "hi": "वह व्यक्ति जो खाली तल के ठीक ऊपर रहता है"
+        },
+        "D": {
+          "en": "T",
+          "hi": "T"
+        }
+      },
+      "correct_option": "C",
+      "explanation_en": "Floor 6 is vacant and Q lives on floor 7, which is immediately above the vacant floor.",
+      "explanation_hi": "तल 6 खाली है और Q तल 7 पर रहता है, जो खाली तल के ठीक ऊपर है।",
+      "exam_name": "IBPS RRB Clerk Mains",
+      "exam_year": "2016",
+      "exam_date": "Not mentioned",
+      "shift": "Not mentioned",
+      "question_type": "Floor based puzzle",
+      "difficulty": "Advanced",
+      "source_page": 50
+    },
+    {
+      "id": 50,
+      "set_number": 5,
+      "question_en": "From the same 8-floor vacant puzzle (8:R, 7:Q, 6:Vacant, 5:V, 4:U, 3:P, 2:T, 1:S): How many persons live between Q and R?",
+      "question_hi": "उसी खाली तल वाली 8-मंजिला पहेली के आधार पर: Q और R के बीच कितने व्यक्ति रहते हैं?",
+      "options": {
+        "A": {
+          "en": "None",
+          "hi": "कोई नहीं"
+        },
+        "B": {
+          "en": "Three",
+          "hi": "तीन"
+        },
+        "C": {
+          "en": "Two",
+          "hi": "दो"
+        },
+        "D": {
+          "en": "Four",
+          "hi": "चार"
+        }
+      },
+      "correct_option": "A",
+      "explanation_en": "R is on floor 8 and Q is immediately below him on floor 7, so no one lives between them.",
+      "explanation_hi": "R तल 8 पर और Q उसके ठीक नीचे तल 7 पर रहता है, इसलिए उनके बीच कोई व्यक्ति नहीं रहता।",
+      "exam_name": "IBPS RRB Clerk Mains",
+      "exam_year": "2016",
+      "exam_date": "Not mentioned",
+      "shift": "Not mentioned",
+      "question_type": "Floor based puzzle",
+      "difficulty": "Advanced",
+      "source_page": 50
+    }
+  ],
+  "coverage_summary": {
+    "total_sets": 5,
+    "total_questions": 50,
+    "types_covered": [
+      "Floor based puzzle",
+      "Tabulation based puzzle"
+    ],
+    "difficulty_breakdown": {
+      "Basic": 20,
+      "Medium": 20,
+      "Advanced": 10
+    }
+  }
+}
