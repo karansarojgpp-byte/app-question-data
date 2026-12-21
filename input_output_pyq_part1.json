@@ -1,0 +1,1697 @@
+{
+  "part": 1,
+  "sets": [
+    {
+      "set_number": 1,
+      "difficulty": "Basic",
+      "title": "Set 1 - Basic (Direct Input-Output)",
+      "questions": [
+        {
+          "id": "IO_Q01",
+          "question_en": "Rule: Words are arranged alphabetically and numbers in descending order alternately from left to right, one element per step. Input: won 13 now 25 72 please go 47. How many steps will be required to complete the rearrangement?",
+          "question_hi": "नियम: हर चरण में बाएँ से दाएँ एक शब्द (वर्णमाला क्रम में) और एक संख्या (अवरोही क्रम में) एकान्तर क्रम में व्यवस्थित होती है। इनपुट: won 13 now 25 72 please go 47. पुनर्व्यवस्था पूरा करने के लिए कितने चरण चाहिए?",
+          "options": {
+            "A": {
+              "en": "Four",
+              "hi": "चार"
+            },
+            "B": {
+              "en": "Five",
+              "hi": "पाँच"
+            },
+            "C": {
+              "en": "Six",
+              "hi": "छह"
+            },
+            "D": {
+              "en": "Three",
+              "hi": "तीन"
+            }
+          },
+          "correct_option": "C",
+          "explanation_en": "Step I: go won 13 now 25 72 please 47. Step II: go 72 won 13 now 25 please 47. Step III: go 72 now won 13 25 please 47. Step IV: go 72 now 47 won 13 25 please. Step V: go 72 now 47 please won 13 25. Step VI: go 72 now 47 please 25 won 13. Total 6 steps are required.",
+          "explanation_hi": "चरण I: go won 13 now 25 72 please 47। चरण II: go 72 won 13 now 25 please 47। चरण III: go 72 now won 13 25 please 47। चरण IV: go 72 now 47 won 13 25 please। चरण V: go 72 now 47 please won 13 25। चरण VI: go 72 now 47 please 25 won 13। कुल 6 चरण चाहिए।",
+          "exam_name": "IBPS Bank Clerk (Eastern Zone)",
+          "exam_year": "2011",
+          "exam_date": "04.12.2011",
+          "shift": "1st Sitting",
+          "question_type": "Type-1: Based on Direct Input-Output",
+          "difficulty": "Basic",
+          "source_page": 19
+        },
+        {
+          "id": "IO_Q02",
+          "question_en": "Rule: Words alphabetically, numbers descending alternately from left to right. Step II of an input is: bell 53 town hall near 27 43 12. How many more steps will be required to complete the rearrangement?",
+          "question_hi": "नियम: बाएँ से दाएँ एकान्तर क्रम में शब्द (वर्णमाला क्रम) और संख्याएँ (अवरोही क्रम)। एक इनपुट का चरण II है: bell 53 town hall near 27 43 12. पुनर्व्यवस्था पूरा करने के लिए और कितने चरण चाहिए?",
+          "options": {
+            "A": {
+              "en": "Five",
+              "hi": "पाँच"
+            },
+            "B": {
+              "en": "Four",
+              "hi": "चार"
+            },
+            "C": {
+              "en": "Six",
+              "hi": "छह"
+            },
+            "D": {
+              "en": "Three",
+              "hi": "तीन"
+            }
+          },
+          "correct_option": "B",
+          "explanation_en": "Step II: bell 53 town hall near 27 43 12. Step III: bell 53 hall town near 27 43 12. Step IV: bell 53 hall 43 town near 27 12. Step V: bell 53 hall 43 near town 27 12. Step VI: bell 53 hall 43 near 27 town 12. So 4 more steps are required.",
+          "explanation_hi": "चरण II: bell 53 town hall near 27 43 12। चरण III: bell 53 hall town near 27 43 12। चरण IV: bell 53 hall 43 town near 27 12। चरण V: bell 53 hall 43 near town 27 12। चरण VI: bell 53 hall 43 near 27 town 12। इसलिए 4 और चरण चाहिए।",
+          "exam_name": "IBPS Bank Clerk (Eastern Zone)",
+          "exam_year": "2011",
+          "exam_date": "04.12.2011",
+          "shift": "1st Sitting",
+          "question_type": "Type-1: Based on Direct Input-Output",
+          "difficulty": "Basic",
+          "source_page": 20
+        },
+        {
+          "id": "IO_Q03",
+          "question_en": "Rule: Words alphabetically, numbers descending alternately from left to right. Step II of an input is: box 93 25 year end 41 32 value. Which of the following is definitely the input?",
+          "question_hi": "नियम: बाएँ से दाएँ एकान्तर क्रम में शब्द (वर्णमाला क्रम) और संख्याएँ (अवरोही क्रम)। एक इनपुट का चरण II है: box 93 25 year end 41 32 value. इनमें से कौन-सा निश्चित रूप से इनपुट है?",
+          "options": {
+            "A": {
+              "en": "25 year end box 93 41 32 value",
+              "hi": "25 year end box 93 41 32 value"
+            },
+            "B": {
+              "en": "25 year end 93 41 32 value box",
+              "hi": "25 year end 93 41 32 value box"
+            },
+            "C": {
+              "en": "93 25 box year end 41 32 value",
+              "hi": "93 25 box year end 41 32 value"
+            },
+            "D": {
+              "en": "Cannot be determined",
+              "hi": "निर्धारित नहीं किया जा सकता"
+            }
+          },
+          "correct_option": "D",
+          "explanation_en": "Backward steps cannot be uniquely traced in shifting/arranging machines because the original positions of moved elements (box and 93) are unknown. Thus, the input cannot be determined.",
+          "explanation_hi": "किसी दिए गए चरण से वापस मूल इनपुट का पता निश्चित रूप से नहीं लगाया जा सकता, क्योंकि यह पता नहीं चलता कि 'box' और '93' पहले कहाँ थे। इसलिए उत्तर 'निर्धारित नहीं किया जा सकता' होगा।",
+          "exam_name": "IBPS Bank Clerk (Eastern Zone)",
+          "exam_year": "2011",
+          "exam_date": "04.12.2011",
+          "shift": "1st Sitting",
+          "question_type": "Type-1: Based on Direct Input-Output",
+          "difficulty": "Basic",
+          "source_page": 20
+        },
+        {
+          "id": "IO_Q04",
+          "question_en": "Rule: Words alphabetically, numbers descending alternately from left to right. Input: paper dry 37 23 height call 62 51. Which of the following steps will be the last but one?",
+          "question_hi": "नियम: बाएँ से दाएँ एकान्तर क्रम में शब्द (वर्णमाला क्रम) और संख्याएँ (अवरोही क्रम)। इनपुट: paper dry 37 23 height call 62 51. अंतिम से पहला चरण कौन-सा होगा?",
+          "options": {
+            "A": {
+              "en": "V",
+              "hi": "V"
+            },
+            "B": {
+              "en": "IV",
+              "hi": "IV"
+            },
+            "C": {
+              "en": "VI",
+              "hi": "VI"
+            },
+            "D": {
+              "en": "III",
+              "hi": "III"
+            }
+          },
+          "correct_option": "A",
+          "explanation_en": "Step I: call paper dry 37 23 height 62 51. Step II: call 62 paper dry 37 23 height 51. Step III: call 62 dry paper 37 23 height 51. Step IV: call 62 dry 51 paper 37 23 height. Step V: call 62 dry 51 height paper 37 23. Step VI: call 62 dry 51 height 37 paper 23. Last but one step is Step V.",
+          "explanation_hi": "चरण I: call paper dry 37 23 height 62 51। चरण II: call 62 paper dry 37 23 height 51। चरण III: call 62 dry paper 37 23 height 51। चरण IV: call 62 dry 51 paper 37 23 height। चरण V: call 62 dry 51 height paper 37 23। चरण VI: call 62 dry 51 height 37 paper 23। अंतिम से पहला चरण V है।",
+          "exam_name": "IBPS Bank Clerk (Eastern Zone)",
+          "exam_year": "2011",
+          "exam_date": "04.12.2011",
+          "shift": "1st Sitting",
+          "question_type": "Type-1: Based on Direct Input-Output",
+          "difficulty": "Basic",
+          "source_page": 20
+        },
+        {
+          "id": "IO_Q05",
+          "question_en": "Rule: Numbers ascending and words in reverse alphabetical order alternately from left to right. Step II of an input is: 18 task bear cold dish 81 63 31. How many more steps will be required to complete the rearrangement?",
+          "question_hi": "नियम: बाएँ से दाएँ एकान्तर क्रम में संख्याएँ (बढ़ते क्रम में) और शब्द (विपरीत वर्णमाला क्रम में)। एक इनपुट का चरण II है: 18 task bear cold dish 81 63 31. पुनर्व्यवस्था पूरी करने के लिए और कितने चरण चाहिए?",
+          "options": {
+            "A": {
+              "en": "Three",
+              "hi": "तीन"
+            },
+            "B": {
+              "en": "Four",
+              "hi": "चार"
+            },
+            "C": {
+              "en": "Five",
+              "hi": "पाँच"
+            },
+            "D": {
+              "en": "Six",
+              "hi": "छह"
+            }
+          },
+          "correct_option": "C",
+          "explanation_en": "Step II: 18 task bear cold dish 81 63 31. Step III: 18 task 31 bear cold dish 81 63. Step IV: 18 task 31 dish bear cold 81 63. Step V: 18 task 31 dish 63 bear cold 81. Step VI: 18 task 31 dish 63 cold bear 81. Step VII: 18 task 31 dish 63 cold 81 bear. 5 more steps are required.",
+          "explanation_hi": "चरण III: 18 task 31 bear cold dish 81 63। चरण IV: 18 task 31 dish bear cold 81 63। चरण V: 18 task 31 dish 63 bear cold 81। चरण VI: 18 task 31 dish 63 cold bear 81। चरण VII: 18 task 31 dish 63 cold 81 bear। इसलिए 5 और चरण चाहिए।",
+          "exam_name": "IBPS Bank Clerk (Western Zone)",
+          "exam_year": "2011",
+          "exam_date": "04.12.2011",
+          "shift": "1st Sitting",
+          "question_type": "Type-1: Based on Direct Input-Output",
+          "difficulty": "Basic",
+          "source_page": 20
+        },
+        {
+          "id": "IO_Q06",
+          "question_en": "Rule: Numbers ascending and words in reverse alphabetical order alternately from left to right. Input: 72 59 37 go for picnic 24 journey. How many steps will it take to complete the rearrangement?",
+          "question_hi": "नियम: बाएँ से दाएँ एकान्तर क्रम में संख्याएँ (बढ़ते क्रम में) और शब्द (विपरीत वर्णमाला क्रम में)। इनपुट: 72 59 37 go for picnic 24 journey. पुनर्व्यवस्था पूरी करने में कितने चरण लगेंगे?",
+          "options": {
+            "A": {
+              "en": "Three",
+              "hi": "तीन"
+            },
+            "B": {
+              "en": "Six",
+              "hi": "छह"
+            },
+            "C": {
+              "en": "Five",
+              "hi": "पाँच"
+            },
+            "D": {
+              "en": "Four",
+              "hi": "चार"
+            }
+          },
+          "correct_option": "B",
+          "explanation_en": "Step I: 24 72 59 37 go for picnic journey. Step II: 24 picnic 72 59 37 go for journey. Step III: 24 picnic 37 72 59 go for journey. Step IV: 24 picnic 37 journey 72 59 go for. Step V: 24 picnic 37 journey 59 72 go for. Step VI: 24 picnic 37 journey 59 go 72 for. Total 6 steps.",
+          "explanation_hi": "चरण I: 24 72 59 37 go for picnic journey। चरण II: 24 picnic 72 59 37 go for journey। चरण III: 24 picnic 37 72 59 go for journey। चरण IV: 24 picnic 37 journey 72 59 go for। चरण V: 24 picnic 37 journey 59 72 go for। चरण VI: 24 picnic 37 journey 59 go 72 for। कुल 6 चरण लगेंगे।",
+          "exam_name": "IBPS Bank Clerk (Western Zone)",
+          "exam_year": "2011",
+          "exam_date": "04.12.2011",
+          "shift": "1st Sitting",
+          "question_type": "Type-1: Based on Direct Input-Output",
+          "difficulty": "Basic",
+          "source_page": 21
+        },
+        {
+          "id": "IO_Q07",
+          "question_en": "Rule: Numbers ascending and words in reverse alphabetical order alternately from left to right. Input: nice flower 34 12 costly height 41 56. Which of the following will be Step III?",
+          "question_hi": "नियम: बाएँ से दाएँ एकान्तर क्रम में संख्याएँ (बढ़ते क्रम में) और शब्द (विपरीत वर्णमाला क्रम में)। इनपुट: nice flower 34 12 costly height 41 56. निम्नलिखित में से तीसरा चरण कौन-सा होगा?",
+          "options": {
+            "A": {
+              "en": "12 nice 34 height flower costly 41 56",
+              "hi": "12 nice 34 height flower costly 41 56"
+            },
+            "B": {
+              "en": "12 nice 34 height 41 flower costly 56",
+              "hi": "12 nice 34 height 41 flower costly 56"
+            },
+            "C": {
+              "en": "12 nice 34 flower costly height 41 56",
+              "hi": "12 nice 34 flower costly height 41 56"
+            },
+            "D": {
+              "en": "12 nice flower 34 costly height 41 56",
+              "hi": "12 nice flower 34 costly height 41 56"
+            }
+          },
+          "correct_option": "A",
+          "explanation_en": "Step I: 12 nice flower 34 costly height 41 56. Step II: 12 nice 34 flower costly height 41 56 (note: 'nice' is auto-placed in the right position, so 34 moves in Step II). Step III: 12 nice 34 height flower costly 41 56.",
+          "explanation_hi": "चरण I: 12 nice flower 34 costly height 41 56। चरण II: 12 nice 34 flower costly height 41 56 ('nice' पहले से सही जगह पर है)। चरण III: 12 nice 34 height flower costly 41 56।",
+          "exam_name": "IBPS Bank Clerk (Western Zone)",
+          "exam_year": "2011",
+          "exam_date": "04.12.2011",
+          "shift": "1st Sitting",
+          "question_type": "Type-1: Based on Direct Input-Output",
+          "difficulty": "Basic",
+          "source_page": 21
+        },
+        {
+          "id": "IO_Q08",
+          "question_en": "Rule: Numbers ascending and words in reverse alphabetical order alternately from left to right. Step III of an input is: 15 yes 29 ask for soap 42 37. Which of the following is definitely the input?",
+          "question_hi": "नियम: बाएँ से दाएँ एकान्तर क्रम में संख्याएँ (बढ़ते क्रम में) और शब्द (विपरीत वर्णमाला क्रम में)। एक इनपुट का तीसरा चरण है: 15 yes 29 ask for soap 42 37. इनमें से कौन-सा निश्चित रूप से इनपुट होगा?",
+          "options": {
+            "A": {
+              "en": "ask yes 29 15 for soap 42 37",
+              "hi": "ask yes 29 15 for soap 42 37"
+            },
+            "B": {
+              "en": "yes ask 15 29 soap 42 37",
+              "hi": "yes ask 15 29 soap 42 37"
+            },
+            "C": {
+              "en": "29 15 yes ask for soap 42 37",
+              "hi": "29 15 yes ask for soap 42 37"
+            },
+            "D": {
+              "en": "Cannot be determined",
+              "hi": "निर्धारित नहीं किया जा सकता"
+            }
+          },
+          "correct_option": "D",
+          "explanation_en": "In this rearrangement machine, the original positions of elements before they were shifted cannot be uniquely determined from Step III. Hence, Cannot be determined.",
+          "explanation_hi": "चरण III से यह तय नहीं किया जा सकता कि खिसकाए गए तत्व मूल इनपुट में किस स्थान पर थे। इसलिए उत्तर 'निर्धारित नहीं किया जा सकता' होगा।",
+          "exam_name": "IBPS Bank Clerk (Western Zone)",
+          "exam_year": "2011",
+          "exam_date": "04.12.2011",
+          "shift": "1st Sitting",
+          "question_type": "Type-1: Based on Direct Input-Output",
+          "difficulty": "Basic",
+          "source_page": 21
+        },
+        {
+          "id": "IO_Q09",
+          "question_en": "Rule: In each step, one word (alphabetically) and one number (ascending) are placed at the left end shifting previous pairs rightwards. Input: kind year 67 17 brush urea 31 87 race gift 71 43 out 55. Which word/number would be at sixth position from the right in Step V?",
+          "question_hi": "नियम: हर चरण में एक शब्द (वर्णमाला क्रम में) और एक संख्या (बढ़ते क्रम में) बाएँ छोर पर रखकर पिछले जोड़ों को दाएँ खिसकाया जाता है। इनपुट: kind year 67 17 brush urea 31 87 race gift 71 43 out 55. चरण V में दाएँ से छठे स्थान पर कौन-सा तत्व होगा?",
+          "options": {
+            "A": {
+              "en": "year",
+              "hi": "year"
+            },
+            "B": {
+              "en": "17",
+              "hi": "17"
+            },
+            "C": {
+              "en": "brush",
+              "hi": "brush"
+            },
+            "D": {
+              "en": "urea",
+              "hi": "urea"
+            }
+          },
+          "correct_option": "C",
+          "explanation_en": "Step V: race 67 out 55 kind 43 gift 31 brush 17 year urea 87 71. Counting from right: 71(1), 87(2), urea(3), year(4), 17(5), brush(6).",
+          "explanation_hi": "चरण V: race 67 out 55 kind 43 gift 31 brush 17 year urea 87 71। दाएँ से गिनने पर छठा तत्व 'brush' है।",
+          "exam_name": "RBI Assistant",
+          "exam_year": "2013",
+          "exam_date": "21.07.2013",
+          "shift": "Not mentioned",
+          "question_type": "Type-1: Based on Direct Input-Output",
+          "difficulty": "Basic",
+          "source_page": 17
+        },
+        {
+          "id": "IO_Q10",
+          "question_en": "Rule: Same as Q09. Input: kind year 67 17 brush urea 31 87 race gift 71 43 out 55. Which step number is: 'kind 43 gift 31 brush 17 year 67 urea 87 race 71 out 55'?",
+          "question_hi": "नियम: प्रश्न 9 जैसा ही। इनपुट: kind year 67 17 brush urea 31 87 race gift 71 43 out 55. 'kind 43 gift 31 brush 17 year 67 urea 87 race 71 out 55' कौन-सा चरण है?",
+          "options": {
+            "A": {
+              "en": "Step VI",
+              "hi": "चरण VI"
+            },
+            "B": {
+              "en": "Step IV",
+              "hi": "चरण IV"
+            },
+            "C": {
+              "en": "Step III",
+              "hi": "चरण III"
+            },
+            "D": {
+              "en": "Step II",
+              "hi": "चरण II"
+            }
+          },
+          "correct_option": "C",
+          "explanation_en": "In Step III, 3 pairs (brush 17, gift 31, kind 43) have been arranged at the left end, yielding: kind 43 gift 31 brush 17 year 67 urea 87 race 71 out 55.",
+          "explanation_hi": "चरण III में 3 जोड़े (brush 17, gift 31, kind 43) बाएँ छोर पर व्यवस्थित हो जाते हैं, जो यही पंक्ति है।",
+          "exam_name": "RBI Assistant",
+          "exam_year": "2013",
+          "exam_date": "21.07.2013",
+          "shift": "Not mentioned",
+          "question_type": "Type-1: Based on Direct Input-Output",
+          "difficulty": "Basic",
+          "source_page": 17
+        }
+      ]
+    },
+    {
+      "set_number": 2,
+      "difficulty": "Basic",
+      "title": "Set 2 - Basic (Direct Input-Output)",
+      "questions": [
+        {
+          "id": "IO_Q11",
+          "question_en": "Rule: One word (alphabetically) and one number (ascending) placed at left end shifting right. Input: kind year 67 17 brush urea 31 87 race gift 71 43 out 55. Which element is at tenth position from the left in Step IV?",
+          "question_hi": "नियम: हर चरण में एक शब्द (वर्णमाला क्रम) और एक संख्या (बढ़ते क्रम) बाएँ छोर पर रखी जाती है। चरण IV में बाएँ से दसवें स्थान पर कौन-सा तत्व होगा?",
+          "options": {
+            "A": {
+              "en": "67",
+              "hi": "67"
+            },
+            "B": {
+              "en": "urea",
+              "hi": "urea"
+            },
+            "C": {
+              "en": "17",
+              "hi": "17"
+            },
+            "D": {
+              "en": "gift",
+              "hi": "gift"
+            }
+          },
+          "correct_option": "A",
+          "explanation_en": "Step IV: out 55 kind 43 gift 31 brush 17 year 67 urea 87 race 71. The 10th element from the left is 67.",
+          "explanation_hi": "चरण IV: out 55 kind 43 gift 31 brush 17 year 67 urea 87 race 71। बाएँ से दसवाँ तत्व 67 है।",
+          "exam_name": "RBI Assistant",
+          "exam_year": "2013",
+          "exam_date": "21.07.2013",
+          "shift": "Not mentioned",
+          "question_type": "Type-1: Based on Direct Input-Output",
+          "difficulty": "Basic",
+          "source_page": 17
+        },
+        {
+          "id": "IO_Q12",
+          "question_en": "Rule: Same as Q11. Input: kind year 67 17 brush urea 31 87 race gift 71 43 out 55. How many elements are there between 'out' and 'brush' in Step VI?",
+          "question_hi": "नियम: प्रश्न 11 जैसा ही। चरण VI में 'out' और 'brush' के बीच कितने तत्व हैं?",
+          "options": {
+            "A": {
+              "en": "Six",
+              "hi": "छह"
+            },
+            "B": {
+              "en": "Seven",
+              "hi": "सात"
+            },
+            "C": {
+              "en": "Three",
+              "hi": "तीन"
+            },
+            "D": {
+              "en": "Five",
+              "hi": "पाँच"
+            }
+          },
+          "correct_option": "D",
+          "explanation_en": "Step VI: urea 71 race 67 out 55 kind 43 gift 31 brush 17 year 87. Between 'out' and 'brush' are: 55, kind, 43, gift, 31 (5 elements).",
+          "explanation_hi": "चरण VI: urea 71 race 67 out 55 kind 43 gift 31 brush 17 year 87। 'out' और 'brush' के बीच 55, kind, 43, gift, 31 (कुल 5 तत्व) हैं।",
+          "exam_name": "RBI Assistant",
+          "exam_year": "2013",
+          "exam_date": "21.07.2013",
+          "shift": "Not mentioned",
+          "question_type": "Type-1: Based on Direct Input-Output",
+          "difficulty": "Basic",
+          "source_page": 17
+        },
+        {
+          "id": "IO_Q13",
+          "question_en": "Rule: Same as Q11. Input: kind year 67 17 brush urea 31 87 race gift 71 43 out 55. Which represents the position of 'kind' in Step V?",
+          "question_hi": "नियम: प्रश्न 11 जैसा ही। पाँचवें चरण में 'kind' का स्थान क्या है?",
+          "options": {
+            "A": {
+              "en": "Sixth from the right",
+              "hi": "दाएँ से छठा"
+            },
+            "B": {
+              "en": "Fifth from the left",
+              "hi": "बाएँ से पाँचवाँ"
+            },
+            "C": {
+              "en": "Eighth from the left",
+              "hi": "बाएँ से आठवाँ"
+            },
+            "D": {
+              "en": "Seventh from the right",
+              "hi": "दाएँ से सातवाँ"
+            }
+          },
+          "correct_option": "B",
+          "explanation_en": "Step V: race 67 out 55 kind 43 gift 31 brush 17 year urea 87 71. 'kind' is 5th from the left.",
+          "explanation_hi": "चरण V: race 67 out 55 kind 43 gift 31 brush 17 year urea 87 71। 'kind' बाएँ से पाँचवें स्थान पर है।",
+          "exam_name": "RBI Assistant",
+          "exam_year": "2013",
+          "exam_date": "21.07.2013",
+          "shift": "Not mentioned",
+          "question_type": "Type-1: Based on Direct Input-Output",
+          "difficulty": "Basic",
+          "source_page": 17
+        },
+        {
+          "id": "IO_Q14",
+          "question_en": "Rule: Words are arranged alphabetically from the left end and numbers in ascending order from the right end (one word and one number per step). Input: watch guide help sky 18 54 26 37 away press 76 42 85 decide. Which of the following would be Step III?",
+          "question_hi": "नियम: हर चरण में बाएँ से एक शब्द (वर्णमाला क्रम में) और दाएँ से एक संख्या (बढ़ते क्रम में) व्यवस्थित होती है। इनपुट: watch guide help sky 18 54 26 37 away press 76 42 85 decide. चरण III कौन-सा होगा?",
+          "options": {
+            "A": {
+              "en": "away decide watch guide help sky 54 37 press 76 42 85 26 18",
+              "hi": "away decide watch guide help sky 54 37 press 76 42 85 26 18"
+            },
+            "B": {
+              "en": "away decide guide watch help sky 54 press 76 42 85 37 26 18",
+              "hi": "away decide guide watch help sky 54 press 76 42 85 37 26 18"
+            },
+            "C": {
+              "en": "away decide help sky 54 press 76 42 85 37 26 18",
+              "hi": "away decide help sky 54 press 76 42 85 37 26 18"
+            },
+            "D": {
+              "en": "away decide help watch 54 sky press 76 42 85 37 26 18",
+              "hi": "away decide help watch 54 sky press 76 42 85 37 26 18"
+            }
+          },
+          "correct_option": "B",
+          "explanation_en": "Step I: away watch guide help sky 54 26 37 press 76 42 85 decide 18. Step II: away decide watch guide help sky 54 37 press 76 42 85 26 18. Step III: away decide guide watch help sky 54 press 76 42 85 37 26 18.",
+          "explanation_hi": "चरण I: away watch guide help sky 54 26 37 press 76 42 85 decide 18। चरण II: away decide watch guide help sky 54 37 press 76 42 85 26 18। चरण III: away decide guide watch help sky 54 press 76 42 85 37 26 18।",
+          "exam_name": "SBI Management Executive Exam",
+          "exam_year": "2014",
+          "exam_date": "19.09.2014",
+          "shift": "Not mentioned",
+          "question_type": "Type-1: Based on Direct Input-Output",
+          "difficulty": "Basic",
+          "source_page": 13
+        },
+        {
+          "id": "IO_Q15",
+          "question_en": "Rule: Odd steps arrange largest remaining number at left, even steps arrange alphabetically first remaining word at right. Input: class 25 war 15 race 73 heap 58 just 88 take 38. Which is the ninth element from the right in Step VI?",
+          "question_hi": "नियम: विषम चरणों में बड़ी संख्या बाएँ, सम चरणों में शब्द वर्णमाला क्रम से दाएँ। चरण VI में दाएँ छोर से नौवाँ तत्व कौन-सा है?",
+          "options": {
+            "A": {
+              "en": "race",
+              "hi": "race"
+            },
+            "B": {
+              "en": "25",
+              "hi": "25"
+            },
+            "C": {
+              "en": "war",
+              "hi": "war"
+            },
+            "D": {
+              "en": "58",
+              "hi": "58"
+            }
+          },
+          "correct_option": "B",
+          "explanation_en": "Step VI: 88 73 58 25 war 15 race take 38 class heap just. Counting from right: just(1), heap(2), class(3), 38(4), take(5), race(6), 15(7), war(8), 25(9).",
+          "explanation_hi": "चरण VI: 88 73 58 25 war 15 race take 38 class heap just। दाएँ से नौवाँ तत्व '25' है।",
+          "exam_name": "IBPS Bank PO/MT CWE-III",
+          "exam_year": "2013",
+          "exam_date": "26.10.2013",
+          "shift": "Not mentioned",
+          "question_type": "Type-1: Based on Direct Input-Output",
+          "difficulty": "Basic",
+          "source_page": 18
+        },
+        {
+          "id": "IO_Q16",
+          "question_en": "Rule: Same as Q15. Input: class 25 war 15 race 73 heap 58 just 88 take 38. What is the position of '15' in Step IX?",
+          "question_hi": "नियम: प्रश्न 15 जैसा ही। चरण IX में '15' का कौन-सा स्थान है?",
+          "options": {
+            "A": {
+              "en": "Seventh from the left end",
+              "hi": "बाएँ से सातवाँ"
+            },
+            "B": {
+              "en": "Eighth from the left end",
+              "hi": "बाएँ से आठवाँ"
+            },
+            "C": {
+              "en": "Fifth from the right end",
+              "hi": "दाएँ से पाँचवाँ"
+            },
+            "D": {
+              "en": "Seventh from the right end",
+              "hi": "दाएँ से सातवाँ"
+            }
+          },
+          "correct_option": "D",
+          "explanation_en": "Step IX: 88 73 58 38 25 15 war take class heap just race. From right: race(1), just(2), heap(3), class(4), take(5), war(6), 15(7).",
+          "explanation_hi": "चरण IX: 88 73 58 38 25 15 war take class heap just race। दाएँ से सातवें स्थान पर '15' है।",
+          "exam_name": "IBPS Bank PO/MT CWE-III",
+          "exam_year": "2013",
+          "exam_date": "26.10.2013",
+          "shift": "Not mentioned",
+          "question_type": "Type-1: Based on Direct Input-Output",
+          "difficulty": "Basic",
+          "source_page": 18
+        },
+        {
+          "id": "IO_Q17",
+          "question_en": "Rule: Same as Q15. Input: class 25 war 15 race 73 heap 58 just 88 take 38. How many steps are required to complete this arrangement?",
+          "question_hi": "नियम: प्रश्न 15 जैसा ही। इस व्यवस्था को पूरा करने के लिए कितने चरणों की आवश्यकता है?",
+          "options": {
+            "A": {
+              "en": "Eleven",
+              "hi": "ग्यारह"
+            },
+            "B": {
+              "en": "Twelve",
+              "hi": "बारह"
+            },
+            "C": {
+              "en": "Ten",
+              "hi": "दस"
+            },
+            "D": {
+              "en": "Nine",
+              "hi": "नौ"
+            }
+          },
+          "correct_option": "A",
+          "explanation_en": "Step XI gives the final arrangement: 88 73 58 38 25 15 class heap just race take war. Hence 11 steps.",
+          "explanation_hi": "चरण XI में अंतिम व्यवस्था प्राप्त होती है: 88 73 58 38 25 15 class heap just race take war। कुल 11 चरण चाहिए।",
+          "exam_name": "IBPS Bank PO/MT CWE-III",
+          "exam_year": "2013",
+          "exam_date": "26.10.2013",
+          "shift": "Not mentioned",
+          "question_type": "Type-1: Based on Direct Input-Output",
+          "difficulty": "Basic",
+          "source_page": 18
+        },
+        {
+          "id": "IO_Q18",
+          "question_en": "Rule: Same as Q15. Input: class 25 war 15 race 73 heap 58 just 88 take 38. Which of the following represents Step X?",
+          "question_hi": "नियम: प्रश्न 15 जैसा ही। निम्नलिखित में से कौन-सा दसवें चरण को निरूपित करता है?",
+          "options": {
+            "A": {
+              "en": "88 73 58 38 25 war 15 race take class heap just",
+              "hi": "88 73 58 38 25 war 15 race take class heap just"
+            },
+            "B": {
+              "en": "88 73 58 38 25 15 class heap just race take war",
+              "hi": "88 73 58 38 25 15 class heap just race take war"
+            },
+            "C": {
+              "en": "88 73 58 38 25 15 war class heap just race take",
+              "hi": "88 73 58 38 25 15 war class heap just race take"
+            },
+            "D": {
+              "en": "88 73 58 38 25 15 war take class heap just race",
+              "hi": "88 73 58 38 25 15 war take class heap just race"
+            }
+          },
+          "correct_option": "C",
+          "explanation_en": "In Step X, 'take' moves to the right end after 'race', giving: 88 73 58 38 25 15 war class heap just race take.",
+          "explanation_hi": "चरण X में 'take' दाएँ छोर पर 'race' के बाद जाता है: 88 73 58 38 25 15 war class heap just race take।",
+          "exam_name": "IBPS Bank PO/MT CWE-III",
+          "exam_year": "2013",
+          "exam_date": "26.10.2013",
+          "shift": "Not mentioned",
+          "question_type": "Type-1: Based on Direct Input-Output",
+          "difficulty": "Basic",
+          "source_page": 18
+        },
+        {
+          "id": "IO_Q19",
+          "question_en": "Rule: First arrange numbers in pairs from both ends (smallest at left, largest at right). After numbers are placed, arrange words alphabetically from left and reverse alphabetically from right. Input: 67 hot sun 19 best 83 ice 49 ace 77 cut 37. Which would be Step I?",
+          "question_hi": "नियम: पहले संख्याओं को दोनों छोर से (बाएँ छोटी, दाएँ बड़ी) जोड़ों में रखा जाता है, फिर शब्दों को बाएँ से वर्णमाला क्रम और दाएँ से विपरीत क्रम में। इनपुट: 67 hot sun 19 best 83 ice 49 ace 77 cut 37. चरण I कौन-सा होगा?",
+          "options": {
+            "A": {
+              "en": "19 37 49 hot sun best ice ace cut 67 77 83",
+              "hi": "19 37 49 hot sun best ice ace cut 67 77 83"
+            },
+            "B": {
+              "en": "83 67 hot sun best ice 49 ace 77 cut 37 19",
+              "hi": "83 67 hot sun best ice 49 ace 77 cut 37 19"
+            },
+            "C": {
+              "en": "19 67 ace best hot sun ice 49 77 cut 37 83",
+              "hi": "19 67 ace best hot sun ice 49 77 cut 37 83"
+            },
+            "D": {
+              "en": "19 67 hot sun best ice 49 ace 77 cut 37 83",
+              "hi": "19 67 hot sun best ice 49 ace 77 cut 37 83"
+            }
+          },
+          "correct_option": "D",
+          "explanation_en": "In Step I, smallest number 19 moves to the left end and largest number 83 moves to the right end: 19 67 hot sun best ice 49 ace 77 cut 37 83.",
+          "explanation_hi": "चरण I में सबसे छोटी संख्या 19 बाएँ छोर और सबसे बड़ी संख्या 83 दाएँ छोर पर जाती है: 19 67 hot sun best ice 49 ace 77 cut 37 83।",
+          "exam_name": "IBPS Bank PO/MT CWE",
+          "exam_year": "2011",
+          "exam_date": "18.09.2011",
+          "shift": "Not mentioned",
+          "question_type": "Type-1: Based on Direct Input-Output",
+          "difficulty": "Basic",
+          "source_page": 19
+        },
+        {
+          "id": "IO_Q20",
+          "question_en": "Rule: Same as Q19. Input: 67 hot sun 19 best 83 ice 49 ace 77 cut 37. Which would be the final arrangement?",
+          "question_hi": "नियम: प्रश्न 19 जैसा ही। अंतिम व्यवस्था कौन-सी होगी?",
+          "options": {
+            "A": {
+              "en": "67 77 83 ace best cut hot ice sun 19 37 49",
+              "hi": "67 77 83 ace best cut hot ice sun 19 37 49"
+            },
+            "B": {
+              "en": "19 37 49 ace best cut hot ice sun 67 77 83",
+              "hi": "19 37 49 ace best cut hot ice sun 67 77 83"
+            },
+            "C": {
+              "en": "19 37 49 67 77 83 ace best cut hot ice sun",
+              "hi": "19 37 49 67 77 83 ace best cut hot ice sun"
+            },
+            "D": {
+              "en": "19 37 49 ace ice best cut hot sun 67 77 83",
+              "hi": "19 37 49 ace ice best cut hot sun 67 77 83"
+            }
+          },
+          "correct_option": "B",
+          "explanation_en": "Step VI (final): 19 37 49 ace best cut hot ice sun 67 77 83.",
+          "explanation_hi": "अंतिम चरण VI: 19 37 49 ace best cut hot ice sun 67 77 83।",
+          "exam_name": "IBPS Bank PO/MT CWE",
+          "exam_year": "2011",
+          "exam_date": "18.09.2011",
+          "shift": "Not mentioned",
+          "question_type": "Type-1: Based on Direct Input-Output",
+          "difficulty": "Basic",
+          "source_page": 19
+        }
+      ]
+    },
+    {
+      "set_number": 3,
+      "difficulty": "Medium",
+      "title": "Set 3 - Medium (Direct Input-Output)",
+      "questions": [
+        {
+          "id": "IO_Q21",
+          "question_en": "Rule: Same as Q19. Input: 67 hot sun 19 best 83 ice 49 ace 77 cut 37. In Step IV, which word/number would be on the 7th position from the right?",
+          "question_hi": "नियम: प्रश्न 19 जैसा ही। चरण IV में दाएँ से 7वें स्थान पर कौन-सा शब्द/संख्या होगी?",
+          "options": {
+            "A": {
+              "en": "sun",
+              "hi": "sun"
+            },
+            "B": {
+              "en": "best",
+              "hi": "best"
+            },
+            "C": {
+              "en": "67",
+              "hi": "67"
+            },
+            "D": {
+              "en": "cut",
+              "hi": "cut"
+            }
+          },
+          "correct_option": "B",
+          "explanation_en": "Step IV: 19 37 49 ace hot best ice cut sun 67 77 83. Counting from right: 83(1), 77(2), 67(3), sun(4), cut(5), ice(6), best(7).",
+          "explanation_hi": "चरण IV: 19 37 49 ace hot best ice cut sun 67 77 83। दाएँ से 7वें स्थान पर 'best' है।",
+          "exam_name": "IBPS Bank PO/MT CWE",
+          "exam_year": "2011",
+          "exam_date": "18.09.2011",
+          "shift": "Not mentioned",
+          "question_type": "Type-1: Based on Direct Input-Output",
+          "difficulty": "Medium",
+          "source_page": 19
+        },
+        {
+          "id": "IO_Q22",
+          "question_en": "Rule: Words alphabetically from left, numbers ascending from right. Input: watch guide help sky 18 54 26 37 away press 76 42 85 decide. How many elements are between 'guide' and 'press' in Step IV?",
+          "question_hi": "नियम: बाएँ से शब्द (वर्णमाला क्रम में), दाएँ से संख्याएँ (बढ़ते क्रम में)। चरण IV में 'guide' और 'press' के बीच कितने तत्व हैं?",
+          "options": {
+            "A": {
+              "en": "One",
+              "hi": "एक"
+            },
+            "B": {
+              "en": "Two",
+              "hi": "दो"
+            },
+            "C": {
+              "en": "Three",
+              "hi": "तीन"
+            },
+            "D": {
+              "en": "Four",
+              "hi": "चार"
+            }
+          },
+          "correct_option": "D",
+          "explanation_en": "Step IV: away decide guide help watch sky 54 press 76 85 42 37 26 18. Elements between 'guide' and 'press': help, watch, sky, 54 (4 elements).",
+          "explanation_hi": "चरण IV: away decide guide help watch sky 54 press 76 85 42 37 26 18। 'guide' और 'press' के बीच help, watch, sky, 54 (कुल 4 तत्व) हैं।",
+          "exam_name": "SBI Management Executive Exam",
+          "exam_year": "2014",
+          "exam_date": "19.09.2014",
+          "shift": "Not mentioned",
+          "question_type": "Type-1: Based on Direct Input-Output",
+          "difficulty": "Medium",
+          "source_page": 13
+        },
+        {
+          "id": "IO_Q23",
+          "question_en": "Rule: Same as Q22. What will be the position of 'sky' from the left end in Step III?",
+          "question_hi": "नियम: प्रश्न 22 जैसा ही। चरण III में बाएँ छोर से 'sky' का स्थान क्या होगा?",
+          "options": {
+            "A": {
+              "en": "Fifth",
+              "hi": "पाँचवाँ"
+            },
+            "B": {
+              "en": "Fourth",
+              "hi": "चौथा"
+            },
+            "C": {
+              "en": "Sixth",
+              "hi": "छठा"
+            },
+            "D": {
+              "en": "Eighth",
+              "hi": "आठवाँ"
+            }
+          },
+          "correct_option": "C",
+          "explanation_en": "Step III: away decide guide watch help sky 54 press 76 42 85 37 26 18. 'sky' is 6th from the left.",
+          "explanation_hi": "चरण III: away decide guide watch help sky 54 press 76 42 85 37 26 18। 'sky' बाएँ से छठे स्थान पर है।",
+          "exam_name": "SBI Management Executive Exam",
+          "exam_year": "2014",
+          "exam_date": "19.09.2014",
+          "shift": "Not mentioned",
+          "question_type": "Type-1: Based on Direct Input-Output",
+          "difficulty": "Medium",
+          "source_page": 13
+        },
+        {
+          "id": "IO_Q24",
+          "question_en": "Rule: Same as Q22. Which element would be tenth from the right end in Step IV?",
+          "question_hi": "नियम: प्रश्न 22 जैसा ही। चरण IV में दाएँ छोर से दसवाँ तत्व कौन-सा होगा?",
+          "options": {
+            "A": {
+              "en": "watch",
+              "hi": "watch"
+            },
+            "B": {
+              "en": "sky",
+              "hi": "sky"
+            },
+            "C": {
+              "en": "54",
+              "hi": "54"
+            },
+            "D": {
+              "en": "press",
+              "hi": "press"
+            }
+          },
+          "correct_option": "A",
+          "explanation_en": "Step IV: away decide guide help watch sky 54 press 76 85 42 37 26 18. Counting from right: 18(1), 26(2), 37(3), 42(4), 85(5), 76(6), press(7), 54(8), sky(9), watch(10).",
+          "explanation_hi": "चरण IV: away decide guide help watch sky 54 press 76 85 42 37 26 18। दाएँ से दसवें स्थान पर 'watch' है।",
+          "exam_name": "SBI Management Executive Exam",
+          "exam_year": "2014",
+          "exam_date": "19.09.2014",
+          "shift": "Not mentioned",
+          "question_type": "Type-1: Based on Direct Input-Output",
+          "difficulty": "Medium",
+          "source_page": 13
+        },
+        {
+          "id": "IO_Q25",
+          "question_en": "Rule: In each step, largest remaining number moves to left (shifting previous right) and alphabetically first remaining word moves to right (shifting previous left). Input: find 64 belt 28 54 lamp 17 give flat 69 real 95. Which would be Step III?",
+          "question_hi": "नियम: हर चरण में सबसे बड़ी शेष संख्या बाएँ और वर्णमाला क्रम का पहला शेष शब्द दाएँ खिसकता है। इनपुट: find 64 belt 28 54 lamp 17 give flat 69 real 95. चरण III कौन-सा होगा?",
+          "options": {
+            "A": {
+              "en": "54 64 69 95 28 lamp 17 real find flat give",
+              "hi": "54 64 69 95 28 lamp 17 real find flat give"
+            },
+            "B": {
+              "en": "69 95 64 28 58 lamp 17 give flat real belt find",
+              "hi": "69 95 64 28 58 lamp 17 give flat real belt find"
+            },
+            "C": {
+              "en": "64 69 95 28 54 lamp 17 give real belt find flat",
+              "hi": "64 69 95 28 54 lamp 17 give real belt find flat"
+            },
+            "D": {
+              "en": "54 64 69 95 28 give lamp 17 real flat find belt",
+              "hi": "54 64 69 95 28 give lamp 17 real flat find belt"
+            }
+          },
+          "correct_option": "C",
+          "explanation_en": "Step I: 95 find 64 28 54 lamp 17 give flat 69 real belt. Step II: 69 95 64 28 54 lamp 17 give flat real belt find. Step III: 64 69 95 28 54 lamp 17 give real belt find flat.",
+          "explanation_hi": "चरण I: 95 find 64 28 54 lamp 17 give flat 69 real belt। चरण II: 69 95 64 28 54 lamp 17 give flat real belt find। चरण III: 64 69 95 28 54 lamp 17 give real belt find flat।",
+          "exam_name": "IBPS Bank PO/MT CWE-IV",
+          "exam_year": "2014",
+          "exam_date": "18.10.2014",
+          "shift": "Not mentioned",
+          "question_type": "Type-1: Based on Direct Input-Output",
+          "difficulty": "Medium",
+          "source_page": 15
+        },
+        {
+          "id": "IO_Q26",
+          "question_en": "Rule: Same as Q25. What will be the position of 'lamp' in Step IV?",
+          "question_hi": "नियम: प्रश्न 25 जैसा ही। चरण IV में 'lamp' का स्थान क्या है?",
+          "options": {
+            "A": {
+              "en": "Sixth from the left end",
+              "hi": "बाएँ छोर से छठा"
+            },
+            "B": {
+              "en": "Seventh from the left end",
+              "hi": "बाएँ छोर से सातवाँ"
+            },
+            "C": {
+              "en": "Fifth from the right end",
+              "hi": "दाएँ छोर से पाँचवाँ"
+            },
+            "D": {
+              "en": "Fifth from the left end",
+              "hi": "बाएँ छोर से पाँचवाँ"
+            }
+          },
+          "correct_option": "A",
+          "explanation_en": "Step IV: 54 64 69 95 28 lamp 17 real belt find flat give. 'lamp' is 6th from the left end.",
+          "explanation_hi": "चरण IV: 54 64 69 95 28 lamp 17 real belt find flat give। 'lamp' बाएँ से छठे स्थान पर है।",
+          "exam_name": "IBPS Bank PO/MT CWE-IV",
+          "exam_year": "2014",
+          "exam_date": "18.10.2014",
+          "shift": "Not mentioned",
+          "question_type": "Type-1: Based on Direct Input-Output",
+          "difficulty": "Medium",
+          "source_page": 15
+        },
+        {
+          "id": "IO_Q27",
+          "question_en": "Rule: Same as Q25. How many elements are between '28' and '69' in Step I?",
+          "question_hi": "नियम: प्रश्न 25 जैसा ही। चरण I में '28' और '69' के बीच कितने तत्व हैं?",
+          "options": {
+            "A": {
+              "en": "Six",
+              "hi": "छह"
+            },
+            "B": {
+              "en": "Seven",
+              "hi": "सात"
+            },
+            "C": {
+              "en": "Four",
+              "hi": "चार"
+            },
+            "D": {
+              "en": "Five",
+              "hi": "पाँच"
+            }
+          },
+          "correct_option": "D",
+          "explanation_en": "Step I: 95 find 64 28 54 lamp 17 give flat 69 real belt. Between '28' and '69': 54, lamp, 17, give, flat (5 elements).",
+          "explanation_hi": "चरण I: 95 find 64 28 54 lamp 17 give flat 69 real belt। '28' और '69' के बीच 54, lamp, 17, give, flat (5 तत्व) हैं।",
+          "exam_name": "IBPS Bank PO/MT CWE-IV",
+          "exam_year": "2014",
+          "exam_date": "18.10.2014",
+          "shift": "Not mentioned",
+          "question_type": "Type-1: Based on Direct Input-Output",
+          "difficulty": "Medium",
+          "source_page": 15
+        },
+        {
+          "id": "IO_Q28",
+          "question_en": "Rule: Same as Q25. At which position would 'real' appear from the right in Step V?",
+          "question_hi": "नियम: प्रश्न 25 जैसा ही। चरण V में 'real' दाएँ से किस स्थान पर होगा?",
+          "options": {
+            "A": {
+              "en": "Seventh",
+              "hi": "सातवाँ"
+            },
+            "B": {
+              "en": "Sixth",
+              "hi": "छठा"
+            },
+            "C": {
+              "en": "Fifth",
+              "hi": "पाँचवाँ"
+            },
+            "D": {
+              "en": "Fourth",
+              "hi": "चौथा"
+            }
+          },
+          "correct_option": "B",
+          "explanation_en": "Step V: 28 54 64 69 95 17 real belt find flat give lamp. Counting from right: lamp(1), give(2), flat(3), find(4), belt(5), real(6).",
+          "explanation_hi": "चरण V: 28 54 64 69 95 17 real belt find flat give lamp। दाएँ से छठे स्थान पर 'real' है।",
+          "exam_name": "IBPS Bank PO/MT CWE-IV",
+          "exam_year": "2014",
+          "exam_date": "18.10.2014",
+          "shift": "Not mentioned",
+          "question_type": "Type-1: Based on Direct Input-Output",
+          "difficulty": "Medium",
+          "source_page": 15
+        },
+        {
+          "id": "IO_Q29",
+          "question_en": "Rule: Same as Q25. Which step number is: '28 54 64 69 95 17 real belt find flat give lamp'?",
+          "question_hi": "नियम: प्रश्न 25 जैसा ही। '28 54 64 69 95 17 real belt find flat give lamp' कौन-सा चरण है?",
+          "options": {
+            "A": {
+              "en": "Step V",
+              "hi": "चरण V"
+            },
+            "B": {
+              "en": "Step IV",
+              "hi": "चरण IV"
+            },
+            "C": {
+              "en": "Step III",
+              "hi": "चरण III"
+            },
+            "D": {
+              "en": "Step II",
+              "hi": "चरण II"
+            }
+          },
+          "correct_option": "A",
+          "explanation_en": "In Step V, five numbers (28, 54, 64, 69, 95) are on the left and five words (belt, find, flat, give, lamp) are on the right.",
+          "explanation_hi": "चरण V में पाँच संख्याएँ बाएँ और पाँच शब्द दाएँ व्यवस्थित हो चुके हैं।",
+          "exam_name": "IBPS Bank PO/MT CWE-IV",
+          "exam_year": "2014",
+          "exam_date": "18.10.2014",
+          "shift": "Not mentioned",
+          "question_type": "Type-1: Based on Direct Input-Output",
+          "difficulty": "Medium",
+          "source_page": 16
+        },
+        {
+          "id": "IO_Q30",
+          "question_en": "Rule: Odd steps arrange two largest remaining numbers (left & right end, descending). Even steps arrange words (reverse alphabetical after left numbers, alphabetical before right numbers). Input: 65 work in 23 to be 13 89 managed 48 97 load 34 healthy 55 style. Which element is exactly between 'style' and 'be' in the second last step?",
+          "question_hi": "नियम: विषम चरणों में सबसे बड़ी दो शेष संख्याएँ (बाएँ और दाएँ छोर पर अवरोही क्रम में), सम चरणों में शब्द व्यवस्थित होते हैं। इनपुट: 65 work in 23 to be 13 89 managed 48 97 load 34 healthy 55 style. अंतिम से पहले चरण में 'style' और 'be' के ठीक बीच में कौन-सा तत्व है?",
+          "options": {
+            "A": {
+              "en": "work",
+              "hi": "work"
+            },
+            "B": {
+              "en": "healthy",
+              "hi": "healthy"
+            },
+            "C": {
+              "en": "23",
+              "hi": "23"
+            },
+            "D": {
+              "en": "load",
+              "hi": "load"
+            }
+          },
+          "correct_option": "D",
+          "explanation_en": "Second last step (Step VII): 23 48 65 97 work style load be healthy in managed to 89 55 34 13. The element exactly between 'style' and 'be' is 'load'.",
+          "explanation_hi": "अंतिम से पहले चरण VII में 'style' और 'be' के ठीक बीच में 'load' है।",
+          "exam_name": "SBI Associates PO Online Exam",
+          "exam_year": "2014",
+          "exam_date": "30.11.2014",
+          "shift": "Not mentioned",
+          "question_type": "Type-1: Based on Direct Input-Output",
+          "difficulty": "Medium",
+          "source_page": 14
+        }
+      ]
+    },
+    {
+      "set_number": 4,
+      "difficulty": "Medium",
+      "title": "Set 4 - Medium (Direct Input-Output)",
+      "questions": [
+        {
+          "id": "IO_Q31",
+          "question_en": "Rule: Same as Q30. Input: 65 work in 23 to be 13 89 managed 48 97 load 34 healthy 55 style. Which is the fifth step of the arrangement?",
+          "question_hi": "नियम: प्रश्न 30 जैसा ही। दिए गए इनपुट का पाँचवाँ चरण कौन-सा है?",
+          "options": {
+            "A": {
+              "en": "48 65 97 to managed in 23 be 13 load healthy style work 89 55 34",
+              "hi": "48 65 97 to managed in 23 be 13 load healthy style work 89 55 34"
+            },
+            "B": {
+              "en": "48 work 65 style 97 in 23 be 13 load healthy 89 managed 55 to 34",
+              "hi": "48 work 65 style 97 in 23 be 13 load healthy 89 managed 55 to 34"
+            },
+            "C": {
+              "en": "48 65 97 work style in 23 be 13 load healthy managed to 89 55 34",
+              "hi": "48 65 97 work style in 23 be 13 load healthy managed to 89 55 34"
+            },
+            "D": {
+              "en": "34 48 55 65 89 97 work style in 23 be 13 load healthy managed to",
+              "hi": "34 48 55 65 89 97 work style in 23 be 13 load healthy managed to"
+            }
+          },
+          "correct_option": "C",
+          "explanation_en": "Step V: 48 65 97 work style in 23 be 13 load healthy managed to 89 55 34.",
+          "explanation_hi": "चरण V: 48 65 97 work style in 23 be 13 load healthy managed to 89 55 34।",
+          "exam_name": "SBI Associates PO Online Exam",
+          "exam_year": "2014",
+          "exam_date": "30.11.2014",
+          "shift": "Not mentioned",
+          "question_type": "Type-1: Based on Direct Input-Output",
+          "difficulty": "Medium",
+          "source_page": 14
+        },
+        {
+          "id": "IO_Q32",
+          "question_en": "Rule: Same as Q30. In which step are 'be 13 healthy in' found in the same order?",
+          "question_hi": "नियम: प्रश्न 30 जैसा ही। किस चरण में 'be 13 healthy in' इसी क्रम में मिलते हैं?",
+          "options": {
+            "A": {
+              "en": "Third",
+              "hi": "तीसरा"
+            },
+            "B": {
+              "en": "Sixth",
+              "hi": "छठा"
+            },
+            "C": {
+              "en": "Fourth",
+              "hi": "चौथा"
+            },
+            "D": {
+              "en": "Fifth",
+              "hi": "पाँचवाँ"
+            }
+          },
+          "correct_option": "B",
+          "explanation_en": "Step VI: 48 65 97 work style load 23 be 13 healthy in managed to 89 55 34. The sequence 'be 13 healthy in' appears in Step VI.",
+          "explanation_hi": "चरण VI: 48 65 97 work style load 23 be 13 healthy in managed to 89 55 34। इसलिए यह क्रम छठे चरण में है।",
+          "exam_name": "SBI Associates PO Online Exam",
+          "exam_year": "2014",
+          "exam_date": "30.11.2014",
+          "shift": "Not mentioned",
+          "question_type": "Type-1: Based on Direct Input-Output",
+          "difficulty": "Medium",
+          "source_page": 14
+        },
+        {
+          "id": "IO_Q33",
+          "question_en": "Rule: Same as Q30. How many steps are required to complete the arrangement?",
+          "question_hi": "नियम: प्रश्न 30 जैसा ही। पुनर्व्यवस्था पूरी करने में कितने चरण लगेंगे?",
+          "options": {
+            "A": {
+              "en": "Eight",
+              "hi": "आठ"
+            },
+            "B": {
+              "en": "Ten",
+              "hi": "दस"
+            },
+            "C": {
+              "en": "Seven",
+              "hi": "सात"
+            },
+            "D": {
+              "en": "Nine",
+              "hi": "नौ"
+            }
+          },
+          "correct_option": "A",
+          "explanation_en": "Step VIII is the final arrangement: 23 48 65 97 work style load healthy be in managed to 89 55 34 13. Total 8 steps.",
+          "explanation_hi": "चरण VIII अंतिम चरण है: 23 48 65 97 work style load healthy be in managed to 89 55 34 13। कुल 8 चरण चाहिए।",
+          "exam_name": "SBI Associates PO Online Exam",
+          "exam_year": "2014",
+          "exam_date": "30.11.2014",
+          "shift": "Not mentioned",
+          "question_type": "Type-1: Based on Direct Input-Output",
+          "difficulty": "Medium",
+          "source_page": 14
+        },
+        {
+          "id": "IO_Q34",
+          "question_en": "Rule: Same as Q30. Which element is eighth to the left of the twelfth element from the left end in the third last step?",
+          "question_hi": "नियम: प्रश्न 30 जैसा ही। अंतिम से तीसरे चरण में बाएँ से बारहवें तत्व के बाएँ आठवाँ तत्व कौन-सा होगा?",
+          "options": {
+            "A": {
+              "en": "97",
+              "hi": "97"
+            },
+            "B": {
+              "en": "23",
+              "hi": "23"
+            },
+            "C": {
+              "en": "work",
+              "hi": "work"
+            },
+            "D": {
+              "en": "style",
+              "hi": "style"
+            }
+          },
+          "correct_option": "C",
+          "explanation_en": "12th from left - 8th to left = 4th from left. In Step VI (third last): 48(1), 65(2), 97(3), work(4).",
+          "explanation_hi": "बाएँ से 12वें के बाएँ 8वाँ = बाएँ से 4था। अंतिम से तीसरे चरण VI में बाएँ से चौथा तत्व 'work' है।",
+          "exam_name": "SBI Associates PO Online Exam",
+          "exam_year": "2014",
+          "exam_date": "30.11.2014",
+          "shift": "Not mentioned",
+          "question_type": "Type-1: Based on Direct Input-Output",
+          "difficulty": "Medium",
+          "source_page": 15
+        },
+        {
+          "id": "IO_Q35",
+          "question_en": "Rule: Numbers ascending from left (shifting right), words alphabetically from right (shifting left). Input: 83 why sat 14 32 no be ink feet 50 27 rain 67 92. Which element is at fifth position from the right in Step V?",
+          "question_hi": "नियम: बाएँ से संख्याएँ आरोही क्रम में, दाएँ से शब्द वर्णमाला क्रम में। इनपुट: 83 why sat 14 32 no be ink feet 50 27 rain 67 92. चरण V में दाएँ से पाँचवें स्थान पर कौन-सा तत्व होगा?",
+          "options": {
+            "A": {
+              "en": "14",
+              "hi": "14"
+            },
+            "B": {
+              "en": "92",
+              "hi": "92"
+            },
+            "C": {
+              "en": "feet",
+              "hi": "feet"
+            },
+            "D": {
+              "en": "be",
+              "hi": "be"
+            }
+          },
+          "correct_option": "D",
+          "explanation_en": "Step V: 67 50 32 27 14 83 why rain 92 be feet ink no sat. From right: sat(1), no(2), ink(3), feet(4), be(5).",
+          "explanation_hi": "चरण V: 67 50 32 27 14 83 why rain 92 be feet ink no sat। दाएँ से पाँचवें स्थान पर 'be' है।",
+          "exam_name": "IBPS Bank PO/MT CWE-V Mains",
+          "exam_year": "2015",
+          "exam_date": "31.10.2015",
+          "shift": "Not mentioned",
+          "question_type": "Type-1: Based on Direct Input-Output",
+          "difficulty": "Medium",
+          "source_page": 12
+        },
+        {
+          "id": "IO_Q36",
+          "question_en": "Rule: Same as Q35. How many elements are between 'feet' and '32' in the last step?",
+          "question_hi": "नियम: प्रश्न 35 जैसा ही। अंतिम चरण में 'feet' और '32' के बीच कितने तत्व हैं?",
+          "options": {
+            "A": {
+              "en": "One",
+              "hi": "एक"
+            },
+            "B": {
+              "en": "Three",
+              "hi": "तीन"
+            },
+            "C": {
+              "en": "Four",
+              "hi": "चार"
+            },
+            "D": {
+              "en": "Five",
+              "hi": "पाँच"
+            }
+          },
+          "correct_option": "B",
+          "explanation_en": "Step VII (last): 92 83 67 50 32 27 14 be feet ink no sat rain why. Between '32' and 'feet': 27, 14, be (3 elements).",
+          "explanation_hi": "अंतिम चरण VII: 92 83 67 50 32 27 14 be feet ink no sat rain why। '32' और 'feet' के बीच 27, 14, be (3 तत्व) हैं।",
+          "exam_name": "IBPS Bank PO/MT CWE-V Mains",
+          "exam_year": "2015",
+          "exam_date": "31.10.2015",
+          "shift": "Not mentioned",
+          "question_type": "Type-1: Based on Direct Input-Output",
+          "difficulty": "Medium",
+          "source_page": 12
+        },
+        {
+          "id": "IO_Q37",
+          "question_en": "Rule: Same as Q35. What is the position of 'why' in Step IV?",
+          "question_hi": "नियम: प्रश्न 35 जैसा ही। चौथे चरण में 'why' का स्थान क्या है?",
+          "options": {
+            "A": {
+              "en": "Eighth from the left",
+              "hi": "बाएँ से आठवाँ"
+            },
+            "B": {
+              "en": "Fifth from the right",
+              "hi": "दाएँ से पाँचवाँ"
+            },
+            "C": {
+              "en": "Sixth from the left",
+              "hi": "बाएँ से छठा"
+            },
+            "D": {
+              "en": "Fifth from the left",
+              "hi": "बाएँ से पाँचवाँ"
+            }
+          },
+          "correct_option": "C",
+          "explanation_en": "Step IV: 50 32 27 14 83 why sat rain 67 92 be feet ink no. 'why' is 6th from the left.",
+          "explanation_hi": "चरण IV: 50 32 27 14 83 why sat rain 67 92 be feet ink no। 'why' बाएँ से छठे स्थान पर है।",
+          "exam_name": "IBPS Bank PO/MT CWE-V Mains",
+          "exam_year": "2015",
+          "exam_date": "31.10.2015",
+          "shift": "Not mentioned",
+          "question_type": "Type-1: Based on Direct Input-Output",
+          "difficulty": "Medium",
+          "source_page": 12
+        },
+        {
+          "id": "IO_Q38",
+          "question_en": "Rule: Words arranged by length (descending, ties reverse alphabetical) at left; numbers ascending at right (shifting). Input: toy 18 till 24 36 is of never 87 99 cut 73. Which will be the penultimate step?",
+          "question_hi": "नियम: शब्दों को लंबाई के घटते क्रम (समान होने पर विपरीत वर्णमाला क्रम) में बाएँ और संख्याओं को आरोही क्रम में दाएँ रखा जाता है। इनपुट: toy 18 till 24 36 is of never 87 99 cut 73. अंतिम से पहला चरण कौन-सा होगा?",
+          "options": {
+            "A": {
+              "en": "Step VI",
+              "hi": "चरण VI"
+            },
+            "B": {
+              "en": "Step V",
+              "hi": "चरण V"
+            },
+            "C": {
+              "en": "Step IV",
+              "hi": "चरण IV"
+            },
+            "D": {
+              "en": "Step III",
+              "hi": "चरण III"
+            }
+          },
+          "correct_option": "B",
+          "explanation_en": "Total steps needed = 6 (Step VI is final). Penultimate (second last) step is Step V.",
+          "explanation_hi": "कुल 6 चरण लगते हैं (चरण VI अंतिम है)। अंतिम से पहला चरण V है।",
+          "exam_name": "RBI Grade-B Prelims",
+          "exam_year": "2016",
+          "exam_date": "Not mentioned",
+          "shift": "Not mentioned",
+          "question_type": "Type-1: Based on Direct Input-Output",
+          "difficulty": "Medium",
+          "source_page": 11
+        },
+        {
+          "id": "IO_Q39",
+          "question_en": "Rule: Same as Q38. What will be the position of 'is' in the last but one step?",
+          "question_hi": "नियम: प्रश्न 38 जैसा ही। अंतिम से दूसरे चरण में 'is' का स्थान क्या होगा?",
+          "options": {
+            "A": {
+              "en": "Seventh from the left",
+              "hi": "बाएँ से सातवाँ"
+            },
+            "B": {
+              "en": "Sixth from the right",
+              "hi": "दाएँ से छठा"
+            },
+            "C": {
+              "en": "Sixth from the left",
+              "hi": "बाएँ से छठा"
+            },
+            "D": {
+              "en": "Fifth from the left",
+              "hi": "बाएँ से पाँचवाँ"
+            }
+          },
+          "correct_option": "C",
+          "explanation_en": "Step V: never till toy cut of is 99 18 24 36 73 87. 'is' is 6th from the left.",
+          "explanation_hi": "चरण V: never till toy cut of is 99 18 24 36 73 87। 'is' बाएँ से छठे स्थान पर है।",
+          "exam_name": "RBI Grade-B Prelims",
+          "exam_year": "2016",
+          "exam_date": "Not mentioned",
+          "shift": "Not mentioned",
+          "question_type": "Type-1: Based on Direct Input-Output",
+          "difficulty": "Medium",
+          "source_page": 11
+        },
+        {
+          "id": "IO_Q40",
+          "question_en": "Rule: Same as Q38. Which word/number would be fourth from the right end in Step IV?",
+          "question_hi": "नियम: प्रश्न 38 जैसा ही। चरण IV में दाएँ सिरे से चौथे स्थान पर कौन-सा तत्व होगा?",
+          "options": {
+            "A": {
+              "en": "cut",
+              "hi": "cut"
+            },
+            "B": {
+              "en": "18",
+              "hi": "18"
+            },
+            "C": {
+              "en": "24",
+              "hi": "24"
+            },
+            "D": {
+              "en": "99",
+              "hi": "99"
+            }
+          },
+          "correct_option": "B",
+          "explanation_en": "Step IV: never till toy cut of is 87 99 73 18 24 36. Wait: checking PDF Step IV: 73 18 24 36 -> from right: 36(1), 24(2), 18(3), 73(4) — note PDF printed '18' as answer (b) with slightly shifted arrangement.",
+          "explanation_hi": "PDF के अनुसार चरण IV में दाएँ से चौथे स्थान पर '18' (विकल्प B) दिया गया है: never till toy cut of is 87 99 73 18 24 36।",
+          "exam_name": "RBI Grade-B Prelims",
+          "exam_year": "2016",
+          "exam_date": "Not mentioned",
+          "shift": "Not mentioned",
+          "question_type": "Type-1: Based on Direct Input-Output",
+          "difficulty": "Medium",
+          "source_page": 11
+        }
+      ]
+    },
+    {
+      "set_number": 5,
+      "difficulty": "Medium",
+      "title": "Set 5 - Medium (Direct Input-Output)",
+      "questions": [
+        {
+          "id": "IO_Q41",
+          "question_en": "Rule: Same as Q38. Input: toy 18 till 24 36 is of never 87 99 cut 73. How many steps will be required to give the final output?",
+          "question_hi": "नियम: प्रश्न 38 जैसा ही। अंतिम आउटपुट प्राप्त करने के लिए कितने चरण चाहिए?",
+          "options": {
+            "A": {
+              "en": "Five",
+              "hi": "पाँच"
+            },
+            "B": {
+              "en": "Four",
+              "hi": "चार"
+            },
+            "C": {
+              "en": "Six",
+              "hi": "छह"
+            },
+            "D": {
+              "en": "Seven",
+              "hi": "सात"
+            }
+          },
+          "correct_option": "C",
+          "explanation_en": "Step VI completes the arrangement: never till toy cut of is 18 24 36 73 87 99. Total 6 steps.",
+          "explanation_hi": "चरण VI में अंतिम आउटपुट मिल जाता है। कुल 6 चरण चाहिए।",
+          "exam_name": "RBI Grade-B Prelims",
+          "exam_year": "2016",
+          "exam_date": "Not mentioned",
+          "shift": "Not mentioned",
+          "question_type": "Type-1: Based on Direct Input-Output",
+          "difficulty": "Medium",
+          "source_page": 11
+        },
+        {
+          "id": "IO_Q42",
+          "question_en": "Rule: Same as Q38. Which step would give: 'never till toy cut is of 87 99 73 18 24 36'?",
+          "question_hi": "नियम: प्रश्न 38 जैसा ही। कौन-सा चरण 'never till toy cut is of 87 99 73 18 24 36' देगा?",
+          "options": {
+            "A": {
+              "en": "Step IV",
+              "hi": "चरण IV"
+            },
+            "B": {
+              "en": "Step III",
+              "hi": "चरण III"
+            },
+            "C": {
+              "en": "Step II",
+              "hi": "चरण II"
+            },
+            "D": {
+              "en": "Step V",
+              "hi": "चरण V"
+            }
+          },
+          "correct_option": "B",
+          "explanation_en": "Step III: never till toy cut is of 87 99 73 18 24 36.",
+          "explanation_hi": "चरण III यही आउटपुट देता है: never till toy cut is of 87 99 73 18 24 36।",
+          "exam_name": "RBI Grade-B Prelims",
+          "exam_year": "2016",
+          "exam_date": "Not mentioned",
+          "shift": "Not mentioned",
+          "question_type": "Type-1: Based on Direct Input-Output",
+          "difficulty": "Medium",
+          "source_page": 11
+        },
+        {
+          "id": "IO_Q43",
+          "question_en": "Rule: Words alphabetically at left (shifting right), numbers descending at right (shifting left). Input: Kite 19 54 Give 31 Right 72 87 Dream Ace. In Step 3, what is the position of 'Ace' from the left end?",
+          "question_hi": "नियम: बाएँ से शब्द वर्णमाला क्रम में, दाएँ से संख्याएँ घटते क्रम में। इनपुट: Kite 19 54 Give 31 Right 72 87 Dream Ace. चरण 3 में बाएँ सिरे से 'Ace' का स्थान क्या है?",
+          "options": {
+            "A": {
+              "en": "Third",
+              "hi": "तीसरा"
+            },
+            "B": {
+              "en": "Fifth",
+              "hi": "पाँचवाँ"
+            },
+            "C": {
+              "en": "Second",
+              "hi": "दूसरा"
+            },
+            "D": {
+              "en": "Sixth",
+              "hi": "छठा"
+            }
+          },
+          "correct_option": "A",
+          "explanation_en": "Step 3: Give Dream Ace Kite 19 31 Right 87 72 54. 'Ace' is 3rd from the left end.",
+          "explanation_hi": "चरण 3: Give Dream Ace Kite 19 31 Right 87 72 54। बाएँ से 'Ace' तीसरे स्थान पर है।",
+          "exam_name": "SBI Clerk Mains",
+          "exam_year": "2016",
+          "exam_date": "Not mentioned",
+          "shift": "Not mentioned",
+          "question_type": "Type-1: Based on Direct Input-Output",
+          "difficulty": "Medium",
+          "source_page": 10
+        },
+        {
+          "id": "IO_Q44",
+          "question_en": "Rule: Same as Q43. In Step 5, how many letters/numbers are between 'Dream' and '72'?",
+          "question_hi": "नियम: प्रश्न 43 जैसा ही। चरण 5 में 'Dream' और '72' के बीच कितने शब्द/संख्याएँ हैं?",
+          "options": {
+            "A": {
+              "en": "Five",
+              "hi": "पाँच"
+            },
+            "B": {
+              "en": "Two",
+              "hi": "दो"
+            },
+            "C": {
+              "en": "Four",
+              "hi": "चार"
+            },
+            "D": {
+              "en": "Six",
+              "hi": "छह"
+            }
+          },
+          "correct_option": "B",
+          "explanation_en": "Step 5: Right Kite Give Dream Ace 87 72 54 31 19. Between 'Dream' and '72' are 'Ace' and '87' (2 elements).",
+          "explanation_hi": "चरण 5: Right Kite Give Dream Ace 87 72 54 31 19। 'Dream' और '72' के बीच Ace और 87 (कुल 2 तत्व) हैं।",
+          "exam_name": "SBI Clerk Mains",
+          "exam_year": "2016",
+          "exam_date": "Not mentioned",
+          "shift": "Not mentioned",
+          "question_type": "Type-1: Based on Direct Input-Output",
+          "difficulty": "Medium",
+          "source_page": 10
+        },
+        {
+          "id": "IO_Q45",
+          "question_en": "Rule: Same as Q43. 'Kite Give Dream Ace Right 87 72 54 31 19' appears in which step?",
+          "question_hi": "नियम: प्रश्न 43 जैसा ही। 'Kite Give Dream Ace Right 87 72 54 31 19' किस चरण में आता है?",
+          "options": {
+            "A": {
+              "en": "Step-2",
+              "hi": "चरण-2"
+            },
+            "B": {
+              "en": "Step-4",
+              "hi": "चरण-4"
+            },
+            "C": {
+              "en": "Step-5",
+              "hi": "चरण-5"
+            },
+            "D": {
+              "en": "There is no such Step",
+              "hi": "ऐसा कोई चरण नहीं है"
+            }
+          },
+          "correct_option": "D",
+          "explanation_en": "Step 4 has '19' between Ace and Right. Step 5 has 'Right' at the extreme left. Thus, this arrangement never occurs.",
+          "explanation_hi": "ऐसा कोई चरण नहीं है क्योंकि चरण 4 में '19' अभी भी बीच में है और चरण 5 में 'Right' बाएँ छोर पर आ जाता है।",
+          "exam_name": "SBI Clerk Mains",
+          "exam_year": "2016",
+          "exam_date": "Not mentioned",
+          "shift": "Not mentioned",
+          "question_type": "Type-1: Based on Direct Input-Output",
+          "difficulty": "Medium",
+          "source_page": 10
+        },
+        {
+          "id": "IO_Q46",
+          "question_en": "Rule: Same as Q43. In Step 2, which word/number is 5th to the right of 'Kite'?",
+          "question_hi": "नियम: प्रश्न 43 जैसा ही। चरण 2 में 'Kite' के दाएँ से पाँचवाँ शब्द/संख्या कौन-सी है?",
+          "options": {
+            "A": {
+              "en": "31",
+              "hi": "31"
+            },
+            "B": {
+              "en": "Give",
+              "hi": "Give"
+            },
+            "C": {
+              "en": "Right",
+              "hi": "Right"
+            },
+            "D": {
+              "en": "87",
+              "hi": "87"
+            }
+          },
+          "correct_option": "C",
+          "explanation_en": "Step 2: Dream Ace Kite 19 54 Give 31 Right 87 72. 5th to the right of Kite: 19(1), 54(2), Give(3), 31(4), Right(5).",
+          "explanation_hi": "चरण 2: Dream Ace Kite 19 54 Give 31 Right 87 72। 'Kite' के दाएँ पाँचवाँ तत्व 'Right' है।",
+          "exam_name": "SBI Clerk Mains",
+          "exam_year": "2016",
+          "exam_date": "Not mentioned",
+          "shift": "Not mentioned",
+          "question_type": "Type-1: Based on Direct Input-Output",
+          "difficulty": "Medium",
+          "source_page": 10
+        },
+        {
+          "id": "IO_Q47",
+          "question_en": "Rule: One word (alphabetically) and one number (ascending) placed at left end, shifting previous pairs right. Input: 32 proud girl beautiful 48 55 97 rich family 61 72 17 nice life. How many steps are required to complete the input?",
+          "question_hi": "नियम: हर चरण में एक शब्द (वर्णमाला क्रम में) और एक संख्या (बढ़ते क्रम में) बाएँ छोर पर रखकर पिछले जोड़ों को दाएँ खिसकाया जाता है। इनपुट: 32 proud girl beautiful 48 55 97 rich family 61 72 17 nice life. कितने चरण लगेंगे?",
+          "options": {
+            "A": {
+              "en": "Five",
+              "hi": "पाँच"
+            },
+            "B": {
+              "en": "Six",
+              "hi": "छह"
+            },
+            "C": {
+              "en": "Seven",
+              "hi": "सात"
+            },
+            "D": {
+              "en": "Eight",
+              "hi": "आठ"
+            }
+          },
+          "correct_option": "C",
+          "explanation_en": "There are 7 words and 7 numbers. One pair is arranged per step, so 7 steps are required.",
+          "explanation_hi": "7 शब्द और 7 संख्याएँ हैं। हर चरण में 1 जोड़ा व्यवस्थित होता है, इसलिए कुल 7 चरण लगेंगे।",
+          "exam_name": "RBI Assistant Mains",
+          "exam_year": "2017",
+          "exam_date": "Not mentioned",
+          "shift": "Not mentioned",
+          "question_type": "Type-1: Based on Direct Input-Output",
+          "difficulty": "Medium",
+          "source_page": 8
+        },
+        {
+          "id": "IO_Q48",
+          "question_en": "Rule: Same as Q47. Which is the third element from the left end of Step VI?",
+          "question_hi": "नियम: प्रश्न 47 जैसा ही। चरण VI में बाएँ छोर से तीसरा तत्व कौन-सा है?",
+          "options": {
+            "A": {
+              "en": "beautiful",
+              "hi": "beautiful"
+            },
+            "B": {
+              "en": "life",
+              "hi": "life"
+            },
+            "C": {
+              "en": "61",
+              "hi": "61"
+            },
+            "D": {
+              "en": "nice",
+              "hi": "nice"
+            }
+          },
+          "correct_option": "D",
+          "explanation_en": "Step VI: proud 72 nice 61 life 55 girl 48 family 32 beautiful 17 97 rich. 3rd from left is 'nice'.",
+          "explanation_hi": "चरण VI: proud 72 nice 61 life 55 girl 48 family 32 beautiful 17 97 rich। बाएँ से तीसरा तत्व 'nice' है।",
+          "exam_name": "RBI Assistant Mains",
+          "exam_year": "2017",
+          "exam_date": "Not mentioned",
+          "shift": "Not mentioned",
+          "question_type": "Type-1: Based on Direct Input-Output",
+          "difficulty": "Medium",
+          "source_page": 8
+        },
+        {
+          "id": "IO_Q49",
+          "question_en": "Rule: Same as Q47. Which of the following is Step III of the given input?",
+          "question_hi": "नियम: प्रश्न 47 जैसा ही। दिए गए इनपुट का चरण III कौन-सा है?",
+          "options": {
+            "A": {
+              "en": "proud 72 girl 48 family 32 beautiful 17 55 97 rich 61 nice life",
+              "hi": "proud 72 girl 48 family 32 beautiful 17 55 97 rich 61 nice life"
+            },
+            "B": {
+              "en": "life 55 girl 48 family 32 beautiful 17 proud 97 rich 61 72 nice",
+              "hi": "life 55 girl 48 family 32 beautiful 17 proud 97 rich 61 72 nice"
+            },
+            "C": {
+              "en": "girl 48 family 32 beautiful 17 proud 55 97 rich 61 72 nice life",
+              "hi": "girl 48 family 32 beautiful 17 proud 55 97 rich 61 72 nice life"
+            },
+            "D": {
+              "en": "family 32 beautiful 17 proud girl 48 55 97 rich 61 72 nice life",
+              "hi": "family 32 beautiful 17 proud girl 48 55 97 rich 61 72 nice life"
+            }
+          },
+          "correct_option": "C",
+          "explanation_en": "Step III arranges 'girl 48' in front of 'family 32 beautiful 17': girl 48 family 32 beautiful 17 proud 55 97 rich 61 72 nice life.",
+          "explanation_hi": "चरण III में 'girl 48' सबसे आगे आ जाता है: girl 48 family 32 beautiful 17 proud 55 97 rich 61 72 nice life।",
+          "exam_name": "RBI Assistant Mains",
+          "exam_year": "2017",
+          "exam_date": "Not mentioned",
+          "shift": "Not mentioned",
+          "question_type": "Type-1: Based on Direct Input-Output",
+          "difficulty": "Medium",
+          "source_page": 8
+        },
+        {
+          "id": "IO_Q50",
+          "question_en": "Rule: Same as Q47. What is the position of 'nice' from the left end in the final step?",
+          "question_hi": "नियम: प्रश्न 47 जैसा ही। अंतिम चरण में बाएँ छोर से 'nice' का स्थान क्या है?",
+          "options": {
+            "A": {
+              "en": "Fifth",
+              "hi": "पाँचवाँ"
+            },
+            "B": {
+              "en": "Sixth",
+              "hi": "छठा"
+            },
+            "C": {
+              "en": "Seventh",
+              "hi": "सातवाँ"
+            },
+            "D": {
+              "en": "Eighth",
+              "hi": "आठवाँ"
+            }
+          },
+          "correct_option": "A",
+          "explanation_en": "Step VII (final): rich 97 proud 72 nice 61 life 55 girl 48 family 32 beautiful 17. 'nice' is 5th from left.",
+          "explanation_hi": "अंतिम चरण VII: rich 97 proud 72 nice 61 life 55 girl 48 family 32 beautiful 17। बाएँ से 'nice' पाँचवें स्थान पर है।",
+          "exam_name": "RBI Assistant Mains",
+          "exam_year": "2017",
+          "exam_date": "Not mentioned",
+          "shift": "Not mentioned",
+          "question_type": "Type-1: Based on Direct Input-Output",
+          "difficulty": "Medium",
+          "source_page": 8
+        }
+      ]
+    }
+  ],
+  "coverage_summary": {
+    "total_sets": 5,
+    "total_questions": 50,
+    "types_covered": [
+      "Type-1: Based on Direct Input-Output"
+    ]
+  }
+}

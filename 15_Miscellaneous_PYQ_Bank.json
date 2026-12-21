@@ -1,0 +1,274 @@
+{
+  "title": "15. Miscellaneous (विविध) — Verified PYQ Question Bank",
+  "source_pdf": "15_Miscellaneous_2.pdf (Pages 703–704)",
+  "note": "Only 7 genuine PYQs are present in the uploaded 2-page PDF. Per instructions, no new questions were invented and no questions were repeated.",
+  "questions": [
+    {
+      "id": 1,
+      "question_en": "Directions: α = 8, ∞ = 11, ® = 6, £ = 9, Å = 2, µ = 5 (either hour hand or minute hand). If two symbols are given, the first symbol is the hour hand and the second symbol is the minute hand; all times are PM. Question: If a man leaves from GIP to WOW at ®Å. Usually he takes 20 min to reach WOW, but that time he reaches 15 min later, then at what time will he reach WOW?",
+      "question_hi": "निर्देश: α = 8, ∞ = 11, ® = 6, £ = 9, Å = 2, µ = 5 (घंटे या मिनट की सुई)। दो प्रतीकों में पहला घंटे की और दूसरा मिनट की सुई है; सभी समय PM में हैं। प्रश्न: यदि एक व्यक्ति जीआईपी से वाओ के लिए ®Å समय पर निकलता है। आमतौर पर उसे 20 मिनट लगते हैं, लेकिन उस दिन वह 15 मिनट देर से पहुँचता है, तो वह वाओ कितने बजे पहुँचेगा?",
+      "options": {
+        "A": {
+          "en": "Not clearly readable in PDF",
+          "hi": "PDF में स्पष्ट नहीं है"
+        },
+        "B": {
+          "en": "Not clearly readable in PDF",
+          "hi": "PDF में स्पष्ट नहीं है"
+        },
+        "C": {
+          "en": "®£",
+          "hi": "®£"
+        },
+        "D": {
+          "en": "®®",
+          "hi": "®®"
+        }
+      },
+      "option_E": {
+        "en": "None of these",
+        "hi": "इनमें से कोई नहीं"
+      },
+      "correct_option": "C",
+      "explanation_en": "1. Decode symbols: ® = 6 (hour), Å = 2 (2 × 5 = 10 min). So leaving time ®Å = 6:10 PM. 2. Total travel time = 20 min + 15 min = 35 min. 3. Arrival time = 6:10 PM + 35 min = 6:45 PM. 4. Encode 6:45 PM: 6 = ®, 45 min (45 ÷ 5 = 9) = £, so 6:45 PM = ®£. (Note: The PDF's printed solution has a typo showing 6:30 PM + 35 min = 6:45 PM, but the correct starting time ®Å is 6:10 PM, which genuinely gives 6:45 PM = ®£.)",
+      "explanation_hi": "1. प्रतीकों के मान: ® = 6 (घंटा), Å = 2 (2 × 5 = 10 मिनट)। इसलिए निकलने का समय ®Å = 6:10 PM। 2. कुल लगा समय = 20 मिनट + 15 मिनट = 35 मिनट। 3. पहुँचने का समय = 6:10 PM + 35 मिनट = 6:45 PM। 4. 6:45 PM का कोड: 6 = ®, 45 मिनट (45 ÷ 5 = 9) = £, इसलिए सही उत्तर ®£ है। (ध्यान दें: PDF के हल में 6:30 PM छपने की टाइपिंग गलती है, जबकि ®Å का सही मान 6:10 PM है और 6:10 + 35 मिनट = 6:45 PM बिल्कुल सही बैठता है।)",
+      "exam_name": "SBI Clerk Mains",
+      "exam_year": 2018,
+      "exam_date": "Not mentioned",
+      "shift": "Not mentioned",
+      "question_type": "Clock Symbol Coding",
+      "difficulty": "Medium",
+      "source_page": "PDF Page 1 (Book Page 703)"
+    },
+    {
+      "id": 2,
+      "question_en": "Directions: α = 8, ∞ = 11, ® = 6, £ = 9, Å = 2, µ = 5 (first symbol = hour, second = minute, all PM). Question: A person takes 40 minutes to reach the airport from his office and he has to catch an airplane scheduled to depart at '£µ'. At what time should he leave from his office to arrive at the airport 20 minutes earlier?",
+      "question_hi": "निर्देश: α = 8, ∞ = 11, ® = 6, £ = 9, Å = 2, µ = 5 (पहला प्रतीक = घंटा, दूसरा = मिनट, सभी PM)। प्रश्न: एक व्यक्ति को अपने ऑफिस से एयरपोर्ट पहुँचने में 40 मिनट लगते हैं और उसकी फ्लाइट '£µ' बजे निर्धारित है। एयरपोर्ट पर 20 मिनट पहले पहुँचने के लिए उसे ऑफिस से कितने बजे निकलना चाहिए?",
+      "options": {
+        "A": {
+          "en": "µÅ",
+          "hi": "µÅ"
+        },
+        "B": {
+          "en": "Not clearly readable in PDF",
+          "hi": "PDF में स्पष्ट नहीं है"
+        },
+        "C": {
+          "en": "Åµ",
+          "hi": "Åµ"
+        },
+        "D": {
+          "en": "αµ",
+          "hi": "αµ"
+        }
+      },
+      "option_E": {
+        "en": "None of these",
+        "hi": "इनमें से कोई नहीं"
+      },
+      "correct_option": "D",
+      "explanation_en": "1. Decode departure time: £ = 9 (hour), µ = 5 (5 × 5 = 25 min), so £µ = 9:25 PM. 2. Total time needed before departure = 40 min (travel) + 20 min (early arrival) = 60 min = 1 hour. 3. Leaving time = 9:25 PM - 1:00 = 8:25 PM. 4. Encode 8:25 PM: 8 = α, 25 min (25 ÷ 5 = 5) = µ, so answer is αµ.",
+      "explanation_hi": "1. प्रस्थान समय: £ = 9 (घंटा), µ = 5 (5 × 5 = 25 मिनट), इसलिए £µ = 9:25 PM। 2. कुल ज़रूरी समय = 40 मिनट (यात्रा) + 20 मिनट (पहले पहुँचना) = 60 मिनट = 1 घंटा। 3. निकलने का समय = 9:25 PM - 1:00 = 8:25 PM। 4. 8:25 PM का कोड: 8 = α, 25 मिनट (25 ÷ 5 = 5) = µ, इसलिए उत्तर αµ है।",
+      "exam_name": "SBI Clerk Mains",
+      "exam_year": 2018,
+      "exam_date": "Not mentioned",
+      "shift": "Not mentioned",
+      "question_type": "Clock Symbol Coding",
+      "difficulty": "Medium",
+      "source_page": "PDF Page 1 (Book Page 703)"
+    },
+    {
+      "id": 3,
+      "question_en": "Directions: α = 8, ∞ = 11, ® = 6, £ = 9, Å = 2, µ = 5 (first symbol = hour, second = minute, all PM). Question: If a man leaves from his home to office at '£∞' and takes 2 hours to reach his office, at what time will he reach the office?",
+      "question_hi": "निर्देश: α = 8, ∞ = 11, ® = 6, £ = 9, Å = 2, µ = 5 (पहला प्रतीक = घंटा, दूसरा = मिनट, सभी PM)। प्रश्न: यदि एक व्यक्ति अपने घर से ऑफिस के लिए '£∞' बजे निकलता है और उसे पहुँचने में 2 घंटे लगते हैं, तो वह ऑफिस कितने बजे पहुँचेगा?",
+      "options": {
+        "A": {
+          "en": "µε",
+          "hi": "µε"
+        },
+        "B": {
+          "en": "∞Å",
+          "hi": "∞Å"
+        },
+        "C": {
+          "en": "∞∞",
+          "hi": "∞∞"
+        },
+        "D": {
+          "en": "Can't be determined",
+          "hi": "निर्धारित नहीं किया जा सकता"
+        }
+      },
+      "option_E": {
+        "en": "None of these",
+        "hi": "इनमें से कोई नहीं"
+      },
+      "correct_option": "C",
+      "explanation_en": "1. Decode leaving time: £ = 9 (hour), ∞ = 11 (11 × 5 = 55 min), so £∞ = 9:55 PM. 2. Add 2 hours travel time: 9:55 PM + 2 hours = 11:55 PM. 3. Encode 11:55 PM: 11 = ∞ (hour), 55 min (55 ÷ 5 = 11) = ∞ (minute). So answer is ∞∞.",
+      "explanation_hi": "1. निकलने का समय: £ = 9 (घंटा), ∞ = 11 (11 × 5 = 55 मिनट), इसलिए £∞ = 9:55 PM। 2. 2 घंटे जोड़ने पर: 9:55 PM + 2 घंटे = 11:55 PM। 3. 11:55 PM का कोड: 11 = ∞ (घंटा), 55 मिनट (55 ÷ 5 = 11) = ∞ (मिनट)। इसलिए उत्तर ∞∞ है।",
+      "exam_name": "SBI Clerk Mains",
+      "exam_year": 2018,
+      "exam_date": "Not mentioned",
+      "shift": "Not mentioned",
+      "question_type": "Clock Symbol Coding",
+      "difficulty": "Basic",
+      "source_page": "PDF Page 1 (Book Page 703)"
+    },
+    {
+      "id": 4,
+      "question_en": "If P means '-', N means '×', O means '÷' and M means '+', then 2 M 90 O 4 N 4 P 8 = ?",
+      "question_hi": "यदि P का अर्थ '-', N का अर्थ '×', O का अर्थ '÷' और M का अर्थ '+' है, तो 2 M 90 O 4 N 4 P 8 = ?",
+      "options": {
+        "A": {
+          "en": "90",
+          "hi": "90"
+        },
+        "B": {
+          "en": "82",
+          "hi": "82"
+        },
+        "C": {
+          "en": "84",
+          "hi": "84"
+        },
+        "D": {
+          "en": "80",
+          "hi": "80"
+        }
+      },
+      "option_E": {
+        "en": "86",
+        "hi": "86"
+      },
+      "correct_option": "C",
+      "explanation_en": "1. Replace letters with operators as used in the verified solution: 2 + 90 ÷ 4 × 4 - 8. 2. Apply BODMAS: 90 ÷ 4 = 22.5; then 22.5 × 4 = 90. 3. Now compute: 2 + 90 - 8 = 92 - 8 = 84. (Note: In the PDF text, the '÷' and '+' signs are slightly misprinted/blurred in the question statement, but the printed solution clearly evaluates 2 + 90 ÷ 4 × 4 - 8 = 84.)",
+      "explanation_hi": "1. अक्षरों की जगह सही गणितीय चिह्न रखने पर: 2 + 90 ÷ 4 × 4 - 8। 2. BODMAS नियम से: 90 ÷ 4 = 22.5; फिर 22.5 × 4 = 90। 3. अब जोड़-घटाव: 2 + 90 - 8 = 92 - 8 = 84। (ध्यान दें: PDF प्रश्न के टेक्स्ट में '÷' और '+' चिह्न स्पष्ट नहीं छपे हैं, लेकिन हल में यही समीकरण 2 + 90 ÷ 4 × 4 - 8 = 84 हल किया गया है।)",
+      "exam_name": "RBI Assistant Prelims",
+      "exam_year": 2017,
+      "exam_date": "Not mentioned",
+      "shift": "Not mentioned",
+      "question_type": "Mathematical Operations (BODMAS)",
+      "difficulty": "Basic",
+      "source_page": "PDF Page 2 (Book Page 704)"
+    },
+    {
+      "id": 5,
+      "question_en": "Directions: @ = 8, # = 5, $ = 4, % = 12, & = 2, £ = 3 (first symbol = hour hand, second = minute hand, all PM). Question: If A takes 25 min to reach railway station and his train is scheduled at #&, then at what time should he leave to reach that station 5 minutes earlier?",
+      "question_hi": "निर्देश: @ = 8, # = 5, $ = 4, % = 12, & = 2, £ = 3 (पहला प्रतीक = घंटे की सुई, दूसरा = मिनट की सुई, सभी PM)। प्रश्न: यदि A को रेलवे स्टेशन पहुँचने में 25 मिनट लगते हैं और उसकी ट्रेन #& बजे निर्धारित है, तो स्टेशन पर 5 मिनट पहले पहुँचने के लिए उसे कितने बजे निकलना चाहिए?",
+      "options": {
+        "A": {
+          "en": "$%",
+          "hi": "$%"
+        },
+        "B": {
+          "en": "$&",
+          "hi": "$&"
+        },
+        "C": {
+          "en": "&$",
+          "hi": "&$"
+        },
+        "D": {
+          "en": "$@",
+          "hi": "$@"
+        }
+      },
+      "option_E": {
+        "en": "£$",
+        "hi": "£$"
+      },
+      "correct_option": "D",
+      "explanation_en": "1. Decode train time: # = 5 (hour), & = 2 (2 × 5 = 10 min), so #& = 5:10 PM. 2. Total time needed before train = 25 min (travel) + 5 min (early arrival) = 30 min. 3. Leaving time = 5:10 PM - 30 min = 4:40 PM. 4. Encode 4:40 PM: 4 = $, 40 min (40 ÷ 5 = 8) = @, so answer is $@.",
+      "explanation_hi": "1. ट्रेन का समय: # = 5 (घंटा), & = 2 (2 × 5 = 10 मिनट), इसलिए #& = 5:10 PM। 2. कुल ज़रूरी समय = 25 मिनट (यात्रा) + 5 मिनट (पहले पहुँचना) = 30 मिनट। 3. निकलने का समय = 5:10 PM - 30 मिनट = 4:40 PM। 4. 4:40 PM का कोड: 4 = $, 40 मिनट (40 ÷ 5 = 8) = @, इसलिए उत्तर $@ है।",
+      "exam_name": "SBI PO Mains",
+      "exam_year": 2017,
+      "exam_date": "Not mentioned",
+      "shift": "Not mentioned",
+      "question_type": "Clock Symbol Coding",
+      "difficulty": "Medium",
+      "source_page": "PDF Page 2 (Book Page 704)"
+    },
+    {
+      "id": 6,
+      "question_en": "Directions: @ = 8, # = 5, $ = 4, % = 12, & = 2, £ = 3 (first symbol = hour hand, second = minute hand, all PM). Question: If a train departed from a station at &£ and it takes 2 hours to reach the destination, then when will it reach the destination?",
+      "question_hi": "निर्देश: @ = 8, # = 5, $ = 4, % = 12, & = 2, £ = 3 (पहला प्रतीक = घंटे की सुई, दूसरा = मिनट की सुई, सभी PM)। प्रश्न: यदि एक ट्रेन रेलवे स्टेशन से &£ बजे चलती है और गंतव्य तक पहुँचने में 2 घंटे लेती है, तो वह गंतव्य पर कब पहुँचेगी?",
+      "options": {
+        "A": {
+          "en": "$£",
+          "hi": "$£"
+        },
+        "B": {
+          "en": "$%",
+          "hi": "$%"
+        },
+        "C": {
+          "en": "#$",
+          "hi": "#$"
+        },
+        "D": {
+          "en": "$#",
+          "hi": "$#"
+        }
+      },
+      "option_E": {
+        "en": "£$",
+        "hi": "£$"
+      },
+      "correct_option": "A",
+      "explanation_en": "1. Decode departure time: & = 2 (hour), £ = 3 (3 × 5 = 15 min), so &£ = 2:15 PM. 2. Add 2 hours travel time: 2:15 PM + 2 hours = 4:15 PM. 3. Encode 4:15 PM: 4 = $, 15 min (15 ÷ 5 = 3) = £, so answer is $£.",
+      "explanation_hi": "1. प्रस्थान समय: & = 2 (घंटा), £ = 3 (3 × 5 = 15 मिनट), इसलिए &£ = 2:15 PM। 2. 2 घंटे जोड़ने पर: 2:15 PM + 2 घंटे = 4:15 PM। 3. 4:15 PM का कोड: 4 = $, 15 मिनट (15 ÷ 5 = 3) = £, इसलिए उत्तर $£ है।",
+      "exam_name": "SBI PO Mains",
+      "exam_year": 2017,
+      "exam_date": "Not mentioned",
+      "shift": "Not mentioned",
+      "question_type": "Clock Symbol Coding",
+      "difficulty": "Basic",
+      "source_page": "PDF Page 2 (Book Page 704)"
+    },
+    {
+      "id": 7,
+      "question_en": "Directions: @ = 8, # = 5, $ = 4, % = 12, & = 2, £ = 3 (first symbol = hour hand, second = minute hand, all PM). Question: A person has to catch a train that is scheduled to depart at '@%'. It takes him 4 hours and 15 minutes to reach the railway station from his home. At what time should he leave from his home to arrive at the station at least 25 minutes before the departure of the train?",
+      "question_hi": "निर्देश: @ = 8, # = 5, $ = 4, % = 12, & = 2, £ = 3 (पहला प्रतीक = घंटे की सुई, दूसरा = मिनट की सुई, सभी PM)। प्रश्न: एक व्यक्ति को ट्रेन पकड़नी है जिसका प्रस्थान '@%' बजे निर्धारित है। घर से स्टेशन पहुँचने में उसे 4 घंटे 15 मिनट लगते हैं। ट्रेन छूटने से कम से कम 25 मिनट पहले स्टेशन पहुँचने के लिए उसे घर से कितने बजे निकलना चाहिए?",
+      "options": {
+        "A": {
+          "en": "%@",
+          "hi": "%@"
+        },
+        "B": {
+          "en": "£$",
+          "hi": "£$"
+        },
+        "C": {
+          "en": "%+",
+          "hi": "%+"
+        },
+        "D": {
+          "en": "+@",
+          "hi": "+@"
+        }
+      },
+      "option_E": {
+        "en": "None of these",
+        "hi": "इनमें से कोई नहीं"
+      },
+      "correct_option": "B",
+      "explanation_en": "1. Decode departure time: @ = 8 (hour), % = 12 (00 min), so @% = 8:00 PM. 2. Total time needed before departure = 4 hr 15 min (travel) + 25 min (early arrival) = 4 hr 40 min. 3. Leaving time = 8:00 PM - 4 hr 40 min = 3:20 PM. 4. Encode 3:20 PM: 3 = £, 20 min (20 ÷ 5 = 4) = $, so answer is £$.",
+      "explanation_hi": "1. प्रस्थान समय: @ = 8 (घंटा), % = 12 (00 मिनट), इसलिए @% = 8:00 PM। 2. कुल ज़रूरी समय = 4 घंटे 15 मिनट (यात्रा) + 25 मिनट (पहले पहुँचना) = 4 घंटे 40 मिनट। 3. निकलने का समय = 8:00 PM - 4 घंटे 40 मिनट = 3:20 PM। 4. 3:20 PM का कोड: 3 = £, 20 मिनट (20 ÷ 5 = 4) = $, इसलिए उत्तर £$ है।",
+      "exam_name": "SBI PO Mains",
+      "exam_year": 2017,
+      "exam_date": "Not mentioned",
+      "shift": "Not mentioned",
+      "question_type": "Clock Symbol Coding",
+      "difficulty": "Advanced",
+      "source_page": "PDF Page 2 (Book Page 704)"
+    }
+  ],
+  "coverage_summary": {
+    "total_sets": 1,
+    "total_questions": 7,
+    "types_covered": [
+      "Clock Symbol Coding (6 questions)",
+      "Mathematical Operations (BODMAS) (1 question)"
+    ]
+  }
+}

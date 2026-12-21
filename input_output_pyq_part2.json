@@ -1,0 +1,1700 @@
+{
+  "part": 2,
+  "sets": [
+    {
+      "set_number": 6,
+      "difficulty": "Medium",
+      "title": "Set 6 - Medium/Advanced (Direct Input-Output)",
+      "questions": [
+        {
+          "id": "IO_Q51",
+          "question_en": "Rule: Same as Q47. Input: 32 proud girl beautiful 48 55 97 rich family 61 72 17 nice life. Which element is third to the right of 'family' in Step V?",
+          "question_hi": "नियम: प्रश्न 47 जैसा ही। चरण V में 'family' के दाएँ से तीसरा तत्व कौन-सा है?",
+          "options": {
+            "A": {
+              "en": "beautiful",
+              "hi": "beautiful"
+            },
+            "B": {
+              "en": "17",
+              "hi": "17"
+            },
+            "C": {
+              "en": "proud",
+              "hi": "proud"
+            },
+            "D": {
+              "en": "97",
+              "hi": "97"
+            }
+          },
+          "correct_option": "B",
+          "explanation_en": "Step V: nice 61 life 55 girl 48 family 32 beautiful 17 proud 97 rich 72. 3rd to the right of 'family': 32(1), beautiful(2), 17(3).",
+          "explanation_hi": "चरण V: nice 61 life 55 girl 48 family 32 beautiful 17 proud 97 rich 72। 'family' के दाएँ तीसरा तत्व 17 है।",
+          "exam_name": "RBI Assistant Mains",
+          "exam_year": "2017",
+          "exam_date": "Not mentioned",
+          "shift": "Not mentioned",
+          "question_type": "Type-1: Based on Direct Input-Output",
+          "difficulty": "Medium",
+          "source_page": 8
+        },
+        {
+          "id": "IO_Q52",
+          "question_en": "Rule: Each step takes the alphabetically first remaining word and largest remaining number, placing them at the left end. Word letters swap: Steps 1-2 swap (1,2) & (3,4); Steps 3-4 swap (2,4); Step 5 keeps 1st, moves 3rd->2nd, 4th->3rd, 2nd->4th. Input: 54 roll 39 back 87 25 cash seat 46 beat. In which step are '25' and 'seat' placed immediately adjacent?",
+          "question_hi": "नियम: हर चरण में वर्णमाला क्रम का पहला शब्द और सबसे बड़ी संख्या बाएँ छोर पर रखी जाती है। अक्षरों की अदला-बदली: चरण 1-2 में (1,2) व (3,4); चरण 3-4 में (2,4); चरण 5 में 1ला स्थिर और 2,3,4 चक्रीय बदलते हैं। इनपुट: 54 roll 39 back 87 25 cash seat 46 beat. किस चरण में '25' और 'seat' एक साथ हैं?",
+          "options": {
+            "A": {
+              "en": "Step-III",
+              "hi": "चरण-III"
+            },
+            "B": {
+              "en": "Step-IV",
+              "hi": "चरण-IV"
+            },
+            "C": {
+              "en": "Step-III and Step-IV",
+              "hi": "चरण-III और चरण-IV"
+            },
+            "D": {
+              "en": "Step-II",
+              "hi": "चरण-II"
+            }
+          },
+          "correct_option": "C",
+          "explanation_en": "Step III: chsa 46 ebta 54 abkc 87 roll 39 25 seat. Step IV: rllo 39 chsa 46 ebta 54 abkc 87 25 seat. Both Step III and IV have '25 seat' together.",
+          "explanation_hi": "चरण III और चरण IV दोनों में '25' और 'seat' एक साथ हैं।",
+          "exam_name": "IBPS Clerk Mains",
+          "exam_year": "2017",
+          "exam_date": "Not mentioned",
+          "shift": "Not mentioned",
+          "question_type": "Type-1: Based on Direct Input-Output",
+          "difficulty": "Medium",
+          "source_page": 6
+        },
+        {
+          "id": "IO_Q53",
+          "question_en": "Rule: Same as Q52. How many elements are between '54' and '39' in Step II?",
+          "question_hi": "नियम: प्रश्न 52 जैसा ही। चरण II में '54' और '39' के बीच कितने तत्व हैं?",
+          "options": {
+            "A": {
+              "en": "One",
+              "hi": "एक"
+            },
+            "B": {
+              "en": "Two",
+              "hi": "दो"
+            },
+            "C": {
+              "en": "Three",
+              "hi": "तीन"
+            },
+            "D": {
+              "en": "Four",
+              "hi": "चार"
+            }
+          },
+          "correct_option": "C",
+          "explanation_en": "Step II: ebta 54 abkc 87 roll 39 25 cash seat 46. Between 54 and 39: abkc, 87, roll (3 elements).",
+          "explanation_hi": "चरण II: ebta 54 abkc 87 roll 39 25 cash seat 46। 54 और 39 के बीच abkc, 87, roll (3 तत्व) हैं।",
+          "exam_name": "IBPS Clerk Mains",
+          "exam_year": "2017",
+          "exam_date": "Not mentioned",
+          "shift": "Not mentioned",
+          "question_type": "Type-1: Based on Direct Input-Output",
+          "difficulty": "Medium",
+          "source_page": 6
+        },
+        {
+          "id": "IO_Q54",
+          "question_en": "Rule: Same as Q52. Which elements are between 'chsa' and '54' in Step IV?",
+          "question_hi": "नियम: प्रश्न 52 जैसा ही। चरण IV में 'chsa' और '54' के बीच कौन-से तत्व हैं?",
+          "options": {
+            "A": {
+              "en": "46, abck",
+              "hi": "46, abck"
+            },
+            "B": {
+              "en": "ebta, 46",
+              "hi": "ebta, 46"
+            },
+            "C": {
+              "en": "87, 25",
+              "hi": "87, 25"
+            },
+            "D": {
+              "en": "rllo, seat",
+              "hi": "rllo, seat"
+            }
+          },
+          "correct_option": "B",
+          "explanation_en": "Step IV: rllo 39 chsa 46 ebta 54 abkc 87 25 seat. Between 'chsa' and '54' are '46' and 'ebta'.",
+          "explanation_hi": "चरण IV में 'chsa' और '54' के बीच 'ebta, 46' हैं।",
+          "exam_name": "IBPS Clerk Mains",
+          "exam_year": "2017",
+          "exam_date": "Not mentioned",
+          "shift": "Not mentioned",
+          "question_type": "Type-1: Based on Direct Input-Output",
+          "difficulty": "Medium",
+          "source_page": 6
+        },
+        {
+          "id": "IO_Q55",
+          "question_en": "Rule: Odd steps arrange two smallest remaining numbers at left (appending odd digit 1,3,5) and right (appending even digit 2,4,6). Even steps arrange two alphabetically first words at left & right. Input: peak 18 utility 76 emerge 27 beautiful 37 51 visible 86 know. How many steps are needed?",
+          "question_hi": "नियम: विषम चरणों में सबसे छोटी 2 संख्याएँ बाएँ (1,3,5 जोड़कर) और दाएँ (2,4,6 जोड़कर) रखी जाती हैं। सम चरणों में 2 शब्द वर्णमाला क्रम से दोनों छोर पर। इनपुट: peak 18 utility 76 emerge 27 beautiful 37 51 visible 86 know. कुल कितने चरण लगेंगे?",
+          "options": {
+            "A": {
+              "en": "X",
+              "hi": "X"
+            },
+            "B": {
+              "en": "VIII",
+              "hi": "VIII"
+            },
+            "C": {
+              "en": "V",
+              "hi": "V"
+            },
+            "D": {
+              "en": "VI",
+              "hi": "VI"
+            }
+          },
+          "correct_option": "D",
+          "explanation_en": "There are 6 numbers and 6 words (12 elements). 2 elements are arranged per step, so 12 / 2 = 6 steps (Step VI).",
+          "explanation_hi": "6 संख्याएँ और 6 शब्द (कुल 12 तत्व) हैं। हर चरण में 2 तत्व लगते हैं, इसलिए 6 चरण (VI) लगेंगे।",
+          "exam_name": "IBPS RRB PO Mains",
+          "exam_year": "2017",
+          "exam_date": "Not mentioned",
+          "shift": "Not mentioned",
+          "question_type": "Type-1: Based on Direct Input-Output",
+          "difficulty": "Medium",
+          "source_page": 6
+        },
+        {
+          "id": "IO_Q56",
+          "question_en": "Rule: Same as Q55. What is the addition of the number fifth from the left in Step II and fifth from the right in Step IV?",
+          "question_hi": "नियम: प्रश्न 55 जैसा ही। चरण II में बाएँ से पाँचवीं और चरण IV में दाएँ से पाँचवीं संख्या का योग क्या होगा?",
+          "options": {
+            "A": {
+              "en": "312",
+              "hi": "312"
+            },
+            "B": {
+              "en": "210",
+              "hi": "210"
+            },
+            "C": {
+              "en": "162",
+              "hi": "162"
+            },
+            "D": {
+              "en": "165",
+              "hi": "165"
+            }
+          },
+          "correct_option": "C",
+          "explanation_en": "Step II: beautiful 181 peak utility 76 37 51 visible 86 know 272 emerge -> 5th from left is 76. Step IV: know 373 beautiful 181 utility 76 visible 86 272 emerge 514 peak -> 5th from right is 86. Sum = 76 + 86 = 162.",
+          "explanation_hi": "चरण II में बाएँ से पाँचवाँ तत्व = 76। चरण IV में दाएँ से पाँचवाँ तत्व = 86। योग = 76 + 86 = 162।",
+          "exam_name": "IBPS RRB PO Mains",
+          "exam_year": "2017",
+          "exam_date": "Not mentioned",
+          "shift": "Not mentioned",
+          "question_type": "Type-1: Based on Direct Input-Output",
+          "difficulty": "Medium",
+          "source_page": 7
+        },
+        {
+          "id": "IO_Q57",
+          "question_en": "Rule: Same as Q55. What is the difference of the numbers 2nd from the left in Step IV and 2nd from the right in Step II?",
+          "question_hi": "नियम: प्रश्न 55 जैसा ही। चरण IV में बाएँ से दूसरी और चरण II में दाएँ से दूसरी संख्या का अंतर कितना होगा?",
+          "options": {
+            "A": {
+              "en": "290",
+              "hi": "290"
+            },
+            "B": {
+              "en": "83",
+              "hi": "83"
+            },
+            "C": {
+              "en": "193",
+              "hi": "193"
+            },
+            "D": {
+              "en": "101",
+              "hi": "101"
+            }
+          },
+          "correct_option": "D",
+          "explanation_en": "2nd from left in Step IV = 373. 2nd from right in Step II = 272. Difference = 373 - 272 = 101.",
+          "explanation_hi": "चरण IV में बाएँ से दूसरी संख्या = 373। चरण II में दाएँ से दूसरी संख्या = 272। अंतर = 373 - 272 = 101।",
+          "exam_name": "IBPS RRB PO Mains",
+          "exam_year": "2017",
+          "exam_date": "Not mentioned",
+          "shift": "Not mentioned",
+          "question_type": "Type-1: Based on Direct Input-Output",
+          "difficulty": "Medium",
+          "source_page": 7
+        },
+        {
+          "id": "IO_Q58",
+          "question_en": "Rule: Same as Q55. Which element is 6th to the left of the 3rd from the right end in Step V?",
+          "question_hi": "नियम: प्रश्न 55 जैसा ही। चरण V में दाएँ छोर से तीसरे तत्व के बाएँ छठा तत्व कौन-सा होगा?",
+          "options": {
+            "A": {
+              "en": "181",
+              "hi": "181"
+            },
+            "B": {
+              "en": "beautiful",
+              "hi": "beautiful"
+            },
+            "C": {
+              "en": "373",
+              "hi": "373"
+            },
+            "D": {
+              "en": "know",
+              "hi": "know"
+            }
+          },
+          "correct_option": "B",
+          "explanation_en": "Step V: 765 know 373 beautiful 181 utility visible 272 emerge 514 peak 866. 3rd from right is 514; 6th to its left is 'beautiful'.",
+          "explanation_hi": "चरण V में दाएँ से तीसरा तत्व 514 है। उसके बाएँ छठा तत्व 'beautiful' है।",
+          "exam_name": "IBPS RRB PO Mains",
+          "exam_year": "2017",
+          "exam_date": "Not mentioned",
+          "shift": "Not mentioned",
+          "question_type": "Type-1: Based on Direct Input-Output",
+          "difficulty": "Medium",
+          "source_page": 7
+        },
+        {
+          "id": "IO_Q59",
+          "question_en": "Rule: Same as Q55. In Step IV, which word/number is on 4th position from the left end?",
+          "question_hi": "नियम: प्रश्न 55 जैसा ही। चरण IV में बाएँ छोर से चौथे स्थान पर कौन-सा तत्व है?",
+          "options": {
+            "A": {
+              "en": "visible",
+              "hi": "visible"
+            },
+            "B": {
+              "en": "181",
+              "hi": "181"
+            },
+            "C": {
+              "en": "97",
+              "hi": "97"
+            },
+            "D": {
+              "en": "utility",
+              "hi": "utility"
+            }
+          },
+          "correct_option": "B",
+          "explanation_en": "Step IV: know 373 beautiful 181 utility 76 visible 86 272 emerge 514 peak. 4th from left is 181.",
+          "explanation_hi": "चरण IV: know 373 beautiful 181 utility 76 visible 86 272 emerge 514 peak। बाएँ से चौथा तत्व 181 है।",
+          "exam_name": "IBPS RRB PO Mains",
+          "exam_year": "2017",
+          "exam_date": "Not mentioned",
+          "shift": "Not mentioned",
+          "question_type": "Type-1: Based on Direct Input-Output",
+          "difficulty": "Medium",
+          "source_page": 7
+        },
+        {
+          "id": "IO_Q60",
+          "question_en": "Rule: Each step takes the largest remaining number (doubles it) and reverse-alphabetically first word (each letter +2 in reverse? PDF: shifts each letter +2 within word). Input: olpu htqs 21 73 48 9 xcek bdgv. What will be the resultant if the 5th element from left in Step I is added to the 5th from right in Step III?",
+          "question_hi": "नियम: हर चरण में सबसे बड़ी शेष संख्या को दोगुना करके और शब्द के हर अक्षर में +2 करके बाएँ छोर पर रखा जाता है। इनपुट: olpu htqs 21 73 48 9 xcek bdgv. चरण I में बाएँ से 5वीं संख्या और चरण III में दाएँ से 5वीं संख्या का योग क्या होगा?",
+          "options": {
+            "A": {
+              "en": "153",
+              "hi": "153"
+            },
+            "B": {
+              "en": "106",
+              "hi": "106"
+            },
+            "C": {
+              "en": "117",
+              "hi": "117"
+            },
+            "D": {
+              "en": "98",
+              "hi": "98"
+            }
+          },
+          "correct_option": "C",
+          "explanation_en": "Step I: zegm 146 olpu htqs 21 48 9 bdgv (5th from left = 21). Step III: jvsu 42 qnrw 96 zegm 146 9 bdgv (5th from right = 96). Sum = 21 + 96 = 117.",
+          "explanation_hi": "चरण I में बाएँ से 5वीं संख्या = 21। चरण III में दाएँ से 5वीं संख्या = 96। योग = 21 + 96 = 117।",
+          "exam_name": "IBPS PO Mains",
+          "exam_year": "2017",
+          "exam_date": "Not mentioned",
+          "shift": "Not mentioned",
+          "question_type": "Type-1: Based on Direct Input-Output",
+          "difficulty": "Advanced",
+          "source_page": 8
+        }
+      ]
+    },
+    {
+      "set_number": 7,
+      "difficulty": "Advanced",
+      "title": "Set 7 - Advanced (Direct Input-Output)",
+      "questions": [
+        {
+          "id": "IO_Q61",
+          "question_en": "Rule: Same as Q60. Input: olpu htqs 21 73 48 9 xcek bdgv. What will be the third step of the given input?",
+          "question_hi": "नियम: प्रश्न 60 जैसा ही। दिए गए इनपुट का तीसरा चरण क्या होगा?",
+          "options": {
+            "A": {
+              "en": "42 jvsu qnrw 96 zegm 146 9 bdgv",
+              "hi": "42 jvsu qnrw 96 zegm 146 9 bdgv"
+            },
+            "B": {
+              "en": "jvsu 42 qnrw 96 zegm 146 bdgv 9",
+              "hi": "jvsu 42 qnrw 96 zegm 146 bdgv 9"
+            },
+            "C": {
+              "en": "jvsu 42 qnrw zegm 96 146 9 bdgv",
+              "hi": "jvsu 42 qnrw zegm 96 146 9 bdgv"
+            },
+            "D": {
+              "en": "jvsu 42 qnrw 96 zegm 146 9 bdgv",
+              "hi": "jvsu 42 qnrw 96 zegm 146 9 bdgv"
+            }
+          },
+          "correct_option": "D",
+          "explanation_en": "Step III: jvsu 42 qnrw 96 zegm 146 9 bdgv.",
+          "explanation_hi": "चरण III: jvsu 42 qnrw 96 zegm 146 9 bdgv।",
+          "exam_name": "IBPS PO Mains",
+          "exam_year": "2017",
+          "exam_date": "Not mentioned",
+          "shift": "Not mentioned",
+          "question_type": "Type-1: Based on Direct Input-Output",
+          "difficulty": "Advanced",
+          "source_page": 8
+        },
+        {
+          "id": "IO_Q62",
+          "question_en": "Rule: Same as Q60. Which word/number will be fourth to the left of sixth from the left end in Step II?",
+          "question_hi": "नियम: प्रश्न 60 जैसा ही। चरण II में बाएँ सिरे से छठे के बाएँ से चौथे स्थान पर कौन-सा तत्व होगा?",
+          "options": {
+            "A": {
+              "en": "96",
+              "hi": "96"
+            },
+            "B": {
+              "en": "146",
+              "hi": "146"
+            },
+            "C": {
+              "en": "zegm",
+              "hi": "zegm"
+            },
+            "D": {
+              "en": "bdgv",
+              "hi": "bdgv"
+            }
+          },
+          "correct_option": "A",
+          "explanation_en": "6th from left - 4th to left = 2nd from left. Step II: qnrw 96 zegm 146 htqs 21 9 bdgv. 2nd from left is 96.",
+          "explanation_hi": "बाएँ से 6ठे के बाएँ 4था = बाएँ से दूसरा। चरण II में बाएँ से दूसरा तत्व '96' है।",
+          "exam_name": "IBPS PO Mains",
+          "exam_year": "2017",
+          "exam_date": "Not mentioned",
+          "shift": "Not mentioned",
+          "question_type": "Type-1: Based on Direct Input-Output",
+          "difficulty": "Advanced",
+          "source_page": 9
+        },
+        {
+          "id": "IO_Q63",
+          "question_en": "Rule: Same as Q60. What will be twice the difference of the 6th element from the left in Step I and 5th element from the right in Step IV?",
+          "question_hi": "नियम: प्रश्न 60 जैसा ही। चरण I में बाएँ से छठी संख्या और चरण IV में दाएँ से पाँचवीं संख्या के अंतर का दोगुना कितना होगा?",
+          "options": {
+            "A": {
+              "en": "144",
+              "hi": "144"
+            },
+            "B": {
+              "en": "12",
+              "hi": "12"
+            },
+            "C": {
+              "en": "28",
+              "hi": "28"
+            },
+            "D": {
+              "en": "44",
+              "hi": "44"
+            }
+          },
+          "correct_option": "B",
+          "explanation_en": "6th from left in Step I = 48. 5th from right in Step IV = 42. Twice the difference = 2 * (48 - 42) = 12.",
+          "explanation_hi": "चरण I में बाएँ से 6ठी संख्या = 48। चरण IV में दाएँ से 5वीं संख्या = 42। अंतर का दोगुना = (48 - 42) × 2 = 12।",
+          "exam_name": "IBPS PO Mains",
+          "exam_year": "2017",
+          "exam_date": "Not mentioned",
+          "shift": "Not mentioned",
+          "question_type": "Type-1: Based on Direct Input-Output",
+          "difficulty": "Advanced",
+          "source_page": 9
+        },
+        {
+          "id": "IO_Q64",
+          "question_en": "Rule: Odd steps move alphabetically first word (removing 'er') to left & largest number (+1) to right. Even steps move smallest number (+1) to left & alphabetically last word (removing 'er') to right. Input: warmer 76 94 scraper locker 11 greater 52 39 adopter. How many steps are needed?",
+          "question_hi": "नियम: विषम चरणों में वर्णमाला क्रम का पहला शब्द ('er' हटाकर) बाएँ और सबसे बड़ी संख्या (+1) दाएँ। सम चरणों में सबसे छोटी संख्या (+1) बाएँ और अंतिम शब्द ('er' हटाकर) दाएँ। इनपुट: warmer 76 94 scraper locker 11 greater 52 39 adopter. कितने चरण लगेंगे?",
+          "options": {
+            "A": {
+              "en": "IV",
+              "hi": "IV"
+            },
+            "B": {
+              "en": "V",
+              "hi": "V"
+            },
+            "C": {
+              "en": "VII",
+              "hi": "VII"
+            },
+            "D": {
+              "en": "VI",
+              "hi": "VI"
+            }
+          },
+          "correct_option": "B",
+          "explanation_en": "There are 5 words and 5 numbers. One pair is arranged per step, so V (5) steps are needed.",
+          "explanation_hi": "5 शब्द और 5 संख्याएँ हैं। हर चरण में 1 जोड़ा व्यवस्थित होता है, इसलिए कुल V (5) चरण लगेंगे।",
+          "exam_name": "IBPS RRB PO Mains",
+          "exam_year": "2018",
+          "exam_date": "Not mentioned",
+          "shift": "Not mentioned",
+          "question_type": "Type-1: Based on Direct Input-Output",
+          "difficulty": "Advanced",
+          "source_page": 5
+        },
+        {
+          "id": "IO_Q65",
+          "question_en": "Rule: Same as Q64. What is the addition of the number 3rd from right in Step II and 2nd from right in Step IV?",
+          "question_hi": "नियम: प्रश्न 64 जैसा ही। चरण II में दाएँ छोर से तीसरी और चरण IV में दाएँ छोर से दूसरी संख्या का योग कितना होगा?",
+          "options": {
+            "A": {
+              "en": "112",
+              "hi": "112"
+            },
+            "B": {
+              "en": "210",
+              "hi": "210"
+            },
+            "C": {
+              "en": "151",
+              "hi": "151"
+            },
+            "D": {
+              "en": "116",
+              "hi": "116"
+            }
+          },
+          "correct_option": "D",
+          "explanation_en": "Step II: 12 adopt 76 scraper locker greater 52 39 95 warm (3rd number from right = 39). Step IV: 40 great 12 adopt locker 52 95 warm 77 scrap (2nd number from right = 77). Sum = 39 + 77 = 116.",
+          "explanation_hi": "चरण II में दाएँ से तीसरी संख्या = 39। चरण IV में दाएँ से दूसरी संख्या = 77। योग = 39 + 77 = 116।",
+          "exam_name": "IBPS RRB PO Mains",
+          "exam_year": "2018",
+          "exam_date": "Not mentioned",
+          "shift": "Not mentioned",
+          "question_type": "Type-1: Based on Direct Input-Output",
+          "difficulty": "Advanced",
+          "source_page": 5
+        },
+        {
+          "id": "IO_Q66",
+          "question_en": "Rule: Same as Q64. What is the difference of the numbers 3rd from left in Step IV and 2nd from right in Step II?",
+          "question_hi": "नियम: प्रश्न 64 जैसा ही। चरण IV में बाएँ छोर से तीसरी और चरण II में दाएँ छोर से दूसरी संख्या का अंतर कितना होगा?",
+          "options": {
+            "A": {
+              "en": "90",
+              "hi": "90"
+            },
+            "B": {
+              "en": "83",
+              "hi": "83"
+            },
+            "C": {
+              "en": "25",
+              "hi": "25"
+            },
+            "D": {
+              "en": "10",
+              "hi": "10"
+            }
+          },
+          "correct_option": "B",
+          "explanation_en": "3rd from left in Step IV = 12. 2nd from right in Step II = 95. Difference = 95 - 12 = 83.",
+          "explanation_hi": "चरण IV में बाएँ से तीसरी संख्या = 12। चरण II में दाएँ से दूसरी संख्या = 95। अंतर = 95 - 12 = 83।",
+          "exam_name": "IBPS RRB PO Mains",
+          "exam_year": "2018",
+          "exam_date": "Not mentioned",
+          "shift": "Not mentioned",
+          "question_type": "Type-1: Based on Direct Input-Output",
+          "difficulty": "Advanced",
+          "source_page": 5
+        },
+        {
+          "id": "IO_Q67",
+          "question_en": "Rule: Same as Q64. Which element is 6th to the left of 3rd from the right end in Step V?",
+          "question_hi": "नियम: प्रश्न 64 जैसा ही। चरण V में दाएँ छोर से तीसरे के बाएँ से छठा तत्व कौन-सा होगा?",
+          "options": {
+            "A": {
+              "en": "95",
+              "hi": "95"
+            },
+            "B": {
+              "en": "adopt",
+              "hi": "adopt"
+            },
+            "C": {
+              "en": "40",
+              "hi": "40"
+            },
+            "D": {
+              "en": "scrap",
+              "hi": "scrap"
+            }
+          },
+          "correct_option": "C",
+          "explanation_en": "Step V: lock 40 great 12 adopt 95 warm 77 scrap 53. 3rd from right is 77; 6th to its left is 40.",
+          "explanation_hi": "चरण V: lock 40 great 12 adopt 95 warm 77 scrap 53। दाएँ से तीसरे (77) के बाएँ छठा तत्व '40' है।",
+          "exam_name": "IBPS RRB PO Mains",
+          "exam_year": "2018",
+          "exam_date": "Not mentioned",
+          "shift": "Not mentioned",
+          "question_type": "Type-1: Based on Direct Input-Output",
+          "difficulty": "Advanced",
+          "source_page": 5
+        },
+        {
+          "id": "IO_Q68",
+          "question_en": "Rule: Same as Q64. In which step is '39 95 warm' found in the same order?",
+          "question_hi": "नियम: प्रश्न 64 जैसा ही। किस चरण में '39 95 warm' इसी क्रम में मिलता है?",
+          "options": {
+            "A": {
+              "en": "Step V",
+              "hi": "चरण V"
+            },
+            "B": {
+              "en": "Step II and III",
+              "hi": "चरण II और III"
+            },
+            "C": {
+              "en": "Step II",
+              "hi": "चरण II"
+            },
+            "D": {
+              "en": "Step III and IV",
+              "hi": "चरण III और IV"
+            }
+          },
+          "correct_option": "B",
+          "explanation_en": "In Step II and Step III, '39 95 warm' appears consecutively in that exact order.",
+          "explanation_hi": "चरण II और चरण III में '39 95 warm' समान क्रम में मिलते हैं।",
+          "exam_name": "IBPS RRB PO Mains",
+          "exam_year": "2018",
+          "exam_date": "Not mentioned",
+          "shift": "Not mentioned",
+          "question_type": "Type-1: Based on Direct Input-Output",
+          "difficulty": "Advanced",
+          "source_page": 5
+        },
+        {
+          "id": "IO_Q69",
+          "question_en": "Rule: Numbers ascending and words reverse-alphabetically alternately from left to right (direct output). Input: Sing 84 pen 25 wrong 39 full 60. What will be the output?",
+          "question_hi": "नियम: संख्याएँ बढ़ते क्रम में और शब्द विपरीत वर्णमाला क्रम में बाएँ से दाएँ एकान्तर क्रम में। इनपुट: Sing 84 pen 25 wrong 39 full 60. संभावित आउटपुट क्या होगा?",
+          "options": {
+            "A": {
+              "en": "25 wrong 39 sing 84 pen 60 full",
+              "hi": "25 wrong 39 sing 84 pen 60 full"
+            },
+            "B": {
+              "en": "39 wrong 25 sing 84 pen 60 full",
+              "hi": "39 wrong 25 sing 84 pen 60 full"
+            },
+            "C": {
+              "en": "25 wrong 39 sing 60 pen 84 full",
+              "hi": "25 wrong 39 sing 60 pen 84 full"
+            },
+            "D": {
+              "en": "39 sing 25 wrong 84 pen 60 full",
+              "hi": "39 sing 25 wrong 84 pen 60 full"
+            }
+          },
+          "correct_option": "C",
+          "explanation_en": "Numbers ascending: 25, 39, 60, 84. Words reverse alphabetical: wrong, sing, pen, full. Alternating: 25 wrong 39 sing 60 pen 84 full.",
+          "explanation_hi": "संख्याएँ बढ़ते क्रम में: 25, 39, 60, 84। शब्द विपरीत वर्णमाला क्रम में: wrong, sing, pen, full। एकान्तर क्रम में: 25 wrong 39 sing 60 pen 84 full।",
+          "exam_name": "IBPS RRB Clerk Mains",
+          "exam_year": "2018",
+          "exam_date": "Not mentioned",
+          "shift": "Not mentioned",
+          "question_type": "Type-1: Based on Direct Input-Output",
+          "difficulty": "Advanced",
+          "source_page": 3
+        },
+        {
+          "id": "IO_Q70",
+          "question_en": "Rule: Words drop their last letter each step and are arranged alphabetically from right to left; numbers are arranged descending from right to left alternately. Input: 24 alliance 91 92 little forward 53 routine test 37. In which step is 'litt 53 forw 91' found in the same order?",
+          "question_hi": "नियम: हर चरण में शब्दों का अंतिम अक्षर हटाकर वर्णमाला क्रम में और संख्याएँ घटते क्रम में दाएँ से बाएँ एकान्तर रूप से व्यवस्थित होती हैं। इनपुट: 24 alliance 91 92 little forward 53 routine test 37. किस चरण में 'litt 53 forw 91' समान क्रम में मिलेगा?",
+          "options": {
+            "A": {
+              "en": "Step I",
+              "hi": "चरण I"
+            },
+            "B": {
+              "en": "Step IV",
+              "hi": "चरण IV"
+            },
+            "C": {
+              "en": "Step V",
+              "hi": "चरण V"
+            },
+            "D": {
+              "en": "Step II",
+              "hi": "चरण II"
+            }
+          },
+          "correct_option": "B",
+          "explanation_en": "Step IV: 24 test routin 37 litt 53 forw 91 alli 92. Thus 'litt 53 forw 91' is in Step IV.",
+          "explanation_hi": "चरण IV: 24 test routin 37 litt 53 forw 91 alli 92। इसलिए यह क्रम चरण IV में है।",
+          "exam_name": "Canara Bank PO Mains",
+          "exam_year": "2018",
+          "exam_date": "Not mentioned",
+          "shift": "Not mentioned",
+          "question_type": "Type-1: Based on Direct Input-Output",
+          "difficulty": "Advanced",
+          "source_page": 3
+        }
+      ]
+    },
+    {
+      "set_number": 8,
+      "difficulty": "Advanced",
+      "title": "Set 8 - Advanced (Direct Input-Output & Letter-Number Series)",
+      "questions": [
+        {
+          "id": "IO_Q71",
+          "question_en": "Rule: Same as Q70. Input: 24 alliance 91 92 little forward 53 routine test 37. What is the difference between 4th from left in Step III and 1st from left in Step IV?",
+          "question_hi": "नियम: प्रश्न 70 जैसा ही। चरण III में बाएँ से चौथे और चरण IV में बाएँ से पहले तत्व के बीच कितना अंतर है?",
+          "options": {
+            "A": {
+              "en": "12",
+              "hi": "12"
+            },
+            "B": {
+              "en": "31",
+              "hi": "31"
+            },
+            "C": {
+              "en": "11",
+              "hi": "11"
+            },
+            "D": {
+              "en": "13",
+              "hi": "13"
+            }
+          },
+          "correct_option": "D",
+          "explanation_en": "Step III 4th from left = 37. Step IV 1st from left = 24. Difference = 37 - 24 = 13.",
+          "explanation_hi": "चरण III में बाएँ से चौथा तत्व = 37। चरण IV में बाएँ से पहला तत्व = 24। अंतर = 37 - 24 = 13।",
+          "exam_name": "Canara Bank PO Mains",
+          "exam_year": "2018",
+          "exam_date": "Not mentioned",
+          "shift": "Not mentioned",
+          "question_type": "Type-1: Based on Direct Input-Output",
+          "difficulty": "Advanced",
+          "source_page": 4
+        },
+        {
+          "id": "IO_Q72",
+          "question_en": "Rule: Same as Q70. In Step V, '92' is related to 'tes' and 'all' is related to '24'. In the same way, '53' is related to?",
+          "question_hi": "नियम: प्रश्न 70 जैसा ही। चरण V में '92' का संबंध 'tes' से और 'all' का संबंध '24' से है। उसी प्रकार '53' किससे संबंधित है?",
+          "options": {
+            "A": {
+              "en": "37",
+              "hi": "37"
+            },
+            "B": {
+              "en": "for",
+              "hi": "for"
+            },
+            "C": {
+              "en": "lit",
+              "hi": "lit"
+            },
+            "D": {
+              "en": "routi",
+              "hi": "routi"
+            }
+          },
+          "correct_option": "C",
+          "explanation_en": "Step V: tes 24 routi 37 lit 53 for 91 all 92. Symmetric positions from left & right: 1st(tes)-last(92), 2nd(24)-2nd last(all), 5th from left(lit)-5th from right(53).",
+          "explanation_hi": "चरण V: tes 24 routi 37 lit 53 for 91 all 92। बाएँ और दाएँ से समान स्थान पर '53' और 'lit' (दोनों 5वें स्थान पर) हैं।",
+          "exam_name": "Canara Bank PO Mains",
+          "exam_year": "2018",
+          "exam_date": "Not mentioned",
+          "shift": "Not mentioned",
+          "question_type": "Type-1: Based on Direct Input-Output",
+          "difficulty": "Advanced",
+          "source_page": 4
+        },
+        {
+          "id": "IO_Q73",
+          "question_en": "Rule: Same as Q70. Which element is exactly between 'test' and '91' in Step IV?",
+          "question_hi": "नियम: प्रश्न 70 जैसा ही। चरण IV में 'test' और '91' के ठीक बीच में कौन-सा तत्व है?",
+          "options": {
+            "A": {
+              "en": "litt",
+              "hi": "litt"
+            },
+            "B": {
+              "en": "92",
+              "hi": "92"
+            },
+            "C": {
+              "en": "forw",
+              "hi": "forw"
+            },
+            "D": {
+              "en": "41",
+              "hi": "41"
+            }
+          },
+          "correct_option": "A",
+          "explanation_en": "Step IV: 24 test routin 37 litt 53 forw 91 alli 92. Between 'test' and '91' are routin, 37, litt, 53, forw. The middle element is 'litt'.",
+          "explanation_hi": "चरण IV में 'test' और '91' के ठीक बीच में 'litt' है।",
+          "exam_name": "Canara Bank PO Mains",
+          "exam_year": "2018",
+          "exam_date": "Not mentioned",
+          "shift": "Not mentioned",
+          "question_type": "Type-1: Based on Direct Input-Output",
+          "difficulty": "Advanced",
+          "source_page": 4
+        },
+        {
+          "id": "IO_Q74",
+          "question_en": "Rule: Step 1: arrange words alphabetically by last letter. Step 2: by length ascending (ties reverse alphabetical). Step 3: replace vowels with previous letter & sort alphabetically. Step 4: (first + last letter value) x 2. Input: Promotion After Immediately Riverdale Fantastic. Which is the last but one step?",
+          "question_hi": "नियम: चरण 1: अंतिम अक्षर के वर्णमाला क्रम में; चरण 2: लंबाई के बढ़ते क्रम में; चरण 3: स्वर को पिछले अक्षर से बदलकर वर्णमाला क्रम में; चरण 4: (पहला + अंतिम अक्षर मान) × 2। इनपुट: Promotion After Immediately Riverdale Fantastic. अंतिम से पहला चरण कौन-सा होगा?",
+          "options": {
+            "A": {
+              "en": "Zftdr Fzntzsthc hmmddhztdly prnmnthnn hrvdrdzld",
+              "hi": "Zftdr Fzntzsthc hmmddhztdly prnmnthnn hrvdrdzld"
+            },
+            "B": {
+              "en": "Gzntzsthc Hmmddhztdly Prmmntmn Rhvdrdzld Zftdr",
+              "hi": "Gzntzsthc Hmmddhztdly Prmmntmn Rhvdrdzld Zftdr"
+            },
+            "C": {
+              "en": "Fzntzsthc Hmmddhztdly Prnmnthnn Rhvdrdzld Zftdr",
+              "hi": "Fzntzsthc Hmmddhztdly Prnmnthnn Rhvdrdzld Zftdr"
+            },
+            "D": {
+              "en": "Prmmntmn Fzntzsthc Hmmddztdly Hrvdrdzld Zftdr",
+              "hi": "Prmmntmn Fzntzsthc Hmmddztdly Hrvdrdzld Zftdr"
+            }
+          },
+          "correct_option": "C",
+          "explanation_en": "Step 3 (last but one) replaces vowels with previous letter (a->z, e->d, i->h, o->n, u->t) and sorts alphabetically: Fzntzsthc Hmmddhztdly Prnmnthnn Rhvdrdzld Zftdr.",
+          "explanation_hi": "चरण 3 (अंतिम से पहला चरण) में स्वर को पिछले अक्षर से बदलकर वर्णमाला क्रम में रखने पर 'Fzntzsthc Hmmddhztdly Prnmnthnn Rhvdrdzld Zftdr' मिलता है।",
+          "exam_name": "IBPS RRB PO Mains",
+          "exam_year": "2020",
+          "exam_date": "Not mentioned",
+          "shift": "Not mentioned",
+          "question_type": "Type-1: Based on Direct Input-Output",
+          "difficulty": "Advanced",
+          "source_page": 2
+        },
+        {
+          "id": "IO_Q75",
+          "question_en": "Rule: Same as Q74. How many numbers are divisible by 11 in the last step?",
+          "question_hi": "नियम: प्रश्न 74 जैसा ही। अंतिम चरण में कितनी संख्याएँ 11 से विभाज्य हैं?",
+          "options": {
+            "A": {
+              "en": "None",
+              "hi": "कोई नहीं"
+            },
+            "B": {
+              "en": "Two",
+              "hi": "दो"
+            },
+            "C": {
+              "en": "Three",
+              "hi": "तीन"
+            },
+            "D": {
+              "en": "One",
+              "hi": "एक"
+            }
+          },
+          "correct_option": "C",
+          "explanation_en": "Step 4 values: F(6)+c(3)=9*2=18; H(8)+y(25)=33*2=66; P(16)+n(14)=30*2=60; R(18)+d(4)=22*2=44; Z(26)+r(18)=44*2=88. Divisible by 11: 66, 44, 88 (Three).",
+          "explanation_hi": "अंतिम चरण की संख्याएँ: 18, 66, 60, 44, 88। इनमें से 66, 44 और 88 (कुल तीन) संख्याएँ 11 से विभाज्य हैं।",
+          "exam_name": "IBPS RRB PO Mains",
+          "exam_year": "2020",
+          "exam_date": "Not mentioned",
+          "shift": "Not mentioned",
+          "question_type": "Type-1: Based on Direct Input-Output",
+          "difficulty": "Advanced",
+          "source_page": 2
+        },
+        {
+          "id": "IO_Q76",
+          "question_en": "Rule: Same as Q74. In Step 2, which word would be at the 4th position from the right end?",
+          "question_hi": "नियम: प्रश्न 74 जैसा ही। चरण 2 में दाईं ओर से चौथे स्थान पर कौन-सा शब्द होगा?",
+          "options": {
+            "A": {
+              "en": "Fantastic",
+              "hi": "Fantastic"
+            },
+            "B": {
+              "en": "Immediately",
+              "hi": "Immediately"
+            },
+            "C": {
+              "en": "Promotion",
+              "hi": "Promotion"
+            },
+            "D": {
+              "en": "Riverdale",
+              "hi": "Riverdale"
+            }
+          },
+          "correct_option": "D",
+          "explanation_en": "Step 2: Immediately Riverdale Promotion Fantastic After. 4th from right end is 'Riverdale'.",
+          "explanation_hi": "चरण 2: Immediately Riverdale Promotion Fantastic After। दाएँ से चौथे स्थान पर 'Riverdale' है।",
+          "exam_name": "IBPS RRB PO Mains",
+          "exam_year": "2020",
+          "exam_date": "Not mentioned",
+          "shift": "Not mentioned",
+          "question_type": "Type-1: Based on Direct Input-Output",
+          "difficulty": "Advanced",
+          "source_page": 2
+        },
+        {
+          "id": "IO_Q77",
+          "question_en": "Rule: Same as Q74. In Step 3, which word would be at 3rd position from the left?",
+          "question_hi": "नियम: प्रश्न 74 जैसा ही। चरण 3 में बाईं ओर से तीसरे स्थान पर कौन-सा शब्द होगा?",
+          "options": {
+            "A": {
+              "en": "Prnmnthnn",
+              "hi": "Prnmnthnn"
+            },
+            "B": {
+              "en": "Prnnnmthn",
+              "hi": "Prnnnmthn"
+            },
+            "C": {
+              "en": "Fmmddztdly",
+              "hi": "Fmmddztdly"
+            },
+            "D": {
+              "en": "Zftrd",
+              "hi": "Zftrd"
+            }
+          },
+          "correct_option": "A",
+          "explanation_en": "Step 3: Fzntzsthc Hmmddhztdly Prnmnthnn Rhvdrdzld Zftdr. 3rd from left is 'Prnmnthnn'.",
+          "explanation_hi": "चरण 3 में बाईं ओर से तीसरे स्थान पर 'Prnmnthnn' है।",
+          "exam_name": "IBPS RRB PO Mains",
+          "exam_year": "2020",
+          "exam_date": "Not mentioned",
+          "shift": "Not mentioned",
+          "question_type": "Type-1: Based on Direct Input-Output",
+          "difficulty": "Advanced",
+          "source_page": 3
+        },
+        {
+          "id": "IO_Q78",
+          "question_en": "Series: $F36N@9KTQ5C%8B#7DS*H4WL. Step I: Numbers preceded by symbol and followed by alphabet move after L in increasing order. Step II: Odd numbers preceded by alphabet swap with that alphabet. Step III: Alphabets followed by symbol move alphabetically between H and 4. What is the sum of the 6th number from right in Step I and 8th element from left in Step III?",
+          "question_hi": "श्रृंखला: $F36N@9KTQ5C%8B#7DS*H4WL। चरण I: प्रतीक के बाद और अक्षर से पहले वाली संख्याएँ L के बाद बढ़ते क्रम में। चरण II: अक्षर के बाद आने वाली विषम संख्या उस अक्षर से स्थान बदले। चरण III: प्रतीक से पहले वाले अक्षर H और 4 के बीच वर्णमाला क्रम में। चरण I में दाएँ से छठी संख्या और चरण III में बाएँ से आठवें तत्व का योग कितना है?",
+          "options": {
+            "A": {
+              "en": "8",
+              "hi": "8"
+            },
+            "B": {
+              "en": "7",
+              "hi": "7"
+            },
+            "C": {
+              "en": "9",
+              "hi": "9"
+            },
+            "D": {
+              "en": "11",
+              "hi": "11"
+            }
+          },
+          "correct_option": "C",
+          "explanation_en": "Step I: $F36N@KTQ5C%B#DS*H4WL789 (6th from right = 4). Step II: $3F6N@KT5QC%B#DS*H4W7L89. Step III: $3F6@KT5Q%#D*HBCNS4W7L89 (8th from left = 5). Sum = 4 + 5 = 9.",
+          "explanation_hi": "चरण I में दाएँ से छठी संख्या = 4। चरण III में बाएँ से आठवीं संख्या = 5। योग = 4 + 5 = 9।",
+          "exam_name": "IBPS PO Mains",
+          "exam_year": "2018",
+          "exam_date": "Not mentioned",
+          "shift": "Not mentioned",
+          "question_type": "Type-2: Based on Letter-number Series",
+          "difficulty": "Advanced",
+          "source_page": 22
+        },
+        {
+          "id": "IO_Q79",
+          "question_en": "Rule: Same as Q78. How many alphabets are immediately preceded and immediately followed by numbers in Step II?",
+          "question_hi": "नियम: प्रश्न 78 जैसा ही। चरण II में कितने अक्षरों के ठीक पहले और ठीक बाद संख्याएँ हैं?",
+          "options": {
+            "A": {
+              "en": "One",
+              "hi": "एक"
+            },
+            "B": {
+              "en": "Two",
+              "hi": "दो"
+            },
+            "C": {
+              "en": "Three",
+              "hi": "तीन"
+            },
+            "D": {
+              "en": "Four",
+              "hi": "चार"
+            }
+          },
+          "correct_option": "C",
+          "explanation_en": "In Step II ($3F6N@KT5QC%B#DS*H4W7L89), the triplets are: 3F6, 4W7, 7L8. Total = 3.",
+          "explanation_hi": "चरण II में ऐसे तीन अक्षर हैं: 3F6, 4W7, 7L8।",
+          "exam_name": "IBPS PO Mains",
+          "exam_year": "2018",
+          "exam_date": "Not mentioned",
+          "shift": "Not mentioned",
+          "question_type": "Type-2: Based on Letter-number Series",
+          "difficulty": "Advanced",
+          "source_page": 22
+        },
+        {
+          "id": "IO_Q80",
+          "question_en": "Rule: Same as Q78. How many symbols are immediately preceded by alphabets in Step III?",
+          "question_hi": "नियम: प्रश्न 78 जैसा ही। चरण III में कितने प्रतीकों के ठीक पहले अक्षर हैं?",
+          "options": {
+            "A": {
+              "en": "One",
+              "hi": "एक"
+            },
+            "B": {
+              "en": "Two",
+              "hi": "दो"
+            },
+            "C": {
+              "en": "Three",
+              "hi": "तीन"
+            },
+            "D": {
+              "en": "Four",
+              "hi": "चार"
+            }
+          },
+          "correct_option": "B",
+          "explanation_en": "In Step III ($3F6@KT5Q%#D*HBCNS4W7L89), symbols preceded by alphabets are Q% and D*. Total = 2.",
+          "explanation_hi": "चरण III में केवल दो प्रतीकों के ठीक पहले अक्षर हैं: Q% और D*।",
+          "exam_name": "IBPS PO Mains",
+          "exam_year": "2018",
+          "exam_date": "Not mentioned",
+          "shift": "Not mentioned",
+          "question_type": "Type-2: Based on Letter-number Series",
+          "difficulty": "Advanced",
+          "source_page": 22
+        }
+      ]
+    },
+    {
+      "set_number": 9,
+      "difficulty": "Advanced",
+      "title": "Set 9 - Advanced (Letter-Number Series & Mathematical Operations)",
+      "questions": [
+        {
+          "id": "IO_Q81",
+          "question_en": "Series: 7A6P&R$4YQ%T@39SIO99JLEU*K#3. Step I: Letters preceded & followed by symbol move after 3 alphabetically. Step II: Numbers preceded by letter & followed by symbol move between 9 and S ascending. Step III: Numbers followed by letter swap with that element. How many letters are arranged at the end in Step I?",
+          "question_hi": "श्रृंखला: 7A6P&R$4YQ%T@39SIO99JLEU*K#3। चरण I: दोनों तरफ प्रतीक वाले अक्षर 3 के बाद वर्णमाला क्रम में जाते हैं। चरण I में अंत में कितने अक्षर व्यवस्थित किए गए हैं?",
+          "options": {
+            "A": {
+              "en": "One",
+              "hi": "एक"
+            },
+            "B": {
+              "en": "Three",
+              "hi": "तीन"
+            },
+            "C": {
+              "en": "Four",
+              "hi": "चार"
+            },
+            "D": {
+              "en": "Five",
+              "hi": "पाँच"
+            }
+          },
+          "correct_option": "B",
+          "explanation_en": "The letters immediately preceded and followed by symbols are R (&R$), T (%T@), and K (*K#). Sorted alphabetically: K, R, T (3 letters).",
+          "explanation_hi": "प्रतीकों के बीच वाले अक्षर R, T और K हैं। कुल 3 अक्षर अंत में व्यवस्थित होते हैं।",
+          "exam_name": "IBPS Clerk Mains",
+          "exam_year": "2017",
+          "exam_date": "Not mentioned",
+          "shift": "Not mentioned",
+          "question_type": "Type-2: Based on Letter-number Series",
+          "difficulty": "Advanced",
+          "source_page": 22
+        },
+        {
+          "id": "IO_Q82",
+          "question_en": "Rule: Same as Q81. Which elements are 2nd from left end and 5th from right end in Step III?",
+          "question_hi": "नियम: प्रश्न 81 जैसा ही। चरण III में बाएँ से दूसरा और दाएँ से पाँचवाँ तत्व कौन-सा है?",
+          "options": {
+            "A": {
+              "en": "63",
+              "hi": "63"
+            },
+            "B": {
+              "en": "7#",
+              "hi": "7#"
+            },
+            "C": {
+              "en": "P#",
+              "hi": "P#"
+            },
+            "D": {
+              "en": "AK",
+              "hi": "AK"
+            }
+          },
+          "correct_option": "B",
+          "explanation_en": "Step III: A7P6&$Y4Q%@3S9IO9J9LEU*#K3RT. 2nd from left = 7; 5th from right = #.",
+          "explanation_hi": "चरण III में बाएँ से दूसरा तत्व '7' और दाएँ से पाँचवाँ तत्व '#' है।",
+          "exam_name": "IBPS Clerk Mains",
+          "exam_year": "2017",
+          "exam_date": "Not mentioned",
+          "shift": "Not mentioned",
+          "question_type": "Type-2: Based on Letter-number Series",
+          "difficulty": "Advanced",
+          "source_page": 23
+        },
+        {
+          "id": "IO_Q83",
+          "question_en": "Rule: Same as Q81. How many symbols are immediately followed by numbers in Step III?",
+          "question_hi": "नियम: प्रश्न 81 जैसा ही। चरण III में कितने प्रतीकों के ठीक बाद संख्याएँ हैं?",
+          "options": {
+            "A": {
+              "en": "One",
+              "hi": "एक"
+            },
+            "B": {
+              "en": "Three",
+              "hi": "तीन"
+            },
+            "C": {
+              "en": "Four",
+              "hi": "चार"
+            },
+            "D": {
+              "en": "Two",
+              "hi": "दो"
+            }
+          },
+          "correct_option": "A",
+          "explanation_en": "Step III: A7P6&$Y4Q%@3S9IO9J9LEU*#K3RT. Only '@3' has a symbol immediately followed by a number (1).",
+          "explanation_hi": "चरण III में केवल एक प्रतीक ('@') के ठीक बाद संख्या ('3') है।",
+          "exam_name": "IBPS Clerk Mains",
+          "exam_year": "2017",
+          "exam_date": "Not mentioned",
+          "shift": "Not mentioned",
+          "question_type": "Type-2: Based on Letter-number Series",
+          "difficulty": "Advanced",
+          "source_page": 23
+        },
+        {
+          "id": "IO_Q84",
+          "question_en": "Math Input: 32 54 57 37 23 31. Step 1: pairs digit-wise add -> 8 6, 8 14, 5 7. Step 2: cross multiply -> 48, 48, 112, 70, 35. Step 3: subtract -> 112, 35. Step 4: subtract -> 112, 77. Step 5: 35. What is the sum of numbers in Step IV?",
+          "question_hi": "गणितीय इनपुट: 32 54 57 37 23 31। चरण IV में संख्याएँ: 112 और 77। चरण IV की संख्याओं का योग क्या है?",
+          "options": {
+            "A": {
+              "en": "189",
+              "hi": "189"
+            },
+            "B": {
+              "en": "209",
+              "hi": "209"
+            },
+            "C": {
+              "en": "312",
+              "hi": "312"
+            },
+            "D": {
+              "en": "267",
+              "hi": "267"
+            }
+          },
+          "correct_option": "A",
+          "explanation_en": "Step IV numbers are 112 and 77. Sum = 112 + 77 = 189.",
+          "explanation_hi": "चरण IV में संख्याओं का योग = 112 + 77 = 189।",
+          "exam_name": "IBPS Clerk Mains",
+          "exam_year": "2020",
+          "exam_date": "Not mentioned",
+          "shift": "Not mentioned",
+          "question_type": "Type-3: Based on Mathematical Operation",
+          "difficulty": "Advanced",
+          "source_page": 23
+        },
+        {
+          "id": "IO_Q85",
+          "question_en": "Rule: Same as Q84. What is the 3rd number from the left of Step II?",
+          "question_hi": "नियम: प्रश्न 84 जैसा ही। चरण II में बाएँ से तीसरी संख्या क्या है?",
+          "options": {
+            "A": {
+              "en": "35",
+              "hi": "35"
+            },
+            "B": {
+              "en": "48",
+              "hi": "48"
+            },
+            "C": {
+              "en": "112",
+              "hi": "112"
+            },
+            "D": {
+              "en": "70",
+              "hi": "70"
+            }
+          },
+          "correct_option": "C",
+          "explanation_en": "Step II: 48 48 112 70 35. 3rd number from left is 112.",
+          "explanation_hi": "चरण II में बाएँ से तीसरी संख्या 112 है।",
+          "exam_name": "IBPS Clerk Mains",
+          "exam_year": "2020",
+          "exam_date": "Not mentioned",
+          "shift": "Not mentioned",
+          "question_type": "Type-3: Based on Mathematical Operation",
+          "difficulty": "Advanced",
+          "source_page": 23
+        },
+        {
+          "id": "IO_Q86",
+          "question_en": "Rule: Same as Q84. What is the difference between the largest and smallest numbers in Step I?",
+          "question_hi": "नियम: प्रश्न 84 जैसा ही। चरण I में सबसे बड़ी और सबसे छोटी संख्या का अंतर क्या है?",
+          "options": {
+            "A": {
+              "en": "5",
+              "hi": "5"
+            },
+            "B": {
+              "en": "9",
+              "hi": "9"
+            },
+            "C": {
+              "en": "7",
+              "hi": "7"
+            },
+            "D": {
+              "en": "2",
+              "hi": "2"
+            }
+          },
+          "correct_option": "B",
+          "explanation_en": "Step I digits: 8, 6, 8, 14, 5, 7. Largest = 14, Smallest = 5. Difference = 14 - 5 = 9.",
+          "explanation_hi": "चरण I में सबसे बड़ी संख्या = 14 और सबसे छोटी = 5। अंतर = 14 - 5 = 9।",
+          "exam_name": "IBPS Clerk Mains",
+          "exam_year": "2020",
+          "exam_date": "Not mentioned",
+          "shift": "Not mentioned",
+          "question_type": "Type-3: Based on Mathematical Operation",
+          "difficulty": "Advanced",
+          "source_page": 23
+        },
+        {
+          "id": "IO_Q87",
+          "question_en": "Rule: Same as Q84. Which of the following is a factor of the smallest number in Step IV?",
+          "question_hi": "नियम: प्रश्न 84 जैसा ही। चरण IV में सबसे छोटी संख्या का गुणनखंड कौन-सा है?",
+          "options": {
+            "A": {
+              "en": "3",
+              "hi": "3"
+            },
+            "B": {
+              "en": "4",
+              "hi": "4"
+            },
+            "C": {
+              "en": "5",
+              "hi": "5"
+            },
+            "D": {
+              "en": "7",
+              "hi": "7"
+            }
+          },
+          "correct_option": "D",
+          "explanation_en": "Smallest number in Step IV = 77 = 7 × 11. Thus 7 is a factor.",
+          "explanation_hi": "चरण IV में सबसे छोटी संख्या = 77 = 7 × 11। अतः 7 गुणनखंड है।",
+          "exam_name": "IBPS Clerk Mains",
+          "exam_year": "2020",
+          "exam_date": "Not mentioned",
+          "shift": "Not mentioned",
+          "question_type": "Type-3: Based on Mathematical Operation",
+          "difficulty": "Advanced",
+          "source_page": 23
+        },
+        {
+          "id": "IO_Q88",
+          "question_en": "Input: 3846 9213 8273 7341 5218 3285 6925 4758. Step I: sort digits ascending. Step II: sort numbers ascending. Step III: middle two digits. Step IV: sum of digits. What is the addition of 2nd, 4th, 6th and 8th numbers from left in Step IV?",
+          "question_hi": "इनपुट: 3846 9213 8273 7341 5218 3285 6925 4758। चरण I: अंक बढ़ते क्रम में। चरण II: संख्याएँ बढ़ते क्रम में। चरण III: बीच के दो अंक। चरण IV: अंकों का योग। चरण IV में बाएँ से दूसरी, चौथी, छठी और आठवीं संख्या का योग क्या होगा?",
+          "options": {
+            "A": {
+              "en": "32",
+              "hi": "32"
+            },
+            "B": {
+              "en": "23",
+              "hi": "23"
+            },
+            "C": {
+              "en": "38",
+              "hi": "38"
+            },
+            "D": {
+              "en": "40",
+              "hi": "40"
+            }
+          },
+          "correct_option": "C",
+          "explanation_en": "Step IV: 5 7 8 8 10 11 10 12. 2nd(7)+4th(8)+6th(11)+8th(12) = 38.",
+          "explanation_hi": "चरण IV: 5, 7, 8, 8, 10, 11, 10, 12। दूसरी (7) + चौथी (8) + छठी (11) + आठवीं (12) = 38।",
+          "exam_name": "IBPS Clerk Mains",
+          "exam_year": "2018",
+          "exam_date": "Not mentioned",
+          "shift": "Not mentioned",
+          "question_type": "Type-3: Based on Mathematical Operation",
+          "difficulty": "Advanced",
+          "source_page": 24
+        },
+        {
+          "id": "IO_Q89",
+          "question_en": "Rule: Same as Q88. What is the difference of 2nd from left in Step I and 4th from right in Step II?",
+          "question_hi": "नियम: प्रश्न 88 जैसा ही। चरण I में बाएँ से दूसरी और चरण II में दाएँ से चौथी संख्या का अंतर कितना होगा?",
+          "options": {
+            "A": {
+              "en": "1138",
+              "hi": "1138"
+            },
+            "B": {
+              "en": "1287",
+              "hi": "1287"
+            },
+            "C": {
+              "en": "1139",
+              "hi": "1139"
+            },
+            "D": {
+              "en": "2125",
+              "hi": "2125"
+            }
+          },
+          "correct_option": "C",
+          "explanation_en": "2nd from left in Step I = 1239. 4th from right in Step II = 2378. Difference = 2378 - 1239 = 1139.",
+          "explanation_hi": "चरण I में बाएँ से दूसरी संख्या = 1239। चरण II में दाएँ से चौथी संख्या = 2378। अंतर = 2378 - 1239 = 1139।",
+          "exam_name": "IBPS Clerk Mains",
+          "exam_year": "2018",
+          "exam_date": "Not mentioned",
+          "shift": "Not mentioned",
+          "question_type": "Type-3: Based on Mathematical Operation",
+          "difficulty": "Advanced",
+          "source_page": 24
+        },
+        {
+          "id": "IO_Q90",
+          "question_en": "Rule: Same as Q88. Which element is 3rd to the left of 7th from the left end in Step III?",
+          "question_hi": "नियम: प्रश्न 88 जैसा ही। चरण III में बाएँ से 7वें के बाएँ तीसरा तत्व कौन-सा होगा?",
+          "options": {
+            "A": {
+              "en": "34",
+              "hi": "34"
+            },
+            "B": {
+              "en": "37",
+              "hi": "37"
+            },
+            "C": {
+              "en": "25",
+              "hi": "25"
+            },
+            "D": {
+              "en": "35",
+              "hi": "35"
+            }
+          },
+          "correct_option": "D",
+          "explanation_en": "7th - 3rd = 4th from left. Step III: 23 25 34 35 37 56 46 57. 4th from left is 35.",
+          "explanation_hi": "बाएँ से 7वें के बाएँ 3रा = बाएँ से चौथा। चरण III में चौथा तत्व 35 है।",
+          "exam_name": "IBPS Clerk Mains",
+          "exam_year": "2018",
+          "exam_date": "Not mentioned",
+          "shift": "Not mentioned",
+          "question_type": "Type-3: Based on Mathematical Operation",
+          "difficulty": "Advanced",
+          "source_page": 24
+        }
+      ]
+    },
+    {
+      "set_number": 10,
+      "difficulty": "Advanced",
+      "title": "Set 10 - Advanced (Mathematical Operations & Condition-Based)",
+      "questions": [
+        {
+          "id": "IO_Q91",
+          "question_en": "Input: 25 22 93 56 17 74 39. Step 1: even×2, odd×3. Step 2: adjacent pairs subtract/add alternately. Step 3: multiply digits of each number. Step 4: divide by 2. What is the sum of numbers at both ends in Step III?",
+          "question_hi": "इनपुट: 25 22 93 56 17 74 39। चरण 1: सम×2, विषम×3। चरण 2: दो क्रमागत संख्याओं में एकान्तर घटाव/जोड़। चरण 3: हर संख्या के अंकों का गुणा। चरण 4: 2 से भाग। चरण III में दोनों छोर की संख्याओं का योग क्या होगा?",
+          "options": {
+            "A": {
+              "en": "36",
+              "hi": "36"
+            },
+            "B": {
+              "en": "63",
+              "hi": "63"
+            },
+            "C": {
+              "en": "60",
+              "hi": "60"
+            },
+            "D": {
+              "en": "123",
+              "hi": "123"
+            }
+          },
+          "correct_option": "B",
+          "explanation_en": "Step III: 3, 18, 42, 18, 63, 60. Sum of both ends = 3 + 60 = 63.",
+          "explanation_hi": "चरण III: 3, 18, 42, 18, 63, 60। दोनों छोरों का योग = 3 + 60 = 63।",
+          "exam_name": "IBPS PO Mains",
+          "exam_year": "2018",
+          "exam_date": "Not mentioned",
+          "shift": "Not mentioned",
+          "question_type": "Type-3: Based on Mathematical Operation",
+          "difficulty": "Advanced",
+          "source_page": 26
+        },
+        {
+          "id": "IO_Q92",
+          "question_en": "Rule: Same as Q91. Which element is 2nd to the right of 4th from left in Step I?",
+          "question_hi": "नियम: प्रश्न 91 जैसा ही। चरण I में बाएँ से चौथे के दाएँ दूसरा तत्व कौन-सा है?",
+          "options": {
+            "A": {
+              "en": "112",
+              "hi": "112"
+            },
+            "B": {
+              "en": "44",
+              "hi": "44"
+            },
+            "C": {
+              "en": "148",
+              "hi": "148"
+            },
+            "D": {
+              "en": "75",
+              "hi": "75"
+            }
+          },
+          "correct_option": "C",
+          "explanation_en": "Step I: 75, 44, 279, 112, 51, 148, 117. 4th+2nd = 6th from left = 148.",
+          "explanation_hi": "चरण I में बाएँ से छठा तत्व '148' है।",
+          "exam_name": "IBPS PO Mains",
+          "exam_year": "2018",
+          "exam_date": "Not mentioned",
+          "shift": "Not mentioned",
+          "question_type": "Type-3: Based on Mathematical Operation",
+          "difficulty": "Advanced",
+          "source_page": 26
+        },
+        {
+          "id": "IO_Q93",
+          "question_en": "Rule: Same as Q91. What is the product of the 3rd from right and 3rd from left in the final step?",
+          "question_hi": "नियम: प्रश्न 91 जैसा ही। अंतिम चरण में दाएँ से तीसरी और बाएँ से तीसरी संख्या का गुणनफल क्या है?",
+          "options": {
+            "A": {
+              "en": "189",
+              "hi": "189"
+            },
+            "B": {
+              "en": "72",
+              "hi": "72"
+            },
+            "C": {
+              "en": "13.5",
+              "hi": "13.5"
+            },
+            "D": {
+              "en": "180",
+              "hi": "180"
+            }
+          },
+          "correct_option": "A",
+          "explanation_en": "Step IV (final): 1.5, 9, 21, 9, 31.5, 30. 3rd from left = 21, 3rd from right = 9. Product = 21 × 9 = 189.",
+          "explanation_hi": "अंतिम चरण IV: 1.5, 9, 21, 9, 31.5, 30। गुणनफल = 21 × 9 = 189।",
+          "exam_name": "IBPS PO Mains",
+          "exam_year": "2018",
+          "exam_date": "Not mentioned",
+          "shift": "Not mentioned",
+          "question_type": "Type-3: Based on Mathematical Operation",
+          "difficulty": "Advanced",
+          "source_page": 26
+        },
+        {
+          "id": "IO_Q94",
+          "question_en": "Box Input: [4,2] [5,1] [2,9] [3,2] [7,1] [1,4]. Step 1 gives [8,6] [5,7] [8,9]; Step 2 gives [2,1] [2,2]; Step 3 gives [1.5] [2]; Step 4 gives [0.5]. Find the addition of the two numbers obtained in Step III.",
+          "question_hi": "बॉक्स इनपुट आधारित प्रश्न: चरण III में 1.5 और 2 प्राप्त होते हैं। चरण III में प्राप्त दोनों संख्याओं का योग ज्ञात करें।",
+          "options": {
+            "A": {
+              "en": "1.5",
+              "hi": "1.5"
+            },
+            "B": {
+              "en": "3",
+              "hi": "3"
+            },
+            "C": {
+              "en": "7",
+              "hi": "7"
+            },
+            "D": {
+              "en": "3.5",
+              "hi": "3.5"
+            }
+          },
+          "correct_option": "D",
+          "explanation_en": "Step III numbers are 1.5 and 2. Sum = 1.5 + 2 = 3.5.",
+          "explanation_hi": "चरण III में प्राप्त संख्याओं का योग = 1.5 + 2 = 3.5।",
+          "exam_name": "IBPS Clerk Mains",
+          "exam_year": "2011",
+          "exam_date": "Not mentioned",
+          "shift": "Not mentioned",
+          "question_type": "Type-3: Based on Mathematical Operation",
+          "difficulty": "Advanced",
+          "source_page": 26
+        },
+        {
+          "id": "IO_Q95",
+          "question_en": "Rule: Same as Q94. Find the multiplication of the two numbers obtained in Step II.",
+          "question_hi": "नियम: प्रश्न 94 जैसा ही। चरण II में प्राप्त संख्याओं (21 और 22) का गुणनफल ज्ञात कीजिए।",
+          "options": {
+            "A": {
+              "en": "426",
+              "hi": "426"
+            },
+            "B": {
+              "en": "462",
+              "hi": "462"
+            },
+            "C": {
+              "en": "188",
+              "hi": "188"
+            },
+            "D": {
+              "en": "98",
+              "hi": "98"
+            }
+          },
+          "correct_option": "B",
+          "explanation_en": "Step II numbers are 21 and 22. Product = 21 × 22 = 462.",
+          "explanation_hi": "चरण II में प्राप्त संख्याओं का गुणनफल = 21 × 22 = 462।",
+          "exam_name": "IBPS Clerk Mains",
+          "exam_year": "2011",
+          "exam_date": "Not mentioned",
+          "shift": "Not mentioned",
+          "question_type": "Type-3: Based on Mathematical Operation",
+          "difficulty": "Advanced",
+          "source_page": 27
+        },
+        {
+          "id": "IO_Q96",
+          "question_en": "Condition rules: (1) Even followed by Odd = Add. (2) Odd followed by Perfect Square = Square - Odd. (3) Odd followed by non-square Odd = Add. (4) Odd followed by non-square Even = Multiply. (5) Even followed by Even = First ÷ Second. Row I: 8 4 1; Row II: 11 6 7. Find the sum of the two rows.",
+          "question_hi": "शर्तें: (1) सम के बाद विषम = जोड़। (2) विषम के बाद पूर्ण वर्ग = वर्ग - विषम। (3) विषम के बाद गैर-वर्ग विषम = जोड़। (4) विषम के बाद गैर-वर्ग सम = गुणा। (5) सम के बाद सम = भाग। पंक्ति I: 8 4 1; पंक्ति II: 11 6 7। दोनों पंक्तियों का योग ज्ञात करें।",
+          "options": {
+            "A": {
+              "en": "78",
+              "hi": "78"
+            },
+            "B": {
+              "en": "52",
+              "hi": "52"
+            },
+            "C": {
+              "en": "64",
+              "hi": "64"
+            },
+            "D": {
+              "en": "76",
+              "hi": "76"
+            }
+          },
+          "correct_option": "D",
+          "explanation_en": "Row I: 8÷4 = 2; 2+1 = 3. Row II: 11×6 = 66; 66+7 = 73. Sum = 3 + 73 = 76.",
+          "explanation_hi": "पंक्ति I: 8÷4=2; 2+1=3। पंक्ति II: 11×6=66; 66+7=73। योग = 3 + 73 = 76।",
+          "exam_name": "SBI Clerk Mains",
+          "exam_year": "2018",
+          "exam_date": "Not mentioned",
+          "shift": "Not mentioned",
+          "question_type": "Type-4: Based on Conditions",
+          "difficulty": "Advanced",
+          "source_page": 27
+        },
+        {
+          "id": "IO_Q97",
+          "question_en": "Rule: Same as Q96. Row I: 9 2 7; Row II: 24 4 X. If the sum of the resultants of the two rows is 46, find X.",
+          "question_hi": "नियम: प्रश्न 96 जैसा ही। पंक्ति I: 9 2 7; पंक्ति II: 24 4 X। यदि दोनों पंक्तियों के परिणामों का योग 46 है, तो X का मान ज्ञात करें।",
+          "options": {
+            "A": {
+              "en": "16",
+              "hi": "16"
+            },
+            "B": {
+              "en": "27",
+              "hi": "27"
+            },
+            "C": {
+              "en": "8",
+              "hi": "8"
+            },
+            "D": {
+              "en": "15",
+              "hi": "15"
+            }
+          },
+          "correct_option": "D",
+          "explanation_en": "Row I: 9×2 = 18; 18+7 = 25. Row II: 24÷4 = 6; 6+X = 46 - 25 = 21 => X = 15.",
+          "explanation_hi": "पंक्ति I: 9×2=18; 18+7=25। पंक्ति II: 24÷4=6; 6+X=21 => X=15।",
+          "exam_name": "SBI Clerk Mains",
+          "exam_year": "2018",
+          "exam_date": "Not mentioned",
+          "shift": "Not mentioned",
+          "question_type": "Type-4: Based on Conditions",
+          "difficulty": "Advanced",
+          "source_page": 27
+        },
+        {
+          "id": "IO_Q98",
+          "question_en": "Rule: Same as Q96. Row I: 13 3 7; Row II: 4 11 12. Find the difference between the resultants of the first and second row.",
+          "question_hi": "नियम: प्रश्न 96 जैसा ही। पंक्ति I: 13 3 7; पंक्ति II: 4 11 12। दोनों पंक्तियों के परिणामों का अंतर ज्ञात करें।",
+          "options": {
+            "A": {
+              "en": "117",
+              "hi": "117"
+            },
+            "B": {
+              "en": "126",
+              "hi": "126"
+            },
+            "C": {
+              "en": "157",
+              "hi": "157"
+            },
+            "D": {
+              "en": "96",
+              "hi": "96"
+            }
+          },
+          "correct_option": "C",
+          "explanation_en": "Row I: 13+3=16; 16+7=23. Row II: 4+11=15; 15×12=180. Difference = 180 - 23 = 157.",
+          "explanation_hi": "पंक्ति I: 13+3=16; 16+7=23। पंक्ति II: 4+11=15; 15×12=180। अंतर = 180 - 23 = 157।",
+          "exam_name": "SBI Clerk Mains",
+          "exam_year": "2018",
+          "exam_date": "Not mentioned",
+          "shift": "Not mentioned",
+          "question_type": "Type-4: Based on Conditions",
+          "difficulty": "Advanced",
+          "source_page": 28
+        },
+        {
+          "id": "IO_Q99",
+          "question_en": "Rule: Same as Q96. Row I: 21 19 8; Row II: 16 13 9. Find the multiplication of the resultants of the first and second row.",
+          "question_hi": "नियम: प्रश्न 96 जैसा ही। पंक्ति I: 21 19 8; पंक्ति II: 16 13 9। दोनों पंक्तियों के परिणामों का गुणनफल ज्ञात करें।",
+          "options": {
+            "A": {
+              "en": "110",
+              "hi": "110"
+            },
+            "B": {
+              "en": "85",
+              "hi": "85"
+            },
+            "C": {
+              "en": "100",
+              "hi": "100"
+            },
+            "D": {
+              "en": "120",
+              "hi": "120"
+            }
+          },
+          "correct_option": "C",
+          "explanation_en": "Row I: 21+19=40; 40÷8=5. Row II: 16+13=29; 29-9=20. Product = 5 × 20 = 100.",
+          "explanation_hi": "पंक्ति I: 21+19=40; 40÷8=5। पंक्ति II: 16+13=29; 29-9=20। गुणनफल = 5 × 20 = 100।",
+          "exam_name": "SBI Clerk Mains",
+          "exam_year": "2018",
+          "exam_date": "Not mentioned",
+          "shift": "Not mentioned",
+          "question_type": "Type-4: Based on Conditions",
+          "difficulty": "Advanced",
+          "source_page": 28
+        },
+        {
+          "id": "IO_Q100",
+          "question_en": "Conditions (SBI PO Mains 2016): (1) Even followed by Odd prime = Add. (2) Odd followed by Perfect square = Odd - Square. (3) Odd followed by Odd = Add. (4) Even followed by Odd non-prime = Even - Odd. (5) Odd followed by Even = Multiply. Row I: 4 5 2; Row II: 13 9 3. Find the sum of the two rows.",
+          "question_hi": "शर्तें (SBI PO Mains 2016): (1) सम के बाद विषम अभाज्य = जोड़। (2) विषम के बाद पूर्ण वर्ग = विषम - वर्ग। (3) विषम के बाद विषम = जोड़। (4) सम के बाद विषम भाज्य = सम - विषम। (5) विषम के बाद सम = गुणा। पंक्ति I: 4 5 2; पंक्ति II: 13 9 3। दोनों पंक्तियों का योग ज्ञात करें।",
+          "options": {
+            "A": {
+              "en": "18",
+              "hi": "18"
+            },
+            "B": {
+              "en": "25",
+              "hi": "25"
+            },
+            "C": {
+              "en": "11",
+              "hi": "11"
+            },
+            "D": {
+              "en": "14",
+              "hi": "14"
+            }
+          },
+          "correct_option": "B",
+          "explanation_en": "Row I: 4+5=9; 9×2=18. Row II: 13-9=4; 4+3=7. Sum = 18 + 7 = 25.",
+          "explanation_hi": "पंक्ति I: 4+5=9; 9×2=18। पंक्ति II: 13-9=4; 4+3=7। योग = 18 + 7 = 25।",
+          "exam_name": "SBI PO Mains",
+          "exam_year": "2016",
+          "exam_date": "Not mentioned",
+          "shift": "Not mentioned",
+          "question_type": "Type-4: Based on Conditions",
+          "difficulty": "Advanced",
+          "source_page": 29
+        }
+      ]
+    }
+  ],
+  "coverage_summary": {
+    "total_sets": 5,
+    "total_questions": 50,
+    "types_covered": [
+      "Type-1: Based on Direct Input-Output",
+      "Type-2: Based on Letter-number Series",
+      "Type-3: Based on Mathematical Operation",
+      "Type-4: Based on Conditions"
+    ]
+  }
+}

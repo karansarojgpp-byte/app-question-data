@@ -1,0 +1,1703 @@
+{
+  "title": "Analytical Reasoning PYQ Question Bank - Part 2 (Sets 6–10)",
+  "source_file": "14_Analytical_Reasoning.pdf",
+  "sets": [
+    {
+      "set_number": 6,
+      "set_name": "Set 6 (Basic-Medium)",
+      "difficulty_level": "Basic",
+      "questions": [
+        {
+          "id": "AR_PYQ_051",
+          "question_en": "Statement: Should government impose capital punishment in robbery cases?\nArguments:\nI. Yes, it will reduce robbery cases in the country.\nII. Yes, capital punishment is the only way to stop any kind of crime in the country.",
+          "question_hi": "कथन: क्या सरकार को डकैती के मामलों में मृत्युदंड देना चाहिए?\nतर्क:\nI. हां, इससे देश में डकैती के मामलों में कमी आएगी।\nII. हां, देश में किसी भी तरह के अपराध को रोकने के लिए मृत्युदंड ही एकमात्र रास्ता है।",
+          "options": {
+            "A": {
+              "en": "Only I is strong",
+              "hi": "केवल I मजबूत है"
+            },
+            "B": {
+              "en": "Only II is strong",
+              "hi": "केवल II मजबूत है"
+            },
+            "C": {
+              "en": "Either I or II is strong",
+              "hi": "या तो I या II मजबूत है"
+            },
+            "D": {
+              "en": "None of the above",
+              "hi": "उपरोक्त में से कोई नहीं"
+            }
+          },
+          "correct_option": "D",
+          "explanation_en": "Step 1: Argument I assumes death penalty alone will reduce robbery, which is disproportionately harsh and unproven for property crimes.\nStep 2: Argument II uses the extreme word 'only', claiming death penalty is the sole way to stop any crime, which is illogical. Thus, neither is strong (D).",
+          "explanation_hi": "चरण 1: तर्क I के अनुसार डकैती जैसे अपराध में मृत्युदंड देना अनुपातहीन और कठोर है।\nचरण 2: तर्क II में 'एकमात्र' शब्द इसे गलत बनाता है क्योंकि अपराध रोकने के अन्य तरीके भी हैं। इसलिए उपरोक्त में से कोई नहीं (D)।",
+          "exam_name": "IBPS Clerk Mains",
+          "exam_year": "2020",
+          "exam_date": "Not mentioned",
+          "shift": "Not mentioned",
+          "question_type": "Statements and Argument",
+          "difficulty": "Basic",
+          "source_page": 6
+        },
+        {
+          "id": "AR_PYQ_052",
+          "question_en": "Statement: Should the examination bodies for all university examinations permit the use of calculators?\nArguments:\nI. No, it is necessary for the students to know the methods of manual calculation to make their concepts clear.\nII. Yes, manual calculations are no more required with extensive use of computers in all fields.",
+          "question_hi": "कथन: क्या सभी विश्वविद्यालय परीक्षाओं की परीक्षा समितियों को कैलकुलेटर के उपयोग की अनुमति देनी चाहिए?\nतर्क:\nI. नहीं, छात्रों की अवधारणाएं स्पष्ट करने के लिए मैनुअल गणना के तरीके जानना आवश्यक है।\nII. हां, सभी क्षेत्रों में कंप्यूटर के व्यापक उपयोग के कारण अब मैनुअल गणना की आवश्यकता नहीं है।",
+          "options": {
+            "A": {
+              "en": "Only argument I is strong",
+              "hi": "केवल तर्क I प्रबल है"
+            },
+            "B": {
+              "en": "Only argument II is strong",
+              "hi": "केवल तर्क II प्रबल है"
+            },
+            "C": {
+              "en": "Either I or II is strong",
+              "hi": "या तो I या II प्रबल है"
+            },
+            "D": {
+              "en": "Neither I nor II is strong",
+              "hi": "न तो I और न ही II प्रबल है"
+            }
+          },
+          "correct_option": "A",
+          "explanation_en": "Step 1: Manual calculation helps students build foundational clarity of concepts, making Argument I strong.\nStep 2: Saying manual calculation is 'no more required' (II) ignores basic learning needs. Thus, only I is strong.",
+          "explanation_hi": "चरण 1: अवधारणाएं स्पष्ट करने के लिए मैनुअल गणना सीखना जरूरी है, इसलिए तर्क I प्रबल है।\nचरण 2: कंप्यूटर के कारण मैनुअल गणना बिल्कुल जरूरी नहीं रही (II), यह तर्क कमजोर है। इसलिए केवल तर्क I प्रबल है।",
+          "exam_name": "RBI Grade-B Prelims",
+          "exam_year": "2016",
+          "exam_date": "Not mentioned",
+          "shift": "Not mentioned",
+          "question_type": "Statements and Argument",
+          "difficulty": "Basic",
+          "source_page": 13
+        },
+        {
+          "id": "AR_PYQ_053",
+          "question_en": "Statement: 'I would like to study the impact of pay revision on job satisfaction of employees.' - A tells B.\nAssumptions:\nI. Job satisfaction can be measured.\nII. A has necessary competence to undertake such study.",
+          "question_hi": "कथन: 'मैं कर्मचारियों की नौकरी की संतुष्टि पर वेतन संशोधन के प्रभाव का अध्ययन करना चाहता हूं।' - A, B से कहता है।\nपूर्वधारणाएं:\nI. नौकरी की संतुष्टि को मापा जा सकता है।\nII. इस तरह के अध्ययन के लिए A के पास आवश्यक क्षमता है।",
+          "options": {
+            "A": {
+              "en": "Only assumption I is implicit",
+              "hi": "केवल पूर्वधारणा I निहित है"
+            },
+            "B": {
+              "en": "Only assumption II is implicit",
+              "hi": "केवल पूर्वधारणा II निहित है"
+            },
+            "C": {
+              "en": "Neither I nor II is implicit",
+              "hi": "न तो I और न ही II निहित है"
+            },
+            "D": {
+              "en": "Both I and II are implicit",
+              "hi": "I और II दोनों निहित हैं"
+            }
+          },
+          "correct_option": "D",
+          "explanation_en": "Step 1: Studying the impact on job satisfaction assumes it can be measured (I).\nStep 2: Expressing intent to personally conduct the study assumes A has the competence to do so (II). Thus, both are implicit.",
+          "explanation_hi": "चरण 1: नौकरी की संतुष्टि पर प्रभाव का अध्ययन तभी हो सकता है जब उसे मापा जा सके (I निहित है)।\nचरण 2: A खुद यह अध्ययन करना चाहता है, इसका मतलब उसे इसकी आवश्यक क्षमता है (II निहित है)। इसलिए दोनों I और II निहित हैं।",
+          "exam_name": "SBI Clerk Mains",
+          "exam_year": "2018",
+          "exam_date": "Not mentioned",
+          "shift": "Not mentioned",
+          "question_type": "Statement and Assumptions",
+          "difficulty": "Basic",
+          "source_page": 18
+        },
+        {
+          "id": "AR_PYQ_054",
+          "question_en": "Statement: The 'M' Cooperative Housing Society has put up a notice at its gate that salespersons are not allowed inside the society.\nAssumptions:\nI. All the salespersons will stay away from the 'M' Cooperative Housing Society.\nII. The security guard posted at the gate may be able to stop the salespersons entering the society.",
+          "question_hi": "कथन: 'M' कोऑपरेटिव हाउसिंग सोसाइटी ने अपने गेट पर नोटिस लगाया है कि सेल्समैन को सोसाइटी के अंदर आने की अनुमति नहीं है।\nपूर्वधारणाएं:\nI. सभी सेल्समैन 'M' कोऑपरेटिव हाउसिंग सोसाइटी से दूर रहेंगे।\nII. गेट पर तैनात सुरक्षा गार्ड सोसाइटी में प्रवेश करने वाले सेल्समैन को रोकने में सक्षम हो सकते हैं।",
+          "options": {
+            "A": {
+              "en": "Only assumption I is implicit",
+              "hi": "केवल पूर्वधारणा I निहित है"
+            },
+            "B": {
+              "en": "Only assumption II is implicit",
+              "hi": "केवल पूर्वधारणा II निहित है"
+            },
+            "C": {
+              "en": "Neither I nor II is implicit",
+              "hi": "न तो I और न ही II निहित है"
+            },
+            "D": {
+              "en": "Both I and II are implicit",
+              "hi": "I और II दोनों निहित हैं"
+            }
+          },
+          "correct_option": "D",
+          "explanation_en": "Step 1: Putting up a notice assumes people (salespersons) will follow it and stay away (I).\nStep 2: It also assumes the gate security guard can enforce the rule and stop violators (II). Thus, both are implicit.",
+          "explanation_hi": "चरण 1: नोटिस लगाने के पीछे यह धारणा है कि सेल्समैन इसे पढ़कर दूर रहेंगे (I)।\nचरण 2: साथ ही गेट पर तैनात गार्ड उन्हें रोकने में सक्षम होंगे (II)। इसलिए I और II दोनों निहित हैं।",
+          "exam_name": "IBPS RRB PO Mains",
+          "exam_year": "2018",
+          "exam_date": "Not mentioned",
+          "shift": "Not mentioned",
+          "question_type": "Statement and Assumptions",
+          "difficulty": "Basic",
+          "source_page": 19
+        },
+        {
+          "id": "AR_PYQ_055",
+          "question_en": "Statement: 'If it does not rain throughout this month, most farmers would be in trouble this year.'\nAssumptions:\nI. Timely rain is essential for farming.\nII. Most farmers are generally dependent on rains.",
+          "question_hi": "कथन: 'यदि इस पूरे महीने बारिश नहीं होती है, तो इस वर्ष अधिकांश किसान परेशानी में होंगे।'\nपूर्वधारणाएं:\nI. खेती के लिए समय पर बारिश आवश्यक है।\nII. अधिकांश किसान आमतौर पर बारिश पर निर्भर होते हैं।",
+          "options": {
+            "A": {
+              "en": "Only assumption I is implicit",
+              "hi": "केवल पूर्वधारणा I निहित है"
+            },
+            "B": {
+              "en": "Only assumption II is implicit",
+              "hi": "केवल पूर्वधारणा II निहित है"
+            },
+            "C": {
+              "en": "Neither I nor II is implicit",
+              "hi": "न तो I और न ही II निहित है"
+            },
+            "D": {
+              "en": "Both I and II are implicit",
+              "hi": "I और II दोनों निहित हैं"
+            }
+          },
+          "correct_option": "D",
+          "explanation_en": "Step 1: Saying farmers will be in trouble without rain this month implies timely rain is essential for farming (I).\nStep 2: Saying 'most' farmers would be in trouble implies most farmers depend on rain (II). Both are implicit.",
+          "explanation_hi": "चरण 1: इस महीने बारिश न होने से परेशानी होने का मतलब है कि खेती के लिए समय पर बारिश जरूरी है (I)।\nचरण 2: 'अधिकांश किसान' परेशानी में होंगे, यानी अधिकांश किसान बारिश पर निर्भर हैं (II)। इसलिए दोनों निहित हैं।",
+          "exam_name": "IBPS RRB PO Mains",
+          "exam_year": "2018",
+          "exam_date": "Not mentioned",
+          "shift": "Not mentioned",
+          "question_type": "Statement and Assumptions",
+          "difficulty": "Basic",
+          "source_page": 19
+        },
+        {
+          "id": "AR_PYQ_056",
+          "question_en": "Statement: Most private companies have decided against awarding annual increase in the salaries of their employees for the previous year due to current economic situations.\nAssumptions:\nI. Majority of the employees may leave their job to protest against the decision.\nII. These companies may announce hike in salaries next year.",
+          "question_hi": "कथन: अधिकांश निजी कंपनियों ने वर्तमान आर्थिक स्थिति के कारण पिछले वर्ष के लिए अपने कर्मचारियों के वेतन में वार्षिक वृद्धि न करने का निर्णय लिया है।\nपूर्वधारणाएं:\nI. अधिकांश कर्मचारी इसके विरोध में नौकरी छोड़ सकते हैं।\nII. ये कंपनियां अगले वर्ष वेतन वृद्धि की घोषणा कर सकती हैं।",
+          "options": {
+            "A": {
+              "en": "Only I",
+              "hi": "केवल I"
+            },
+            "B": {
+              "en": "Only II",
+              "hi": "केवल II"
+            },
+            "C": {
+              "en": "Both I and II",
+              "hi": "I और II दोनों"
+            },
+            "D": {
+              "en": "Neither I nor II",
+              "hi": "न तो I और न ही II"
+            }
+          },
+          "correct_option": "D",
+          "explanation_en": "Step 1: The statement gives no hint that employees will quit in protest (I).\nStep 2: Nor does it guarantee or imply next year's salary hike (II). Thus, neither is implicit (D).",
+          "explanation_hi": "चरण 1: कथन में कर्मचारियों द्वारा नौकरी छोड़ने का कोई संकेत नहीं है (I गलत)।\nचरण 2: अगले साल वेतन बढ़ाने के बारे में भी कुछ नहीं कहा गया है (II गलत)। इसलिए न तो I और न ही II निहित है।",
+          "exam_name": "IBPS RRB PO Mains",
+          "exam_year": "2016",
+          "exam_date": "Not mentioned",
+          "shift": "Not mentioned",
+          "question_type": "Statement and Assumptions",
+          "difficulty": "Basic",
+          "source_page": 23
+        },
+        {
+          "id": "AR_PYQ_057",
+          "question_en": "Statement: A huge rally will be organized by the people in the locality on a religious occasion and the police was informed accordingly.\nCourses of Action:\nI. Adequate police force should be deployed to oversee the procession of the rally.\nII. Vehicles on the road should be advised a diversion to avoid traffic congestion.",
+          "question_hi": "कथन: एक धार्मिक अवसर पर इलाके में लोगों द्वारा बड़ी रैली निकाली जाएगी और पुलिस को इसकी सूचना दे दी गई है।\nकार्यवाही:\nI. रैली के जुलूस की निगरानी के लिए पर्याप्त पुलिस बल तैनात किया जाना चाहिए।\nII. ट्रैफिक जाम से बचने के लिए सड़क पर वाहनों को वैकल्पिक मार्ग की सलाह दी जानी चाहिए।",
+          "options": {
+            "A": {
+              "en": "Only I follows",
+              "hi": "केवल I अनुसरण करती है"
+            },
+            "B": {
+              "en": "Only II follows",
+              "hi": "केवल II अनुसरण करती है"
+            },
+            "C": {
+              "en": "Both I and II follow",
+              "hi": "I और II दोनों अनुसरण करती हैं"
+            },
+            "D": {
+              "en": "Neither I nor II follows",
+              "hi": "न तो I और न ही II अनुसरण करती है"
+            }
+          },
+          "correct_option": "C",
+          "explanation_en": "Step 1: Deploying adequate police (I) maintains law and order during a huge rally.\nStep 2: Advising traffic diversions (II) prevents congestion. Both are sensible administrative steps.",
+          "explanation_hi": "चरण 1: बड़ी रैली की सुरक्षा के लिए पर्याप्त पुलिस बल तैनात करना (I) जरूरी है।\nचरण 2: ट्रैफिक जाम रोकने के लिए वाहनों को वैकल्पिक मार्ग की सलाह देना (II) भी उचित कदम है। इसलिए दोनों अनुसरण करती हैं।",
+          "exam_name": "IBPS Clerk Mains",
+          "exam_year": "2017",
+          "exam_date": "Not mentioned",
+          "shift": "Not mentioned",
+          "question_type": "Statement and Course of Actions",
+          "difficulty": "Basic",
+          "source_page": 29
+        },
+        {
+          "id": "AR_PYQ_058",
+          "question_en": "Statement: There is an alarming increase in the number of people suffering from malaria in many parts of the city.\nCourses of Action:\nI. The municipal corporation has advised all government hospitals to store adequate supply of malaria drugs.\nII. The municipal corporation has urged people to use mosquito repellants and keep their premises clean.",
+          "question_hi": "कथन: शहर के कई हिस्सों में मलेरिया से पीड़ित लोगों की संख्या में चिंताजनक वृद्धि हुई है।\nकार्यवाही:\nI. नगर निगम ने सभी सरकारी अस्पतालों को मलेरिया की दवाओं का पर्याप्त भंडार रखने की सलाह दी है।\nII. नगर निगम ने लोगों से मच्छर भगाने वाली दवाओं का उपयोग करने और परिसर साफ रखने का अनुरोध किया है।",
+          "options": {
+            "A": {
+              "en": "Only I follows",
+              "hi": "केवल I अनुसरण करती है"
+            },
+            "B": {
+              "en": "Only II follows",
+              "hi": "केवल II अनुसरण करती है"
+            },
+            "C": {
+              "en": "Both I and II follow",
+              "hi": "I और II दोनों अनुसरण करती हैं"
+            },
+            "D": {
+              "en": "Neither I nor II follows",
+              "hi": "न तो I और न ही II अनुसरण करती है"
+            }
+          },
+          "correct_option": "C",
+          "explanation_en": "Step 1: Stocking malaria drugs in hospitals (I) ensures treatment readiness.\nStep 2: Encouraging repellants and cleanliness (II) curbs mosquito breeding. Both follow logically.",
+          "explanation_hi": "चरण 1: अस्पतालों में दवाओं का भंडार रखना (I) मरीजों के इलाज के लिए जरूरी है।\nचरण 2: सफाई और मच्छर भगाने वाली दवाओं का उपयोग (II) संक्रमण को रोकेगा। इसलिए दोनों अनुसरण करती हैं।",
+          "exam_name": "SBI Management Executive Exam",
+          "exam_year": "2014",
+          "exam_date": "23.02.2014",
+          "shift": "Not mentioned",
+          "question_type": "Statement and Course of Actions",
+          "difficulty": "Basic",
+          "source_page": 31
+        },
+        {
+          "id": "AR_PYQ_059",
+          "question_en": "Statement: Many people have encroached into government property and built their houses and business establishments.\nCourses of Action:\nI. The government should take immediate steps to remove all unauthorised constructions on government land.\nII. All the encroachers should immediately be put behind bars and also be slapped with a hefty fine.",
+          "question_hi": "कथन: बहुत से लोगों ने सरकारी संपत्ति पर अतिक्रमण कर अपने घर और दुकानें बना ली हैं।\nकार्यवाही:\nI. सरकार को सरकारी जमीन से सभी अवैध निर्माण हटाने के लिए तुरंत कदम उठाने चाहिए।\nII. सभी अतिक्रमणकारियों को तुरंत जेल में डाल दिया जाना चाहिए और उन पर भारी जुर्माना लगाया जाना चाहिए।",
+          "options": {
+            "A": {
+              "en": "Only I follows",
+              "hi": "केवल I अनुसरण करती है"
+            },
+            "B": {
+              "en": "Only II follows",
+              "hi": "केवल II अनुसरण करती है"
+            },
+            "C": {
+              "en": "Both I and II follow",
+              "hi": "I और II दोनों अनुसरण करती हैं"
+            },
+            "D": {
+              "en": "Neither I nor II follows",
+              "hi": "न तो I और न ही II अनुसरण करती है"
+            }
+          },
+          "correct_option": "A",
+          "explanation_en": "Step 1: Removing unauthorized constructions (I) directly solves the encroachment problem.\nStep 2: Immediately jailing everyone (II) is overly harsh before following due legal process. Thus, only I follows.",
+          "explanation_hi": "चरण 1: अवैध निर्माण हटाना (I) समस्या का सीधा और उचित समाधान है।\nचरण 2: बिना कानूनी प्रक्रिया के सबको तुरंत जेल में डालना (II) बहुत कठोर कदम है। इसलिए केवल I अनुसरण करती है।",
+          "exam_name": "SBI Management Executive Exam",
+          "exam_year": "2014",
+          "exam_date": "23.02.2014",
+          "shift": "Not mentioned",
+          "question_type": "Statement and Course of Actions",
+          "difficulty": "Basic",
+          "source_page": 31
+        },
+        {
+          "id": "AR_PYQ_060",
+          "question_en": "Statement: The meteorological department has predicted normal rainfall throughout the country during the current monsoon.\nCourses of Action:\nI. The government should reduce the procurement price of food grains for the current year.\nII. The government should reduce subsidy on fertilizers for the current year.",
+          "question_hi": "कथन: मौसम विभाग ने चालू मानसून के दौरान देश भर में सामान्य वर्षा का पूर्वानुमान लगाया है।\nकार्यवाही:\nI. सरकार को इस वर्ष खाद्यान्नों का खरीद मूल्य घटा देना चाहिए।\nII. सरकार को इस वर्ष उर्वरकों पर सब्सिडी घटा देनी चाहिए।",
+          "options": {
+            "A": {
+              "en": "Only I follows",
+              "hi": "केवल I अनुसरण करती है"
+            },
+            "B": {
+              "en": "Only II follows",
+              "hi": "केवल II अनुसरण करती है"
+            },
+            "C": {
+              "en": "Both I and II follow",
+              "hi": "I और II दोनों अनुसरण करती हैं"
+            },
+            "D": {
+              "en": "Neither I nor II follows",
+              "hi": "न तो I और न ही II अनुसरण करती है"
+            }
+          },
+          "correct_option": "D",
+          "explanation_en": "Step 1: Normal rainfall is a routine forecast, not a reason to cut farmer support prices (I).\nStep 2: Nor does it justify cutting fertilizer subsidies (II). Neither follows.",
+          "explanation_hi": "चरण 1: सामान्य बारिश के अनुमान से किसानों का खरीद मूल्य घटाना (I) बिल्कुल गलत है।\nचरण 2: इसी तरह उर्वरक सब्सिडी घटाना (II) भी उचित नहीं है। इसलिए न तो I और न ही II अनुसरण करती है।",
+          "exam_name": "SBI Management Executive Exam",
+          "exam_year": "2014",
+          "exam_date": "23.02.2014",
+          "shift": "Not mentioned",
+          "question_type": "Statement and Course of Actions",
+          "difficulty": "Basic",
+          "source_page": 31
+        }
+      ]
+    },
+    {
+      "set_number": 7,
+      "set_name": "Set 7 (Medium)",
+      "difficulty_level": "Medium",
+      "questions": [
+        {
+          "id": "AR_PYQ_061",
+          "question_en": "Statement: The Union health ministry has made Aadhaar a compulsory document for tuberculosis patients to avail treatment under the Revised National Tuberculosis Control Programme (RNTCP).\nInferences:\nI. A person cannot take treatment of TB without an Aadhaar card.\nII. Patients suffering from TB will be unable to get benefits under a central government scheme till they produce their Aadhaar card.\nIII. An individual eligible for the benefit is required to furnish proof of possession of Aadhaar number or undergo Aadhaar authentication.\nIV. WHO recently said the TB epidemic in India was larger than previously estimated.",
+          "question_hi": "कथन: केंद्रीय स्वास्थ्य मंत्रालय ने संशोधित राष्ट्रीय क्षय रोग नियंत्रण कार्यक्रम (RNTCP) के तहत इलाज के लिए तपेदिक (TB) रोगियों हेतु आधार अनिवार्य कर दिया है।\nनिष्कर्ष:\nI. कोई व्यक्ति आधार कार्ड के बिना टीबी का इलाज नहीं करा सकता।\nII. टीबी मरीजों को केंद्र सरकार की योजना का लाभ तब तक नहीं मिलेगा जब तक वे आधार कार्ड नहीं दिखाते।\nIII. इस योजना के लाभ के पात्र व्यक्ति को आधार संख्या का प्रमाण देना या प्रमाणीकरण कराना आवश्यक है।\nIV. WHO ने हाल ही में कहा कि भारत में टीबी महामारी पहले के अनुमान से बड़ी है।",
+          "options": {
+            "A": {
+              "en": "Only II",
+              "hi": "केवल II"
+            },
+            "B": {
+              "en": "Only I and III",
+              "hi": "केवल I और III"
+            },
+            "C": {
+              "en": "Only II and III",
+              "hi": "केवल II और III"
+            },
+            "D": {
+              "en": "Only I",
+              "hi": "केवल I"
+            }
+          },
+          "correct_option": "C",
+          "explanation_en": "Step 1: Inference I is too broad — private treatment outside RNTCP isn't banned. Inference IV brings outside WHO info.\nStep 2: Inferences II and III directly follow from Aadhaar being compulsory under the government scheme (RNTCP). Thus, Only II and III (C).",
+          "explanation_hi": "चरण 1: (I) गलत है क्योंकि निजी इलाज पर रोक नहीं है। (IV) बाहर की जानकारी है।\nचरण 2: (II) और (III) सीधे सरकारी योजना (RNTCP) में आधार अनिवार्य होने से जुड़े हैं। इसलिए केवल II और III (विकल्प C)।",
+          "exam_name": "IBPS Clerk Mains",
+          "exam_year": "2018",
+          "exam_date": "Not mentioned",
+          "shift": "Not mentioned",
+          "question_type": "Statements and Conclusion/Inference",
+          "difficulty": "Medium",
+          "source_page": 1
+        },
+        {
+          "id": "AR_PYQ_062",
+          "question_en": "Statement: The agitated guardians of grade IX students of a high-profile public school in North Carolina protested against the newly introduced audio-visual aid teaching methodology, saying it benefits only a handful of students.\nWhich could be a possible conclusion?\nI. Change is a gradual process.\nII. Guardians are happy with the new methodology.\nIII. It is not the school's responsibility to care for weaker students.\nIV. This modern technology should be scrapped as soon as possible.\nV. Guardians are unhappy with the new teaching methodology used in the school.",
+          "question_hi": "कथन: उत्तरी कैरोलिना के एक हाई-प्रोफाइल पब्लिक स्कूल में कक्षा 9 के विद्यार्थियों के नाराज अभिभावकों ने नई ऑडियो-विजुअल शिक्षण पद्धति के खिलाफ प्रदर्शन किया। उनका कहना है कि इससे केवल कुछ ही छात्रों को लाभ होगा।\nसंभावित निष्कर्ष क्या हो सकता है?\nI. परिवर्तन एक क्रमिक प्रक्रिया है।\nII. अभिभावक नई पद्धति से खुश हैं।\nIII. कमजोर छात्रों का ध्यान रखना स्कूल की जिम्मेदारी नहीं है।\nIV. इस तकनीक को जल्द से जल्द बंद कर देना चाहिए।\nV. अभिभावक स्कूल में अपनाई गई नई शिक्षण पद्धति से खुश नहीं हैं।",
+          "options": {
+            "A": {
+              "en": "Only I",
+              "hi": "केवल I"
+            },
+            "B": {
+              "en": "Only II",
+              "hi": "केवल II"
+            },
+            "C": {
+              "en": "Only IV",
+              "hi": "केवल IV"
+            },
+            "D": {
+              "en": "Only V",
+              "hi": "केवल V"
+            }
+          },
+          "correct_option": "D",
+          "explanation_en": "Step 1: Guardians protesting directly contradicts II, while I, III, and IV are not valid conclusions from the passage.\nStep 2: Statement V accurately summarizes that guardians are unhappy with the new teaching methodology.",
+          "explanation_hi": "चरण 1: अभिभावक विरोध कर रहे हैं, इसलिए II गलत है; I, III, और IV कथन से नहीं निकलते।\nचरण 2: कथन V सीधे बताता है कि अभिभावक नई शिक्षण पद्धति से खुश नहीं हैं। इसलिए केवल V (विकल्प D)।",
+          "exam_name": "IBPS PO Mains",
+          "exam_year": "2017",
+          "exam_date": "Not mentioned",
+          "shift": "Not mentioned",
+          "question_type": "Statements and Conclusion/Inference",
+          "difficulty": "Medium",
+          "source_page": 4
+        },
+        {
+          "id": "AR_PYQ_063",
+          "question_en": "Statement: Taxation on private vehicles will increase their price and make people reluctant to buy them, reducing air pollution as more people will start using limited public transport.\nAssumptions:\nI. Taxation can solve any problem in the country by restricting people's choices.\nII. This was the only way to reduce air pollution in the nation.",
+          "question_hi": "कथन: निजी वाहनों पर कर लगाने से उनकी कीमत बढ़ेगी और लोग उन्हें खरीदने से हिचकेंगे, जिससे वायु प्रदूषण कम होगा क्योंकि लोग सीमित सार्वजनिक परिवहन का उपयोग करेंगे।\nपूर्वधारणाएं:\nI. लोगों की पसंद पर प्रतिबंध लगाकर कर-निर्धारण देश की किसी भी समस्या को हल कर सकता है।\nII. देश में वायु प्रदूषण कम करने का यही एकमात्र तरीका था।",
+          "options": {
+            "A": {
+              "en": "Only I follows",
+              "hi": "केवल I अनुसरण करता है"
+            },
+            "B": {
+              "en": "Only II follows",
+              "hi": "केवल II अनुसरण करता है"
+            },
+            "C": {
+              "en": "Both I and II follow",
+              "hi": "I और II दोनों अनुसरण करते हैं"
+            },
+            "D": {
+              "en": "None of the above",
+              "hi": "उपरोक्त में से कोई नहीं"
+            }
+          },
+          "correct_option": "D",
+          "explanation_en": "Step 1: Assumption I uses the extreme phrase 'any problem', which is invalid.\nStep 2: Assumption II uses the extreme word 'only', which is invalid. Thus, neither follows (D).",
+          "explanation_hi": "चरण 1: पूर्वधारणा I में 'किसी भी समस्या' शब्द इसे निराधार बनाता है।\nचरण 2: पूर्वधारणा II में 'एकमात्र' शब्द इसे गलत बनाता है। इसलिए उपरोक्त में से कोई नहीं (D)।",
+          "exam_name": "IBPS Clerk Mains",
+          "exam_year": "2020",
+          "exam_date": "Not mentioned",
+          "shift": "Not mentioned",
+          "question_type": "Statement and Assumptions",
+          "difficulty": "Medium",
+          "source_page": 17
+        },
+        {
+          "id": "AR_PYQ_064",
+          "question_en": "Statement: The principal of St. Mary School organized extra classes for weak students of class X and teachers are paid extra for them, yet the average salary of teachers remains more or less the same.\nWhich can be assumed from the statement?\nI. Class X students of school Y will score more marks than St. Mary School.\nII. Students of class X are not serious about exams.\nIII. Extra classes arranged by the principal will help students score well in exams.",
+          "question_hi": "कथन: सेंट मैरी स्कूल के प्रिंसिपल ने कक्षा X के कमजोर छात्रों के लिए अतिरिक्त कक्षाएं आयोजित कीं और शिक्षकों को अतिरिक्त भुगतान मिल रहा है, फिर भी उनका औसत वेतन लगभग समान है।\nइससे क्या माना जा सकता है?\nI. स्कूल Y के छात्र सेंट मैरी स्कूल से ज्यादा अंक लाएंगे।\nII. कक्षा X के छात्र परीक्षा को लेकर गंभीर नहीं हैं।\nIII. अतिरिक्त कक्षाएं छात्रों को परीक्षा में अच्छे अंक लाने में मदद करेंगी।",
+          "options": {
+            "A": {
+              "en": "Both I and II",
+              "hi": "दोनों I और II"
+            },
+            "B": {
+              "en": "Both II and III",
+              "hi": "दोनों II और III"
+            },
+            "C": {
+              "en": "Only II",
+              "hi": "केवल II"
+            },
+            "D": {
+              "en": "Only III",
+              "hi": "केवल III"
+            }
+          },
+          "correct_option": "D",
+          "explanation_en": "Step 1: School Y (I) is not mentioned, and students being unserious (II) is unsupported.\nStep 2: Organizing extra classes for weak students assumes they will help students score well (III).",
+          "explanation_hi": "चरण 1: स्कूल Y (I) की कोई बात नहीं है और छात्रों के अगंभीर होने (II) का भी आधार नहीं है।\nचरण 2: कमजोर छात्रों के लिए अतिरिक्त कक्षाएं इसीलिए लगाई जाती हैं ताकि वे अच्छे अंक ला सकें (III)। इसलिए केवल III (विकल्प D)।",
+          "exam_name": "IBPS Clerk Mains",
+          "exam_year": "2018",
+          "exam_date": "Not mentioned",
+          "shift": "Not mentioned",
+          "question_type": "Statement and Assumptions",
+          "difficulty": "Medium",
+          "source_page": 19
+        },
+        {
+          "id": "AR_PYQ_065",
+          "question_en": "Statement: Twenty percent of all energy consumed in the country is by home appliances. If appliances twice as energy-efficient as those currently available are manufactured, this figure will eventually be reduced to about ten percent.\nWhich assumption is required?",
+          "question_hi": "कथन: देश में कुल ऊर्जा खपत का 20% घरेलू उपकरणों द्वारा होता है। यदि वर्तमान से दोगुने ऊर्जा-कुशल उपकरण बनाए जाएं, तो यह आंकड़ा घटकर लगभग 10% रह जाएगा।\nइसके लिए कौन-सी पूर्वधारणा आवश्यक है?",
+          "options": {
+            "A": {
+              "en": "Home-appliance usage would not increase along with their energy efficiency.",
+              "hi": "उपकरणों की ऊर्जा क्षमता बढ़ने के साथ उनका उपयोग नहीं बढ़ेगा।"
+            },
+            "B": {
+              "en": "It would not be expensive to manufacture energy-efficient appliances.",
+              "hi": "ऊर्जा-कुशल उपकरण बनाना महंगा नहीं होगा।"
+            },
+            "C": {
+              "en": "Manufacturers now have the technology to build twice as efficient appliances.",
+              "hi": "निर्माताओं के पास दोगुने कुशल उपकरण बनाने की तकनीक है।"
+            },
+            "D": {
+              "en": "Energy cost to consumers would rise with increased efficiency.",
+              "hi": "दक्षता बढ़ने के साथ उपभोक्ता के लिए ऊर्जा की लागत बढ़ेगी।"
+            }
+          },
+          "correct_option": "A",
+          "explanation_en": "Step 1: Doubling efficiency cuts total consumption in half (20% to 10%) only if total usage stays constant.\nStep 2: If usage increases, consumption won't drop to 10%. Thus, option A is essential.",
+          "explanation_hi": "चरण 1: दोगुनी दक्षता से खपत आधी (20% से 10%) तभी होगी जब उपकरणों का कुल उपयोग न बढ़े।\nचरण 2: इसलिए पूर्वधारणा (A) आवश्यक है।",
+          "exam_name": "IBPS PO Mains",
+          "exam_year": "2016",
+          "exam_date": "Not mentioned",
+          "shift": "Not mentioned",
+          "question_type": "Statement and Assumptions",
+          "difficulty": "Medium",
+          "source_page": 25
+        },
+        {
+          "id": "AR_PYQ_066",
+          "question_en": "Statement: Drinking water supply to many parts of town is disrupted due to water loss from leakage in supply pipes.\nCourses of Action:\nI. The government should order an enquiry into the matter.\nII. The civic body should set up a fact-finding team to assess the damage and take effective steps.",
+          "question_hi": "कथन: आपूर्ति पाइपों में लीकेज से पानी बर्बाद होने के कारण शहर के कई हिस्सों में पेयजल आपूर्ति बाधित है।\nकार्यवाही:\nI. सरकार को इस मामले में जांच के आदेश देने चाहिए।\nII. नागरिक निकाय को क्षति का आकलन करने और प्रभावी कदम उठाने के लिए तथ्य-शोधक दल बनाना चाहिए।",
+          "options": {
+            "A": {
+              "en": "Only I follows",
+              "hi": "केवल I अनुसरण करती है"
+            },
+            "B": {
+              "en": "Only II follows",
+              "hi": "केवल II अनुसरण करती है"
+            },
+            "C": {
+              "en": "Both I and II follow",
+              "hi": "I और II दोनों अनुसरण करती हैं"
+            },
+            "D": {
+              "en": "Neither I nor II follows",
+              "hi": "न तो I और न ही II अनुसरण करती है"
+            }
+          },
+          "correct_option": "D",
+          "explanation_en": "Step 1: Per the source PDF answer key, the cause is already known (pipe leakage), so ordering an enquiry (I) or fact-finding team (II) is unnecessary instead of directly repairing the pipes.\nStep 2: Hence, neither I nor II follows (D).",
+          "explanation_hi": "चरण 1: कथन में कारण पहले से पता है (पाइपों में लीकेज), इसलिए जांच (I) या तथ्य-शोधक दल (II) बनाने की बजाय सीधे मरम्मत होनी चाहिए।\nचरण 2: स्रोत PDF के अनुसार न तो I और न ही II अनुसरण करती है (D)।",
+          "exam_name": "SBI Management Executive Exam",
+          "exam_year": "2014",
+          "exam_date": "23.02.2014",
+          "shift": "Not mentioned",
+          "question_type": "Statement and Course of Actions",
+          "difficulty": "Medium",
+          "source_page": 31
+        },
+        {
+          "id": "AR_PYQ_067",
+          "question_en": "Statement: Number of dropouts in government schools has significantly increased in urban areas over the past few years.\nCourses of Action:\nI. The government should immediately close down all urban schools where dropout exceeds 20%.\nII. Parents of all students who dropped out should be punished.",
+          "question_hi": "कथन: पिछले कुछ वर्षों में शहरी क्षेत्रों के सरकारी स्कूलों में पढ़ाई छोड़ने वाले (ड्रॉपआउट) छात्रों की संख्या काफी बढ़ी है।\nकार्यवाही:\nI. जहां ड्रॉपआउट 20% से अधिक है, वे सभी शहरी स्कूल तुरंत बंद कर दिए जाएं।\nII. स्कूल छोड़ने वाले सभी छात्रों के माता-पिता को दंडित किया जाए।",
+          "options": {
+            "A": {
+              "en": "Only I follows",
+              "hi": "केवल I अनुसरण करती है"
+            },
+            "B": {
+              "en": "Only II follows",
+              "hi": "केवल II अनुसरण करती है"
+            },
+            "C": {
+              "en": "Both I and II follow",
+              "hi": "I और II दोनों अनुसरण करती हैं"
+            },
+            "D": {
+              "en": "Neither I nor II follows",
+              "hi": "न तो I और न ही II अनुसरण करती है"
+            }
+          },
+          "correct_option": "D",
+          "explanation_en": "Step 1: Closing schools (I) hurts remaining students and worsens access to education.\nStep 2: Punishing parents (II) does not solve underlying socioeconomic reasons. Neither follows.",
+          "explanation_hi": "चरण 1: स्कूल बंद करना (I) बाकी छात्रों के लिए नुकसानदायक होगा।\nचरण 2: माता-पिता को सजा देना (II) समस्या का सही हल नहीं है। इसलिए न तो I और न ही II अनुसरण करती है।",
+          "exam_name": "SBI Management Executive Exam",
+          "exam_year": "2014",
+          "exam_date": "23.02.2014",
+          "shift": "Not mentioned",
+          "question_type": "Statement and Course of Actions",
+          "difficulty": "Medium",
+          "source_page": 32
+        },
+        {
+          "id": "AR_PYQ_068",
+          "question_en": "Statement: With more airlines and affordable air travel, infrastructure facilities at airports have remained grossly inadequate.\nCourses of Action:\nI. All airports in India should be privatized.\nII. A committee should be made to look into the matter and seek recommendations to deal with the situation.",
+          "question_hi": "कथन: अधिक एयरलाइंस और सस्ती हवाई यात्रा के साथ हवाई अड्डों पर बुनियादी सुविधाएं काफी कम पड़ गई हैं।\nकार्यवाही:\nI. भारत के सभी हवाई अड्डों का निजीकरण किया जाना चाहिए।\nII. मामले की जांच के लिए एक समिति बनाकर सिफारिशें मांगी जानी चाहिए।",
+          "options": {
+            "A": {
+              "en": "Only I follows",
+              "hi": "केवल I अनुसरण करती है"
+            },
+            "B": {
+              "en": "Only II follows",
+              "hi": "केवल II अनुसरण करती है"
+            },
+            "C": {
+              "en": "Both I and II follow",
+              "hi": "I और II दोनों अनुसरण करती हैं"
+            },
+            "D": {
+              "en": "Neither I nor II follows",
+              "hi": "न तो I और न ही II अनुसरण करती है"
+            }
+          },
+          "correct_option": "B",
+          "explanation_en": "Step 1: Privatizing ALL airports (I) is an extreme step that isn't guaranteed to fix capacity.\nStep 2: Forming a committee to evaluate and recommend improvements (II) is a practical step. Thus, only II follows.",
+          "explanation_hi": "चरण 1: सभी हवाई अड्डों का निजीकरण (I) समस्या का एकमात्र या सुनिश्चित हल नहीं है।\nचरण 2: सुधार के लिए समिति बनाकर सिफारिश लेना (II) व्यावहारिक कदम है। इसलिए केवल II अनुसरण करती है।",
+          "exam_name": "RBI Grade-B Prelims",
+          "exam_year": "2016",
+          "exam_date": "Not mentioned",
+          "shift": "Not mentioned",
+          "question_type": "Statement and Course of Actions",
+          "difficulty": "Medium",
+          "source_page": 30
+        },
+        {
+          "id": "AR_PYQ_069",
+          "question_en": "Statement: Most students from state 'X' move to other states for higher education, and the government is worried they might not return.\nWhich course of action addresses this problem?",
+          "question_hi": "कथन: राज्य 'X' के अधिकतर छात्र उच्च शिक्षा के लिए दूसरे राज्यों में जाते हैं और सरकार चिंतित है कि वे वापस न लौटें।\nइस समस्या के समाधान के लिए कौन-सी कार्यवाही सही है?",
+          "options": {
+            "A": {
+              "en": "Set up well-equipped state-of-the-art universities providing quality education.",
+              "hi": "अच्छी शिक्षा देने वाले आधुनिक और सुसज्जित विश्वविद्यालय स्थापित किए जाएं।"
+            },
+            "B": {
+              "en": "Ignore the problem due to high population density.",
+              "hi": "अधिक जनसंख्या घनत्व के कारण इस समस्या पर ध्यान न दें।"
+            },
+            "C": {
+              "en": "Declare scholarships for top 10th and 12th graders.",
+              "hi": "10वीं और 12वीं में अच्छा करने वाले छात्रों को छात्रवृत्ति दें।"
+            },
+            "D": {
+              "en": "Make education free for all people of the state.",
+              "hi": "राज्य के सभी लोगों के लिए शिक्षा मुफ्त कर दें।"
+            }
+          },
+          "correct_option": "A",
+          "explanation_en": "Step 1: Students leave because they seek quality higher education elsewhere.\nStep 2: Building well-equipped universities locally (A) directly solves the root cause.",
+          "explanation_hi": "चरण 1: छात्र बेहतर उच्च शिक्षा के लिए बाहर जा रहे हैं।\nचरण 2: राज्य में ही आधुनिक और गुणवत्तापूर्ण विश्वविद्यालय बनाना (A) सबसे सटीक समाधान है।",
+          "exam_name": "SBI Associates PO Online Exam",
+          "exam_year": "2014",
+          "exam_date": "29.11.2014",
+          "shift": "Not mentioned",
+          "question_type": "Statement and Course of Actions",
+          "difficulty": "Medium",
+          "source_page": 32
+        },
+        {
+          "id": "AR_PYQ_070",
+          "question_en": "Statement: The government has enacted the new Company Act requiring companies to spend at least 2% of their profit on Corporate Social Responsibility (CSR).\nWhich statement strengthens this argument?",
+          "question_hi": "कथन: सरकार ने नया कंपनी अधिनियम पारित किया है जिसके तहत कंपनियों को अपने लाभ का कम से कम 2% कॉरपोरेट सामाजिक दायित्व (CSR) पर खर्च करना होगा।\nकौन-सा कथन इस तर्क को मजबूत करेगा?",
+          "options": {
+            "A": {
+              "en": "It is the duty of entrepreneurs to shoulder social responsibility and spend some money for deprived classes.",
+              "hi": "व्यवसायियों का कर्तव्य है कि वे सामाजिक दायित्व निभाएं और वंचित वर्ग पर कुछ पूंजी खर्च करें।"
+            },
+            "B": {
+              "en": "The government alone should take responsibility for welfare of deprived classes.",
+              "hi": "वंचित वर्ग के कल्याण की जिम्मेदारी सिर्फ सरकार की है।"
+            },
+            "C": {
+              "en": "Many companies already run various welfare programmes.",
+              "hi": "कई कंपनियां पहले से ही जरूरतमंदों के लिए कार्यक्रम चला रही हैं।"
+            },
+            "D": {
+              "en": "The government should raise taxes on big companies instead.",
+              "hi": "सरकार को बड़ी कंपनियों पर कर बढ़ाकर खुद खर्च करना चाहिए।"
+            }
+          },
+          "correct_option": "A",
+          "explanation_en": "Step 1: Option A directly supports the moral and legal rationale behind mandating 2% CSR spending.\nStep 2: Options B and D oppose corporate involvement, while C weakens the urgency of a new law.",
+          "explanation_hi": "चरण 1: (A) सीधे कंपनियों की सामाजिक जिम्मेदारी का समर्थन करता है, जो इस अधिनियम को मजबूत बनाता है।\nचरण 2: (B) और (D) इसके खिलाफ हैं, जबकि (C) नए कानून की जरूरत कम दिखाता है।",
+          "exam_name": "SIDBI Officer Exam",
+          "exam_year": "2014",
+          "exam_date": "03.09.2014",
+          "shift": "Not mentioned",
+          "question_type": "Statements and Argument",
+          "difficulty": "Medium",
+          "source_page": 14
+        }
+      ]
+    },
+    {
+      "set_number": 8,
+      "set_name": "Set 8 (Medium)",
+      "difficulty_level": "Medium",
+      "questions": [
+        {
+          "id": "AR_PYQ_071",
+          "question_en": "Statement: Many students died when their school bus collided with a truck near the school premise because the truck driver lost balance due to high speed.\nCourses of Action:\n(A) Government should immediately cancel licenses of all trucks in the city.\n(B) Government should prohibit all vehicles near the school premise.\n(C) Government should set up a high-level task force to suggest measures preventing such incidents.",
+          "question_hi": "कथन: स्कूल परिसर के पास तेज रफ्तार ट्रक के बस से टकराने पर कई बच्चों की मृत्यु हो गई।\nकार्यवाही:\n(A) सरकार को शहर के सभी ट्रकों के लाइसेंस तुरंत रद्द कर देने चाहिए।\n(B) स्कूल के पास सभी वाहनों पर प्रतिबंध लगा देना चाहिए।\n(C) भविष्य में ऐसी घटनाएं रोकने के लिए उपाय सुझाने हेतु उच्चस्तरीय कार्यबल बनाना चाहिए।",
+          "options": {
+            "A": {
+              "en": "Only A",
+              "hi": "केवल A"
+            },
+            "B": {
+              "en": "Only B",
+              "hi": "केवल B"
+            },
+            "C": {
+              "en": "Only C",
+              "hi": "केवल C"
+            },
+            "D": {
+              "en": "Only A and C",
+              "hi": "केवल A और C"
+            }
+          },
+          "correct_option": "C",
+          "explanation_en": "Step 1: Cancelling all truck licenses (A) halts essential supplies. Banning all vehicles near school (B) blocks school buses too.\nStep 2: Setting up a high-level task force (C) is practical and constructive. Thus, Only C.",
+          "explanation_hi": "चरण 1: सभी ट्रकों के लाइसेंस रद्द करने (A) से जरूरी सामान की आपूर्ति रुक जाएगी, और सभी वाहनों पर रोक (B) से स्कूल बस भी रुक जाएगी।\nचरण 2: उच्चस्तरीय कार्यबल बनाना (C) सही और व्यावहारिक उपाय है। इसलिए केवल C।",
+          "exam_name": "IBPS Bank Clerk CWE",
+          "exam_year": "2012",
+          "exam_date": "16.12.2012",
+          "shift": "Not mentioned",
+          "question_type": "Statement and Course of Actions",
+          "difficulty": "Medium",
+          "source_page": 33
+        },
+        {
+          "id": "AR_PYQ_072",
+          "question_en": "Statement: Many organizations now recruit based on performance in graduate/post-graduate exams instead of conducting separate recruitment exams.\nWhich strengthens this argument?",
+          "question_hi": "कथन: कई संगठन अब अलग भर्ती परीक्षा लेने के बजाय स्नातक/स्नातकोत्तर परीक्षा के प्रदर्शन के आधार पर भर्ती कर रहे हैं।\nकौन-सा कथन इस तर्क को मजबूत करेगा?",
+          "options": {
+            "A": {
+              "en": "A recent study shows no link between past performance and recruitment exams.",
+              "hi": "अध्ययन दिखाता है कि पिछले प्रदर्शन का भर्ती परीक्षा से कोई संबंध नहीं है।"
+            },
+            "B": {
+              "en": "Graduate exams are severely deficient in job-related training.",
+              "hi": "स्नातक परीक्षाएं नौकरी के प्रशिक्षण के लिहाज से अपर्याप्त हैं।"
+            },
+            "C": {
+              "en": "Organizations using this method report a drop in employee quality.",
+              "hi": "इस तरीके से भर्ती करने वाले संगठनों ने कर्मचारियों की गुणवत्ता में गिरावट बताई है।"
+            },
+            "D": {
+              "en": "Such policies save time, money, and resources spent on conducting exams.",
+              "hi": "ऐसी नीतियों से परीक्षा आयोजित करने में लगने वाला समय, धन और संसाधन बचता है।"
+            }
+          },
+          "correct_option": "D",
+          "explanation_en": "Step 1: Options A, B, and C all weaken the policy of recruiting via academic marks.\nStep 2: Option D gives a clear benefit (saving time, money, resources), strengthening the policy.",
+          "explanation_hi": "चरण 1: (A), (B) और (C) तीनों इस नीति को कमजोर करते हैं।\nचरण 2: (D) बताता है कि इससे समय, धन और संसाधन की बचत होती है, जो इस तर्क को मजबूत करता है।",
+          "exam_name": "SBI Assistant (Clerk Grade) Online Exam",
+          "exam_year": "2014",
+          "exam_date": "23.08.2014",
+          "shift": "Not mentioned",
+          "question_type": "Statements and Argument",
+          "difficulty": "Medium",
+          "source_page": 15
+        },
+        {
+          "id": "AR_PYQ_073",
+          "question_en": "Statement: 'Parents should make strong efforts to curtail the extreme fad for fashion from their children's minds.' - A research report.\nWhich most appropriately weakens this argument?",
+          "question_hi": "कथन: 'माता-पिता को अपने बच्चों के मन से फैशन की अत्यधिक सनक को कम करने का प्रयास करना चाहिए।' - एक शोध रिपोर्ट।\nकौन-सा कथन इस तर्क को सबसे उचित ढंग से कमजोर करेगा?",
+          "options": {
+            "A": {
+              "en": "Excessive craze of fashion is detrimental to a youngster's personality.",
+              "hi": "फैशन की अत्यधिक धुन युवाओं के व्यक्तित्व के लिए नुकसानदेह है।"
+            },
+            "B": {
+              "en": "Following fashion is harmless only within reasonable limits.",
+              "hi": "फैशन करना सीमित दायरे में ही नुकसानदेह नहीं है।"
+            },
+            "C": {
+              "en": "The more fashionable a person is, the greater their chances to succeed in life.",
+              "hi": "व्यक्ति जितना अधिक फैशनेबल होगा, जीवन में सफलता के उतने ही अधिक अवसर होंगे।"
+            },
+            "D": {
+              "en": "Fashion takes away time spent in constructive activities.",
+              "hi": "फैशन सकारात्मक कार्यों का समय खराब करता है।"
+            }
+          },
+          "correct_option": "C",
+          "explanation_en": "Step 1: Options A and D support curtailing fashion. Option B is moderate/partially agrees.\nStep 2: Option C directly opposes curtailing fashion by linking higher fashion sense to greater life success.",
+          "explanation_hi": "चरण 1: (A) और (D) रिपोर्ट का समर्थन करते हैं, और (B) आंशिक सहमति देता है।\nचरण 2: (C) फैशन को सफलता से जोड़कर रिपोर्ट के तर्क को सीधे कमजोर करता है।",
+          "exam_name": "SBI Assistant (Clerk Grade) Online Exam",
+          "exam_year": "2014",
+          "exam_date": "23.08.2014",
+          "shift": "Not mentioned",
+          "question_type": "Statements and Argument",
+          "difficulty": "Medium",
+          "source_page": 16
+        },
+        {
+          "id": "AR_PYQ_074",
+          "question_en": "Statement: The ministry of sports was advised by a committee to take back the highest sports award from two players allegedly involved in match fixing.\nWhich weakens the committee's argument?",
+          "question_hi": "कथन: एक समिति ने खेल मंत्रालय को मैच फिक्सिंग के आरोपी दो खिलाड़ियों से सर्वोच्च खेल पुरस्कार वापस लेने की सलाह दी है।\nकौन-सा कथन समिति के तर्क को कमजोर करेगा?",
+          "options": {
+            "A": {
+              "en": "Good past conduct and lack of evidence make the case against them very weak.",
+              "hi": "पिछला अच्छा व्यवहार और सबूतों का अभाव उनके खिलाफ मामले को बहुत कमजोर बनाता है।"
+            },
+            "B": {
+              "en": "The ministry has never declined the committee's recommendations before.",
+              "hi": "मंत्रालय ने पहले कभी समिति की सिफारिशें अस्वीकार नहीं की हैं।"
+            },
+            "C": {
+              "en": "Taking the award back sets a good example for others.",
+              "hi": "पुरस्कार वापस लेने से अन्य खिलाड़ियों को अच्छा संदेश जाएगा।"
+            },
+            "D": {
+              "en": "Awards were taken back in past cases of misconduct.",
+              "hi": "पहले भी कदाचार के मामलों में पुरस्कार वापस लिए गए हैं।"
+            }
+          },
+          "correct_option": "A",
+          "explanation_en": "Step 1: Options B, C, and D all strengthen the recommendation to revoke the award.\nStep 2: Option A directly weakens the case by citing good conduct and lack of evidence.",
+          "explanation_hi": "चरण 1: (B), (C) और (D) तीनों समिति की सिफारिश को मजबूत करते हैं।\nचरण 2: सबूतों का अभाव और अच्छा पिछला व्यवहार (A) समिति के तर्क को कमजोर बनाता है।",
+          "exam_name": "IBPS Specialist Officer CWE",
+          "exam_year": "2013",
+          "exam_date": "17.03.2013",
+          "shift": "Not mentioned",
+          "question_type": "Statements and Argument",
+          "difficulty": "Medium",
+          "source_page": 16
+        },
+        {
+          "id": "AR_PYQ_075",
+          "question_en": "Statement: Teachers teach about terrorist attacks in colleges. Parents object fearing negative impact at a tender age. Teachers argue movies, TV, and social media expose more violence.\nWhich weakens the parents' argument?",
+          "question_hi": "कथन: कॉलेज में शिक्षक आतंकवादी हमलों के बारे में पढ़ाते हैं। अभिभावक विरोध करते हैं कि इससे नकारात्मक असर पड़ेगा। शिक्षकों का कहना है कि फिल्में और सोशल मीडिया इससे ज्यादा हिंसा दिखाते हैं।\nकौन-सा कथन अभिभावकों के तर्क को कमजोर करता है?",
+          "options": {
+            "A": {
+              "en": "Electronic media does more harm than good.",
+              "hi": "इलेक्ट्रॉनिक मीडिया से लाभ से ज्यादा हानि होती है।"
+            },
+            "B": {
+              "en": "Teachers teach in a broad perspective and warn students about harmful aspects of any event.",
+              "hi": "शिक्षक व्यापक संदर्भ में पढ़ाते हैं और छात्रों को हानिकारक पहलुओं से सावधान भी करते हैं।"
+            },
+            "C": {
+              "en": "Many other factors shape a student's attitude.",
+              "hi": "छात्रों के दृष्टिकोण को कई अन्य कारक भी आकार देते हैं।"
+            },
+            "D": {
+              "en": "It is our duty to inform students about both good and bad.",
+              "hi": "छात्रों को अच्छी और बुरी दोनों बातें बताना हमारा कर्तव्य है।"
+            }
+          },
+          "correct_option": "B",
+          "explanation_en": "Step 1: Parents fear teaching violence creates a negative impact.\nStep 2: Option B directly counters that fear by explaining teachers provide broad context and warnings against harm.",
+          "explanation_hi": "चरण 1: अभिभावकों को डर है कि पढ़ाने से नकारात्मक असर पड़ेगा।\nचरण 2: विकल्प (B) बताता है कि शिक्षक व्यापक संदर्भ में समझाते हैं और सावधान करते हैं, जो अभिभावकों के तर्क को कमजोर करता है।",
+          "exam_name": "IBPS Specialist Officer CWE",
+          "exam_year": "2013",
+          "exam_date": "17.03.2013",
+          "shift": "Not mentioned",
+          "question_type": "Statements and Argument",
+          "difficulty": "Medium",
+          "source_page": 16
+        },
+        {
+          "id": "AR_PYQ_076",
+          "question_en": "Statement: Always remain in an air-conditioned environment for better health and well-being.\nI. Filters in air-conditioners lower exposure to allergy-creating pollen.\nII. Spending too much time in AC results in gradual intolerance of the body towards natural temperatures.",
+          "question_hi": "कथन: अच्छे स्वास्थ्य और बेहतर जीवन के लिए हमेशा वातानुकूलित (AC) वातावरण में रहना चाहिए।\nI. एसी के फिल्टर एलर्जी पैदा करने वाले परागकणों के संपर्क को कम करते हैं।\nII. अधिक समय तक एसी में रहने से शरीर की प्राकृतिक तापमान सहने की क्षमता कम हो जाती है।",
+          "options": {
+            "A": {
+              "en": "I weakens while II is neutral",
+              "hi": "I कमजोर करता है जबकि II निष्पक्ष है"
+            },
+            "B": {
+              "en": "Both I and II weaken",
+              "hi": "दोनों I और II कमजोर करते हैं"
+            },
+            "C": {
+              "en": "I strengthens while II weakens",
+              "hi": "I मजबूत करता है जबकि II कमजोर करता है"
+            },
+            "D": {
+              "en": "I weakens while II strengthens",
+              "hi": "I कमजोर करता है जबकि II मजबूत करता है"
+            }
+          },
+          "correct_option": "C",
+          "explanation_en": "Step 1: Statement I cites a health benefit (fewer allergies), strengthening the claim.\nStep 2: Statement II cites a health drawback (temperature intolerance), weakening the claim. Thus, C.",
+          "explanation_hi": "चरण 1: कथन I (एलर्जी से सुरक्षा) तर्क को मजबूत करता है।\nचरण 2: कथन II (प्राकृतिक तापमान के प्रति सहनशक्ति घट जाना) तर्क को कमजोर करता है। इसलिए (C) सही है।",
+          "exam_name": "SBI Associates PO Online Exam",
+          "exam_year": "2014",
+          "exam_date": "30.11.2014",
+          "shift": "Not mentioned",
+          "question_type": "Statements and Argument",
+          "difficulty": "Medium",
+          "source_page": 15
+        },
+        {
+          "id": "AR_PYQ_077",
+          "question_en": "Statement: The world should move towards bio-fuels as they are more environment friendly than regular fossil fuels.\nI. While bio-fuels burn cleaner, their production process and machinery cause very high carbon emissions.\nII. Bio-fuels are made from crop waste and manure, making them easily renewable unlike fossil fuels.",
+          "question_hi": "कथन: विश्व को भविष्य में जैव-ईंधन (बायो-फ्यूल) की ओर बढ़ना चाहिए क्योंकि ये जीवाश्म ईंधन से अधिक पर्यावरण अनुकूल हैं।\nI. हालांकि ये साफ जलते हैं, पर इनके उत्पादन और मशीनों से अत्यधिक कार्बन उत्सर्जन होता है।\nII. ये फसल कचरे और खाद से बनते हैं और जीवाश्म ईंधन के विपरीत आसानी से नवीकरणीय हैं।",
+          "options": {
+            "A": {
+              "en": "I weakens while II is neutral",
+              "hi": "I कमजोर करता है जबकि II निष्पक्ष है"
+            },
+            "B": {
+              "en": "Both I and II weaken",
+              "hi": "दोनों I और II कमजोर करते हैं"
+            },
+            "C": {
+              "en": "I strengthens while II weakens",
+              "hi": "I मजबूत करता है जबकि II कमजोर करता है"
+            },
+            "D": {
+              "en": "I weakens while II strengthens",
+              "hi": "I कमजोर करता है जबकि II मजबूत करता है"
+            }
+          },
+          "correct_option": "D",
+          "explanation_en": "Step 1: High carbon emissions during production (I) weakens the eco-friendly claim.\nStep 2: Renewability from waste (II) strengthens the claim. Thus, D.",
+          "explanation_hi": "चरण 1: उत्पादन में अधिक कार्बन उत्सर्जन (I) इसे कमजोर करता है।\nचरण 2: फसल कचरे से बनने और नवीकरणीय होने की बात (II) इसे मजबूत करती है। इसलिए (D) सही है।",
+          "exam_name": "SBI Associates PO Online Exam",
+          "exam_year": "2014",
+          "exam_date": "30.11.2014",
+          "shift": "Not mentioned",
+          "question_type": "Statements and Argument",
+          "difficulty": "Medium",
+          "source_page": 14
+        },
+        {
+          "id": "AR_PYQ_078",
+          "question_en": "Statement: Food-borne illness is causing serious problems. Many doctors advise reducing fast food consumption to lower health problems.\n(A) A survey says busy lifestyle and rising fast food consumption cause many diseases.\n(B) Synthetic fertilizers and pesticides in vegetables and fruits are equally harmful for consumption.",
+          "question_hi": "कथन: खाद्य जनित रोग गंभीर समस्या बन रहे हैं। कई डॉक्टरों ने स्वास्थ्य समस्याओं को कम करने के लिए फास्ट फूड घटाने की सलाह दी है।\n(A) एक सर्वेक्षण के अनुसार व्यस्त जीवनशैली और फास्ट फूड की खपत से कई बीमारियां हो रही हैं।\n(B) सब्जियों और फलों में इस्तेमाल होने वाले रासायनिक उर्वरक और कीटनाशक भी उतने ही हानिकारक हैं।",
+          "options": {
+            "A": {
+              "en": "Only (A) weakens",
+              "hi": "केवल (A) कमजोर करता है"
+            },
+            "B": {
+              "en": "Only (B) weakens",
+              "hi": "केवल (B) कमजोर करता है"
+            },
+            "C": {
+              "en": "Either (A) or (B) weakens",
+              "hi": "या तो (A) या (B) कमजोर करता है"
+            },
+            "D": {
+              "en": "Neither (A) nor (B) weakens",
+              "hi": "न तो (A) और न ही (B) कमजोर करता है"
+            }
+          },
+          "correct_option": "B",
+          "explanation_en": "Step 1: Statement (A) supports reducing fast food.\nStep 2: Statement (B) weakens the advice by pointing out regular produce also carries equal harm. Thus, Only (B).",
+          "explanation_hi": "चरण 1: (A) फास्ट फूड कम करने की सलाह को मजबूत करता है।\nचरण 2: (B) बताता है कि फल-सब्जियां भी कीटनाशकों से उतनी ही हानिकारक हैं, जिससे फास्ट फूड वाला तर्क कमजोर पड़ता है। इसलिए केवल (B)।",
+          "exam_name": "IBPS Bank PO/MT CWE-IV",
+          "exam_year": "2014",
+          "exam_date": "18.10.2014",
+          "shift": "Not mentioned",
+          "question_type": "Statements and Argument",
+          "difficulty": "Medium",
+          "source_page": 14
+        },
+        {
+          "id": "AR_PYQ_079",
+          "question_en": "Statement: Mosquito bites can make you really sick. Protect yourself and your family during travelling because Zika, dengue, and chikungunya are spread by mosquitoes.\nWhich can be assumed?",
+          "question_hi": "कथन: मच्छर का काटना आपको सचमुच बीमार बना सकता है। यात्रा के दौरान खुद और परिवार को सुरक्षित रखें क्योंकि जीका, डेंगू और चिकनगुनिया मच्छरों से फैलते हैं।\nइससे क्या अनुमान लगाया जा सकता है?",
+          "options": {
+            "A": {
+              "en": "Mosquitoes are more dangerous than any other animal.",
+              "hi": "मच्छर दुनिया के किसी भी अन्य जानवर से ज्यादा खतरनाक हैं।"
+            },
+            "B": {
+              "en": "There is no treatment for Zika, dengue, and chikungunya.",
+              "hi": "जीका, डेंगू और चिकनगुनिया का कोई इलाज नहीं है।"
+            },
+            "C": {
+              "en": "40% of the world lives in dengue risk areas.",
+              "hi": "दुनिया की 40% आबादी डेंगू के खतरे में है।"
+            },
+            "D": {
+              "en": "There are higher chances of getting infected by mosquitoes while travelling than staying home.",
+              "hi": "घर रहने की तुलना में यात्रा करते समय मच्छरों से संक्रमित होने की संभावना अधिक है।"
+            }
+          },
+          "correct_option": "D",
+          "explanation_en": "Step 1: Options A, B, and C introduce extreme/unmentioned claims and statistics.\nStep 2: Advising caution specifically 'during travelling' assumes travelling carries higher mosquito exposure (D).",
+          "explanation_hi": "चरण 1: (A), (B), और (C) में ऐसी बातें/आंकड़े हैं जो कथन में नहीं हैं।\nचरण 2: खासतौर पर 'यात्रा के दौरान' बचाव करने की सलाह का मतलब है कि यात्रा में खतरा अधिक रहता है (D)।",
+          "exam_name": "IBPS RRB PO Mains",
+          "exam_year": "2017",
+          "exam_date": "Not mentioned",
+          "shift": "Not mentioned",
+          "question_type": "Statement and Assumptions",
+          "difficulty": "Medium",
+          "source_page": 21
+        },
+        {
+          "id": "AR_PYQ_080",
+          "question_en": "Statement: Researchers feel agitated as libraries are not equipped to provide the right information at the right time, and users are unaware of available services.\nCourses of Action:\nI. All information available to libraries should be computerized to provide faster services.\nII. Library staff should be trained in computer operations.",
+          "question_hi": "कथन: शोधकर्ता परेशान हैं क्योंकि पुस्तकालय सही समय पर सही जानकारी देने के लिए सुसज्जित नहीं हैं और उपयोगकर्ता उपलब्ध सेवाओं से अनजान हैं।\nकार्यवाही:\nI. तेज सेवा देने के लिए पुस्तकालयों की सभी जानकारी को कंप्यूटरीकृत किया जाना चाहिए।\nII. पुस्तकालय कर्मचारियों को कंप्यूटर संचालन में प्रशिक्षित किया जाना चाहिए।",
+          "options": {
+            "A": {
+              "en": "Only I follows",
+              "hi": "केवल I अनुसरण करती है"
+            },
+            "B": {
+              "en": "Only II follows",
+              "hi": "केवल II अनुसरण करती है"
+            },
+            "C": {
+              "en": "Either I or II follows",
+              "hi": "या तो I या II अनुसरण करती है"
+            },
+            "D": {
+              "en": "Both I and II follow",
+              "hi": "I और II दोनों अनुसरण करती हैं"
+            }
+          },
+          "correct_option": "D",
+          "explanation_en": "Step 1: Computerizing library records (I) directly speeds up access to accurate info.\nStep 2: Training staff on computers (II) ensures the system works properly. Both follow.",
+          "explanation_hi": "चरण 1: जानकारी को कंप्यूटरीकृत करना (I) तेज और सही सेवा सुनिश्चित करेगा।\nचरण 2: कर्मचारियों को प्रशिक्षण देना (II) भी जरूरी है। इसलिए दोनों I और II अनुसरण करती हैं।",
+          "exam_name": "SBI PO Mains",
+          "exam_year": "2017",
+          "exam_date": "Not mentioned",
+          "shift": "Not mentioned",
+          "question_type": "Statement and Course of Actions",
+          "difficulty": "Medium",
+          "source_page": 28
+        }
+      ]
+    },
+    {
+      "set_number": 9,
+      "set_name": "Set 9 (Medium-Advanced)",
+      "difficulty_level": "Advanced",
+      "questions": [
+        {
+          "id": "AR_PYQ_081",
+          "question_en": "Statement: Next time, when you lose your baggage or meet with an accident while travelling by train, you need not run from pillar to post and wait years before the cheque lands at your door.\nWhich can be inferred?",
+          "question_hi": "कथन: अगली बार ट्रेन यात्रा में सामान खोने या दुर्घटना होने पर आपको चेक के लिए इधर-उधर भागने या वर्षों इंतजार करने की जरूरत नहीं होगी।\nइससे क्या अनुमान लगाया जा सकता है?",
+          "options": {
+            "A": {
+              "en": "There will be quick settlement of claims into the customer's account.",
+              "hi": "अब ग्राहकों के खाते में दावों का त्वरित निपटान किया जाएगा।"
+            },
+            "B": {
+              "en": "All travellers' details will be linked with Aadhaar card.",
+              "hi": "सभी यात्रियों का विवरण आधार कार्ड से जोड़ा जाएगा।"
+            },
+            "C": {
+              "en": "The loss will be covered by any insurance company through railways.",
+              "hi": "नुकसान की भरपाई रेलवे के माध्यम से किसी भी बीमा कंपनी द्वारा होगी।"
+            },
+            "D": {
+              "en": "There will be direct settlement of claim by IRCTC.",
+              "hi": "IRCTC द्वारा सीधे दावे का निपटान होगा।"
+            }
+          },
+          "correct_option": "A",
+          "explanation_en": "Step 1: Aadhaar linking (B), any insurance company (C), and IRCTC direct settlement (D) are outside details not stated.\nStep 2: Avoiding running around and waiting years directly implies faster claim settlement (A).",
+          "explanation_hi": "चरण 1: (B), (C), और (D) में बाहरी जानकारी है जो कथन में नहीं दी गई है।\nचरण 2: इंतजार न करने का सीधा अर्थ है कि दावों का त्वरित निपटान होगा (A)।",
+          "exam_name": "IBPS Clerk Mains",
+          "exam_year": "2017",
+          "exam_date": "Not mentioned",
+          "shift": "Not mentioned",
+          "question_type": "Assertion and Reason",
+          "difficulty": "Advanced",
+          "source_page": 39
+        },
+        {
+          "id": "AR_PYQ_082",
+          "question_en": "Statement: The Maharashtra government's ordinance exempting farmers from mandatorily selling fruits and vegetables at APMC mandis (governed by a 1963 law) is a bold step against powerful middlemen. Under the old regime, farmers seldom benefited from price movements while traders raked in profits.\nWhich can be concluded?\n(i) This will encourage farmers to grow more crops.\n(ii) Similar steps will be implemented for other produce.\n(iii) Farmers will definitely get a good price for their hard work.",
+          "question_hi": "कथन: महाराष्ट्र सरकार द्वारा किसानों को फल और सब्जी अनिवार्य रूप से APMC मंडियों में बेचने से मुक्त करने का अध्यादेश बिचौलियों के खिलाफ बड़ा कदम है। पुरानी व्यवस्था में किसानों को मूल्य वृद्धि का लाभ शायद ही मिलता था।\nक्या निष्कर्ष निकाला जा सकता है?\n(i) यह किसानों को अधिक फसल उगाने के लिए प्रेरित करेगा।\n(ii) ऐसे ही कदम अन्य उत्पादों के लिए भी लागू होंगे।\n(iii) किसानों को निश्चित रूप से उनकी मेहनत का अच्छा दाम मिलेगा।",
+          "options": {
+            "A": {
+              "en": "All except (i)",
+              "hi": "(i) को छोड़कर सभी"
+            },
+            "B": {
+              "en": "All of the above",
+              "hi": "उपरोक्त सभी"
+            },
+            "C": {
+              "en": "All except (ii)",
+              "hi": "(ii) को छोड़कर सभी"
+            },
+            "D": {
+              "en": "Only (i)",
+              "hi": "केवल (i)"
+            }
+          },
+          "correct_option": "D",
+          "explanation_en": "Step 1: Other produce (ii) is unmentioned, and 'definitely' (iii) is too extreme/guaranteed.\nStep 2: Removing mandatory mandi middlemen encourages farmers to grow more crops (i). Thus, Only (i).",
+          "explanation_hi": "चरण 1: अन्य उत्पादों (ii) की चर्चा नहीं है और 'निश्चित रूप से' (iii) अत्यधिक दावा है।\nचरण 2: इस आजादी से किसान अधिक फसल उगाने को प्रेरित होंगे (i)। इसलिए केवल (i) (विकल्प D)।",
+          "exam_name": "RBI Grade-B Prelims",
+          "exam_year": "2016",
+          "exam_date": "Not mentioned",
+          "shift": "Not mentioned",
+          "question_type": "Assertion and Reason",
+          "difficulty": "Advanced",
+          "source_page": 40
+        },
+        {
+          "id": "AR_PYQ_083",
+          "question_en": "Statement: Under the 1963 APMC law in Maharashtra, farmers seldom benefited from price movements while traders raked in profits; the government promulgated an ordinance against the middlemen lobby.\nWhat feasible problems of farmers are observed?\n(i) Money for produce is never given on the spot.\n(ii) Values are decided by buyers who are usually middlemen, even when government systems are involved.\n(iii) Inputs are under the clutches of Multinational Corporations.",
+          "question_hi": "कथन: महाराष्ट्र के 1963 APMC कानून के तहत किसानों को शायद ही कभी कीमतों का लाभ मिलता था और व्यापारी मुनाफा कमाते थे। सरकार ने बिचौलियों के खिलाफ अध्यादेश जारी किया।\nकिसानों की कौन-सी संभावित समस्याएं दिखती हैं?\n(i) उत्पाद का मूल्य कभी तुरंत नहीं दिया जाता।\n(ii) कीमतें आमतौर पर बिचौलिए तय करते हैं, भले ही सरकारी तंत्र शामिल हो।\n(iii) कृषि आदान बहुराष्ट्रीय कंपनियों के नियंत्रण में हैं।",
+          "options": {
+            "A": {
+              "en": "All of the above",
+              "hi": "उपरोक्त सभी"
+            },
+            "B": {
+              "en": "All except (iii)",
+              "hi": "(iii) को छोड़कर सभी"
+            },
+            "C": {
+              "en": "All except (ii)",
+              "hi": "(ii) को छोड़कर सभी"
+            },
+            "D": {
+              "en": "All except (i)",
+              "hi": "(i) को छोड़कर सभी"
+            }
+          },
+          "correct_option": "B",
+          "explanation_en": "Step 1: MNCs (iii) are never mentioned in the passage.\nStep 2: Both (i) and (ii) align with the passage's description of farmers suffering under middlemen-controlled pricing. Thus, All except (iii) (B).",
+          "explanation_hi": "चरण 1: बहुराष्ट्रीय कंपनियों (iii) का परिच्छेद में कोई उल्लेख नहीं है।\nचरण 2: स्रोत PDF के अनुसार (i) और (ii) किसानों की संभावित समस्याएं हैं। इसलिए (iii) को छोड़कर सभी (विकल्प B)।",
+          "exam_name": "RBI Grade-B Prelims",
+          "exam_year": "2016",
+          "exam_date": "Not mentioned",
+          "shift": "Not mentioned",
+          "question_type": "Assertion and Reason",
+          "difficulty": "Advanced",
+          "source_page": 41
+        },
+        {
+          "id": "AR_PYQ_084",
+          "question_en": "Statement: A slump in home sales has pushed builders' inventory to 'unsustainable levels' in Delhi NCR, creating conditions for a real price correction that developers have so far avoided.\nWhich can be inferred?",
+          "question_hi": "कथन: दिल्ली NCR में घरों की बिक्री में गिरावट ने बिल्डरों के बिना बिके स्टॉक को अस्थिर स्तर पर पहुंचा दिया है, जिससे कीमतों में वास्तविक सुधार की स्थिति बनी है।\nइससे क्या अनुमान लगाया जा सकता है?",
+          "options": {
+            "A": {
+              "en": "Demand for houses is quite low in most big cities.",
+              "hi": "अधिकांश बड़े शहरों में घरों की मांग काफी कम है।"
+            },
+            "B": {
+              "en": "High inventory will hamper launching new projects.",
+              "hi": "अधिक स्टॉक नई परियोजनाएं शुरू करने में बाधा बनेगा।"
+            },
+            "C": {
+              "en": "Builders with good track records still garnered sales.",
+              "hi": "अच्छे ट्रैक रिकॉर्ड वाले बिल्डरों ने धीमे बाजार में भी बिक्री की।"
+            },
+            "D": {
+              "en": "High prices pushed most apartments beyond reach of average home buyers.",
+              "hi": "उच्च कीमतों ने अधिकांश अपार्टमेंट को औसत खरीदारों की पहुंच से बाहर कर दिया है।"
+            }
+          },
+          "correct_option": "D",
+          "explanation_en": "Step 1: The passage talks about Delhi NCR specifically (not most big cities) and highlights 'real price correction' avoided so far.\nStep 2: That directly points to high prices pushing homes out of average buyers' reach (D).",
+          "explanation_hi": "चरण 1: परिच्छेद सिर्फ दिल्ली NCR की बात करता है और 'कीमतों में सुधार' की तरफ इशारा करता है।\nचरण 2: इसका सीधा अनुमान है कि अधिक कीमतों के कारण औसत खरीदार घर नहीं खरीद पा रहे हैं (D)।",
+          "exam_name": "IBPS Clerk Mains",
+          "exam_year": "2017",
+          "exam_date": "Not mentioned",
+          "shift": "Not mentioned",
+          "question_type": "Assertion and Reason",
+          "difficulty": "Advanced",
+          "source_page": 38
+        },
+        {
+          "id": "AR_PYQ_085",
+          "question_en": "Statement: 'Education has been a problem in our country and lack of it has been blamed for all sorts of evil for hundreds of years. Half the country still lacks proper education and only a small fraction reaches university.'\nWhich substantiates this statement?",
+          "question_hi": "कथन: 'शिक्षा हमारे देश में एक समस्या रही है और आज भी आधी आबादी उचित शिक्षा से वंचित है और केवल छोटा भाग विश्वविद्यालय पहुंच पाता है।'\nकौन-सा कथन इसे सिद्ध करता है?",
+          "options": {
+            "A": {
+              "en": "Our education system encourages excellence everywhere.",
+              "hi": "हमारी शिक्षा प्रणाली हर स्तर पर उत्कृष्टता को बढ़ावा देती है।"
+            },
+            "B": {
+              "en": "Our new education system creates innovators and thinkers.",
+              "hi": "हमारी नई शिक्षा प्रणाली नवाचार और विचारक तैयार करती है।"
+            },
+            "C": {
+              "en": "India needs internet and technology to teach its huge population in remote villages.",
+              "hi": "दूर-दराज के गांवों की विशाल आबादी को पढ़ाने के लिए भारत को इंटरनेट और तकनीक अपनाने की जरूरत है।"
+            },
+            "D": {
+              "en": "Our engineering graduates drive massive technological innovation here.",
+              "hi": "हमारे इंजीनियरिंग स्नातकों ने यहां बड़े तकनीकी नवाचार किए हैं।"
+            }
+          },
+          "correct_option": "C",
+          "explanation_en": "Step 1: The statement highlights a negative reality (poor reach/access to education).\nStep 2: Options A, B, and D are positive statements, while C addresses the exact negative gap of reaching remote populations.",
+          "explanation_hi": "चरण 1: मुख्य कथन शिक्षा की कमी की नकारात्मक स्थिति बताता है।\nचरण 2: (A), (B) और (D) सकारात्मक हैं; केवल (C) दूरदराज की आबादी तक शिक्षा न पहुंचने की समस्या को प्रमाणित करता है।",
+          "exam_name": "IBPS RRB PO Mains",
+          "exam_year": "2017",
+          "exam_date": "Not mentioned",
+          "shift": "Not mentioned",
+          "question_type": "Assertion and Reason",
+          "difficulty": "Advanced",
+          "source_page": 40
+        },
+        {
+          "id": "AR_PYQ_086",
+          "question_en": "Statement: Bihar CM launched a state-wide campaign to abolish dowry as a major step for women empowerment. Is this decision sufficient to get rid of this long-running custom?\nWhich option with explanation is best suited?",
+          "question_hi": "कथन: बिहार के मुख्यमंत्री ने दहेज प्रथा खत्म करने के लिए राज्यव्यापी अभियान शुरू किया। क्या यह निर्णय इस पुरानी प्रथा को खत्म करने के लिए पर्याप्त है?\nसर्वोत्तम उत्तर विकल्प कौन-सा है?",
+          "options": {
+            "A": {
+              "en": "Yes, a state-wide campaign will impact the entire society.",
+              "hi": "हां, राज्यव्यापी अभियान पूरे समाज को प्रभावित करेगा।"
+            },
+            "B": {
+              "en": "No, it won't impact much until people's mindset changes and dowry is declared illegal and punishable.",
+              "hi": "नहीं, जब तक लोगों की सोच नहीं बदलती और दहेज को अवैध व दंडनीय अपराध घोषित कर लागू नहीं किया जाता, ज्यादा असर नहीं होगा।"
+            },
+            "C": {
+              "en": "Yes, many NGOs run by women will also join.",
+              "hi": "हां, महिलाओं के कई एनजीओ भी साथ आएंगे।"
+            },
+            "D": {
+              "en": "Yes, other states will also follow this step.",
+              "hi": "हां, अन्य राज्य भी इस कदम का पालन करेंगे।"
+            }
+          },
+          "correct_option": "B",
+          "explanation_en": "Step 1: Deep-rooted social customs cannot end through campaigns alone.\nStep 2: Option B identifies the two required pillars: changing mindset and strict legal enforcement.",
+          "explanation_hi": "चरण 1: पुरानी सामाजिक कुरीतियां केवल अभियान से पूरी तरह खत्म नहीं होतीं।\nचरण 2: विकल्प (B) सही है क्योंकि इसमें मानसिकता बदलने और सख्त कानूनी कार्रवाई दोनों को जरूरी बताया गया है।",
+          "exam_name": "IBPS RRB PO Mains",
+          "exam_year": "2017",
+          "exam_date": "Not mentioned",
+          "shift": "Not mentioned",
+          "question_type": "Assertion and Reason",
+          "difficulty": "Advanced",
+          "source_page": 39
+        },
+        {
+          "id": "AR_PYQ_087",
+          "question_en": "Statement: The Punjab government announced free education for girls in government schools and colleges from Nursery to PhD.\nArguments:\n(I) Good social welfare law, initially for girls as they are disadvantaged.\n(II) It is gender biased because a poor parent educating a son has to pay high fees; welfare laws shouldn't favour one gender.\n(III) Do not differentiate a poor person on gender; a poor boy should also get free education.\nWhich holds strong?",
+          "question_hi": "कथन: पंजाब सरकार ने सरकारी स्कूलों और कॉलेजों में लड़कियों के लिए नर्सरी से पीएचडी तक मुफ्त शिक्षा की घोषणा की है।\nतर्क:\n(I) अच्छा सामाजिक कल्याण कानून है, शुरुआत लड़कियों से हुई है।\n(II) यह लैंगिक पक्षपात है क्योंकि गरीब परिवार को बेटे के लिए ज्यादा फीस देनी होगी; योजना लिंग आधारित नहीं होनी चाहिए।\n(III) गरीबी में लिंग भेद नहीं होना चाहिए; गरीब लड़के को भी मुफ्त शिक्षा मिलनी चाहिए।\nकौन-सा तर्क प्रबल है?",
+          "options": {
+            "A": {
+              "en": "Only II",
+              "hi": "केवल II"
+            },
+            "B": {
+              "en": "Only III",
+              "hi": "केवल III"
+            },
+            "C": {
+              "en": "Only II and III",
+              "hi": "केवल II और III"
+            },
+            "D": {
+              "en": "Only I and II",
+              "hi": "केवल I और II"
+            }
+          },
+          "correct_option": "C",
+          "explanation_en": "Step 1: Argument I relies on hope ('hopefully') rather than firm logic.\nStep 2: Arguments II and III both raise strong equality concerns — welfare education should support poor students regardless of gender. Thus, Only II and III.",
+          "explanation_hi": "चरण 1: तर्क I उम्मीद पर आधारित है, इसलिए कमजोर है।\nचरण 2: तर्क II और III समानता की बात करते हैं कि मुफ्त शिक्षा लिंग नहीं बल्कि जरूरत/गरीबी के आधार पर मिलनी चाहिए। इसलिए केवल II और III (विकल्प C)।",
+          "exam_name": "IBPS Clerk Mains",
+          "exam_year": "2018",
+          "exam_date": "Not mentioned",
+          "shift": "Not mentioned",
+          "question_type": "Statements and Argument",
+          "difficulty": "Advanced",
+          "source_page": 7
+        },
+        {
+          "id": "AR_PYQ_088",
+          "question_en": "Statement: The employees of Company A who resigned were one-third of the employees who resigned from Company Z.\nI. Company A has 450 employees whereas Company Z has 1 lakh employees.\nII. Company A has 45 departments whereas Company Z has 24 departments.",
+          "question_hi": "कथन: कंपनी A से इस्तीफा देने वाले कर्मचारी कंपनी Z से इस्तीफा देने वालों का एक-तिहाई थे।\nI. कंपनी A में 450 कर्मचारी हैं जबकि कंपनी Z में 1 लाख कर्मचारी हैं।\nII. कंपनी A में 45 विभाग हैं जबकि कंपनी Z में 24 विभाग हैं।",
+          "options": {
+            "A": {
+              "en": "Both I and II are neutral",
+              "hi": "दोनों I और II निष्पक्ष हैं"
+            },
+            "B": {
+              "en": "Both I and II strengthen",
+              "hi": "दोनों I और II प्रबल करते हैं"
+            },
+            "C": {
+              "en": "II weakens while I strengthens",
+              "hi": "II कमजोर करता है जबकि I प्रबल करता है"
+            },
+            "D": {
+              "en": "Both I and II weaken",
+              "hi": "दोनों I और II कमजोर करते हैं"
+            }
+          },
+          "correct_option": "D",
+          "explanation_en": "Step 1: Total headcount (I) does not reveal the actual number of resignations.\nStep 2: Number of departments (II) is irrelevant to resignations. Per the PDF key, both weaken the implicit claim (D).",
+          "explanation_hi": "चरण 1: कुल कर्मचारियों की संख्या (I) से इस्तीफों की संख्या तय नहीं होती।\nचरण 2: विभागों की संख्या (II) का इस्तीफों से कोई संबंध नहीं है। स्रोत PDF के अनुसार दोनों कमजोर हैं (D)।",
+          "exam_name": "Canara Bank PO Mains",
+          "exam_year": "2018",
+          "exam_date": "Not mentioned",
+          "shift": "Not mentioned",
+          "question_type": "Statements and Argument",
+          "difficulty": "Advanced",
+          "source_page": 8
+        },
+        {
+          "id": "AR_PYQ_089",
+          "question_en": "Statement: Over 9 million high-school students across China take the gaokao exam this week. It's a huge stress for teens and a great chance for businesses to make money.\nWhich facts substantiate the importance of this test?\n(I) It determines which university students attend and what they study.\n(II) Parents spend heavily on private tutors, good luck charms, and luxury hotels.\n(III) Students spend more on supplements they believe improve memory and attention.",
+          "question_hi": "कथन: चीन भर में 90 लाख से अधिक छात्र गाओकाओ परीक्षा दे रहे हैं। यह छात्रों के लिए तनाव और व्यवसायों के लिए कमाई का बड़ा मौका है।\nकौन-से तथ्य इस परीक्षा के महत्व को सिद्ध करते हैं?\n(I) यह तय करती है कि छात्र किस विश्वविद्यालय में क्या पढ़ेंगे।\n(II) माता-पिता निजी ट्यूटर, लकी चार्म और लक्जरी होटलों पर भारी खर्च करते हैं।\n(III) छात्र स्मृति और ध्यान बढ़ाने वाले सप्लीमेंट पर अधिक खर्च कर रहे हैं।",
+          "options": {
+            "A": {
+              "en": "Only (I)",
+              "hi": "केवल (I)"
+            },
+            "B": {
+              "en": "Both (I) and (II)",
+              "hi": "दोनों (I) और (II)"
+            },
+            "C": {
+              "en": "Only (III)",
+              "hi": "केवल (III)"
+            },
+            "D": {
+              "en": "All (I), (II) and (III)",
+              "hi": "सभी (I), (II) और (III)"
+            }
+          },
+          "correct_option": "D",
+          "explanation_en": "Step 1: Determining future university/study (I) directly proves the test's stakes.\nStep 2: Heavy spending by parents (II) and students (III) confirms how seriously everyone treats it. All three substantiate it (D).",
+          "explanation_hi": "चरण 1: भविष्य का विश्वविद्यालय तय होना (I) परीक्षा के महत्व को दर्शाता है।\nचरण 2: माता-पिता (II) और छात्रों (III) द्वारा भारी खर्च करना भी इसके महत्व को सिद्ध करता है। इसलिए सभी (I), (II) और (III)।",
+          "exam_name": "IBPS PO Mains",
+          "exam_year": "2018",
+          "exam_date": "Not mentioned",
+          "shift": "Not mentioned",
+          "question_type": "Assertion and Reason",
+          "difficulty": "Advanced",
+          "source_page": 35
+        },
+        {
+          "id": "AR_PYQ_090",
+          "question_en": "Statement: The chairman of ABC cakes stated: 'We are the second largest cake seller and sell only vegetarian products. If we use eggs, we could become the highest cake seller within 3–4 weeks.'\nWhich can be inferred?\nI. The largest cake seller uses only eggs in its products.\nII. The chairman is a non-vegetarian.\nIII. Eggless cakes are cheaper than egg cakes.\nIV. Adding egg cakes will increase ABC's revenue.",
+          "question_hi": "कथन: ABC केक्स के अध्यक्ष ने कहा: 'हम देश के दूसरे सबसे बड़े केक विक्रेता हैं और केवल शाकाहारी उत्पाद बेचते हैं। यदि हम अंडे का उपयोग करें तो 3–4 सप्ताह में सबसे बड़े विक्रेता बन सकते हैं।'\nक्या अनुमान लगाया जा सकता है?\nI. देश का सबसे बड़ा केक विक्रेता केवल अंडे वाले उत्पाद बेचता है।\nII. अध्यक्ष मांसाहारी हैं।\nIII. बिना अंडे का केक सस्ता होता है।\nIV. अंडे वाले केक जोड़ने से ABC का राजस्व बढ़ेगा।",
+          "options": {
+            "A": {
+              "en": "Only I and III",
+              "hi": "केवल I और III"
+            },
+            "B": {
+              "en": "Only II and IV",
+              "hi": "केवल II और IV"
+            },
+            "C": {
+              "en": "Only I and IV",
+              "hi": "केवल I और IV"
+            },
+            "D": {
+              "en": "Only IV",
+              "hi": "केवल IV"
+            }
+          },
+          "correct_option": "D",
+          "explanation_en": "Step 1: 'Only eggs' (I) is extreme, chairman's diet (II) is irrelevant, and price comparison (III) isn't mentioned.\nStep 2: Becoming the top seller implies higher sales, which directly increases revenue (IV).",
+          "explanation_hi": "चरण 1: (I) में 'केवल' शब्द गलत है, (II) और (III) कथन में नहीं हैं।\nचरण 2: सबसे बड़ा विक्रेता बनने का सीधा मतलब बिक्री और राजस्व बढ़ना (IV) है। इसलिए केवल IV (विकल्प D)।",
+          "exam_name": "Canara Bank PO Mains",
+          "exam_year": "2018",
+          "exam_date": "Not mentioned",
+          "shift": "Not mentioned",
+          "question_type": "Statements and Conclusion/Inference",
+          "difficulty": "Advanced",
+          "source_page": 3
+        }
+      ]
+    },
+    {
+      "set_number": 10,
+      "set_name": "Set 10 (Advanced)",
+      "difficulty_level": "Advanced",
+      "questions": [
+        {
+          "id": "AR_PYQ_091",
+          "question_en": "Statement: A company gives salary in 3 ways: Group 1 gets full salary in 1 envelope; Group 2 gets it in 2 equal envelopes; Group 3 gets 1 envelope with their child's name on it. Group 3 spends least, and Group 2 spends less than Group 1.\nWhat explains Group 2 spending less than Group 1?\n(I) Employees are categorized based on performance.\n(II) It is human psychology — getting money in two parts makes them think before opening the second envelope, and a child's name adds emotional quotient promoting saving.\n(III) Company divides employees according to saving habits.",
+          "question_hi": "कथन: एक कंपनी 3 तरीकों से वेतन देती है: समूह 1 को 1 लिफाफे में पूरा; समूह 2 को 2 बराबर लिफाफों में; समूह 3 को बच्चे के नाम वाले लिफाफे में। समूह 3 सबसे कम और समूह 2, समूह 1 से कम खर्च करता है।\nसमूह 2 के कम खर्च करने का क्या कारण हो सकता है?\n(I) प्रदर्शन के आधार पर कर्मचारियों को बांटा गया है।\n(II) यह मानव मनोविज्ञान है — दो हिस्सों में पैसा मिलने से दूसरे लिफाफे से पहले वे सोचते हैं, और बच्चे के नाम से भावनात्मक लगाव बचत बढ़ाता है।\n(III) कंपनी बचत की आदत के अनुसार कर्मचारियों को बांटती है।",
+          "options": {
+            "A": {
+              "en": "I and II",
+              "hi": "I और II"
+            },
+            "B": {
+              "en": "II and III",
+              "hi": "II और III"
+            },
+            "C": {
+              "en": "Only II",
+              "hi": "केवल II"
+            },
+            "D": {
+              "en": "Only III",
+              "hi": "केवल III"
+            }
+          },
+          "correct_option": "C",
+          "explanation_en": "Step 1: Performance categorization (I) and pre-sorting by saving habits (III) are not supported.\nStep 2: Mental accounting/psychology of separate envelopes (II) directly explains the spending pattern.",
+          "explanation_hi": "चरण 1: प्रदर्शन (I) या पहले से बचत आदत के आधार पर बंटवारे (III) का कोई प्रमाण नहीं है।\nचरण 2: दो लिफाफे होने का मनोवैज्ञानिक असर (II) ही कम खर्च को समझाता है। इसलिए केवल II (विकल्प C)।",
+          "exam_name": "IBPS PO Mains",
+          "exam_year": "2018",
+          "exam_date": "Not mentioned",
+          "shift": "Not mentioned",
+          "question_type": "Statement and Assumptions",
+          "difficulty": "Advanced",
+          "source_page": 18
+        },
+        {
+          "id": "AR_PYQ_092",
+          "question_en": "Statement: Ancient Nubians lived in a typhus area yet rarely showed evidence of typhus, though their skeletons show deposits of tetracycline (an antibiotic produced by soil bacteria flourishing on dried grain used for beer and bread).\nWhich assumption can be drawn?\nI. Other infectious diseases were unaffected by tetracycline.\nII. Tetracycline is not rendered ineffective as an antibiotic by the process of making bread and beer.\nIII. Typhus cannot be transmitted by contaminated bread or beer.\nIV. Bread and beer were the only items containing tetracycline.\nV. Typhus is generally fatal.",
+          "question_hi": "कथन: प्राचीन नुबियन टाइफस क्षेत्र में रहते थे पर उनमें टाइफस के सबूत कम मिले। उनके कंकाल में टेट्रासाइक्लिन (एक एंटीबायोटिक) मिला जो ब्रेड और बीयर बनाने के सूखे अनाज पर पनपने वाले जीवाणु से बनता था।\nकौन-सी पूर्वधारणा सही है?\nI. अन्य बीमारियां टेट्रासाइक्लिन से अप्रभावित थीं।\nII. ब्रेड और बीयर बनाने की प्रक्रिया से टेट्रासाइक्लिन अप्रभावी नहीं होता।\nIII. दूषित ब्रेड/बीयर से टाइफस नहीं फैलता।\nIV. केवल ब्रेड और बीयर में ही टेट्रासाइक्लिन था।\nV. टाइफस आमतौर पर घातक होता है।",
+          "options": {
+            "A": {
+              "en": "Only II follows",
+              "hi": "केवल II अनुसरण करता है"
+            },
+            "B": {
+              "en": "Only III and V follow",
+              "hi": "केवल III और V अनुसरण करते हैं"
+            },
+            "C": {
+              "en": "Only III follows",
+              "hi": "केवल III अनुसरण करता है"
+            },
+            "D": {
+              "en": "Only II, III, IV and V follow",
+              "hi": "केवल II, III, IV और V अनुसरण करते हैं"
+            }
+          },
+          "correct_option": "A",
+          "explanation_en": "Step 1: I, III, IV, and V make claims unsupported by the passage.\nStep 2: If tetracycline in their bread/beer diet explains low typhus, it must survive the bread/beer-making process effectively (II).",
+          "explanation_hi": "चरण 1: I, III, IV और V के बारे में परिच्छेद में कोई आधार नहीं है।\nचरण 2: अगर ब्रेड और बीयर के जरिए मिला टेट्रासाइक्लिन टाइफस से बचाता था, तो बनाने की प्रक्रिया से वह खराब नहीं हुआ (II)। इसलिए केवल II।",
+          "exam_name": "IBPS PO Mains",
+          "exam_year": "2016",
+          "exam_date": "Not mentioned",
+          "shift": "Not mentioned",
+          "question_type": "Statement and Assumptions",
+          "difficulty": "Advanced",
+          "source_page": 24
+        },
+        {
+          "id": "AR_PYQ_093",
+          "question_en": "Statement: India proposed regulating cross-border data flows, localizing computing facilities, and setting up a data authority, calling country-generated data a national asset.\nWhich weakens the statement?\nI. Policy ensures sensitive data is processed here but doesn't stop data stored abroad from being shared with foreign entities.\nII. By not restricting cross-border data flow, India would shut doors for high-value digital products.\nIII. It suggests a 3-year period to set up local storage and reviews customs duties on electronic transmissions.",
+          "question_hi": "कथन: भारत ने सीमा पार डेटा प्रवाह को नियंत्रित करने, देश में ही कंप्यूटिंग सुविधाएं रखने और डेटा प्राधिकरण बनाने का प्रस्ताव रखा है, तथा डेटा को राष्ट्रीय संपत्ति बताया है।\nकौन-सा तर्क इसे कमजोर करता है?\nI. नीति संवेदनशील डेटा यहीं प्रोसेस कराती है पर विदेश में रखे डेटा को विदेशी संस्थाओं से साझा करने से नहीं रोकती।\nII. प्रतिबंध न लगाने से भारत उच्च-मूल्य डिजिटल उत्पादों के दरवाजे बंद कर लेगा।\nIII. यहां भंडारण के लिए 3 साल की अवधि और कस्टम ड्यूटी समीक्षा का सुझाव दिया गया है।",
+          "options": {
+            "A": {
+              "en": "None is strong",
+              "hi": "कोई मजबूत नहीं है"
+            },
+            "B": {
+              "en": "Both III and II are strong",
+              "hi": "दोनों III और II मजबूत हैं"
+            },
+            "C": {
+              "en": "Only I is strong",
+              "hi": "केवल I मजबूत है"
+            },
+            "D": {
+              "en": "Only II is strong",
+              "hi": "केवल II मजबूत है"
+            }
+          },
+          "correct_option": "C",
+          "explanation_en": "Step 1: Statement I exposes a loophole — data stored abroad can still be shared with foreign entities, directly weakening the policy's sovereign-control claim.\nStep 2: Statement II actually supports restriction, and III is merely informational. Thus, Only I (C).",
+          "explanation_hi": "चरण 1: (I) नीति की कमजोरी दिखाता है कि विदेश में रखे डेटा को साझा करने पर रोक नहीं है, जो संप्रभु अधिकार वाले दावे को कमजोर करता है।\nचरण 2: (II) नीति का समर्थन करता है और (III) केवल जानकारी है। इसलिए केवल I मजबूत है (C)।",
+          "exam_name": "IBPS RRB PO Mains",
+          "exam_year": "2020",
+          "exam_date": "Not mentioned",
+          "shift": "Not mentioned",
+          "question_type": "Statements and Argument",
+          "difficulty": "Advanced",
+          "source_page": 6
+        },
+        {
+          "id": "AR_PYQ_094",
+          "question_en": "Statement: Should 'literacy' be the minimum criterion for becoming a voter in India?\nArguments:\nI. No, mere literacy is no guarantee of political maturity.\nII. Yes, illiterate people are less likely to make politically wiser voting decisions.\nIII. No, voting is the constitutional right of every citizen.",
+          "question_hi": "कथन: क्या भारत में मतदाता बनने के लिए 'साक्षरता' न्यूनतम मापदंड होना चाहिए?\nतर्क:\nI. नहीं, मात्र साक्षरता राजनीतिक परिपक्वता की गारंटी नहीं है।\nII. हां, निरक्षर लोगों द्वारा सही राजनीतिक निर्णय लेने की संभावना कम होती है।\nIII. नहीं, मतदान प्रत्येक नागरिक का संवैधानिक अधिकार है।",
+          "options": {
+            "A": {
+              "en": "None is strong",
+              "hi": "कोई प्रबल नहीं है"
+            },
+            "B": {
+              "en": "Only I and III are strong",
+              "hi": "केवल I और III प्रबल हैं"
+            },
+            "C": {
+              "en": "Only III is strong",
+              "hi": "केवल III प्रबल है"
+            },
+            "D": {
+              "en": "All are strong",
+              "hi": "सभी प्रबल हैं"
+            }
+          },
+          "correct_option": "D",
+          "explanation_en": "Step 1: I correctly separates literacy from political awareness. III cites the constitutional universal adult franchise right.\nStep 2: Per the PDF solution, II is also counted as a strong concern regarding vulnerability to misleading campaigns. Thus, All are strong (D).",
+          "explanation_hi": "चरण 1: तर्क I (साक्षरता परिपक्वता की गारंटी नहीं) और III (संवैधानिक अधिकार) दोनों प्रबल हैं।\nचरण 2: स्रोत PDF के अनुसार तर्क II भी प्रबल माना गया है (गुमराह होने की आशंका)। इसलिए सभी प्रबल हैं (D)।",
+          "exam_name": "SBI PO Mains",
+          "exam_year": "2016",
+          "exam_date": "Not mentioned",
+          "shift": "Not mentioned",
+          "question_type": "Statements and Argument",
+          "difficulty": "Advanced",
+          "source_page": 12
+        },
+        {
+          "id": "AR_PYQ_095",
+          "question_en": "Statement: UP government got 23 lakh applications (including 255 doctors) for 368 peon posts requiring class 5 pass and bicycle riding.\nShould people with educational qualification higher than optimum requirements be debarred from seeking jobs?\nArguments:\nI. No, it will further aggravate educated unemployment.\nII. Yes, it creates complexes among employees and hurts work.\nIII. No, this goes against basic rights of individuals.\nIV. Yes, this will increase productivity.",
+          "question_hi": "कथन: यूपी सरकार के 368 चपरासी पदों (न्यूनतम योग्यता 5वीं पास) के लिए 23 लाख आवेदन आए, जिनमें 255 डॉक्टर शामिल थे।\nक्या अधिक योग्यता वाले लोगों को ऐसी नौकरियों से वंचित कर देना चाहिए?\nतर्क:\nI. नहीं, इससे शिक्षित बेरोजगारी और बढ़ेगी।\nII. हां, इससे कर्मचारियों में हीनभावना आएगी और काम प्रभावित होगा।\nIII. नहीं, यह व्यक्ति के मूलभूत अधिकारों के विरुद्ध है।\nIV. हां, इससे उत्पादकता बढ़ेगी।",
+          "options": {
+            "A": {
+              "en": "Only I and III are strong",
+              "hi": "केवल I और III प्रबल हैं"
+            },
+            "B": {
+              "en": "All are strong",
+              "hi": "सभी प्रबल हैं"
+            },
+            "C": {
+              "en": "Only II and IV are strong",
+              "hi": "केवल II और IV प्रबल हैं"
+            },
+            "D": {
+              "en": "Only III is strong",
+              "hi": "केवल III प्रबल है"
+            }
+          },
+          "correct_option": "D",
+          "explanation_en": "Step 1: Total vacancies stay the same (368), so I doesn't hold. II and IV are speculative assumptions.\nStep 2: Barring eligible citizens violates their basic right to apply for jobs whose minimum criteria they meet (III).",
+          "explanation_hi": "चरण 1: पद उतने ही रहेंगे (368), इसलिए I कमजोर है; II और IV काल्पनिक हैं।\nचरण 2: जो व्यक्ति न्यूनतम योग्यता पूरी करता है उसे आवेदन से रोकना मूलभूत अधिकार के खिलाफ है (III)। इसलिए केवल III प्रबल है (D)।",
+          "exam_name": "SBI PO Mains",
+          "exam_year": "2016",
+          "exam_date": "Not mentioned",
+          "shift": "Not mentioned",
+          "question_type": "Statements and Argument",
+          "difficulty": "Advanced",
+          "source_page": 12
+        },
+        {
+          "id": "AR_PYQ_096",
+          "question_en": "Statement: Reinforcing commitment to green initiatives, Railways will discuss solid waste, pollution, water, and energy management at a workshop.\nWhich points strengthen Railways' decision?\nI. Bio-fuel and solar energy in trains.\nII. Rainwater harvesting at major stations.\nIII. Waste water recycling plant for washing/horticulture.\nIV. LED lights and 5% bio-diesel in diesel locos.\nV. Water audit to assess consumption and wastage at major stations.",
+          "question_hi": "कथन: हरित पहलों के लिए रेलवे एक कार्यशाला में ठोस कचरा, प्रदूषण, जल और ऊर्जा प्रबंधन पर चर्चा करेगा।\nकौन-से बिंदु इस निर्णय को प्रबल करते हैं?\nI. ट्रेनों में जैव-ईंधन और सौर ऊर्जा की शुरुआत।\nII. प्रमुख स्टेशनों पर वर्षा जल संचयन।\nIII. अपशिष्ट जल पुनर्चक्रण संयंत्र।\nIV. एलईडी लाइट और 5% बायो-डीजल का प्रयोग।\nV. खपत और बर्बादी जांचने के लिए वाटर ऑडिट।",
+          "options": {
+            "A": {
+              "en": "All of these",
+              "hi": "ये सभी"
+            },
+            "B": {
+              "en": "All except I",
+              "hi": "I को छोड़कर सभी"
+            },
+            "C": {
+              "en": "All except I and V",
+              "hi": "I और V को छोड़कर सभी"
+            },
+            "D": {
+              "en": "All except V",
+              "hi": "V को छोड़कर सभी"
+            }
+          },
+          "correct_option": "D",
+          "explanation_en": "Step 1: I, II, III, and IV are direct green/conservation actions.\nStep 2: Per the source PDF key, V (water audit) only measures/assesses records rather than directly executing a green initiative. Thus, All except V (D).",
+          "explanation_hi": "चरण 1: I, II, III और IV सीधे पर्यावरण संरक्षण से जुड़े कदम हैं।\nचरण 2: स्रोत PDF के अनुसार वाटर ऑडिट (V) केवल रिकॉर्ड जांचने की प्रक्रिया है। इसलिए V को छोड़कर सभी (विकल्प D)।",
+          "exam_name": "IBPS RRB PO Mains",
+          "exam_year": "2016",
+          "exam_date": "Not mentioned",
+          "shift": "Not mentioned",
+          "question_type": "Statements and Argument",
+          "difficulty": "Advanced",
+          "source_page": 12
+        },
+        {
+          "id": "AR_PYQ_097",
+          "question_en": "Statement: India refused Google permission to launch Street View (360-degree view of public spaces) following Defense Minister objections.\nWhich objection(s) may NOT be a probable reason?\nI. Concern after Pathankot attack that terrorists used Google Maps to study topography.\nII. Defense organizations' concerns must be considered.\nIII. India's security and stability get prime importance.\nIV. Indians are not mature enough for such exploratory things; we have more enemies inside than outside.",
+          "question_hi": "कथन: रक्षा मंत्री की आपत्तियों के बाद भारत ने गूगल को स्ट्रीट व्यू लॉन्च करने की अनुमति नहीं दी।\nकौन-सा संभावित कारण नहीं हो सकता?\nI. पठानकोट हमले के बाद संदेह कि आतंकियों ने गूगल मैप्स से स्थलाकृति देखी थी।\nII. रक्षा संगठनों की चिंताओं को ध्यान में रखना चाहिए।\nIII. भारत की सुरक्षा और स्थिरता को प्राथमिकता देनी चाहिए।\nIV. हम भारतीय ऐसी चीजों के लिए परिपक्व नहीं हैं; हमारे भीतर बाहर से अधिक दुश्मन हैं।",
+          "options": {
+            "A": {
+              "en": "Only II and III",
+              "hi": "केवल II और III"
+            },
+            "B": {
+              "en": "All except III",
+              "hi": "III को छोड़कर सभी"
+            },
+            "C": {
+              "en": "Only IV",
+              "hi": "केवल IV"
+            },
+            "D": {
+              "en": "Only I and IV",
+              "hi": "केवल I और IV"
+            }
+          },
+          "correct_option": "C",
+          "explanation_en": "Step 1: I, II, and III are genuine national security reasons.\nStep 2: IV makes an insulting, unfounded generalization about citizens lacking maturity. Thus, Only IV (C).",
+          "explanation_hi": "चरण 1: (I), (II) और (III) राष्ट्रीय सुरक्षा के वास्तविक कारण हैं।\nचरण 2: (IV) नागरिकों की परिपक्वता पर आधारहीन और गलत टिप्पणी है। इसलिए केवल IV (विकल्प C)।",
+          "exam_name": "SBI PO Mains",
+          "exam_year": "2016",
+          "exam_date": "Not mentioned",
+          "shift": "Not mentioned",
+          "question_type": "Assertion and Reason",
+          "difficulty": "Advanced",
+          "source_page": 42
+        },
+        {
+          "id": "AR_PYQ_098",
+          "question_en": "Statement: In FY17 review, market participants await RBI commentary on $30 billion maturing foreign currency deposits. In April, RBI cut repo rate by 0.25% to 6.50% (150 bps since Jan 2015).\nWhich negates RBI's steps?\n(A) CPI jumped to 5.39% in April vs 4.83% in March.\n(B) Global crude hit a 12-year low below $27/barrel in Jan 2016.\n(C) Loans and EMI will become cheaper.\n(D) Rupee will strengthen against other currencies.\n(E) None of these.",
+          "question_hi": "कथन: RBI ने अप्रैल की समीक्षा में रेपो रेट 0.25% घटाकर 6.50% किया है और बाजार $30 बिलियन जमाओं की परिपक्वता पर RBI की टिप्पणी देख रहा है।\nकौन-सा कथन RBI के कदमों का खंडन करता है?\n(A) अप्रैल में CPI मार्च के 4.83% से बढ़कर 5.39% हो गया।\n(B) जनवरी 2016 में कच्चा तेल $27 प्रति बैरल से नीचे आया।\n(C) खुदरा ऋण और ईएमआई सस्ती होंगी।\n(D) अन्य मुद्राओं के मुकाबले रुपया मजबूत होगा।\n(E) इनमें से कोई नहीं।",
+          "options": {
+            "A": {
+              "en": "CPI jumped to 5.39% in April vs 4.83% in March.",
+              "hi": "अप्रैल में CPI मार्च के 4.83% से बढ़कर 5.39% हो गया।"
+            },
+            "B": {
+              "en": "Global crude hit below $27/barrel.",
+              "hi": "कच्चा तेल $27 प्रति बैरल से नीचे आ गया।"
+            },
+            "C": {
+              "en": "Loans and EMI will become cheaper.",
+              "hi": "ऋण और ईएमआई सस्ती होंगी।"
+            },
+            "D": {
+              "en": "None of these",
+              "hi": "इनमें से कोई नहीं"
+            }
+          },
+          "correct_option": "D",
+          "explanation_en": "Step 1: Per the source PDF solution, lower crude supports rate cuts (B), cheaper loans (C) and currency impact follow rate cuts.\nStep 2: Therefore, the PDF answer key marks 'None of these' (D in 4-option format, E in original).",
+          "explanation_hi": "चरण 1: सस्ता कच्चा तेल दर कटौती का समर्थन करता है, और सस्ते ऋण इसका परिणाम हैं।\nचरण 2: स्रोत PDF के उत्तर के अनुसार 'इनमें से कोई नहीं' (विकल्प D) सही है।",
+          "exam_name": "SBI PO Mains",
+          "exam_year": "2016",
+          "exam_date": "Not mentioned",
+          "shift": "Not mentioned",
+          "question_type": "Assertion and Reason",
+          "difficulty": "Advanced",
+          "source_page": 41
+        },
+        {
+          "id": "AR_PYQ_099",
+          "question_en": "Statement: Nigeria just held its sixth general election. Incumbent President Muhammadu Buhari (APC) defeated Atiku Abubakar (PDP) by ~4 million votes. Abubakar rejected results as a 'sham'. Over 70 civic organizations monitored the election, enhancing credibility.\nWhich inference can be drawn?",
+          "question_hi": "कथन: नाइजीरिया के छठे आम चुनाव में वर्तमान राष्ट्रपति मुहम्मद बुहारी (APC) ने अतीकू अबुबकर (PDP) को लगभग 40 लाख वोटों से हराया। अबुबकर ने नतीजे खारिज कर दिए। 70 से अधिक नागरिक संगठनों ने चुनाव की निगरानी की जिससे विश्वसनीयता बढ़ी।\nकौन-सा अनुमान निकाला जा सकता है?",
+          "options": {
+            "A": {
+              "en": "With 200M population, Nigeria is Africa's most populous country.",
+              "hi": "200 मिलियन आबादी के साथ नाइजीरिया अफ्रीका का सबसे आबादी वाला देश है।"
+            },
+            "B": {
+              "en": "Nigeria has 36 states each with an elected governor.",
+              "hi": "देश में 36 राज्य और प्रत्येक का निर्वाचित राज्यपाल है।"
+            },
+            "C": {
+              "en": "Despite assurances, elections were full of flaws.",
+              "hi": "आश्वासनों के बावजूद चुनाव खामियों से भरा था।"
+            },
+            "D": {
+              "en": "With over 70 civic organizations monitoring, PDP's allegations won't stand long.",
+              "hi": "70 से अधिक नागरिक संगठनों की निगरानी के कारण PDP के आरोप लंबे समय तक नहीं टिकेंगे।"
+            }
+          },
+          "correct_option": "D",
+          "explanation_en": "Step 1: Options A and B add external statistics/facts not in the passage. C takes the losing candidate's claim as fact.\nStep 2: Over 70 civic groups monitoring enhanced credibility, directly supporting D.",
+          "explanation_hi": "चरण 1: (A) और (B) बाहरी जानकारी हैं, और (C) हारे हुए पक्ष का आरोप है।\nचरण 2: 70 से अधिक नागरिक संगठनों की निगरानी से विश्वसनीयता बढ़ने का सीधा मतलब है कि PDP के आरोप टिकेंगे नहीं (D)।",
+          "exam_name": "IBPS RRB PO Mains",
+          "exam_year": "2020",
+          "exam_date": "Not mentioned",
+          "shift": "Not mentioned",
+          "question_type": "Causes and Effect",
+          "difficulty": "Advanced",
+          "source_page": 43
+        },
+        {
+          "id": "AR_PYQ_100",
+          "question_en": "Statement: There have been structural shifts from agriculture to industry in Country Z. Industry contributes 67% of GDP, but causes a steady, undesirable decline in labour force participation in agriculture.\nCourses of Action:\nI. Government should curtail the number of industries growing in the country to promote agriculture.\nII. Incentives for working in agriculture should be made competitive with other sectors.",
+          "question_hi": "कथन: देश Z में कृषि से उद्योग की ओर बदलाव हो रहा है। उद्योग का GDP में योगदान 67% है, लेकिन इससे कृषि में श्रम बल की भागीदारी लगातार घट रही है जो अवांछनीय है।\nकार्यवाही:\nI. कृषि को बढ़ावा देने के लिए सरकार को उद्योगों की संख्या कम करनी चाहिए।\nII. कृषि में काम करने के लिए अन्य क्षेत्रों के बराबर प्रोत्साहन दिया जाना चाहिए।",
+          "options": {
+            "A": {
+              "en": "Either I or II follows",
+              "hi": "या तो I या II अनुसरण करती है"
+            },
+            "B": {
+              "en": "Both I and II follow",
+              "hi": "दोनों I और II अनुसरण करती हैं"
+            },
+            "C": {
+              "en": "Neither I nor II follows",
+              "hi": "न तो I और न ही II अनुसरण करती है"
+            },
+            "D": {
+              "en": "Only Course of action II follows",
+              "hi": "केवल कार्यवाही II अनुसरण करती है"
+            }
+          },
+          "correct_option": "D",
+          "explanation_en": "Step 1: Curtailing industry (I) harms GDP growth (67% contribution).\nStep 2: Making agricultural incentives competitive (II) encourages labour retention without hurting industry. Thus, Only II (D).",
+          "explanation_hi": "चरण 1: उद्योग घटाने (I) से GDP को भारी नुकसान होगा।\nचरण 2: कृषि में अन्य क्षेत्रों जैसा प्रोत्साहन देना (II) सही और संतुलित उपाय है। इसलिए केवल II अनुसरण करती है (D)।",
+          "exam_name": "SBI Associates PO Online Exam",
+          "exam_year": "2014",
+          "exam_date": "30.11.2014",
+          "shift": "Not mentioned",
+          "question_type": "Statement and Course of Actions",
+          "difficulty": "Advanced",
+          "source_page": 32
+        }
+      ]
+    }
+  ],
+  "coverage_summary": {
+    "total_sets": 5,
+    "total_questions": 50,
+    "types_covered": {
+      "Statements and Argument": 16,
+      "Statement and Assumptions": 10,
+      "Statement and Course of Actions": 11,
+      "Statements and Conclusion/Inference": 3,
+      "Assertion and Reason": 9,
+      "Causes and Effect": 1
+    }
+  }
+}
