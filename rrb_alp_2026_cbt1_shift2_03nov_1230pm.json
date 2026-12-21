@@ -1,0 +1,2806 @@
+{
+  "test_metadata": {
+    "test_id": "RRB_ALP_2026_CBT1_SHIFT2_03NOV_1230PM",
+    "exam_name": "RRB ALP 2026 CBT 1",
+    "exam_date": "03/11/2026",
+    "shift": "Shift 2 (12:30 PM - 1:30 PM)",
+    "total_questions": 75,
+    "duration_minutes": 60,
+    "marks_per_question": 1,
+    "negative_marking": 0.33,
+    "supports_subject_filter": true,
+    "subjects": [
+      {
+        "en": "Mathematics",
+        "hi": "गणित",
+        "count": 25
+      },
+      {
+        "en": "Reasoning",
+        "hi": "तर्कशक्ति",
+        "count": 40
+      },
+      {
+        "en": "General Science",
+        "hi": "सामान्य विज्ञान",
+        "count": 8
+      },
+      {
+        "en": "General Awareness",
+        "hi": "सामान्य जागरूकता",
+        "count": 2
+      }
+    ]
+  },
+  "questions": [
+    {
+      "id": "RRB_ALP_2026_S2_Q01",
+      "subject": "Reasoning",
+      "subject_hi": "तर्कशक्ति",
+      "question_en": "If 2 is added to each odd digit and 1 is subtracted from each even digit in the number 678214, then how many digits will appear more than once in the new number thus formed?",
+      "question_hi": "यदि संख्या 678214 के प्रत्येक विषम अंक में 2 जोड़ दिया जाए और इसके प्रत्येक सम अंक में से 1 घटा दिया जाए, तो इस प्रकार बनी नई संख्या में कितने अंक एक से अधिक बार आएंगे?",
+      "options": {
+        "A": {
+          "en": "Three",
+          "hi": "तीन"
+        },
+        "B": {
+          "en": "One",
+          "hi": "एक"
+        },
+        "C": {
+          "en": "Two",
+          "hi": "दो"
+        },
+        "D": {
+          "en": "None",
+          "hi": "एक भी नहीं"
+        }
+      },
+      "correct_option": "B",
+      "explanation_en": "Step 1: Original number = 678214.\nStep 2: Subtract 1 from even digits (6->5, 8->7, 2->1, 4->3) and add 2 to odd digits (7->9, 1->3).\nStep 3: New number = 597133.\nStep 4: Only one digit (3) appears more than once.",
+      "explanation_hi": "चरण 1: मूल संख्या = 678214।\nचरण 2: सम अंकों में से 1 घटाएँ (6->5, 8->7, 2->1, 4->3) और विषम अंकों में 2 जोड़ें (7->9, 1->3)।\nचरण 3: नई संख्या = 597133।\nचरण 4: केवल एक अंक (3) एक से अधिक बार आता है।",
+      "exam_name": "RRB ALP CBT 1",
+      "exam_year": "2026",
+      "exam_date": "03/11/2026",
+      "shift": "Shift 2 (12:30 PM - 1:30 PM)",
+      "question_type": "Number Operations",
+      "difficulty": "Basic",
+      "source_page_en": 15,
+      "source_page_hi": 19
+    },
+    {
+      "id": "RRB_ALP_2026_S2_Q02",
+      "subject": "Reasoning",
+      "subject_hi": "तर्कशक्ति",
+      "question_en": "P, Q, R, S and T scored different marks. Only two people scored more than S. P scored more than T but less than R. Q scored the highest. Who scored the second highest?",
+      "question_hi": "P, Q, R, S और T को भिन्न-भिन्न अंक प्राप्त हुए हैं। केवल दो व्यक्तियों को S से अधिक अंक प्राप्त हुए हैं। P को T से अधिक अंक प्राप्त हुए हैं लेकिन R से कम अंक प्राप्त हुए हैं। Q को सबसे अधिक अंक प्राप्त हुए हैं। किसने दूसरे सबसे अधिक अंक प्राप्त किए?",
+      "options": {
+        "A": {
+          "en": "S",
+          "hi": "S"
+        },
+        "B": {
+          "en": "T",
+          "hi": "T"
+        },
+        "C": {
+          "en": "R",
+          "hi": "R"
+        },
+        "D": {
+          "en": "P",
+          "hi": "P"
+        }
+      },
+      "correct_option": "C",
+      "explanation_en": "Step 1: Q scored the highest (1st). Only two scored more than S, so S is 3rd.\nStep 2: R > P > T. Since 1st is Q and 3rd is S, R must be 2nd, P is 4th, and T is 5th.\nStep 3: Order: Q > R > S > P > T. Thus, R scored the second highest.",
+      "explanation_hi": "चरण 1: Q के अंक सबसे अधिक (पहला स्थान) हैं। केवल दो लोगों के अंक S से अधिक हैं, इसलिए S तीसरे स्थान पर है।\nचरण 2: R > P > T है। इसलिए R दूसरे, P चौथे और T पाँचवें स्थान पर होगा।\nचरण 3: क्रम: Q > R > S > P > T। अतः R ने दूसरे सबसे अधिक अंक प्राप्त किए।",
+      "exam_name": "RRB ALP CBT 1",
+      "exam_year": "2026",
+      "exam_date": "03/11/2026",
+      "shift": "Shift 2 (12:30 PM - 1:30 PM)",
+      "question_type": "Order & Ranking",
+      "difficulty": "Basic",
+      "source_page_en": 15,
+      "source_page_hi": 25
+    },
+    {
+      "id": "RRB_ALP_2026_S2_Q03",
+      "subject": "General Science",
+      "subject_hi": "सामान्य विज्ञान",
+      "question_en": "Which gas is released when dilute hydrochloric acid reacts with sodium carbonate?",
+      "question_hi": "तनु हाइड्रोक्लोरिक अम्ल की सोडियम कार्बोनेट के साथ अभिक्रिया होने पर कौन-सी गैस मुक्त होती है?",
+      "options": {
+        "A": {
+          "en": "Carbon dioxide is released",
+          "hi": "कार्बन डाइऑक्साइड मुक्त होती है"
+        },
+        "B": {
+          "en": "Hydrogen gas is released",
+          "hi": "हाइड्रोजन गैस मुक्त होती है"
+        },
+        "C": {
+          "en": "Chlorine gas is released",
+          "hi": "क्लोरीन गैस मुक्त होती है"
+        },
+        "D": {
+          "en": "Sulfur dioxide is released",
+          "hi": "सल्फर डाइऑक्साइड मुक्त होती है"
+        }
+      },
+      "correct_option": "A",
+      "explanation_en": "Step 1: Metal carbonates react with acids to produce salt, water, and carbon dioxide gas.\nStep 2: Na2CO3 + 2HCl -> 2NaCl + H2O + CO2 (gas).",
+      "explanation_hi": "चरण 1: धातु कार्बोनेट अम्ल के साथ अभिक्रिया करके लवण, जल और कार्बन डाइऑक्साइड गैस बनाते हैं।\nचरण 2: Na2CO3 + 2HCl -> 2NaCl + H2O + CO2 (गैस)।",
+      "exam_name": "RRB ALP CBT 1",
+      "exam_year": "2026",
+      "exam_date": "03/11/2026",
+      "shift": "Shift 2 (12:30 PM - 1:30 PM)",
+      "question_type": "Chemistry - Acids, Bases & Salts",
+      "difficulty": "Basic",
+      "source_page_en": 15,
+      "source_page_hi": 24
+    },
+    {
+      "id": "RRB_ALP_2026_S2_Q04",
+      "subject": "Mathematics",
+      "subject_hi": "गणित",
+      "question_en": "The sides of a triangle are 10 units, 9 units, and x units. Find the value of x for which the area of the triangle is maximum.",
+      "question_hi": "एक त्रिभुज की भुजाओं की लंबाई 10 यूनिट, 9 यूनिट और x यूनिट हैं। x का वह मान ज्ञात कीजिए जिसके लिए त्रिभुज का क्षेत्रफल अधिकतम हो।",
+      "options": {
+        "A": {
+          "en": "√151",
+          "hi": "√151"
+        },
+        "B": {
+          "en": "√171",
+          "hi": "√171"
+        },
+        "C": {
+          "en": "√181",
+          "hi": "√181"
+        },
+        "D": {
+          "en": "√161",
+          "hi": "√161"
+        }
+      },
+      "correct_option": "C",
+      "explanation_en": "Step 1: Area of a triangle = (1/2) * a * b * sin(theta). It is maximum when sin(theta) = 1, i.e., theta = 90°.\nStep 2: By Pythagoras theorem, x = √(10² + 9²) = √(100 + 81) = √181.",
+      "explanation_hi": "चरण 1: त्रिभुज का क्षेत्रफल = (1/2) × a × b × sin(θ)। यह अधिकतम तब होता है जब sin(θ) = 1 (अर्थात् θ = 90°) हो।\nचरण 2: पाइथागोरस प्रमेय से, x = √(10² + 9²) = √(100 + 81) = √181।",
+      "exam_name": "RRB ALP CBT 1",
+      "exam_year": "2026",
+      "exam_date": "03/11/2026",
+      "shift": "Shift 2 (12:30 PM - 1:30 PM)",
+      "question_type": "Geometry - Triangles",
+      "difficulty": "Medium",
+      "source_page_en": 15,
+      "source_page_hi": 23
+    },
+    {
+      "id": "RRB_ALP_2026_S2_Q05",
+      "subject": "Mathematics",
+      "subject_hi": "गणित",
+      "question_en": "The sum of the present ages of Tony and Chris is 20 years. Four years ago from now, Chris's age was half of Tony's then age. How old (in years) is Tony at present?",
+      "question_hi": "टोनी और क्रिस की वर्तमान आयु का योगफल 20 वर्ष है। अब से चार वर्ष पूर्व, क्रिस की आयु उस समय टोनी की आयु की आधी थी। वर्तमान में टोनी की आयु (वर्ष में) ज्ञात कीजिए।",
+      "options": {
+        "A": {
+          "en": "17",
+          "hi": "17"
+        },
+        "B": {
+          "en": "5",
+          "hi": "5"
+        },
+        "C": {
+          "en": "2",
+          "hi": "2"
+        },
+        "D": {
+          "en": "12",
+          "hi": "12"
+        }
+      },
+      "correct_option": "D",
+      "explanation_en": "Step 1: Let Tony's present age = T, Chris's present age = C. Given T + C = 20.\nStep 2: Four years ago: C - 4 = (T - 4)/2 => 2C - 8 = T - 4 => T = 2C - 4.\nStep 3: Substitute T: (2C - 4) + C = 20 => 3C = 24 => C = 8.\nStep 4: T = 20 - 8 = 12 years.",
+      "explanation_hi": "चरण 1: माना टोनी की वर्तमान आयु = T और क्रिस की = C। दिया है T + C = 20।\nचरण 2: 4 वर्ष पूर्व: C - 4 = (T - 4)/2 => 2C - 8 = T - 4 => T = 2C - 4।\nचरण 3: T का मान रखने पर: (2C - 4) + C = 20 => 3C = 24 => C = 8।\nचरण 4: टोनी की वर्तमान आयु T = 20 - 8 = 12 वर्ष।",
+      "exam_name": "RRB ALP CBT 1",
+      "exam_year": "2026",
+      "exam_date": "03/11/2026",
+      "shift": "Shift 2 (12:30 PM - 1:30 PM)",
+      "question_type": "Problems on Ages",
+      "difficulty": "Basic",
+      "source_page_en": 16,
+      "source_page_hi": 25
+    },
+    {
+      "id": "RRB_ALP_2026_S2_Q06",
+      "subject": "General Science",
+      "subject_hi": "सामान्य विज्ञान",
+      "question_en": "Why might a classroom with bare walls and a tiled floor have more reverberation compared to one with carpets and curtains?",
+      "question_hi": "कालीन और पर्दों वाले कक्षाकक्ष की तुलना में, सादी दीवारों (bare walls) और टाइल लगे फर्श वाले कक्षाकक्ष में अधिक अनुरणन क्यों हो सकता है?",
+      "options": {
+        "A": {
+          "en": "Student noise is amplified by the room",
+          "hi": "विद्यार्थियों के रव, कक्ष द्वारा प्रवर्धित (amplified) हो जाते हैं"
+        },
+        "B": {
+          "en": "Hard surfaces reflect more sound, increasing reverberation",
+          "hi": "कठोर सतहें ध्वनि को अधिक परावर्तित (reflect) करती हैं, जिससे अनुरणन बढ़ता है"
+        },
+        "C": {
+          "en": "Larger rooms always cause more reverberation",
+          "hi": "बड़े कक्षों में सदैव अधिक अनुरणन होता है"
+        },
+        "D": {
+          "en": "Thicker walls trap more sound, causing echoes",
+          "hi": "मोटी दीवारें अधिक ध्वनि ट्रैप (trap) करती हैं, जिससे प्रतिध्वनि उत्पन्न होते हैं"
+        }
+      },
+      "correct_option": "B",
+      "explanation_en": "Step 1: Reverberation is the persistence of sound due to repeated reflections.\nStep 2: Hard, smooth surfaces like bare walls and tiles reflect sound waves strongly, whereas soft materials like carpets and curtains absorb sound.",
+      "explanation_hi": "चरण 1: बार-बार परावर्तन के कारण ध्वनि का लंबे समय तक बने रहना अनुरणन (reverberation) कहलाता है।\nचरण 2: सादी दीवारें और टाइल जैसी कठोर सतहें ध्वनि को अधिक परावर्तित करती हैं, जबकि कालीन और पर्दे ध्वनि को अवशोषित कर लेते हैं।",
+      "exam_name": "RRB ALP CBT 1",
+      "exam_year": "2026",
+      "exam_date": "03/11/2026",
+      "shift": "Shift 2 (12:30 PM - 1:30 PM)",
+      "question_type": "Physics - Sound",
+      "difficulty": "Basic",
+      "source_page_en": 16,
+      "source_page_hi": 19
+    },
+    {
+      "id": "RRB_ALP_2026_S2_Q07",
+      "subject": "Reasoning",
+      "subject_hi": "तर्कशक्ति",
+      "question_en": "Eight friends, E, F, G, H, I, J, K and L, are sitting around a circular table, facing the center. K sits third to the right of J. I sits second to the left of L. F is an immediate neighbor of K and I. G sits third to the left of H. What is the position of E with respect to L?",
+      "question_hi": "आठ मित्र, E, F, G, H, I, J, K और L, एक गोल मेज के परितः केंद्र की ओर अभिमुख होकर बैठे हैं। K, J के दाईं ओर तीसरे स्थान पर बैठा है। I, L के बाईं ओर दूसरे स्थान पर बैठा है। K और I का निकटतम पड़ोसी F है। G, H के बाईं ओर तीसरे स्थान पर बैठा है। L के सापेक्ष E का स्थान क्या है?",
+      "options": {
+        "A": {
+          "en": "Fourth to the right",
+          "hi": "दाईं ओर चौथा"
+        },
+        "B": {
+          "en": "Second to the right",
+          "hi": "दाईं ओर दूसरा"
+        },
+        "C": {
+          "en": "Third to the right",
+          "hi": "दाईं ओर तीसरा"
+        },
+        "D": {
+          "en": "Third to the left",
+          "hi": "बाईं ओर तीसरा"
+        }
+      },
+      "correct_option": "C",
+      "explanation_en": "Step 1: Number seats 1 to 8 counter-clockwise (moving +1 = right, -1 = left).\nStep 2: Place J = 1 => K = 4.\nStep 3: F is between K(4) and I. If F = 5, I = 6 => L = 8 (since I is 2nd left of L). (If F = 3, I = 2 => L = 4, impossible as K = 4).\nStep 4: Remaining seats: 2, 3, 7 for G, H, E. G is 3rd left of H => H = 2, G = 7.\nStep 5: Thus E = 3. From L(8), going right (+1): 1(J), 2(H), 3(E) -> Third to the right.",
+      "explanation_hi": "चरण 1: वामावर्त (दाईं ओर) 1 से 8 स्थान मानें।\nचरण 2: J = 1 => K = 4।\nचरण 3: F, K(4) और I के बीच है। F = 5 और I = 6 रखने पर L = 8 होगा (क्योंकि I, L के बाएँ दूसरा है)।\nचरण 4: बचे स्थान 2, 3, 7 हैं। G, H के बाएँ तीसरा है => H = 2 और G = 7।\nचरण 5: बचा हुआ E = 3 पर होगा। L(8) के दाईं ओर गिनने पर E तीसरे स्थान पर है।",
+      "exam_name": "RRB ALP CBT 1",
+      "exam_year": "2026",
+      "exam_date": "03/11/2026",
+      "shift": "Shift 2 (12:30 PM - 1:30 PM)",
+      "question_type": "Circular Seating Arrangement",
+      "difficulty": "Advanced",
+      "source_page_en": 16,
+      "source_page_hi": 19
+    },
+    {
+      "id": "RRB_ALP_2026_S2_Q08",
+      "subject": "Reasoning",
+      "subject_hi": "तर्कशक्ति",
+      "question_en": "Which of the following letter-number clusters will replace the question mark (?) in the given series to make it logically complete?\nEFG10 FHI12 GJK14 HLM16 ?",
+      "question_hi": "नीचे दी गई श्रृंखला को तार्किक रूप से पूर्ण बनाने के लिए निम्नलिखित में से कौन-सा अक्षर-संख्या समूह प्रश्नवाचक चिह्न (?) को प्रतिस्थापित करेगा?\nEFG10 FHI12 GJK14 HLM16 ?",
+      "options": {
+        "A": {
+          "en": "IMO18",
+          "hi": "IMO18"
+        },
+        "B": {
+          "en": "JMO18",
+          "hi": "JMO18"
+        },
+        "C": {
+          "en": "JNO18",
+          "hi": "JNO18"
+        },
+        "D": {
+          "en": "INO18",
+          "hi": "INO18"
+        }
+      },
+      "correct_option": "D",
+      "explanation_en": "Step 1: 1st letter (+1): E -> F -> G -> H -> I.\nStep 2: 2nd letter (+2): F -> H -> J -> L -> N.\nStep 3: 3rd letter (+2): G -> I -> K -> M -> O.\nStep 4: Number (+2): 10 -> 12 -> 14 -> 16 -> 18.\nStep 5: Next term = INO18.",
+      "explanation_hi": "चरण 1: पहला अक्षर (+1): E -> F -> G -> H -> I।\nचरण 2: दूसरा अक्षर (+2): F -> H -> J -> L -> N।\nचरण 3: तीसरा अक्षर (+2): G -> I -> K -> M -> O।\nचरण 4: संख्या (+2): 10 -> 12 -> 14 -> 16 -> 18।\nचरण 5: अगला पद = INO18।",
+      "exam_name": "RRB ALP CBT 1",
+      "exam_year": "2026",
+      "exam_date": "03/11/2026",
+      "shift": "Shift 2 (12:30 PM - 1:30 PM)",
+      "question_type": "Alphanumeric Series",
+      "difficulty": "Basic",
+      "source_page_en": 16,
+      "source_page_hi": 16
+    },
+    {
+      "id": "RRB_ALP_2026_S2_Q09",
+      "subject": "General Science",
+      "subject_hi": "सामान्य विज्ञान",
+      "question_en": "A sound wave has a frequency of 500 Hz and travels at a speed of 340 meters per second. What would the wavelength be if the frequency is reduced to 250 Hz, assuming the speed remains unchanged?",
+      "question_hi": "एक ध्वनि तरंग की आवृत्ति 500 Hz है और यह 340 मीटर प्रति सेकंड की चाल से यात्रा करती है। यदि आवृत्ति को घटाकर 250 Hz कर दिया जाए, और चाल अपरिवर्तित रहे, तो तरंगदैर्ध्य क्या होगा?",
+      "options": {
+        "A": {
+          "en": "It is doubled",
+          "hi": "यह दोगुना हो जाएगा।"
+        },
+        "B": {
+          "en": "It becomes zero",
+          "hi": "यह शून्य हो जाएगा।"
+        },
+        "C": {
+          "en": "It remains the same",
+          "hi": "यह समान रहेगा।"
+        },
+        "D": {
+          "en": "It is halved",
+          "hi": "यह आधा हो जाएगा।"
+        }
+      },
+      "correct_option": "A",
+      "explanation_en": "Step 1: Wave speed v = frequency (f) × wavelength (λ) => λ = v / f.\nStep 2: When v is constant and f is halved (500 Hz to 250 Hz), λ becomes double.",
+      "explanation_hi": "चरण 1: तरंग की चाल v = आवृत्ति (f) × तरंगदैर्ध्य (λ) => λ = v / f।\nचरण 2: जब चाल (v) समान हो और आवृत्ति (f) आधी (500 Hz से 250 Hz) कर दी जाए, तो तरंगदैर्ध्य दोगुना हो जाएगा।",
+      "exam_name": "RRB ALP CBT 1",
+      "exam_year": "2026",
+      "exam_date": "03/11/2026",
+      "shift": "Shift 2 (12:30 PM - 1:30 PM)",
+      "question_type": "Physics - Sound Waves",
+      "difficulty": "Basic",
+      "source_page_en": 16,
+      "source_page_hi": 21
+    },
+    {
+      "id": "RRB_ALP_2026_S2_Q10",
+      "subject": "Reasoning",
+      "subject_hi": "तर्कशक्ति",
+      "question_en": "EHFJ is related to FIGK in a certain way based on the English alphabetical order. In the same way, WZXB is related to XAYC. To which of the following is ADBF related, following the same logic?",
+      "question_hi": "अंग्रेजी वर्णमाला क्रम पर आधारित, एक निश्चित तरीके से EHFJ का संबंध FIGK से है। उसी तरीके से WZXB का संबंध XAYC से है। समान तर्क का अनुसरण करते हुए, ADBF का संबंध निम्नलिखित में से किस विकल्प से है?",
+      "options": {
+        "A": {
+          "en": "BECG",
+          "hi": "BECG"
+        },
+        "B": {
+          "en": "BFBI",
+          "hi": "BFBI"
+        },
+        "C": {
+          "en": "BEBG",
+          "hi": "BEBG"
+        },
+        "D": {
+          "en": "BDBG",
+          "hi": "BDBG"
+        }
+      },
+      "correct_option": "A",
+      "explanation_en": "Step 1: Each letter shifts by +1: E+1=F, H+1=I, F+1=G, J+1=K.\nStep 2: Applying +1 to ADBF: A+1=B, D+1=E, B+1=C, F+1=G => BECG.",
+      "explanation_hi": "चरण 1: प्रत्येक अक्षर में +1 की वृद्धि हो रही है: E+1=F, H+1=I, F+1=G, J+1=K।\nचरण 2: ADBF पर +1 लगाने पर: A+1=B, D+1=E, B+1=C, F+1=G => BECG।",
+      "exam_name": "RRB ALP CBT 1",
+      "exam_year": "2026",
+      "exam_date": "03/11/2026",
+      "shift": "Shift 2 (12:30 PM - 1:30 PM)",
+      "question_type": "Letter Analogy",
+      "difficulty": "Basic",
+      "source_page_en": 16,
+      "source_page_hi": 25
+    },
+    {
+      "id": "RRB_ALP_2026_S2_Q11",
+      "subject": "General Science",
+      "subject_hi": "सामान्य विज्ञान",
+      "question_en": "If an epithelial tissue is damaged and the underlying tissues become exposed, what is a likely immediate consequence?",
+      "question_hi": "यदि उपकला ऊतक क्षतिग्रस्त हो जाए और अधःस्थ ऊतक (underlying tissues) अनावृत हो जाएं, तो इसका संभावित तात्कालिक परिणाम क्या होगा?",
+      "options": {
+        "A": {
+          "en": "Increased risk of germ entry and infection",
+          "hi": "रोगाणुओं के प्रवेश और संक्रमण का अधिक जोखिम"
+        },
+        "B": {
+          "en": "Increased secretion of hormones",
+          "hi": "हार्मोन का अधिक स्राव"
+        },
+        "C": {
+          "en": "Immediate healing of damaged tissue",
+          "hi": "क्षतिग्रस्त ऊतक का तत्काल विरोहण"
+        },
+        "D": {
+          "en": "Enhanced absorption of substances",
+          "hi": "पदार्थों का वर्धित अवशोषण"
+        }
+      },
+      "correct_option": "A",
+      "explanation_en": "Step 1: Epithelial tissue forms the protective outer barrier of the body and organs.\nStep 2: If damaged, this barrier breaks, directly increasing the risk of germs entering and causing infection.",
+      "explanation_hi": "चरण 1: उपकला ऊतक शरीर और अंगों का सुरक्षात्मक आवरण बनाता है।\nचरण 2: इसके क्षतिग्रस्त होने पर बाहरी सुरक्षा परत टूट जाती है, जिससे रोगाणुओं के प्रवेश और संक्रमण का खतरा बढ़ जाता है।",
+      "exam_name": "RRB ALP CBT 1",
+      "exam_year": "2026",
+      "exam_date": "03/11/2026",
+      "shift": "Shift 2 (12:30 PM - 1:30 PM)",
+      "question_type": "Biology - Tissues",
+      "difficulty": "Basic",
+      "source_page_en": 17,
+      "source_page_hi": 19
+    },
+    {
+      "id": "RRB_ALP_2026_S2_Q12",
+      "subject": "Mathematics",
+      "subject_hi": "गणित",
+      "question_en": "A person travels for some time at 37 km/hr and for the equal time at 58 km/hr. What is the average speed for the entire journey?",
+      "question_hi": "एक व्यक्ति कुछ समय के लिए 37 km/hr की चाल से और उतने ही समय के लिए 58 km/hr की चाल से यात्रा करता है। संपूर्ण यात्रा के लिए औसत चाल ज्ञात कीजिए।",
+      "options": {
+        "A": {
+          "en": "48 km/hr",
+          "hi": "48 km/hr"
+        },
+        "B": {
+          "en": "47.5 km/hr",
+          "hi": "47.5 km/hr"
+        },
+        "C": {
+          "en": "42 km/hr",
+          "hi": "42 km/hr"
+        },
+        "D": {
+          "en": "45.5 km/hr",
+          "hi": "45.5 km/hr"
+        }
+      },
+      "correct_option": "B",
+      "explanation_en": "Step 1: When time intervals are equal, Average Speed = (v1 + v2) / 2.\nStep 2: Average Speed = (37 + 58) / 2 = 95 / 2 = 47.5 km/hr.",
+      "explanation_hi": "चरण 1: जब दोनों भागों में समय समान हो, तो औसत चाल = (v1 + v2) / 2।\nचरण 2: औसत चाल = (37 + 58) / 2 = 95 / 2 = 47.5 km/hr।",
+      "exam_name": "RRB ALP CBT 1",
+      "exam_year": "2026",
+      "exam_date": "03/11/2026",
+      "shift": "Shift 2 (12:30 PM - 1:30 PM)",
+      "question_type": "Time, Speed & Distance",
+      "difficulty": "Basic",
+      "source_page_en": 17,
+      "source_page_hi": 15
+    },
+    {
+      "id": "RRB_ALP_2026_S2_Q13",
+      "subject": "Mathematics",
+      "subject_hi": "गणित",
+      "question_en": "The numbers 27, 18, and 36 form a proportion. What is the fourth proportional?",
+      "question_hi": "संख्याएं 27, 18, और 36 समानुपात में हैं। चतुर्थानुपाती कितना होगा?",
+      "options": {
+        "A": {
+          "en": "22",
+          "hi": "22"
+        },
+        "B": {
+          "en": "24",
+          "hi": "24"
+        },
+        "C": {
+          "en": "20",
+          "hi": "20"
+        },
+        "D": {
+          "en": "26",
+          "hi": "26"
+        }
+      },
+      "correct_option": "B",
+      "explanation_en": "Step 1: Let fourth proportional be x. Then 27 : 18 :: 36 : x.\nStep 2: x = (18 × 36) / 27 = (2 × 36) / 3 = 24.",
+      "explanation_hi": "चरण 1: माना चतुर्थानुपाती x है। तब 27 : 18 :: 36 : x।\nचरण 2: x = (18 × 36) / 27 = (2 × 36) / 3 = 24।",
+      "exam_name": "RRB ALP CBT 1",
+      "exam_year": "2026",
+      "exam_date": "03/11/2026",
+      "shift": "Shift 2 (12:30 PM - 1:30 PM)",
+      "question_type": "Ratio & Proportion",
+      "difficulty": "Basic",
+      "source_page_en": 17,
+      "source_page_hi": 20
+    },
+    {
+      "id": "RRB_ALP_2026_S2_Q14",
+      "subject": "Mathematics",
+      "subject_hi": "गणित",
+      "question_en": "PQ || RS and AB is the transversal that touches PQ at X and RS at Y. If ∠PXA = 120°, find the value of ∠PXY.",
+      "question_hi": "PQ || RS और AB एक तिर्यक् छेदी रेखा है, जो PQ को X पर तथा RS को Y पर स्पर्श करती है। यदि ∠PXA = 120° है, तो ∠PXY का मान ज्ञात कीजिए।",
+      "options": {
+        "A": {
+          "en": "30°",
+          "hi": "30°"
+        },
+        "B": {
+          "en": "90°",
+          "hi": "90°"
+        },
+        "C": {
+          "en": "120°",
+          "hi": "120°"
+        },
+        "D": {
+          "en": "60°",
+          "hi": "60°"
+        }
+      },
+      "correct_option": "D",
+      "explanation_en": "Step 1: Points A, X, and Y lie on the same straight transversal line AB.\nStep 2: ∠PXA and ∠PXY form a linear pair, so ∠PXA + ∠PXY = 180°.\nStep 3: ∠PXY = 180° - 120° = 60°.",
+      "explanation_hi": "चरण 1: बिंदु A, X और Y एक ही सीधी तिर्यक् रेखा AB पर स्थित हैं।\nचरण 2: ∠PXA और ∠PXY रैखिक युग्म बनाते हैं, इसलिए ∠PXA + ∠PXY = 180°।\nचरण 3: ∠PXY = 180° - 120° = 60°।",
+      "exam_name": "RRB ALP CBT 1",
+      "exam_year": "2026",
+      "exam_date": "03/11/2026",
+      "shift": "Shift 2 (12:30 PM - 1:30 PM)",
+      "question_type": "Geometry - Lines & Angles",
+      "difficulty": "Basic",
+      "source_page_en": 17,
+      "source_page_hi": 24
+    },
+    {
+      "id": "RRB_ALP_2026_S2_Q15",
+      "subject": "Mathematics",
+      "subject_hi": "गणित",
+      "question_en": "Let x be a real number and sin A = x / √(x² + 1), tan B = √(x² + 2) / x. If sec² A + cosec² B = 85/36, then what is the value of 32x⁴ + 5?",
+      "question_hi": "माना कि x एक वास्तविक संख्या है और sin A = x / √(x² + 1), tan B = √(x² + 2) / x है। यदि sec² A + cosec² B = 85/36 हो, तो 32x⁴ + 5 का मान ज्ञात कीजिए।",
+      "options": {
+        "A": {
+          "en": "11",
+          "hi": "11"
+        },
+        "B": {
+          "en": "7",
+          "hi": "7"
+        },
+        "C": {
+          "en": "9.6",
+          "hi": "9.6"
+        },
+        "D": {
+          "en": "12",
+          "hi": "12"
+        }
+      },
+      "correct_option": "B",
+      "explanation_en": "Step 1: From sin A = x/√(x²+1), cos A = 1/√(x²+1) => sec² A = x² + 1.\nStep 2: From tan B = √(x²+2)/x, cot² B = x²/(x²+2) => cosec² B = 1 + cot² B = (2x² + 2)/(x² + 2).\nStep 3: Let t = x². Then (t + 1) + 2(t + 1)/(t + 2) = 85/36 => (t + 1)(t + 4)/(t + 2) = 85/36.\nStep 4: Putting t = 1/4: (5/4 × 17/4) / (9/4) = 85/36. So x² = 1/4 => x⁴ = 1/16.\nStep 5: 32x⁴ + 5 = 32(1/16) + 5 = 2 + 5 = 7.",
+      "explanation_hi": "चरण 1: sin A = x/√(x²+1) से cos A = 1/√(x²+1) => sec² A = x² + 1।\nचरण 2: tan B = √(x²+2)/x से cot² B = x²/(x²+2) => cosec² B = 1 + cot² B = 2(x² + 1)/(x² + 2)।\nचरण 3: माना x² = t। तब (t + 1)(t + 4)/(t + 2) = 85/36।\nचरण 4: t = 1/4 रखने पर (5/4 × 17/4)/(9/4) = 85/36 संतुष्ट होता है। अतः x² = 1/4 => x⁴ = 1/16।\nचरण 5: 32x⁴ + 5 = 32 × (1/16) + 5 = 2 + 5 = 7।",
+      "exam_name": "RRB ALP CBT 1",
+      "exam_year": "2026",
+      "exam_date": "03/11/2026",
+      "shift": "Shift 2 (12:30 PM - 1:30 PM)",
+      "question_type": "Trigonometry",
+      "difficulty": "Advanced",
+      "source_page_en": 17,
+      "source_page_hi": 16
+    },
+    {
+      "id": "RRB_ALP_2026_S2_Q16",
+      "subject": "Mathematics",
+      "subject_hi": "गणित",
+      "question_en": "A cylindrical pillar is 140 cm in diameter and 50 m in height. Find the cost of painting the curved surface of the pillar at the rate of ₹17 per m². (Take π = 22/7)",
+      "question_hi": "एक बेलनाकार स्तंभ का व्यास 140 cm है और इसकी ऊंचाई 50 m है। ₹17 प्रति m² की दर से स्तंभ के वक्र पृष्ठ को पेंट कराने की लागत ज्ञात कीजिए। (π = 22/7 का उपयोग कीजिए।)",
+      "options": {
+        "A": {
+          "en": "₹3,761",
+          "hi": "₹3,761"
+        },
+        "B": {
+          "en": "₹3,786",
+          "hi": "₹3,786"
+        },
+        "C": {
+          "en": "₹3,697",
+          "hi": "₹3,697"
+        },
+        "D": {
+          "en": "₹3,740",
+          "hi": "₹3,740"
+        }
+      },
+      "correct_option": "D",
+      "explanation_en": "Step 1: Diameter = 140 cm => Radius r = 70 cm = 0.7 m, Height h = 50 m.\nStep 2: Curved Surface Area = 2πrh = 2 × (22/7) × 0.7 × 50 = 220 m².\nStep 3: Cost = 220 × 17 = ₹3,740.",
+      "explanation_hi": "चरण 1: व्यास = 140 cm => त्रिज्या r = 70 cm = 0.7 m, ऊंचाई h = 50 m।\nचरण 2: वक्र पृष्ठीय क्षेत्रफल = 2πrh = 2 × (22/7) × 0.7 × 50 = 220 m²।\nचरण 3: पेंट कराने की लागत = 220 × 17 = ₹3,740।",
+      "exam_name": "RRB ALP CBT 1",
+      "exam_year": "2026",
+      "exam_date": "03/11/2026",
+      "shift": "Shift 2 (12:30 PM - 1:30 PM)",
+      "question_type": "Mensuration 3D - Cylinder",
+      "difficulty": "Basic",
+      "source_page_en": 17,
+      "source_page_hi": 17
+    },
+    {
+      "id": "RRB_ALP_2026_S2_Q17",
+      "subject": "Mathematics",
+      "subject_hi": "गणित",
+      "question_en": "A sum of ₹10,000 is invested at 10% per annum, for 2 years. What is the difference between the compound interest, compounded annually, and the simple interest earned at the end of 2 years?",
+      "question_hi": "₹10,000 की राशि 10% वार्षिक दर से 2 वर्षों के लिए निवेश की जाती है। 2 वर्षों के अंत में अर्जित चक्रवृद्धि ब्याज (वार्षिक रूप से संयोजित) और साधारण ब्याज के बीच कितना अंतर है?",
+      "options": {
+        "A": {
+          "en": "₹100",
+          "hi": "₹100"
+        },
+        "B": {
+          "en": "₹150",
+          "hi": "₹150"
+        },
+        "C": {
+          "en": "₹200",
+          "hi": "₹200"
+        },
+        "D": {
+          "en": "₹50",
+          "hi": "₹50"
+        }
+      },
+      "correct_option": "A",
+      "explanation_en": "Step 1: For 2 years, CI - SI = P × (R/100)².\nStep 2: Difference = 10000 × (10/100)² = 10000 × (1/100) = ₹100.",
+      "explanation_hi": "चरण 1: 2 वर्षों के लिए, CI - SI = P × (R/100)²।\nचरण 2: अंतर = 10000 × (10/100)² = 10000 × (1/100) = ₹100।",
+      "exam_name": "RRB ALP CBT 1",
+      "exam_year": "2026",
+      "exam_date": "03/11/2026",
+      "shift": "Shift 2 (12:30 PM - 1:30 PM)",
+      "question_type": "Simple & Compound Interest",
+      "difficulty": "Basic",
+      "source_page_en": 17,
+      "source_page_hi": 21
+    },
+    {
+      "id": "RRB_ALP_2026_S2_Q18",
+      "subject": "Reasoning",
+      "subject_hi": "तर्कशक्ति",
+      "question_en": "Based on the English alphabetical order, three of the following four letter cluster pairs are alike in a certain way and thus form a group. Which is the one that does not belong to that group? (Note: The odd one out is not based on the number of consonants/vowels or their position in the letter cluster)",
+      "question_hi": "अंग्रेजी वर्णमाला क्रम पर आधारित, निम्नलिखित चार अक्षर-समूह युग्मों में से तीन निश्चित तरीके से एकसमान हैं और इस प्रकार एक ग्रुप बनाते हैं। कौन-सा अक्षर-समूह युग्म उस ग्रुप से संबंधित नहीं है? (नोट: असंगत अक्षर-समूह युग्म, व्यंजनों/स्वरों की संख्या या अक्षर-समूह में उनकी स्थिति पर आधारित नहीं है)",
+      "options": {
+        "A": {
+          "en": "NK-GD",
+          "hi": "NK-GD"
+        },
+        "B": {
+          "en": "LI-EB",
+          "hi": "LI-EB"
+        },
+        "C": {
+          "en": "TQ-LL",
+          "hi": "TQ-LL"
+        },
+        "D": {
+          "en": "IF-BY",
+          "hi": "IF-BY"
+        }
+      },
+      "correct_option": "C",
+      "explanation_en": "Step 1: Check letter shifts between the two clusters:\nNK -> GD: N(14)-7=G(7), K(11)-7=D(4).\nLI -> EB: L(12)-7=E(5), I(9)-7=B(2).\nIF -> BY: I(9)-7=B(2), F(6)-7=Y(25).\nTQ -> LL: T(20)-8=L(12), Q(17)-5=L(12).\nStep 2: TQ-LL does not follow the (-7, -7) pattern.",
+      "explanation_hi": "चरण 1: दोनों समूहों के अक्षरों का अंतर देखें:\nNK -> GD: (-7, -7)\nLI -> EB: (-7, -7)\nIF -> BY: (-7, -7)\nTQ -> LL: (-8, -5)\nचरण 2: अतः TQ-LL इस ग्रुप से संबंधित नहीं है।",
+      "exam_name": "RRB ALP CBT 1",
+      "exam_year": "2026",
+      "exam_date": "03/11/2026",
+      "shift": "Shift 2 (12:30 PM - 1:30 PM)",
+      "question_type": "Classification - Letter Cluster",
+      "difficulty": "Medium",
+      "source_page_en": 18,
+      "source_page_hi": 22
+    },
+    {
+      "id": "RRB_ALP_2026_S2_Q19",
+      "subject": "Reasoning",
+      "subject_hi": "तर्कशक्ति",
+      "question_en": "What should come in place of the question mark (?) in the given series?\n35, 39, 47, 59, 75, ?",
+      "question_hi": "दी गई श्रृंखला में प्रश्न-चिह्न (?) के स्थान पर क्या आना चाहिए?\n35, 39, 47, 59, 75, ?",
+      "options": {
+        "A": {
+          "en": "96",
+          "hi": "96"
+        },
+        "B": {
+          "en": "94",
+          "hi": "94"
+        },
+        "C": {
+          "en": "97",
+          "hi": "97"
+        },
+        "D": {
+          "en": "95",
+          "hi": "95"
+        }
+      },
+      "correct_option": "D",
+      "explanation_en": "Step 1: Find differences: 39-35 = +4, 47-39 = +8, 59-47 = +12, 75-59 = +16.\nStep 2: Next difference = +20. So 75 + 20 = 95.",
+      "explanation_hi": "चरण 1: अंतर निकालें: 39-35 = +4, 47-39 = +8, 59-47 = +12, 75-59 = +16।\nचरण 2: अगला अंतर = +20। अतः 75 + 20 = 95।",
+      "exam_name": "RRB ALP CBT 1",
+      "exam_year": "2026",
+      "exam_date": "03/11/2026",
+      "shift": "Shift 2 (12:30 PM - 1:30 PM)",
+      "question_type": "Number Series",
+      "difficulty": "Basic",
+      "source_page_en": 18,
+      "source_page_hi": 20
+    },
+    {
+      "id": "RRB_ALP_2026_S2_Q20",
+      "subject": "Reasoning",
+      "subject_hi": "तर्कशक्ति",
+      "question_en": "A question is followed by two statements numbered (I) and (II). You have to decide whether the data provided in the statements are sufficient to answer the question.\nQuestion: Among 5 sticks, K, S, P, H and T, each having a different height, which stick is the tallest?\nStatements:\n(I) K is taller than H but shorter than T. K is shorter than only one stick.\n(II) H is taller than S.",
+      "question_hi": "इस प्रश्न में, एक प्रश्न के बाद (I) और (II) से क्रमांकित दो कथन दिए गए हैं। आपको यह तय करना है कि कथनों में दिया गया डेटा प्रश्न का उत्तर देने के लिए पर्याप्त है या नहीं।\nप्रश्न: पांच छड़ियों, K, S, P, H और T में से प्रत्येक की लंबाई भिन्न-भिन्न है, तो कौन-सी छड़ी सबसे लंबी है?\nकथन:\n(I) K, H से लंबी है लेकिन T से छोटी है। K केवल एक छड़ी से छोटी है।\n(II) H, S से लंबी है।",
+      "options": {
+        "A": {
+          "en": "Data in statement I alone is sufficient to answer the question while data in statement II is not.",
+          "hi": "कथन I में दिया गया डेटा अकेले प्रश्न का उत्तर देने के लिए पर्याप्त है, जबकि कथन II में दिया गया डेटा पर्याप्त नहीं है"
+        },
+        "B": {
+          "en": "Data in both statements I and II together are NOT sufficient to answer the question.",
+          "hi": "कथन I और II दोनों में दिया गया डेटा एक साथ प्रश्न का उत्तर देने के लिए पर्याप्त नहीं है"
+        },
+        "C": {
+          "en": "Data in statement II alone is sufficient to answer the question while data in statement I is not.",
+          "hi": "कथन II में दिया गया डेटा अकेले प्रश्न का उत्तर देने के लिए पर्याप्त है, जबकि कथन I में दिया गया डेटा पर्याप्त नहीं है"
+        },
+        "D": {
+          "en": "Data in both statements I and II together (and not statement I alone or statement II alone) are sufficient to answer the question.",
+          "hi": "कथन I और II दोनों में दिया गया डेटा एक साथ (न तो अकेले कथन I या न अकेले कथन II) प्रश्न का उत्तर देने के लिए पर्याप्त है"
+        }
+      },
+      "correct_option": "A",
+      "explanation_en": "Step 1: From Statement I: K is shorter than only one stick, so K is 2nd tallest. Since K is shorter than T, T must be the tallest stick.\nStep 2: Statement II alone gives no information about the tallest.\nStep 3: Thus, Statement I alone is sufficient.",
+      "explanation_hi": "चरण 1: कथन I से: K केवल एक छड़ी से छोटी है, यानी K दूसरी सबसे लंबी छड़ी है। चूँकि K, T से छोटी है, इसलिए T सबसे लंबी छड़ी है।\nचरण 2: कथन II अकेले पर्याप्त नहीं है।\nचरण 3: अतः केवल कथन I में दिया गया डेटा प्रश्न का उत्तर देने के लिए पर्याप्त है।",
+      "exam_name": "RRB ALP CBT 1",
+      "exam_year": "2026",
+      "exam_date": "03/11/2026",
+      "shift": "Shift 2 (12:30 PM - 1:30 PM)",
+      "question_type": "Data Sufficiency",
+      "difficulty": "Medium",
+      "source_page_en": 18,
+      "source_page_hi": 22
+    },
+    {
+      "id": "RRB_ALP_2026_S2_Q21",
+      "subject": "General Science",
+      "subject_hi": "सामान्य विज्ञान",
+      "question_en": "The relative strength of the magnetic field is indicated by the degree of _______.",
+      "question_hi": "चुंबकीय क्षेत्र की आपेक्षिक प्रबलता को _______ की कोटि द्वारा दर्शाया जाता है।",
+      "options": {
+        "A": {
+          "en": "Length of the field lines",
+          "hi": "क्षेत्र रेखाओं की लंबाई"
+        },
+        "B": {
+          "en": "Colour of the filings",
+          "hi": "लौह चूर्ण के रंग"
+        },
+        "C": {
+          "en": "Number of poles involved",
+          "hi": "शामिल ध्रुवों की संख्या"
+        },
+        "D": {
+          "en": "Closeness of the field lines",
+          "hi": "क्षेत्र रेखाओं की निकटता"
+        }
+      },
+      "correct_option": "D",
+      "explanation_en": "Step 1: Where magnetic field lines are crowded (closer together), the magnetic field is stronger.\nStep 2: Thus, the degree of closeness of field lines shows the relative strength of the magnetic field.",
+      "explanation_hi": "चरण 1: जहाँ चुंबकीय क्षेत्र रेखाएँ अधिक सघन (निकट) होती हैं, वहाँ चुंबकीय क्षेत्र अधिक प्रबल होता है।\nचरण 2: अतः क्षेत्र रेखाओं की निकटता चुंबकीय क्षेत्र की आपेक्षिक प्रबलता को दर्शाती है।",
+      "exam_name": "RRB ALP CBT 1",
+      "exam_year": "2026",
+      "exam_date": "03/11/2026",
+      "shift": "Shift 2 (12:30 PM - 1:30 PM)",
+      "question_type": "Physics - Magnetism",
+      "difficulty": "Basic",
+      "source_page_en": 18,
+      "source_page_hi": 22
+    },
+    {
+      "id": "RRB_ALP_2026_S2_Q22",
+      "subject": "Reasoning",
+      "subject_hi": "तर्कशक्ति",
+      "question_en": "Seven boxes, C, D, E, F, X, Y and Z, are kept one over the other but not necessarily in the same order. Only three boxes are kept above X. Only one box is kept between F and X. Only three boxes are kept between F and C. C is kept at some place above X. E is kept immediately below C. Z is kept at one of the places above D. Y is not kept immediately above or below F. Which box is kept at the lowermost position?",
+      "question_hi": "सात बॉक्स, C, D, E, F, X, Y और Z, एक के ऊपर एक रखे गए हैं, लेकिन आवश्यक नहीं है कि वे इसी क्रम में रखे गए हों। X के ऊपर केवल तीन बॉक्स रखे गए हैं। F और X के बीच केवल एक बॉक्स रखा गया है। F और C के बीच केवल तीन बॉक्स रखे गए हैं। C को X के ऊपर किसी स्थान पर रखा गया है। E को C के ठीक नीचे रखा गया है। Z को D के ऊपर किसी एक स्थान पर रखा गया है। Y को F के ठीक ऊपर या नीचे नहीं रखा गया है। किस बॉक्स को सबसे निचले स्थान पर रखा गया है?",
+      "options": {
+        "A": {
+          "en": "Y",
+          "hi": "Y"
+        },
+        "B": {
+          "en": "D",
+          "hi": "D"
+        },
+        "C": {
+          "en": "C",
+          "hi": "C"
+        },
+        "D": {
+          "en": "X",
+          "hi": "X"
+        }
+      },
+      "correct_option": "B",
+      "explanation_en": "Step 1: Positions 7 (top) to 1 (bottom). 3 boxes above X => X = 4.\nStep 2: 1 box between F and X => F = 2 or 6. Since 3 boxes between F and C and C is above X(4), F = 2 and C = 6.\nStep 3: E immediately below C => E = 5.\nStep 4: Y is not adjacent to F(2), so Y cannot be 1 or 3 => Y = 7.\nStep 5: Z is above D in remaining slots (3 and 1) => Z = 3, D = 1.\nStep 6: Order (top to bottom): Y, C, E, X, Z, F, D. Lowermost box = D.",
+      "explanation_hi": "चरण 1: ऊपर से नीचे 7 से 1 स्थान मानें। X के ऊपर 3 बॉक्स => X = 4।\nचरण 2: F और X के बीच 1 बॉक्स, तथा F और C के बीच 3 बॉक्स (C, X के ऊपर) => F = 2 और C = 6।\nचरण 3: E, C के ठीक नीचे => E = 5।\nचरण 4: Y, F(2) के ठीक ऊपर या नीचे नहीं है => Y = 7।\nचरण 5: बचे स्थानों (3, 1) में Z, D के ऊपर है => Z = 3, D = 1।\nचरण 6: सबसे निचले स्थान पर बॉक्स D है।",
+      "exam_name": "RRB ALP CBT 1",
+      "exam_year": "2026",
+      "exam_date": "03/11/2026",
+      "shift": "Shift 2 (12:30 PM - 1:30 PM)",
+      "question_type": "Box Puzzle",
+      "difficulty": "Advanced",
+      "source_page_en": 18,
+      "source_page_hi": 17
+    },
+    {
+      "id": "RRB_ALP_2026_S2_Q23",
+      "subject": "General Science",
+      "subject_hi": "सामान्य विज्ञान",
+      "question_en": "The species name in binomial nomenclature indicates a group of organisms capable of _______ and producing offspring.",
+      "question_hi": "द्विपद नामपद्धति में प्रजातियों का नाम ऐसे जीव समूहों को इंगित करता है, जो _______ संतान उत्पन्न करने में सक्षम होते हैं।",
+      "options": {
+        "A": {
+          "en": "interbreeding",
+          "hi": "अंतः प्रजनन करके"
+        },
+        "B": {
+          "en": "competing",
+          "hi": "प्रतिस्पर्धा करके"
+        },
+        "C": {
+          "en": "hibernating",
+          "hi": "शीत निष्क्रिय होकर"
+        },
+        "D": {
+          "en": "migrating",
+          "hi": "प्रवास करके"
+        }
+      },
+      "correct_option": "A",
+      "explanation_en": "Step 1: A biological species is defined as a group of similar organisms capable of interbreeding naturally to produce fertile offspring.",
+      "explanation_hi": "चरण 1: जैविक प्रजाति (species) उन समान जीवों का समूह है जो आपस में अंतः प्रजनन (interbreeding) करके संतान उत्पन्न करने में सक्षम होते हैं।",
+      "exam_name": "RRB ALP CBT 1",
+      "exam_year": "2026",
+      "exam_date": "03/11/2026",
+      "shift": "Shift 2 (12:30 PM - 1:30 PM)",
+      "question_type": "Biology - Taxonomy",
+      "difficulty": "Basic",
+      "source_page_en": 18,
+      "source_page_hi": 20
+    },
+    {
+      "id": "RRB_ALP_2026_S2_Q24",
+      "subject": "Reasoning",
+      "subject_hi": "तर्कशक्ति",
+      "question_en": "The position(s) of how many letters will remain unchanged if each letter in the word FORGETS is arranged in the English alphabetical order?",
+      "question_hi": "यदि शब्द FORGETS के प्रत्येक अक्षर को अंग्रेजी वर्णमाला क्रम में व्यवस्थित किया जाए, तो कितने अक्षरों का स्थान अपरिवर्तित रहेगा?",
+      "options": {
+        "A": {
+          "en": "1",
+          "hi": "1"
+        },
+        "B": {
+          "en": "3",
+          "hi": "3"
+        },
+        "C": {
+          "en": "0",
+          "hi": "0"
+        },
+        "D": {
+          "en": "2",
+          "hi": "2"
+        }
+      },
+      "correct_option": "C",
+      "explanation_en": "Step 1: Original: F O R G E T S\nStep 2: Alphabetical: E F G O R S T\nStep 3: Comparing each position: F≠E, O≠F, R≠G, G≠O, E≠R, T≠S, S≠T. Zero letters remain unchanged.",
+      "explanation_hi": "चरण 1: मूल शब्द: F O R G E T S\nचरण 2: वर्णमाला क्रम: E F G O R S T\nचरण 3: तुलना करने पर किसी भी अक्षर का स्थान समान नहीं है। अतः उत्तर 0 है।",
+      "exam_name": "RRB ALP CBT 1",
+      "exam_year": "2026",
+      "exam_date": "03/11/2026",
+      "shift": "Shift 2 (12:30 PM - 1:30 PM)",
+      "question_type": "Alphabetical Arrangement",
+      "difficulty": "Basic",
+      "source_page_en": 19,
+      "source_page_hi": 17
+    },
+    {
+      "id": "RRB_ALP_2026_S2_Q25",
+      "subject": "Mathematics",
+      "subject_hi": "गणित",
+      "question_en": "A tap fills a tank in 6 hours. Another tap empties the full tank in 12 hours. How long (in hours) will it take to fill three-fourths of the tank, if the tank is empty initially and both the taps are opened together?",
+      "question_hi": "कोई नल किसी टैंक को 6 घंटे में भरता है। एक अन्य नल भरे हुए टैंक को 12 घंटे में खाली कर देता है। यदि टैंक शुरू में खाली है और दोनों नल एक-साथ चालू किए जाते हैं, तो टैंक का तीन-चौथाई हिस्सा भरने में कितना समय (घंटे में) लगेगा?",
+      "options": {
+        "A": {
+          "en": "27",
+          "hi": "27"
+        },
+        "B": {
+          "en": "36",
+          "hi": "36"
+        },
+        "C": {
+          "en": "18",
+          "hi": "18"
+        },
+        "D": {
+          "en": "9",
+          "hi": "9"
+        }
+      },
+      "correct_option": "D",
+      "explanation_en": "Step 1: Net filling rate per hour = 1/6 - 1/12 = 1/12 of tank.\nStep 2: Time to fill full tank = 12 hours.\nStep 3: Time to fill 3/4 of tank = (3/4) × 12 = 9 hours.",
+      "explanation_hi": "चरण 1: 1 घंटे में भरा गया कुल भाग = 1/6 - 1/12 = 1/12।\nचरण 2: पूरी टंकी भरने में लगा समय = 12 घंटे।\nचरण 3: 3/4 भाग भरने में लगा समय = (3/4) × 12 = 9 घंटे।",
+      "exam_name": "RRB ALP CBT 1",
+      "exam_year": "2026",
+      "exam_date": "03/11/2026",
+      "shift": "Shift 2 (12:30 PM - 1:30 PM)",
+      "question_type": "Pipes & Cisterns",
+      "difficulty": "Basic",
+      "source_page_en": 19,
+      "source_page_hi": 24
+    },
+    {
+      "id": "RRB_ALP_2026_S2_Q26",
+      "subject": "Reasoning",
+      "subject_hi": "तर्कशक्ति",
+      "question_en": "Refer to the following letter series and answer the question.\n(Left) B E H K M Z U X J C A P D F W J I V N U R O Y (Right)\nHow many such consonants are there each of which is immediately preceded by a vowel and also immediately followed by a vowel?",
+      "question_hi": "निम्नलिखित अक्षर श्रृंखला का संदर्भ लीजिए और दिए गए प्रश्न का उत्तर दीजिए।\n(बाएं) B E H K M Z U X J C A P D F W J I V N U R O Y (दाएं)\nऐसे कितने व्यंजन हैं, जिनमें से प्रत्येक के ठीक पहले एक स्वर है और ठीक बाद में भी एक स्वर है?",
+      "options": {
+        "A": {
+          "en": "Two",
+          "hi": "दो"
+        },
+        "B": {
+          "en": "Three",
+          "hi": "तीन"
+        },
+        "C": {
+          "en": "None",
+          "hi": "एक भी नहीं"
+        },
+        "D": {
+          "en": "One",
+          "hi": "एक"
+        }
+      },
+      "correct_option": "D",
+      "explanation_en": "Step 1: Look for the pattern Vowel - Consonant - Vowel.\nStep 2: Scanning the series: B E H K M Z U X J C A P D F W J I V N [U R O] Y.\nStep 3: Only 'R' (in U R O) is immediately preceded and followed by a vowel. Count = One.",
+      "explanation_hi": "चरण 1: हमें (स्वर - व्यंजन - स्वर) का पैटर्न खोजना है।\nचरण 2: श्रृंखला में केवल 'U R O' में व्यंजन 'R' के ठीक पहले और ठीक बाद स्वर है।\nचरण 3: अतः कुल संख्या = एक।",
+      "exam_name": "RRB ALP CBT 1",
+      "exam_year": "2026",
+      "exam_date": "03/11/2026",
+      "shift": "Shift 2 (12:30 PM - 1:30 PM)",
+      "question_type": "Letter Series Counting",
+      "difficulty": "Basic",
+      "source_page_en": 19,
+      "source_page_hi": 21
+    },
+    {
+      "id": "RRB_ALP_2026_S2_Q27",
+      "subject": "Mathematics",
+      "subject_hi": "गणित",
+      "question_en": "If 4x + 5y = 174 and 3x / 2y = 12 / 11, then what is the value of y² - x²?",
+      "question_hi": "यदि 4x + 5y = 174 और 3x / 2y = 12 / 11 हो, तो y² - x² का मान ज्ञात कीजिए।",
+      "options": {
+        "A": {
+          "en": "228",
+          "hi": "228"
+        },
+        "B": {
+          "en": "208",
+          "hi": "208"
+        },
+        "C": {
+          "en": "168",
+          "hi": "168"
+        },
+        "D": {
+          "en": "154",
+          "hi": "154"
+        }
+      },
+      "correct_option": "A",
+      "explanation_en": "Step 1: 3x / 2y = 12 / 11 => x / y = (12 × 2) / (11 × 3) = 8 / 11.\nStep 2: Let x = 8k and y = 11k. Substitute in 4x + 5y = 174: 32k + 55k = 174 => 87k = 174 => k = 2.\nStep 3: x = 16, y = 22. Thus y² - x² = 22² - 16² = 484 - 256 = 228.",
+      "explanation_hi": "चरण 1: 3x / 2y = 12 / 11 => x / y = 8 / 11।\nचरण 2: माना x = 8k, y = 11k। समीकरण 4x + 5y = 174 में रखने पर: 32k + 55k = 174 => 87k = 174 => k = 2।\nचरण 3: x = 16, y = 22। अतः y² - x² = 22² - 16² = 484 - 256 = 228।",
+      "exam_name": "RRB ALP CBT 1",
+      "exam_year": "2026",
+      "exam_date": "03/11/2026",
+      "shift": "Shift 2 (12:30 PM - 1:30 PM)",
+      "question_type": "Algebra - Linear Equations",
+      "difficulty": "Medium",
+      "source_page_en": 19,
+      "source_page_hi": 23
+    },
+    {
+      "id": "RRB_ALP_2026_S2_Q28",
+      "subject": "Mathematics",
+      "subject_hi": "गणित",
+      "question_en": "Given that 75^0.58 = x, 75^0.76 = y and x^z = y^9, then the value of z is: (Round off to the nearest integer)",
+      "question_hi": "दिया गया है कि 75^0.58 = x, 75^0.76 = y और x^z = y^9 है, तो z का मान ज्ञात कीजिए। (निकटतम पूर्णांक तक पूर्णांकित करें)",
+      "options": {
+        "A": {
+          "en": "14",
+          "hi": "14"
+        },
+        "B": {
+          "en": "11",
+          "hi": "11"
+        },
+        "C": {
+          "en": "13",
+          "hi": "13"
+        },
+        "D": {
+          "en": "12",
+          "hi": "12"
+        }
+      },
+      "correct_option": "D",
+      "explanation_en": "Step 1: Substitute x and y into x^z = y^9: (75^0.58)^z = (75^0.76)^9.\nStep 2: Equate exponents: 0.58z = 9 × 0.76 = 6.84.\nStep 3: z = 6.84 / 0.58 ≈ 11.79, which rounds to 12.",
+      "explanation_hi": "चरण 1: x^z = y^9 में मान रखने पर: (75^0.58)^z = (75^0.76)^9।\nचरण 2: घातों की तुलना करने पर: 0.58z = 9 × 0.76 = 6.84।\nचरण 3: z = 6.84 / 0.58 ≈ 11.79 ≈ 12 (निकटतम पूर्णांक)।",
+      "exam_name": "RRB ALP CBT 1",
+      "exam_year": "2026",
+      "exam_date": "03/11/2026",
+      "shift": "Shift 2 (12:30 PM - 1:30 PM)",
+      "question_type": "Surds & Indices",
+      "difficulty": "Medium",
+      "source_page_en": 19,
+      "source_page_hi": 18
+    },
+    {
+      "id": "RRB_ALP_2026_S2_Q29",
+      "subject": "Reasoning",
+      "subject_hi": "तर्कशक्ति",
+      "question_en": "Refer to the following letter series and answer the question.\n(Left) Y Z T G N K E B A P L O Y U N E O B F V T K S A O D X (Right)\nHow many letters are there in the English alphabetical series between the letter which is fourth from the right end and fourth from the left end of the series?",
+      "question_hi": "निम्नलिखित अक्षर श्रृंखला का संदर्भ लीजिए तथा प्रश्न का उत्तर दीजिए।\n(बाएं) Y Z T G N K E B A P L O Y U N E O B F V T K S A O D X (दाएं)\nश्रृंखला के दाएं छोर से चौथे अक्षर और बाएं छोर से चौथे अक्षर के बीच अंग्रेजी वर्णमाला क्रम में कितने अक्षर हैं?",
+      "options": {
+        "A": {
+          "en": "Five",
+          "hi": "पांच"
+        },
+        "B": {
+          "en": "Four",
+          "hi": "चार"
+        },
+        "C": {
+          "en": "Six",
+          "hi": "छह"
+        },
+        "D": {
+          "en": "Three",
+          "hi": "तीन"
+        }
+      },
+      "correct_option": "A",
+      "explanation_en": "Step 1: 4th letter from left = G (Y, Z, T, G).\nStep 2: 4th letter from right = A (X, D, O, A).\nStep 3: Letters between A and G in English alphabet = B, C, D, E, F -> 5 letters.",
+      "explanation_hi": "चरण 1: बाएं से चौथा अक्षर = G।\nचरण 2: दाएं से चौथा अक्षर = A।\nचरण 3: अंग्रेजी वर्णमाला में A और G के बीच अक्षर = B, C, D, E, F -> कुल 5 अक्षर।",
+      "exam_name": "RRB ALP CBT 1",
+      "exam_year": "2026",
+      "exam_date": "03/11/2026",
+      "shift": "Shift 2 (12:30 PM - 1:30 PM)",
+      "question_type": "Alphabet Test",
+      "difficulty": "Basic",
+      "source_page_en": 19,
+      "source_page_hi": 21
+    },
+    {
+      "id": "RRB_ALP_2026_S2_Q30",
+      "subject": "Reasoning",
+      "subject_hi": "तर्कशक्ति",
+      "question_en": "B, E, G, R, U and V live on six different floors of the same building. The lowermost floor in the building is numbered 1, the floor above it, number 2 and so on till the topmost floor is numbered 6. U lives on an odd numbered floor but not 3. The sum of floors on which U and E live is 7. G lives immediately below B. V lives on the top floor. How many people live below B?",
+      "question_hi": "B, E, G, R, U और V एक ही इमारत के छह अलग-अलग तलों पर रहते हैं। इमारत में सबसे नीचे वाले तल का क्रमांक 1 है, उसके ऊपर वाले तल का क्रमांक 2 है और इसी तरह सबसे ऊपर वाले तल का क्रमांक 6 है। U, विषम क्रमांक वाले किसी तल पर रहता है लेकिन तल क्रमांक 3 पर नहीं रहता है। U और E के तलों के क्रमांकों का योगफल 7 है। G, B के ठीक नीचे वाले तल पर रहता है। V सबसे ऊपर वाले तल पर रहता है। B से नीचे कितने व्यक्ति रहते हैं?",
+      "options": {
+        "A": {
+          "en": "1",
+          "hi": "1"
+        },
+        "B": {
+          "en": "4",
+          "hi": "4"
+        },
+        "C": {
+          "en": "3",
+          "hi": "3"
+        },
+        "D": {
+          "en": "2",
+          "hi": "2"
+        }
+      },
+      "correct_option": "C",
+      "explanation_en": "Step 1: V = Floor 6. U is odd and not 3 => U = 1 or 5.\nStep 2: U + E = 7. If U = 1, E = 6 (already V). So U = 5 and E = 2.\nStep 3: G immediately below B => only consecutive empty floors are 4 and 3. So B = 4, G = 3. Remaining R = 1.\nStep 4: People below B (Floor 4) = 3 (G, E, R).",
+      "explanation_hi": "चरण 1: V = तल 6। U विषम तल पर है पर 3 नहीं => U = 1 या 5।\nचरण 2: U + E = 7। यदि U = 1 तो E = 6 (जो V का है), अतः U = 5 और E = 2।\nचरण 3: G, B के ठीक नीचे है => B = 4, G = 3। शेष R = 1।\nचरण 4: B (तल 4) से नीचे 3 व्यक्ति (G, E, R) रहते हैं।",
+      "exam_name": "RRB ALP CBT 1",
+      "exam_year": "2026",
+      "exam_date": "03/11/2026",
+      "shift": "Shift 2 (12:30 PM - 1:30 PM)",
+      "question_type": "Floor Puzzle",
+      "difficulty": "Medium",
+      "source_page_en": 20,
+      "source_page_hi": 17
+    },
+    {
+      "id": "RRB_ALP_2026_S2_Q31",
+      "subject": "General Science",
+      "subject_hi": "सामान्य विज्ञान",
+      "question_en": "Why do food chains generally consist of only three or four steps?",
+      "question_hi": "खाद्य श्रृंखलाओं में सामान्यतः केवल तीन या चार चरण क्यों होते हैं?",
+      "options": {
+        "A": {
+          "en": "Producers cannot make enough food",
+          "hi": "उत्पादक पर्याप्त भोजन नहीं बना पाते हैं"
+        },
+        "B": {
+          "en": "Significant energy loss occurs at each trophic level",
+          "hi": "प्रत्येक पोषी स्तर पर ऊर्जा का काफी ह्रास होता है"
+        },
+        "C": {
+          "en": "Herbivores outnumber carnivores",
+          "hi": "मांसाहारी की तुलना में शाकाहारी की संख्या अधिक होती है"
+        },
+        "D": {
+          "en": "Only a few species exist in ecosystems",
+          "hi": "पारिस्थितिकी तंत्र में केवल कुछ ही प्रजातियां मौजूद होती हैं"
+        }
+      },
+      "correct_option": "B",
+      "explanation_en": "Step 1: According to Lindeman's 10% law, only about 10% of energy is transferred from one trophic level to the next; 90% is lost mostly as heat.\nStep 2: After 3–4 steps, very little usable energy remains to support further levels.",
+      "explanation_hi": "चरण 1: 10% के नियम के अनुसार, एक पोषी स्तर से अगले स्तर पर केवल 10% ऊर्जा स्थानांतरित होती है और लगभग 90% ऊर्जा का ह्रास हो जाता है।\nचरण 2: इसलिए 3-4 चरणों के बाद आगे के स्तरों के लिए बहुत कम उपयोगी ऊर्जा बचती है।",
+      "exam_name": "RRB ALP CBT 1",
+      "exam_year": "2026",
+      "exam_date": "03/11/2026",
+      "shift": "Shift 2 (12:30 PM - 1:30 PM)",
+      "question_type": "Biology - Ecology",
+      "difficulty": "Basic",
+      "source_page_en": 20,
+      "source_page_hi": 21
+    },
+    {
+      "id": "RRB_ALP_2026_S2_Q32",
+      "subject": "Reasoning",
+      "subject_hi": "तर्कशक्ति",
+      "question_en": "Which of the following letter-number clusters will replace the question mark (?) in the given series to make it logically complete?\nBSP 13, DPR 21, FMT 29, HJV 37, ?",
+      "question_hi": "निम्नलिखित में से कौन-सा अक्षर-संख्या समूह, दी गई श्रृंखला को तार्किक रूप से पूर्ण बनाने के लिए प्रश्न-चिह्न (?) को प्रतिस्थापित करेगा?\nBSP 13, DPR 21, FMT 29, HJV 37, ?",
+      "options": {
+        "A": {
+          "en": "HGY 43",
+          "hi": "HGY 43"
+        },
+        "B": {
+          "en": "GHX 43",
+          "hi": "GHX 43"
+        },
+        "C": {
+          "en": "JGX 45",
+          "hi": "JGX 45"
+        },
+        "D": {
+          "en": "KHW 41",
+          "hi": "KHW 41"
+        }
+      },
+      "correct_option": "C",
+      "explanation_en": "Step 1: 1st letter (+2): B, D, F, H, J.\nStep 2: 2nd letter (-3): S(19), P(16), M(13), J(10), G(7).\nStep 3: 3rd letter (+2): P, R, T, V, X.\nStep 4: Number (+8): 13, 21, 29, 37, 45.\nStep 5: Result = JGX 45.",
+      "explanation_hi": "चरण 1: पहला अक्षर (+2): B, D, F, H, J।\nचरण 2: दूसरा अक्षर (-3): S, P, M, J, G।\nचरण 3: तीसरा अक्षर (+2): P, R, T, V, X।\nचरण 4: संख्या (+8): 13, 21, 29, 37, 45।\nचरण 5: सही उत्तर = JGX 45।",
+      "exam_name": "RRB ALP CBT 1",
+      "exam_year": "2026",
+      "exam_date": "03/11/2026",
+      "shift": "Shift 2 (12:30 PM - 1:30 PM)",
+      "question_type": "Alphanumeric Series",
+      "difficulty": "Medium",
+      "source_page_en": 20,
+      "source_page_hi": 22
+    },
+    {
+      "id": "RRB_ALP_2026_S2_Q33",
+      "subject": "Reasoning",
+      "subject_hi": "तर्कशक्ति",
+      "question_en": "If 'A' stands for '÷', 'B' stands for '×', 'C' stands for '+' and 'D' stands for '−', then what will come in place of question mark (?) in the following equation?\n1 B 2 D 6 A 2 C 3 = ?",
+      "question_hi": "यदि 'A' का अर्थ '÷' है, 'B' का अर्थ '×' है, 'C' का अर्थ '+' है तथा 'D' का अर्थ '−' है, तो निम्नलिखित समीकरण में प्रश्न-चिह्न (?) के स्थान पर क्या आएगा?\n1 B 2 D 6 A 2 C 3 = ?",
+      "options": {
+        "A": {
+          "en": "3",
+          "hi": "3"
+        },
+        "B": {
+          "en": "4",
+          "hi": "4"
+        },
+        "C": {
+          "en": "5",
+          "hi": "5"
+        },
+        "D": {
+          "en": "2",
+          "hi": "2"
+        }
+      },
+      "correct_option": "D",
+      "explanation_en": "Step 1: Replace letters with signs: 1 × 2 - 6 ÷ 2 + 3.\nStep 2: Apply BODMAS: 2 - 3 + 3 = 2.",
+      "explanation_hi": "चरण 1: अक्षरों के स्थान पर चिह्न रखें: 1 × 2 - 6 ÷ 2 + 3।\nचरण 2: BODMAS से हल करें: 2 - 3 + 3 = 2।",
+      "exam_name": "RRB ALP CBT 1",
+      "exam_year": "2026",
+      "exam_date": "03/11/2026",
+      "shift": "Shift 2 (12:30 PM - 1:30 PM)",
+      "question_type": "Mathematical Operations",
+      "difficulty": "Basic",
+      "source_page_en": 20,
+      "source_page_hi": 17
+    },
+    {
+      "id": "RRB_ALP_2026_S2_Q34",
+      "subject": "General Awareness",
+      "subject_hi": "सामान्य जागरूकता",
+      "question_en": "In May 2026, which Kerala-based fabless semiconductor startup launched India's first indigenous AI system-on-chip (SoC) designed for smart surveillance cameras, edge AI boxes, and video gateways?",
+      "question_hi": "मई 2026 में, किस केरल आधारित फैबलेस सेमीकंडक्टर स्टार्टअप ने भारत का पहला स्वदेशी AI सिस्टम-ऑन-चिप (SoC) लॉन्च किया, जिसे स्मार्ट सर्विलांस कैमरा, एज AI बॉक्स और वीडियो गेटवे के लिए डिजाइन किया गया है?",
+      "options": {
+        "A": {
+          "en": "InCore Semiconductors",
+          "hi": "इनकोर सेमीकंडक्टर्स (InCore Semiconductors)"
+        },
+        "B": {
+          "en": "Mindgrove Technologies",
+          "hi": "माइंडग्रोव टेक्नोलॉजीज (Mindgrove Technologies)"
+        },
+        "C": {
+          "en": "Saankhya Labs",
+          "hi": "सांख्य लैब्स (Saankhya Labs)"
+        },
+        "D": {
+          "en": "Netrasemi",
+          "hi": "नेट्रासेमी (Netrasemi)"
+        }
+      },
+      "correct_option": "D",
+      "explanation_en": "Step 1: Netrasemi, a Kerala-based fabless semiconductor startup, launched India's first indigenous edge-AI SoC in May 2026 for smart cameras and edge AI devices.",
+      "explanation_hi": "चरण 1: केरल स्थित फैबलेस सेमीकंडक्टर स्टार्टअप नेट्रासेमी (Netrasemi) ने मई 2026 में भारत का पहला स्वदेशी एज-AI सिस्टम-ऑन-चिप (SoC) लॉन्च किया।",
+      "exam_name": "RRB ALP CBT 1",
+      "exam_year": "2026",
+      "exam_date": "03/11/2026",
+      "shift": "Shift 2 (12:30 PM - 1:30 PM)",
+      "question_type": "Current Affairs - Science & Tech",
+      "difficulty": "Medium",
+      "source_page_en": 20,
+      "source_page_hi": 26
+    },
+    {
+      "id": "RRB_ALP_2026_S2_Q35",
+      "subject": "Reasoning",
+      "subject_hi": "तर्कशक्ति",
+      "question_en": "This question is based on the five, three-digit numbers given below.\n(Left) 594 247 578 426 947 (Right)\n(Example: 697 - First digit = 6, second digit = 9 and third digit = 7. NOTE: All operations to be done from left to right.)\nWhat will be the resultant if the third digit of the highest number is added to the third digit of the lowest number?",
+      "question_hi": "यह प्रश्न नीचे दी गई पाँच, तीन-अंकीय संख्याओं पर आधारित है।\n(बाएं) 594 247 578 426 947 (दाएं)\n(उदाहरण के लिए 697 लीजिए इसमें पहला अंक = 6 है, दूसरा अंक = 9 और तीसरा अंक = 7 है। नोट: सभी संक्रियाएं बाएं से दाएं की जानी चाहिए।)\nयदि सबसे बड़ी संख्या के तीसरे अंक को सबसे छोटी संख्या के तीसरे अंक में जोड़ा जाए, तो परिणाम क्या होगा?",
+      "options": {
+        "A": {
+          "en": "10",
+          "hi": "10"
+        },
+        "B": {
+          "en": "18",
+          "hi": "18"
+        },
+        "C": {
+          "en": "14",
+          "hi": "14"
+        },
+        "D": {
+          "en": "6",
+          "hi": "6"
+        }
+      },
+      "correct_option": "C",
+      "explanation_en": "Step 1: Highest number = 947 -> third digit = 7.\nStep 2: Lowest number = 247 -> third digit = 7.\nStep 3: Sum = 7 + 7 = 14.",
+      "explanation_hi": "चरण 1: सबसे बड़ी संख्या = 947 -> तीसरा अंक = 7।\nचरण 2: सबसे छोटी संख्या = 247 -> तीसरा अंक = 7।\nचरण 3: योगफल = 7 + 7 = 14।",
+      "exam_name": "RRB ALP CBT 1",
+      "exam_year": "2026",
+      "exam_date": "03/11/2026",
+      "shift": "Shift 2 (12:30 PM - 1:30 PM)",
+      "question_type": "Number Series Operations",
+      "difficulty": "Basic",
+      "source_page_en": 20,
+      "source_page_hi": 16
+    },
+    {
+      "id": "RRB_ALP_2026_S2_Q36",
+      "subject": "Mathematics",
+      "subject_hi": "गणित",
+      "question_en": "Find the value of: [√(sec²A - 1) / (1 - cot A)] + [√(cosec²A - 1) / (1 - tan A)] - 1 - √(sec²A - 1) - √(cosec²A - 1)",
+      "question_hi": "निम्नलिखित का मान ज्ञात कीजिए:\n[√(sec²A - 1) / (1 - cot A)] + [√(cosec²A - 1) / (1 - tan A)] - 1 - √(sec²A - 1) - √(cosec²A - 1)",
+      "options": {
+        "A": {
+          "en": "tan A",
+          "hi": "tan A"
+        },
+        "B": {
+          "en": "4",
+          "hi": "4"
+        },
+        "C": {
+          "en": "tan A + cot A",
+          "hi": "tan A + cot A"
+        },
+        "D": {
+          "en": "3",
+          "hi": "3"
+        }
+      },
+      "correct_option": "B",
+      "explanation_en": "Step 1: Using identities √(sec²A - 1) = tan A and √(cosec²A - 1) = cot A.\nStep 2: [tan A / (1 - cot A)] + [cot A / (1 - tan A)] = 1 + tan A + cot A.\nStep 3: Note: Algebraically, (1 + tan A + cot A) - 1 - tan A - cot A = 0, which is not among the options (likely a misprint of '+3' as '-1' in the official RRB paper). As per the official RRB answer key, Option B (4) is marked correct.",
+      "explanation_hi": "चरण 1: सर्वसमिकाओं से √(sec²A - 1) = tan A और √(cosec²A - 1) = cot A।\nचरण 2: [tan A / (1 - cot A)] + [cot A / (1 - tan A)] = 1 + tan A + cot A।\nचरण 3: नोट: गणितीय रूप से (1 + tan A + cot A) - 1 - tan A - cot A = 0 आता है, जो विकल्पों में नहीं है (संभवतः आधिकारिक पेपर में '+3' की जगह '-1' छप गया)। आधिकारिक RRB उत्तर कुंजी के अनुसार विकल्प B (4) सही माना गया है।",
+      "exam_name": "RRB ALP CBT 1",
+      "exam_year": "2026",
+      "exam_date": "03/11/2026",
+      "shift": "Shift 2 (12:30 PM - 1:30 PM)",
+      "question_type": "Trigonometry",
+      "difficulty": "Advanced",
+      "source_page_en": 21,
+      "source_page_hi": 18
+    },
+    {
+      "id": "RRB_ALP_2026_S2_Q37",
+      "subject": "Reasoning",
+      "subject_hi": "तर्कशक्ति",
+      "question_en": "18 is related to 325 following a certain logic. Following the same logic, 6 is related to 37. To which of the following is 17 related, following the same logic? (NOTE: Operations should be performed on the whole numbers, without breaking down the numbers into their constituent digits.)",
+      "question_hi": "एक निश्चित तर्क का अनुसरण करते हुए 18 का संबंध 325 से है। उसी तर्क का अनुसरण करते हुए, 6 का संबंध 37 से है। उसी तर्क का अनुसरण करते हुए 17 का संबंध निम्नलिखित में से किससे है? (नोट: संख्याओं को उनके घटक अंकों में तोड़े बिना, संक्रियाएं केवल पूर्ण संख्याओं पर की जानी चाहिए।)",
+      "options": {
+        "A": {
+          "en": "291",
+          "hi": "291"
+        },
+        "B": {
+          "en": "288",
+          "hi": "288"
+        },
+        "C": {
+          "en": "292",
+          "hi": "292"
+        },
+        "D": {
+          "en": "290",
+          "hi": "290"
+        }
+      },
+      "correct_option": "D",
+      "explanation_en": "Step 1: Pattern is n -> n² + 1.\nStep 2: 18² + 1 = 324 + 1 = 325; 6² + 1 = 36 + 1 = 37.\nStep 3: For 17: 17² + 1 = 289 + 1 = 290.",
+      "explanation_hi": "चरण 1: तर्क है n -> n² + 1।\nचरण 2: 18² + 1 = 325; 6² + 1 = 37।\nचरण 3: 17 के लिए: 17² + 1 = 289 + 1 = 290।",
+      "exam_name": "RRB ALP CBT 1",
+      "exam_year": "2026",
+      "exam_date": "03/11/2026",
+      "shift": "Shift 2 (12:30 PM - 1:30 PM)",
+      "question_type": "Number Analogy",
+      "difficulty": "Basic",
+      "source_page_en": 21,
+      "source_page_hi": 20
+    },
+    {
+      "id": "RRB_ALP_2026_S2_Q38",
+      "subject": "Reasoning",
+      "subject_hi": "तर्कशक्ति",
+      "question_en": "What should come in place of '?' in the given series?\n235 172 141 126 119 ?",
+      "question_hi": "दी गई श्रृंखला में '?' के स्थान पर क्या आना चाहिए?\n235 172 141 126 119 ?",
+      "options": {
+        "A": {
+          "en": "116",
+          "hi": "116"
+        },
+        "B": {
+          "en": "120",
+          "hi": "120"
+        },
+        "C": {
+          "en": "121",
+          "hi": "121"
+        },
+        "D": {
+          "en": "115",
+          "hi": "115"
+        }
+      },
+      "correct_option": "A",
+      "explanation_en": "Step 1: Find differences: 235-172 = 63, 172-141 = 31, 141-126 = 15, 126-119 = 7.\nStep 2: Differences are (2^6 - 1)=63, (2^5 - 1)=31, (2^4 - 1)=15, (2^3 - 1)=7. Next is (2^2 - 1) = 3.\nStep 3: 119 - 3 = 116.",
+      "explanation_hi": "चरण 1: अंतर देखें: -63, -31, -15, -7।\nचरण 2: प्रत्येक अंतर (2^n - 1) के रूप में है: 63, 31, 15, 7, अगला अंतर = 3।\nचरण 3: 119 - 3 = 116।",
+      "exam_name": "RRB ALP CBT 1",
+      "exam_year": "2026",
+      "exam_date": "03/11/2026",
+      "shift": "Shift 2 (12:30 PM - 1:30 PM)",
+      "question_type": "Number Series",
+      "difficulty": "Medium",
+      "source_page_en": 21,
+      "source_page_hi": 17
+    },
+    {
+      "id": "RRB_ALP_2026_S2_Q39",
+      "subject": "Reasoning",
+      "subject_hi": "तर्कशक्ति",
+      "question_en": "Seven people Pihu, Qunur, Rita, Siya, Tina, Umesh and Vivek are sitting around a circular table facing the centre. Umesh sits second to the right of Siya and second to the left of Qunur. Vivek sits third to the left of Qunur. Pihu sits second to the right of Tina. How many people sit between Siya and Tina when counted from the left of Tina?",
+      "question_hi": "सात व्यक्ति पीहू, कुनूर, रीता, सिया, टीना, उमेश और विवेक एक गोल मेज के परितः केंद्र की ओर अभिमुख होकर बैठे हैं। उमेश, सिया के दाएं दूसरे स्थान पर तथा कुनूर के बाएं दूसरे स्थान पर बैठा है। विवेक, कुनूर के बाएं तीसरे स्थान पर बैठा है। पीहू, टीना के दाएं दूसरे स्थान पर बैठी है। टीना के बाएं से गिनने पर, सिया और टीना के बीच कितने व्यक्ति बैठे हैं?",
+      "options": {
+        "A": {
+          "en": "One",
+          "hi": "एक"
+        },
+        "B": {
+          "en": "Two",
+          "hi": "दो"
+        },
+        "C": {
+          "en": "None",
+          "hi": "एक भी नहीं"
+        },
+        "D": {
+          "en": "Three",
+          "hi": "तीन"
+        }
+      },
+      "correct_option": "B",
+      "explanation_en": "Step 1: Number seats 1 to 7 counter-clockwise (+1 = right, -1 = left).\nStep 2: Siya = 1 => Umesh = 3 => Qunur = 5.\nStep 3: Vivek is 3rd left of Qunur(5) => Vivek = 2.\nStep 4: Remaining seats: 4, 6, 7. Pihu is 2nd right of Tina => Tina = 4, Pihu = 6, Rita = 7.\nStep 5: Counting left from Tina(4) towards Siya(1): Umesh(3), Vivek(2) -> Two people.",
+      "explanation_hi": "चरण 1: वामावर्त (दाईं ओर) 1 से 7 स्थान मानें।\nचरण 2: सिया = 1 => उमेश = 3 => कुनूर = 5।\nचरण 3: विवेक, कुनूर(5) के बाएँ तीसरा है => विवेक = 2।\nचरण 4: बचे स्थान 4, 6, 7 हैं। पीहू, टीना के दाएँ दूसरी है => टीना = 4, पीहू = 6, रीता = 7।\nचरण 5: टीना(4) के बाएँ से सिया(1) तक गिनने पर बीच में 2 व्यक्ति (उमेश और विवेक) बैठे हैं।",
+      "exam_name": "RRB ALP CBT 1",
+      "exam_year": "2026",
+      "exam_date": "03/11/2026",
+      "shift": "Shift 2 (12:30 PM - 1:30 PM)",
+      "question_type": "Circular Seating Arrangement",
+      "difficulty": "Advanced",
+      "source_page_en": 21,
+      "source_page_hi": 15
+    },
+    {
+      "id": "RRB_ALP_2026_S2_Q40",
+      "subject": "Reasoning",
+      "subject_hi": "तर्कशक्ति",
+      "question_en": "AROW is related to HYVD in a certain way based on the English alphabetical order. In the same way, CTQY is related to JAXF. To which of the given options is XOLT related, following the same logic?",
+      "question_hi": "अंग्रेजी वर्णमाला क्रम के आधार पर, किसी निश्चित तरीके से AROW का संबंध HYVD से है। उसी तरीके से, CTQY का संबंध JAXF से है। समान तर्क का अनुसरण करते हुए, XOLT का संबंध दिए गए विकल्पों में से किससे है?",
+      "options": {
+        "A": {
+          "en": "EVSA",
+          "hi": "EVSA"
+        },
+        "B": {
+          "en": "EASW",
+          "hi": "EASW"
+        },
+        "C": {
+          "en": "ESQW",
+          "hi": "ESQW"
+        },
+        "D": {
+          "en": "EXCD",
+          "hi": "EXCD"
+        }
+      },
+      "correct_option": "A",
+      "explanation_en": "Step 1: Each letter shifts by +7: A(1)+7=H(8), R(18)+7=Y(25), O(15)+7=V(22), W(23)+7=D(4).\nStep 2: For XOLT: X(24)+7=E(5), O(15)+7=V(22), L(12)+7=S(19), T(20)+7=A(1) => EVSA.",
+      "explanation_hi": "चरण 1: प्रत्येक अक्षर में +7 जोड़ा गया है: A+7=H, R+7=Y, O+7=V, W+7=D।\nचरण 2: XOLT में +7 जोड़ने पर: X+7=E, O+7=V, L+7=S, T+7=A => EVSA।",
+      "exam_name": "RRB ALP CBT 1",
+      "exam_year": "2026",
+      "exam_date": "03/11/2026",
+      "shift": "Shift 2 (12:30 PM - 1:30 PM)",
+      "question_type": "Letter Analogy",
+      "difficulty": "Basic",
+      "source_page_en": 21,
+      "source_page_hi": 25
+    },
+    {
+      "id": "RRB_ALP_2026_S2_Q41",
+      "subject": "Mathematics",
+      "subject_hi": "गणित",
+      "question_en": "A sum of ₹5,000 is kept in a fixed deposit account for 3 years at a compound interest rate of 6% per annum, compounded half-yearly. What will be the maturity amount (rounded off to the nearest integer)?",
+      "question_hi": "₹5,000 की धनराशि एक सावधि जमा खाते में 6% वार्षिक चक्रवृद्धि ब्याज की दर पर 3 वर्षों के लिए जमा की जाती है जबकि ब्याज, अर्ध-वार्षिक रूप से संयोजित होता है। परिपक्वता धनराशि (निकटतम पूर्णांक तक पूर्णांकित) कितनी होगी?",
+      "options": {
+        "A": {
+          "en": "₹6,100",
+          "hi": "₹6,100"
+        },
+        "B": {
+          "en": "₹6,050",
+          "hi": "₹6,050"
+        },
+        "C": {
+          "en": "₹5,940",
+          "hi": "₹5,940"
+        },
+        "D": {
+          "en": "₹5,970",
+          "hi": "₹5,970"
+        }
+      },
+      "correct_option": "D",
+      "explanation_en": "Step 1: Half-yearly rate r = 6%/2 = 3%, number of periods n = 3 × 2 = 6.\nStep 2: Amount = 5000 × (1.03)^6 ≈ 5000 × 1.194052 = ₹5,970.26 ≈ ₹5,970.",
+      "explanation_hi": "चरण 1: अर्ध-वार्षिक दर r = 6%/2 = 3%, समय n = 3 × 2 = 6 छमाही।\nचरण 2: मिश्रधन = 5000 × (1.03)^6 ≈ 5000 × 1.194052 = ₹5,970.26 ≈ ₹5,970।",
+      "exam_name": "RRB ALP CBT 1",
+      "exam_year": "2026",
+      "exam_date": "03/11/2026",
+      "shift": "Shift 2 (12:30 PM - 1:30 PM)",
+      "question_type": "Compound Interest",
+      "difficulty": "Medium",
+      "source_page_en": 21,
+      "source_page_hi": 15
+    },
+    {
+      "id": "RRB_ALP_2026_S2_Q42",
+      "subject": "Reasoning",
+      "subject_hi": "तर्कशक्ति",
+      "question_en": "Refer to the following letter and symbol series and answer the question that follows. Counting to be done from left to right only.\n(Left) F & R T @ J Y C * S # U K L P $ B M (Right)\nHow many such letters are there, each of which is immediately preceded by a symbol and also immediately followed by a symbol?",
+      "question_hi": "निम्नलिखित अक्षर और प्रतीक श्रृंखला का संदर्भ लीजिए तथा नीचे दिए गए प्रश्न का उत्तर दीजिए। गिनती केवल बाएं से दाएं की जानी है।\n(बाएं) F & R T @ J Y C * S # U K L P $ B M (दाएं)\nऐसे कितने अक्षर हैं, जिनमें से प्रत्येक के ठीक पहले एक प्रतीक है और ठीक बाद में भी एक प्रतीक है?",
+      "options": {
+        "A": {
+          "en": "Three",
+          "hi": "तीन"
+        },
+        "B": {
+          "en": "None",
+          "hi": "एक भी नहीं"
+        },
+        "C": {
+          "en": "Two",
+          "hi": "दो"
+        },
+        "D": {
+          "en": "One",
+          "hi": "एक"
+        }
+      },
+      "correct_option": "D",
+      "explanation_en": "Step 1: Look for the pattern Symbol - Letter - Symbol.\nStep 2: Scanning the series: F & R T @ J Y C [* S #] U K L P $ B M.\nStep 3: Only 'S' lies between two symbols (* and #). Count = One.",
+      "explanation_hi": "चरण 1: हमें (प्रतीक - अक्षर - प्रतीक) का पैटर्न खोजना है।\nचरण 2: श्रृंखला में केवल '* S #' में अक्षर 'S' के ठीक पहले और ठीक बाद प्रतीक है।\nचरण 3: अतः कुल संख्या = एक।",
+      "exam_name": "RRB ALP CBT 1",
+      "exam_year": "2026",
+      "exam_date": "03/11/2026",
+      "shift": "Shift 2 (12:30 PM - 1:30 PM)",
+      "question_type": "Alphanumeric-Symbol Series",
+      "difficulty": "Basic",
+      "source_page_en": 22,
+      "source_page_hi": 25
+    },
+    {
+      "id": "RRB_ALP_2026_S2_Q43",
+      "subject": "Reasoning",
+      "subject_hi": "तर्कशक्ति",
+      "question_en": "Each of L, M, N, O, G, H and I has exam on a different day of a week starting from Monday and ending on Sunday of the same week. Only three people have exam after M. Only one person has exam between O and M. O has exam before M. Only four people have exams between N and O. L has exam on one of the days after O. H has exam on the day immediately before G. How many people have exam between G and L?",
+      "question_hi": "L, M, N, O, G, H और I में से प्रत्येक की परीक्षा सोमवार से शुरू होकर रविवार को समाप्त होने वाले एक ही सप्ताह के अलग-अलग दिन है। M के बाद केवल तीन व्यक्तियों की परीक्षा है। O और M के बीच केवल एक व्यक्ति की परीक्षा है। M से पहले O की परीक्षा है। N और O के बीच केवल चार व्यक्तियों की परीक्षा है। L की परीक्षा O के बाद किसी दिन है। H की परीक्षा G से ठीक पहले है। G और L के बीच कितने व्यक्तियों की परीक्षा है?",
+      "options": {
+        "A": {
+          "en": "Two",
+          "hi": "दो"
+        },
+        "B": {
+          "en": "One",
+          "hi": "एक"
+        },
+        "C": {
+          "en": "Four",
+          "hi": "चार"
+        },
+        "D": {
+          "en": "Three",
+          "hi": "तीन"
+        }
+      },
+      "correct_option": "A",
+      "explanation_en": "Step 1: 3 after M => M = Thursday.\nStep 2: 1 between O and M (O before M) => O = Tuesday.\nStep 3: 4 between N and O => N = Sunday.\nStep 4: H immediately before G => only consecutive empty days are Friday and Saturday, so H = Friday, G = Saturday.\nStep 5: L is after O => L = Wednesday (remaining I = Monday).\nStep 6: Between L(Wed) and G(Sat) are M(Thu) and H(Fri) => Two people.",
+      "explanation_hi": "चरण 1: M के बाद 3 लोग => M = गुरुवार।\nचरण 2: O और M के बीच 1 व्यक्ति (O पहले) => O = मंगलवार।\nचरण 3: N और O के बीच 4 लोग => N = रविवार।\nचरण 4: H, G से ठीक पहले => H = शुक्रवार, G = शनिवार।\nचरण 5: L, O के बाद है => L = बुधवार (और I = सोमवार)।\nचरण 6: L (बुधवार) और G (शनिवार) के बीच 2 व्यक्ति (M और H) हैं।",
+      "exam_name": "RRB ALP CBT 1",
+      "exam_year": "2026",
+      "exam_date": "03/11/2026",
+      "shift": "Shift 2 (12:30 PM - 1:30 PM)",
+      "question_type": "Day-based Puzzle",
+      "difficulty": "Advanced",
+      "source_page_en": 22,
+      "source_page_hi": 19
+    },
+    {
+      "id": "RRB_ALP_2026_S2_Q44",
+      "subject": "Reasoning",
+      "subject_hi": "तर्कशक्ति",
+      "question_en": "In a certain code language, 'GLOW' is coded as '5928' and 'LOWS' is coded as '2894'. What is the code for 'S' in the given code language?",
+      "question_hi": "एक निश्चित कूट भाषा में, 'GLOW' को '5928' के रूप में और 'LOWS' को '2894' के रूप में कूटबद्ध किया जाता है। दी गई कूट भाषा में 'S' का कूट क्या है?",
+      "options": {
+        "A": {
+          "en": "2",
+          "hi": "2"
+        },
+        "B": {
+          "en": "5",
+          "hi": "5"
+        },
+        "C": {
+          "en": "4",
+          "hi": "4"
+        },
+        "D": {
+          "en": "9",
+          "hi": "9"
+        }
+      },
+      "correct_option": "C",
+      "explanation_en": "Step 1: Common letters in GLOW and LOWS are L, O, W. Common digits in 5928 and 2894 are 2, 8, 9.\nStep 2: Remaining letter 'S' in LOWS corresponds to the remaining digit '4'.",
+      "explanation_hi": "चरण 1: GLOW और LOWS में समान अक्षर L, O, W हैं, जिनके कूट 2, 8, 9 हैं।\nचरण 2: LOWS में बचा हुआ अक्षर 'S' है और बचा हुआ अंक '4' है। अतः S = 4।",
+      "exam_name": "RRB ALP CBT 1",
+      "exam_year": "2026",
+      "exam_date": "03/11/2026",
+      "shift": "Shift 2 (12:30 PM - 1:30 PM)",
+      "question_type": "Coding-Decoding",
+      "difficulty": "Basic",
+      "source_page_en": 22,
+      "source_page_hi": 18
+    },
+    {
+      "id": "RRB_ALP_2026_S2_Q45",
+      "subject": "Reasoning",
+      "subject_hi": "तर्कशक्ति",
+      "question_en": "If 'A' stands for '÷', 'B' stands for '×', 'C' stands for '+' and 'D' stands for '−', then what will come in place of the question mark (?) in the following equation?\n25 D 8 B 12 A 6 C 34 = ?",
+      "question_hi": "यदि 'A' का अर्थ '÷' है, 'B' का अर्थ '×' है, 'C' का अर्थ '+' है और 'D' का अर्थ '−' है, तो निम्नलिखित समीकरण में प्रश्न चिह्न (?) के स्थान पर क्या आएगा?\n25 D 8 B 12 A 6 C 34 = ?",
+      "options": {
+        "A": {
+          "en": "45",
+          "hi": "45"
+        },
+        "B": {
+          "en": "43",
+          "hi": "43"
+        },
+        "C": {
+          "en": "44",
+          "hi": "44"
+        },
+        "D": {
+          "en": "41",
+          "hi": "41"
+        }
+      },
+      "correct_option": "B",
+      "explanation_en": "Step 1: Substitute symbols: 25 - 8 × 12 ÷ 6 + 34.\nStep 2: Apply BODMAS: 25 - 8 × 2 + 34 = 25 - 16 + 34 = 43.",
+      "explanation_hi": "चरण 1: चिह्न रखने पर: 25 - 8 × 12 ÷ 6 + 34।\nचरण 2: BODMAS से: 25 - 8 × 2 + 34 = 25 - 16 + 34 = 43।",
+      "exam_name": "RRB ALP CBT 1",
+      "exam_year": "2026",
+      "exam_date": "03/11/2026",
+      "shift": "Shift 2 (12:30 PM - 1:30 PM)",
+      "question_type": "Mathematical Operations",
+      "difficulty": "Basic",
+      "source_page_en": 22,
+      "source_page_hi": 26
+    },
+    {
+      "id": "RRB_ALP_2026_S2_Q46",
+      "subject": "Reasoning",
+      "subject_hi": "तर्कशक्ति",
+      "question_en": "In a certain code language, 'card log data' is coded as 'sw dr ej' and 'royal card ant' is coded as 'dr wq og'. How is 'card' coded in the given language?",
+      "question_hi": "एक निश्चित कूट भाषा में, 'card log data' को 'sw dr ej' के रूप में कूटबद्ध किया जाता है और 'royal card ant' को 'dr wq og' के रूप में कूटबद्ध किया जाता है। दी गई कूट भाषा में 'card' को किस रूप में कूटबद्ध किया जाता है?",
+      "options": {
+        "A": {
+          "en": "dr",
+          "hi": "dr"
+        },
+        "B": {
+          "en": "sw",
+          "hi": "sw"
+        },
+        "C": {
+          "en": "ej",
+          "hi": "ej"
+        },
+        "D": {
+          "en": "wq",
+          "hi": "wq"
+        }
+      },
+      "correct_option": "A",
+      "explanation_en": "Step 1: Comparing both phrases, the only common word is 'card'.\nStep 2: The only common code is 'dr'. Hence, 'card' = 'dr'.",
+      "explanation_hi": "चरण 1: दोनों वाक्यों में एकमात्र समान शब्द 'card' है।\nचरण 2: दोनों कूटों में एकमात्र समान कूट 'dr' है। अतः 'card' = 'dr' ।",
+      "exam_name": "RRB ALP CBT 1",
+      "exam_year": "2026",
+      "exam_date": "03/11/2026",
+      "shift": "Shift 2 (12:30 PM - 1:30 PM)",
+      "question_type": "Coding-Decoding",
+      "difficulty": "Basic",
+      "source_page_en": 22,
+      "source_page_hi": 18
+    },
+    {
+      "id": "RRB_ALP_2026_S2_Q47",
+      "subject": "Mathematics",
+      "subject_hi": "गणित",
+      "question_en": "A shopkeeper marks his goods at a certain percentage above cost price. After offering a 15% discount on the marked price, he earns a profit of 5%. What percentage above the cost price did he mark his goods? (Round off the answer to two decimal places.)",
+      "question_hi": "एक दुकानदार अपने माल को क्रय मूल्य से एक निश्चित प्रतिशत अधिक पर अंकित करता है। अंकित मूल्य पर 15% की छूट देने के बाद, उसे 5% का लाभ प्राप्त होता है। उसने अपने माल का मूल्य, क्रय मूल्य से कितने प्रतिशत अधिक अंकित किया? (अपने उत्तर को दशमलव के दो स्थानों तक पूर्णांकित करें।)",
+      "options": {
+        "A": {
+          "en": "30.37%",
+          "hi": "30.37%"
+        },
+        "B": {
+          "en": "23.53%",
+          "hi": "23.53%"
+        },
+        "C": {
+          "en": "17.04%",
+          "hi": "17.04%"
+        },
+        "D": {
+          "en": "20.28%",
+          "hi": "20.28%"
+        }
+      },
+      "correct_option": "B",
+      "explanation_en": "Step 1: MP / CP = (100 + Profit%) / (100 - Discount%) = 105 / 85 = 21 / 17.\nStep 2: Markup % = [(21 - 17) / 17] × 100 = 400 / 17 ≈ 23.53%.",
+      "explanation_hi": "चरण 1: अंकित मूल्य / क्रय मूल्य = (100 + लाभ%) / (100 - छूट%) = 105 / 85 = 21 / 17।\nचरण 2: अधिक अंकित प्रतिशत = [(21 - 17) / 17] × 100 = 400 / 17 ≈ 23.53%।",
+      "exam_name": "RRB ALP CBT 1",
+      "exam_year": "2026",
+      "exam_date": "03/11/2026",
+      "shift": "Shift 2 (12:30 PM - 1:30 PM)",
+      "question_type": "Profit, Loss & Discount",
+      "difficulty": "Medium",
+      "source_page_en": 22,
+      "source_page_hi": 21
+    },
+    {
+      "id": "RRB_ALP_2026_S2_Q48",
+      "subject": "Reasoning",
+      "subject_hi": "तर्कशक्ति",
+      "question_en": "What should come in place of '?' in the given series?\n6 16 46 136 406 ?",
+      "question_hi": "निम्नलिखित श्रृंखला में '?' के स्थान पर क्या आना चाहिए?\n6 16 46 136 406 ?",
+      "options": {
+        "A": {
+          "en": "1218",
+          "hi": "1218"
+        },
+        "B": {
+          "en": "1216",
+          "hi": "1216"
+        },
+        "C": {
+          "en": "1214",
+          "hi": "1214"
+        },
+        "D": {
+          "en": "1220",
+          "hi": "1220"
+        }
+      },
+      "correct_option": "B",
+      "explanation_en": "Step 1: Pattern is (× 3 - 2): 6×3 - 2 = 16; 16×3 - 2 = 46; 46×3 - 2 = 136; 136×3 - 2 = 406.\nStep 2: Next term = 406 × 3 - 2 = 1218 - 2 = 1216.",
+      "explanation_hi": "चरण 1: पैटर्न (× 3 - 2) है: 6×3 - 2 = 16; 16×3 - 2 = 46; 46×3 - 2 = 136; 136×3 - 2 = 406।\nचरण 2: अगला पद = 406 × 3 - 2 = 1216।",
+      "exam_name": "RRB ALP CBT 1",
+      "exam_year": "2026",
+      "exam_date": "03/11/2026",
+      "shift": "Shift 2 (12:30 PM - 1:30 PM)",
+      "question_type": "Number Series",
+      "difficulty": "Basic",
+      "source_page_en": 23,
+      "source_page_hi": 24
+    },
+    {
+      "id": "RRB_ALP_2026_S2_Q49",
+      "subject": "Mathematics",
+      "subject_hi": "गणित",
+      "question_en": "A company team of 16 members has an average age of 40 years, while another team of 4 members has an average age of 30 years. What is the combined average age of all 20 team members?",
+      "question_hi": "किसी कंपनी में, 16 सदस्यों वाली एक टीम के सदस्यों की औसत आयु 40 वर्ष है, जबकि 4 सदस्यों वाली एक अन्य टीम के सदस्यों की औसत आयु 30 वर्ष है। सभी 20 सदस्यों की संयुक्त औसत आयु ज्ञात कीजिए।",
+      "options": {
+        "A": {
+          "en": "40 years",
+          "hi": "40 वर्ष"
+        },
+        "B": {
+          "en": "38 years",
+          "hi": "38 वर्ष"
+        },
+        "C": {
+          "en": "34 years",
+          "hi": "34 वर्ष"
+        },
+        "D": {
+          "en": "36 years",
+          "hi": "36 वर्ष"
+        }
+      },
+      "correct_option": "B",
+      "explanation_en": "Step 1: Total age = (16 × 40) + (4 × 30) = 640 + 120 = 760 years.\nStep 2: Combined average = 760 / 20 = 38 years.",
+      "explanation_hi": "चरण 1: कुल आयु = (16 × 40) + (4 × 30) = 640 + 120 = 760 वर्ष।\nचरण 2: संयुक्त औसत आयु = 760 / 20 = 38 वर्ष।",
+      "exam_name": "RRB ALP CBT 1",
+      "exam_year": "2026",
+      "exam_date": "03/11/2026",
+      "shift": "Shift 2 (12:30 PM - 1:30 PM)",
+      "question_type": "Average",
+      "difficulty": "Basic",
+      "source_page_en": 23,
+      "source_page_hi": 24
+    },
+    {
+      "id": "RRB_ALP_2026_S2_Q50",
+      "subject": "Mathematics",
+      "subject_hi": "गणित",
+      "question_en": "Anand, Arvind and Navdeep entered in a partnership and invested in the ratio 8 : 10 : 9. At the end of the business term, they shared their total profit in the ratio 10 : 11 : 15. Find the ratio of time for which they invested.",
+      "question_hi": "आनंद, अरविंद और नवदीप एक साझेदारी करते हैं, और 8 : 10 : 9 के अनुपात में निवेश करते हैं। व्यापार सत्र के अंत में, वे अपने कुल लाभ को 10 : 11 : 15 के अनुपात में बांटते हैं। उनके द्वारा किए गए निवेश की अवधि का अनुपात ज्ञात कीजिए।",
+      "options": {
+        "A": {
+          "en": "85 : 66 : 100",
+          "hi": "85 : 66 : 100"
+        },
+        "B": {
+          "en": "75 : 66 : 100",
+          "hi": "75 : 66 : 100"
+        },
+        "C": {
+          "en": "75 : 66 : 90",
+          "hi": "75 : 66 : 90"
+        },
+        "D": {
+          "en": "75 : 76 : 100",
+          "hi": "75 : 76 : 100"
+        }
+      },
+      "correct_option": "B",
+      "explanation_en": "Step 1: Time = Profit / Investment.\nStep 2: Time ratio = 10/8 : 11/10 : 15/9 = 5/4 : 11/10 : 5/3.\nStep 3: Multiply by LCM(4, 10, 3) = 60: 75 : 66 : 100.",
+      "explanation_hi": "चरण 1: समय = लाभ / निवेश।\nचरण 2: समय का अनुपात = 10/8 : 11/10 : 15/9 = 5/4 : 11/10 : 5/3।\nचरण 3: 60 (ल.स.) से गुणा करने पर: 75 : 66 : 100।",
+      "exam_name": "RRB ALP CBT 1",
+      "exam_year": "2026",
+      "exam_date": "03/11/2026",
+      "shift": "Shift 2 (12:30 PM - 1:30 PM)",
+      "question_type": "Partnership",
+      "difficulty": "Medium",
+      "source_page_en": 23,
+      "source_page_hi": 26
+    },
+    {
+      "id": "RRB_ALP_2026_S2_Q51",
+      "subject": "Mathematics",
+      "subject_hi": "गणित",
+      "question_en": "You want to design a cube-based art sculpture with a total visible surface area of 150 square centimeters. If only three faces of the cube will be visible, what should be the edge length of the cube (in centimeters)?",
+      "question_hi": "150 वर्ग सेंटीमीटर के कुल दृश्य पृष्ठीय क्षेत्रफल वाली एक घनाकार कलाकृति का निर्माण किया जाना है। यदि घन के केवल तीन फलक ही दृश्य हों, तो घन के कोर की लंबाई (सेंटीमीटर में) क्या होनी चाहिए?",
+      "options": {
+        "A": {
+          "en": "2√5",
+          "hi": "2√5"
+        },
+        "B": {
+          "en": "5",
+          "hi": "5"
+        },
+        "C": {
+          "en": "5√2",
+          "hi": "5√2"
+        },
+        "D": {
+          "en": "7√2",
+          "hi": "7√2"
+        }
+      },
+      "correct_option": "C",
+      "explanation_en": "Step 1: Area of 3 faces of a cube = 3a² = 150.\nStep 2: a² = 50 => a = √50 = 5√2 cm.",
+      "explanation_hi": "चरण 1: घन के 3 फलकों का क्षेत्रफल = 3a² = 150।\nचरण 2: a² = 50 => a = √50 = 5√2 cm।",
+      "exam_name": "RRB ALP CBT 1",
+      "exam_year": "2026",
+      "exam_date": "03/11/2026",
+      "shift": "Shift 2 (12:30 PM - 1:30 PM)",
+      "question_type": "Mensuration 3D - Cube",
+      "difficulty": "Basic",
+      "source_page_en": 23,
+      "source_page_hi": 26
+    },
+    {
+      "id": "RRB_ALP_2026_S2_Q52",
+      "subject": "Reasoning",
+      "subject_hi": "तर्कशक्ति",
+      "question_en": "What will come in place of the question mark (?) in the following equation if '+' and '−' are interchanged and '×' and '÷' are interchanged?\n12 ÷ 14 − 13 + 120 × 5 = ?",
+      "question_hi": "यदि '+' और '−' को परस्पर प्रतिस्थापित कर दिया जाए तथा '×' और '÷' को परस्पर प्रतिस्थापित कर दिया जाए, तो निम्नलिखित समीकरण में प्रश्न-चिह्न (?) के स्थान पर क्या आएगा?\n12 ÷ 14 − 13 + 120 × 5 = ?",
+      "options": {
+        "A": {
+          "en": "115",
+          "hi": "115"
+        },
+        "B": {
+          "en": "189",
+          "hi": "189"
+        },
+        "C": {
+          "en": "157",
+          "hi": "157"
+        },
+        "D": {
+          "en": "129",
+          "hi": "129"
+        }
+      },
+      "correct_option": "C",
+      "explanation_en": "Step 1: After interchanging signs: 12 × 14 + 13 - 120 ÷ 5.\nStep 2: Apply BODMAS: 168 + 13 - 24 = 181 - 24 = 157.",
+      "explanation_hi": "चरण 1: चिह्न बदलने पर: 12 × 14 + 13 - 120 ÷ 5।\nचरण 2: BODMAS से हल करें: 168 + 13 - 24 = 181 - 24 = 157।",
+      "exam_name": "RRB ALP CBT 1",
+      "exam_year": "2026",
+      "exam_date": "03/11/2026",
+      "shift": "Shift 2 (12:30 PM - 1:30 PM)",
+      "question_type": "Mathematical Operations",
+      "difficulty": "Basic",
+      "source_page_en": 23,
+      "source_page_hi": 23
+    },
+    {
+      "id": "RRB_ALP_2026_S2_Q53",
+      "subject": "Reasoning",
+      "subject_hi": "तर्कशक्ति",
+      "question_en": "A question is followed by two statements numbered (I) and (II). You have to decide whether the data provided in the statements are sufficient to answer the question.\nQuestion: Among 5 sticks, E, B, I, C and Q, each having a different height, which stick is the tallest?\nStatements:\n(I) E is shorter than B but taller than I.\n(II) I is taller than C but shorter than Q.",
+      "question_hi": "इस प्रश्न में, एक प्रश्न के बाद (I) और (II) से क्रमांकित दो कथन दिए गए हैं। आपको यह तय करना है कि कथन में दिया गया डेटा प्रश्न का उत्तर देने के लिए पर्याप्त है या नहीं।\nप्रश्न: पांच छड़ियों, E, B, I, C और Q, में से प्रत्येक की लंबाई भिन्न-भिन्न है, तो कौन-सी छड़ी सबसे लंबी है?\nकथन:\n(I) E, B से छोटी है लेकिन I से लंबी है।\n(II) I, C से लंबी है लेकिन Q से छोटी है।",
+      "options": {
+        "A": {
+          "en": "Data in both statements I and II together (and not statement I alone or statement II alone) are sufficient to answer the question.",
+          "hi": "कथन I और II दोनों में दिया गया डेटा एक साथ (न तो अकेले कथन I या न अकेले कथन II) प्रश्न का उत्तर देने के लिए पर्याप्त हैं"
+        },
+        "B": {
+          "en": "Data in statement II alone is sufficient to answer the question while data in statement I is not.",
+          "hi": "कथन II में दिया गया डेटा अकेले प्रश्न का उत्तर देने के लिए पर्याप्त है, जबकि कथन I में दिया गया डेटा पर्याप्त नहीं है"
+        },
+        "C": {
+          "en": "Data in statement I alone is sufficient to answer the question while data in statement II is not.",
+          "hi": "कथन I में दिया गया डेटा अकेले प्रश्न का उत्तर देने के लिए पर्याप्त है, जबकि कथन II में दिया गया डेटा पर्याप्त नहीं है"
+        },
+        "D": {
+          "en": "Data in both statements I and II together are NOT sufficient to answer the question.",
+          "hi": "कथन I और II दोनों में दिया गया डेटा एक साथ प्रश्न का उत्तर देने के लिए पर्याप्त नहीं हैं"
+        }
+      },
+      "correct_option": "D",
+      "explanation_en": "Step 1: From (I): B > E > I. From (II): Q > I > C.\nStep 2: Combining both, we cannot determine whether B or Q is taller.\nStep 3: Hence, both statements together are NOT sufficient.",
+      "explanation_hi": "चरण 1: कथन I से: B > E > I। कथन II से: Q > I > C।\nचरण 2: दोनों को मिलाने पर भी यह तय नहीं होता कि B और Q में सबसे लंबी छड़ी कौन-सी है।\nचरण 3: अतः दोनों कथन एक साथ पर्याप्त नहीं हैं।",
+      "exam_name": "RRB ALP CBT 1",
+      "exam_year": "2026",
+      "exam_date": "03/11/2026",
+      "shift": "Shift 2 (12:30 PM - 1:30 PM)",
+      "question_type": "Data Sufficiency",
+      "difficulty": "Medium",
+      "source_page_en": 23,
+      "source_page_hi": 16
+    },
+    {
+      "id": "RRB_ALP_2026_S2_Q54",
+      "subject": "Mathematics",
+      "subject_hi": "गणित",
+      "question_en": "Find the median for the following grouped data.\nClass Interval: 15-23, 23-31, 31-39, 39-47, 47-55\nFrequency: 3, 7, 10, 6, 4",
+      "question_hi": "निम्नलिखित वर्गीकृत आंकड़ों की माध्यिका ज्ञात कीजिए।\nवर्ग अंतराल: 15-23, 23-31, 31-39, 39-47, 47-55\nबारंबारता: 3, 7, 10, 6, 4",
+      "options": {
+        "A": {
+          "en": "36",
+          "hi": "36"
+        },
+        "B": {
+          "en": "35",
+          "hi": "35"
+        },
+        "C": {
+          "en": "28",
+          "hi": "28"
+        },
+        "D": {
+          "en": "24",
+          "hi": "24"
+        }
+      },
+      "correct_option": "B",
+      "explanation_en": "Step 1: Total frequency N = 3 + 7 + 10 + 6 + 4 = 30 => N/2 = 15.\nStep 2: Cumulative frequencies: 3, 10, 20, 26, 30. Median class is 31-39 (L = 31, cf = 10, f = 10, h = 8).\nStep 3: Median = L + [(N/2 - cf)/f] × h = 31 + [(15 - 10)/10] × 8 = 31 + 4 = 35.",
+      "explanation_hi": "चरण 1: कुल बारंबारता N = 3 + 7 + 10 + 6 + 4 = 30 => N/2 = 15।\nचरण 2: संचयी बारंबारता: 3, 10, 20, 26, 30। माध्यिका वर्ग = 31-39 (L = 31, cf = 10, f = 10, h = 8)।\nचरण 3: माध्यिका = 31 + [(15 - 10)/10] × 8 = 31 + 4 = 35।",
+      "exam_name": "RRB ALP CBT 1",
+      "exam_year": "2026",
+      "exam_date": "03/11/2026",
+      "shift": "Shift 2 (12:30 PM - 1:30 PM)",
+      "question_type": "Statistics - Median",
+      "difficulty": "Medium",
+      "source_page_en": 24,
+      "source_page_hi": 26
+    },
+    {
+      "id": "RRB_ALP_2026_S2_Q55",
+      "subject": "Reasoning",
+      "subject_hi": "तर्कशक्ति",
+      "question_en": "In a certain code language, 'GEAR' is coded as '7543' and 'REAP' is coded as '3257'. What is the code for 'P' in the given code language?",
+      "question_hi": "एक निश्चित कूट भाषा में, 'GEAR' को '7543' के रूप में और 'REAP' को '3257' के रूप में कूटबद्ध किया जाता है। दी गई कूट भाषा में 'P' का कूट क्या है?",
+      "options": {
+        "A": {
+          "en": "2",
+          "hi": "2"
+        },
+        "B": {
+          "en": "7",
+          "hi": "7"
+        },
+        "C": {
+          "en": "4",
+          "hi": "4"
+        },
+        "D": {
+          "en": "3",
+          "hi": "3"
+        }
+      },
+      "correct_option": "A",
+      "explanation_en": "Step 1: Common letters in GEAR and REAP are E, A, R; common digits are 3, 5, 7.\nStep 2: Remaining letter 'P' in REAP matches the remaining digit '2'.",
+      "explanation_hi": "चरण 1: GEAR और REAP में समान अक्षर E, A, R हैं जिनके कूट 3, 5, 7 हैं।\nचरण 2: REAP में बचा अक्षर 'P' है और बचा अंक '2' है। अतः P = 2।",
+      "exam_name": "RRB ALP CBT 1",
+      "exam_year": "2026",
+      "exam_date": "03/11/2026",
+      "shift": "Shift 2 (12:30 PM - 1:30 PM)",
+      "question_type": "Coding-Decoding",
+      "difficulty": "Basic",
+      "source_page_en": 24,
+      "source_page_hi": 23
+    },
+    {
+      "id": "RRB_ALP_2026_S2_Q56",
+      "subject": "Mathematics",
+      "subject_hi": "गणित",
+      "question_en": "The number 16611 is divisible by which of the following numbers?",
+      "question_hi": "संख्या 16611 निम्नलिखित में से किस संख्या से विभाज्य है?",
+      "options": {
+        "A": {
+          "en": "54",
+          "hi": "54"
+        },
+        "B": {
+          "en": "55",
+          "hi": "55"
+        },
+        "C": {
+          "en": "49",
+          "hi": "49"
+        },
+        "D": {
+          "en": "42",
+          "hi": "42"
+        }
+      },
+      "correct_option": "C",
+      "explanation_en": "Step 1: 16611 is odd, so it cannot be divisible by even numbers (54, 42), and does not end in 0 or 5 (not divisible by 55).\nStep 2: Check 49: 16611 ÷ 49 = 339 (exact).",
+      "explanation_hi": "चरण 1: 16611 विषम है (54 व 42 से नहीं कटेगी) और अंतिम अंक 1 है (55 से नहीं कटेगी)।\nचरण 2: 49 से भाग देने पर: 16611 ÷ 49 = 339 (पूर्णतः विभाज्य)।",
+      "exam_name": "RRB ALP CBT 1",
+      "exam_year": "2026",
+      "exam_date": "03/11/2026",
+      "shift": "Shift 2 (12:30 PM - 1:30 PM)",
+      "question_type": "Number System - Divisibility",
+      "difficulty": "Basic",
+      "source_page_en": 24,
+      "source_page_hi": 15
+    },
+    {
+      "id": "RRB_ALP_2026_S2_Q57",
+      "subject": "Reasoning",
+      "subject_hi": "तर्कशक्ति",
+      "question_en": "Each vowel in the word TRASHED is changed to the letter immediately following it in the English alphabetical order and each consonant is changed to the letter immediately preceding it in the English alphabetical order. Which of the following letters will be third from the left in the new group of letters thus formed?",
+      "question_hi": "शब्द TRASHED के प्रत्येक स्वर को अंग्रेजी वर्णमाला क्रम में उसके ठीक बाद वाले अक्षर से प्रतिस्थापित कर दिया जाता है और प्रत्येक व्यंजन को अंग्रेजी वर्णमाला क्रम में उसके ठीक पहले वाले अक्षर से प्रतिस्थापित कर दिया जाता है। इस प्रकार बने अक्षरों के नए समूह में निम्नलिखित में से कौन-सा अक्षर, बाएं से तीसरा होगा?",
+      "options": {
+        "A": {
+          "en": "G",
+          "hi": "G"
+        },
+        "B": {
+          "en": "Q",
+          "hi": "Q"
+        },
+        "C": {
+          "en": "R",
+          "hi": "R"
+        },
+        "D": {
+          "en": "B",
+          "hi": "B"
+        }
+      },
+      "correct_option": "D",
+      "explanation_en": "Step 1: Word = T R A S H E D.\nStep 2: 3rd letter from left is 'A', which is a vowel.\nStep 3: Vowel + 1 => A + 1 = B.",
+      "explanation_hi": "चरण 1: शब्द = T R A S H E D।\nचरण 2: बाएं से तीसरा अक्षर 'A' (एक स्वर) है।\nचरण 3: स्वर के ठीक बाद वाला अक्षर: A + 1 = B।",
+      "exam_name": "RRB ALP CBT 1",
+      "exam_year": "2026",
+      "exam_date": "03/11/2026",
+      "shift": "Shift 2 (12:30 PM - 1:30 PM)",
+      "question_type": "Alphabetical Transformation",
+      "difficulty": "Basic",
+      "source_page_en": 24,
+      "source_page_hi": 23
+    },
+    {
+      "id": "RRB_ALP_2026_S2_Q58",
+      "subject": "Reasoning",
+      "subject_hi": "तर्कशक्ति",
+      "question_en": "Based on the English alphabetical order, three of the following four letter-clusters are alike in a certain way and thus form a group. Which is the letter-cluster that does NOT belong to that group? (Note: The odd one out is not based on the number of consonants/vowels or their positions in the letter-cluster.)",
+      "question_hi": "अंग्रेजी वर्णमाला क्रम पर आधारित, निम्नलिखित चार अक्षर-समूहों में से तीन निश्चित तरीके से एकसमान हैं और इस प्रकार एक ग्रुप बनाते हैं। कौन-सा अक्षर-समूह उस ग्रुप से संबंधित नहीं है? (नोट: असंगत अक्षर-समूह, व्यंजनों/स्वरों की संख्या या अक्षर-समूह में उनकी स्थिति पर आधारित नहीं है।)",
+      "options": {
+        "A": {
+          "en": "EHK",
+          "hi": "EHK"
+        },
+        "B": {
+          "en": "FLI",
+          "hi": "FLI"
+        },
+        "C": {
+          "en": "TWZ",
+          "hi": "TWZ"
+        },
+        "D": {
+          "en": "YBE",
+          "hi": "YBE"
+        }
+      },
+      "correct_option": "B",
+      "explanation_en": "Step 1: Check differences: E(5)+3=H(8)+3=K(11); T(20)+3=W(23)+3=Z(26); Y(25)+3=B(2)+3=E(5).\nStep 2: FLI: F(6)+6=L(12)-3=I(9).\nStep 3: Hence, FLI is the odd one out.",
+      "explanation_hi": "चरण 1: अंतर देखें: EHK (+3, +3), TWZ (+3, +3), YBE (+3, +3)।\nचरण 2: FLI में (+6, -3) का अंतर है।\nचरण 3: अतः FLI असंगत है।",
+      "exam_name": "RRB ALP CBT 1",
+      "exam_year": "2026",
+      "exam_date": "03/11/2026",
+      "shift": "Shift 2 (12:30 PM - 1:30 PM)",
+      "question_type": "Classification - Letter Cluster",
+      "difficulty": "Basic",
+      "source_page_en": 24,
+      "source_page_hi": 24
+    },
+    {
+      "id": "RRB_ALP_2026_S2_Q59",
+      "subject": "Reasoning",
+      "subject_hi": "तर्कशक्ति",
+      "question_en": "Select the pair that follows the same pattern as that followed by the two pairs given below. Both pairs follow the same pattern.\nOLH-LIE\nEBX-BYU",
+      "question_hi": "उस युग्म का चयन कीजिए जो नीचे दिए गए युग्मों के समान पैटर्न का अनुसरण करता है। दोनों युग्म समान पैटर्न का अनुसरण करते हैं।\nOLH-LIE\nEBX-BYU",
+      "options": {
+        "A": {
+          "en": "TPK-QNJ",
+          "hi": "TPK-QNJ"
+        },
+        "B": {
+          "en": "TQM-PNI",
+          "hi": "TQM-PNI"
+        },
+        "C": {
+          "en": "TPK-PMI",
+          "hi": "TPK-PMI"
+        },
+        "D": {
+          "en": "TQM-QNJ",
+          "hi": "TQM-QNJ"
+        }
+      },
+      "correct_option": "D",
+      "explanation_en": "Step 1: Pattern: each letter shifts by -3 (O-3=L, L-3=I, H-3=E; E-3=B, B-3=Y, X-3=U).\nStep 2: Checking TQM-QNJ: T-3=Q, Q-3=N, M-3=J. Matches!",
+      "explanation_hi": "चरण 1: पैटर्न (-3, -3, -3) है: O-3=L, L-3=I, H-3=E।\nचरण 2: TQM-QNJ में: T-3=Q, Q-3=N, M-3=J। अतः विकल्प D सही है।",
+      "exam_name": "RRB ALP CBT 1",
+      "exam_year": "2026",
+      "exam_date": "03/11/2026",
+      "shift": "Shift 2 (12:30 PM - 1:30 PM)",
+      "question_type": "Letter Pair Analogy",
+      "difficulty": "Basic",
+      "source_page_en": 24,
+      "source_page_hi": 23
+    },
+    {
+      "id": "RRB_ALP_2026_S2_Q60",
+      "subject": "Reasoning",
+      "subject_hi": "तर्कशक्ति",
+      "question_en": "Anil starts from Point A and drives 10 km towards East. He then takes a right turn, drives 7 km, turns right and drives 13 km. He then takes a right turn and drives 12 km. He takes a final right turn, drives 3 km and stops at Point P. How far (shortest distance) and towards which direction should he drive in order to reach Point A again? (All turns are 90 degrees turns only unless specified)",
+      "question_hi": "अनिल बिंदु A से ड्राइव करना शुरू करता है और पूर्व की ओर 10 km ड्राइव करता है। फिर वह दाएं मुड़कर 7 km ड्राइव करता है, दाएं मुड़ता है और 13 km ड्राइव करता है। फिर वह दाएं मुड़कर 12 km ड्राइव करता है। वह अंत में दाएं मुड़कर 3 km ड्राइव करके बिंदु P पर रुकता है। वापस बिंदु A पर पहुंचने के लिए उसे कितनी दूर (न्यूनतम दूरी) और किस दिशा में ड्राइव करना चाहिए? (जब तक कि निर्दिष्ट न हों, सभी मोड़ केवल 90 डिग्री के मोड़ हैं)",
+      "options": {
+        "A": {
+          "en": "4 km to the South",
+          "hi": "4 km दक्षिण की ओर"
+        },
+        "B": {
+          "en": "2 km to the South",
+          "hi": "2 km दक्षिण की ओर"
+        },
+        "C": {
+          "en": "3 km to the South",
+          "hi": "3 km दक्षिण की ओर"
+        },
+        "D": {
+          "en": "5 km to the South",
+          "hi": "5 km दक्षिण की ओर"
+        }
+      },
+      "correct_option": "D",
+      "explanation_en": "Step 1: Let A = (0, 0). East 10 -> (10, 0); South 7 -> (10, -7); West 13 -> (-3, -7); North 12 -> (-3, 5); East 3 -> P = (0, 5).\nStep 2: P is 5 km North of A. To return from P to A, he must drive 5 km to the South.",
+      "explanation_hi": "चरण 1: माना A = (0, 0)। पूर्व 10 -> (10, 0), दक्षिण 7 -> (10, -7), पश्चिम 13 -> (-3, -7), उत्तर 12 -> (-3, 5), पूर्व 3 -> P = (0, 5)।\nचरण 2: P, A से 5 km उत्तर में है। अतः A पर वापस आने के लिए 5 km दक्षिण की ओर जाना होगा।",
+      "exam_name": "RRB ALP CBT 1",
+      "exam_year": "2026",
+      "exam_date": "03/11/2026",
+      "shift": "Shift 2 (12:30 PM - 1:30 PM)",
+      "question_type": "Direction & Distance",
+      "difficulty": "Medium",
+      "source_page_en": 25,
+      "source_page_hi": 18
+    },
+    {
+      "id": "RRB_ALP_2026_S2_Q61",
+      "subject": "Mathematics",
+      "subject_hi": "गणित",
+      "question_en": "A shopkeeper blends two varieties of rice priced at ₹50 per kg and ₹70 per kg in the ratio 3 : 2. If the mixture is sold at ₹66 per kg, what is the profit percentage? (Round off your answer to two decimal places.)",
+      "question_hi": "एक दुकानदार ₹50 प्रति kg और ₹70 प्रति kg मूल्य वाले चावल की दो किस्मों को 3 : 2 के अनुपात में मिलाता है। यदि मिश्रण को ₹66 प्रति kg की दर से बेचा जाता है, तो लाभ प्रतिशत क्या है? (अपने उत्तर को दशमलव के दो स्थानों तक पूर्णांकित करें।)",
+      "options": {
+        "A": {
+          "en": "13.79%",
+          "hi": "13.79%"
+        },
+        "B": {
+          "en": "10.48%",
+          "hi": "10.48%"
+        },
+        "C": {
+          "en": "8.23%",
+          "hi": "8.23%"
+        },
+        "D": {
+          "en": "15.62%",
+          "hi": "15.62%"
+        }
+      },
+      "correct_option": "A",
+      "explanation_en": "Step 1: Average CP per kg = (3×50 + 2×70) / (3+2) = (150 + 140) / 5 = ₹58.\nStep 2: SP = ₹66 => Profit = 66 - 58 = ₹8.\nStep 3: Profit % = (8 / 58) × 100 ≈ 13.79%.",
+      "explanation_hi": "चरण 1: मिश्रण का औसत क्रय मूल्य = (3×50 + 2×70) / 5 = 290 / 5 = ₹58 प्रति kg।\nचरण 2: विक्रय मूल्य = ₹66 => लाभ = ₹8।\nचरण 3: लाभ % = (8 / 58) × 100 ≈ 13.79%।",
+      "exam_name": "RRB ALP CBT 1",
+      "exam_year": "2026",
+      "exam_date": "03/11/2026",
+      "shift": "Shift 2 (12:30 PM - 1:30 PM)",
+      "question_type": "Mixture & Alligation",
+      "difficulty": "Medium",
+      "source_page_en": 25,
+      "source_page_hi": 18
+    },
+    {
+      "id": "RRB_ALP_2026_S2_Q62",
+      "subject": "Reasoning",
+      "subject_hi": "तर्कशक्ति",
+      "question_en": "12 is related to 48 following a certain logic. Following the same logic, 14 is related to 56. To which of the following is 23 related, following the same logic? (NOTE: Operations should be performed on the whole numbers, without breaking down the numbers into their constituent digits.)",
+      "question_hi": "एक निश्चित तर्क का अनुसरण करते हुए 12 का संबंध 48 से है। उसी तर्क का अनुसरण करते हुए, 14 का संबंध 56 से है। उसी तर्क का अनुसरण करते हुए 23 का संबंध निम्नलिखित में से किससे है? (नोट: संख्याओं को उनके घटक अंकों में तोड़े बिना, संक्रियाएं केवल पूर्ण संख्याओं पर की जानी चाहिए।)",
+      "options": {
+        "A": {
+          "en": "82",
+          "hi": "82"
+        },
+        "B": {
+          "en": "88",
+          "hi": "88"
+        },
+        "C": {
+          "en": "92",
+          "hi": "92"
+        },
+        "D": {
+          "en": "98",
+          "hi": "98"
+        }
+      },
+      "correct_option": "C",
+      "explanation_en": "Step 1: Pattern is × 4: 12 × 4 = 48, 14 × 4 = 56.\nStep 2: 23 × 4 = 92.",
+      "explanation_hi": "चरण 1: पैटर्न (× 4) है: 12 × 4 = 48, 14 × 4 = 56।\nचरण 2: 23 × 4 = 92।",
+      "exam_name": "RRB ALP CBT 1",
+      "exam_year": "2026",
+      "exam_date": "03/11/2026",
+      "shift": "Shift 2 (12:30 PM - 1:30 PM)",
+      "question_type": "Number Analogy",
+      "difficulty": "Basic",
+      "source_page_en": 25,
+      "source_page_hi": 24
+    },
+    {
+      "id": "RRB_ALP_2026_S2_Q63",
+      "subject": "Reasoning",
+      "subject_hi": "तर्कशक्ति",
+      "question_en": "Keshav starts from Point A and drives 13 km towards West. He then takes a left turn, drives 11 km, turns left and drives 15 km. He then takes a left turn and drives 16 km. He takes a final left turn, drives 2 km and stops at Point P. How far (shortest distance) and towards which direction should he drive in order to reach Point A again? (All turns are 90-degree turns only unless specified.)",
+      "question_hi": "केशव बिंदु A से ड्राइव करना शुरू करता है और पश्चिम की ओर 13 km ड्राइव करता है। फिर वह बाएं मुड़कर 11 km ड्राइव करता है, फिर से बाएं मुड़कर 15 km ड्राइव करता है। फिर वह बाएं मुड़कर 16 km ड्राइव करता है। अंत में वह बाएं मुड़कर 2 km ड्राइव करता है और बिंदु P पर रुक जाता है। बिंदु A पर दोबारा पहुंचने के लिए उसे कितनी दूर (न्यूनतम दूरी) और किस दिशा में ड्राइव करना चाहिए? (जब तक निर्दिष्ट न किया गया हो, सभी मोड़ 90-डिग्री के मोड़ हैं।)",
+      "options": {
+        "A": {
+          "en": "4 km to the North",
+          "hi": "4 km उत्तर की ओर"
+        },
+        "B": {
+          "en": "5 km to the South",
+          "hi": "5 km दक्षिण की ओर"
+        },
+        "C": {
+          "en": "3 km to the North",
+          "hi": "3 km उत्तर की ओर"
+        },
+        "D": {
+          "en": "4 km to the South",
+          "hi": "4 km दक्षिण की ओर"
+        }
+      },
+      "correct_option": "B",
+      "explanation_en": "Step 1: Let A = (0, 0). West 13 -> (-13, 0); South 11 -> (-13, -11); East 15 -> (2, -11); North 16 -> (2, 5); West 2 -> P = (0, 5).\nStep 2: P is 5 km North of A. To reach A from P, drive 5 km to the South.",
+      "explanation_hi": "चरण 1: माना A = (0, 0)। पश्चिम 13 -> (-13, 0), दक्षिण 11 -> (-13, -11), पूर्व 15 -> (2, -11), उत्तर 16 -> (2, 5), पश्चिम 2 -> P = (0, 5)।\nचरण 2: P, A से 5 km उत्तर में है। अतः A पर पहुँचने के लिए 5 km दक्षिण की ओर जाना होगा।",
+      "exam_name": "RRB ALP CBT 1",
+      "exam_year": "2026",
+      "exam_date": "03/11/2026",
+      "shift": "Shift 2 (12:30 PM - 1:30 PM)",
+      "question_type": "Direction & Distance",
+      "difficulty": "Medium",
+      "source_page_en": 25,
+      "source_page_hi": 26
+    },
+    {
+      "id": "RRB_ALP_2026_S2_Q64",
+      "subject": "General Science",
+      "subject_hi": "सामान्य विज्ञान",
+      "question_en": "Ethanol oxidises in the presence of hot alkaline KMnO4 to form _______.",
+      "question_hi": "गर्म क्षारीय KMnO4 की उपस्थिति में, एथेनॉल ऑक्सीकृत होकर _______ का निर्माण करता है।",
+      "options": {
+        "A": {
+          "en": "Ethyl acetate",
+          "hi": "एथिल ऐसीटेट (Ethyl acetate)"
+        },
+        "B": {
+          "en": "Ethanal",
+          "hi": "ऐथेनल (Ethanal)"
+        },
+        "C": {
+          "en": "Acetone",
+          "hi": "ऐसीटोन (Acetone)"
+        },
+        "D": {
+          "en": "Ethanoic acid",
+          "hi": "एथेनोइक अम्ल (Ethanoic acid)"
+        }
+      },
+      "correct_option": "D",
+      "explanation_en": "Step 1: Alkaline KMnO4 is a strong oxidising agent.\nStep 2: It oxidises ethanol (CH3CH2OH) directly to ethanoic acid (CH3COOH).",
+      "explanation_hi": "चरण 1: क्षारीय KMnO4 एक प्रबल ऑक्सीकारक है।\nचरण 2: यह एथेनॉल (CH3CH2OH) को ऑक्सीकृत करके एथेनोइक अम्ल (CH3COOH) बनाता है।",
+      "exam_name": "RRB ALP CBT 1",
+      "exam_year": "2026",
+      "exam_date": "03/11/2026",
+      "shift": "Shift 2 (12:30 PM - 1:30 PM)",
+      "question_type": "Chemistry - Carbon Compounds",
+      "difficulty": "Basic",
+      "source_page_en": 25,
+      "source_page_hi": 20
+    },
+    {
+      "id": "RRB_ALP_2026_S2_Q65",
+      "subject": "Mathematics",
+      "subject_hi": "गणित",
+      "question_en": "A shopkeeper bought six identical mobile phones for ₹75,000. He sold two of them for ₹66,000. What was his gain percentage on the two mobile phones sold?",
+      "question_hi": "किसी दुकानदार ने ₹75,000 में छह एक जैसे मोबाइल फोन खरीदे। उसने उनमें से दो को ₹66,000 में बेच दिया। बेचे गए दो मोबाइल फोन पर उसका लाभ प्रतिशत कितना था?",
+      "options": {
+        "A": {
+          "en": "165%",
+          "hi": "165%"
+        },
+        "B": {
+          "en": "164%",
+          "hi": "164%"
+        },
+        "C": {
+          "en": "166%",
+          "hi": "166%"
+        },
+        "D": {
+          "en": "167%",
+          "hi": "167%"
+        }
+      },
+      "correct_option": "B",
+      "explanation_en": "Step 1: CP of 1 phone = 75000 / 6 = ₹12,500 => CP of 2 phones = ₹25,000.\nStep 2: SP of 2 phones = ₹66,000 => Gain = 66000 - 25000 = ₹41,000.\nStep 3: Gain % = (41000 / 25000) × 100 = 164%.",
+      "explanation_hi": "चरण 1: 1 फोन का क्रय मूल्य = 75000 / 6 = ₹12,500 => 2 फोन का क्रय मूल्य = ₹25,000।\nचरण 2: 2 फोन का विक्रय मूल्य = ₹66,000 => लाभ = ₹41,000।\nचरण 3: लाभ % = (41000 / 25000) × 100 = 164%।",
+      "exam_name": "RRB ALP CBT 1",
+      "exam_year": "2026",
+      "exam_date": "03/11/2026",
+      "shift": "Shift 2 (12:30 PM - 1:30 PM)",
+      "question_type": "Profit & Loss",
+      "difficulty": "Basic",
+      "source_page_en": 25,
+      "source_page_hi": 19
+    },
+    {
+      "id": "RRB_ALP_2026_S2_Q66",
+      "subject": "Mathematics",
+      "subject_hi": "गणित",
+      "question_en": "A freelancer spends 72% of his monthly income and saves the rest. If his monthly income is ₹25,000, then how much does he save each month (in ₹)?",
+      "question_hi": "एक फ्रीलांसर अपनी मासिक आय का 72% खर्च कर देता है और शेष राशि की बचत करता है। यदि उसकी मासिक आय ₹25,000 है, तो वह प्रति माह कितनी बचत (₹ में) करता है?",
+      "options": {
+        "A": {
+          "en": "6,500",
+          "hi": "6,500"
+        },
+        "B": {
+          "en": "7,000",
+          "hi": "7,000"
+        },
+        "C": {
+          "en": "8,000",
+          "hi": "8,000"
+        },
+        "D": {
+          "en": "7,500",
+          "hi": "7,500"
+        }
+      },
+      "correct_option": "B",
+      "explanation_en": "Step 1: Savings % = 100% - 72% = 28%.\nStep 2: Monthly savings = 28% of 25,000 = (28/100) × 25000 = ₹7,000.",
+      "explanation_hi": "चरण 1: बचत % = 100% - 72% = 28%।\nचरण 2: मासिक बचत = 25,000 का 28% = ₹7,000।",
+      "exam_name": "RRB ALP CBT 1",
+      "exam_year": "2026",
+      "exam_date": "03/11/2026",
+      "shift": "Shift 2 (12:30 PM - 1:30 PM)",
+      "question_type": "Percentage",
+      "difficulty": "Basic",
+      "source_page_en": 26,
+      "source_page_hi": 20
+    },
+    {
+      "id": "RRB_ALP_2026_S2_Q67",
+      "subject": "Reasoning",
+      "subject_hi": "तर्कशक्ति",
+      "question_en": "This question is based on the following words: COX VIE IRE HOD\nIn each of the words, each vowel is changed to the second letter preceding it in the English alphabetical order and each consonant is changed to the letter immediately following it in the English alphabetical order. In how many letter-clusters thus formed, will no vowel appear?",
+      "question_hi": "यह प्रश्न निम्नलिखित शब्दों पर आधारित है: COX VIE IRE HOD\nप्रत्येक शब्द में, प्रत्येक स्वर को अंग्रेजी वर्णमाला क्रम में उसके पहले आने वाले दूसरे अक्षर से बदल दिया जाता है और प्रत्येक व्यंजन को अंग्रेजी वर्णमाला क्रम में उसके ठीक बाद आने वाले अक्षर से बदल दिया जाता है। इस प्रकार बने कितने अक्षर-समूहों में, एक भी स्वर नहीं आएगा?",
+      "options": {
+        "A": {
+          "en": "Three",
+          "hi": "तीन"
+        },
+        "B": {
+          "en": "Four",
+          "hi": "चार"
+        },
+        "C": {
+          "en": "One",
+          "hi": "एक"
+        },
+        "D": {
+          "en": "Two",
+          "hi": "दो"
+        }
+      },
+      "correct_option": "A",
+      "explanation_en": "Step 1: Apply vowel -2, consonant +1:\nCOX -> D M Y (no vowel)\nVIE -> W G C (no vowel)\nIRE -> G S C (no vowel)\nHOD -> I M E (contains vowels I, E)\nStep 2: 3 letter-clusters have no vowel.",
+      "explanation_hi": "चरण 1: स्वर में -2 और व्यंजन में +1 करने पर:\nCOX -> D M Y (कोई स्वर नहीं)\nVIE -> W G C (कोई स्वर नहीं)\nIRE -> G S C (कोई स्वर नहीं)\nHOD -> I M E (स्वर I, E हैं)\nचरण 2: कुल 3 अक्षर-समूहों में कोई स्वर नहीं है।",
+      "exam_name": "RRB ALP CBT 1",
+      "exam_year": "2026",
+      "exam_date": "03/11/2026",
+      "shift": "Shift 2 (12:30 PM - 1:30 PM)",
+      "question_type": "Word Transformation",
+      "difficulty": "Medium",
+      "source_page_en": 26,
+      "source_page_hi": 27
+    },
+    {
+      "id": "RRB_ALP_2026_S2_Q68",
+      "subject": "General Awareness",
+      "subject_hi": "सामान्य जागरूकता",
+      "question_en": "Which Article of the Indian Constitution directs the state to promote cottage industries?",
+      "question_hi": "भारतीय संविधान का कौन-सा अनुच्छेद, राज्य को कुटीर उद्योगों को बढ़ावा देने का निर्देश देता है?",
+      "options": {
+        "A": {
+          "en": "Article 44",
+          "hi": "अनुच्छेद 44"
+        },
+        "B": {
+          "en": "Article 40",
+          "hi": "अनुच्छेद 40"
+        },
+        "C": {
+          "en": "Article 48",
+          "hi": "अनुच्छेद 48"
+        },
+        "D": {
+          "en": "Article 43",
+          "hi": "अनुच्छेद 43"
+        }
+      },
+      "correct_option": "D",
+      "explanation_en": "Step 1: Article 43 (under DPSP) directs the State to endeavour to promote cottage industries on an individual or co-operative basis in rural areas.",
+      "explanation_hi": "चरण 1: राज्य के नीति निदेशक तत्वों के अंतर्गत अनुच्छेद 43 राज्य को ग्रामीण क्षेत्रों में व्यक्तिगत या सहकारी आधार पर कुटीर उद्योगों को बढ़ावा देने का निर्देश देता है।",
+      "exam_name": "RRB ALP CBT 1",
+      "exam_year": "2026",
+      "exam_date": "03/11/2026",
+      "shift": "Shift 2 (12:30 PM - 1:30 PM)",
+      "question_type": "Polity - Constitution",
+      "difficulty": "Basic",
+      "source_page_en": 26,
+      "source_page_hi": 15
+    },
+    {
+      "id": "RRB_ALP_2026_S2_Q69",
+      "subject": "Reasoning",
+      "subject_hi": "तर्कशक्ति",
+      "question_en": "Below are given two sets of numbers. In each set of numbers, a certain mathematical operation on first number results in the second number, and so on. Which of the given options follows the same set of operations as in question? (NOTE: Whole-number operations only.)\n39 - 273 - 278 - 277\n30 - 210 - 215 - 214",
+      "question_hi": "नीचे संख्याओं के दो समुच्चय दिए गए हैं। संख्याओं के प्रत्येक समुच्चय में, पहली संख्या पर एक निश्चित गणितीय संक्रिया करने पर दूसरी संख्या प्राप्त होती है, इसी प्रकार आगे भी संख्याएं प्राप्त होती हैं। दिए गए विकल्पों में से कौन-सा विकल्प, प्रश्न के समान संक्रियाओं के समुच्चय का अनुसरण करता है?\n39 - 273 - 278 - 277\n30 - 210 - 215 - 214",
+      "options": {
+        "A": {
+          "en": "16 - 114 - 121 - 120",
+          "hi": "16 - 114 - 121 - 120"
+        },
+        "B": {
+          "en": "1 - 8 - 13 - 14",
+          "hi": "1 - 8 - 13 - 14"
+        },
+        "C": {
+          "en": "10 - 82 - 87 - 86",
+          "hi": "10 - 82 - 87 - 86"
+        },
+        "D": {
+          "en": "27 - 189 - 194 - 193",
+          "hi": "27 - 189 - 194 - 193"
+        }
+      },
+      "correct_option": "D",
+      "explanation_en": "Step 1: Operations in given sets: ×7, +5, -1 (39×7=273, +5=278, -1=277; 30×7=210, +5=215, -1=214).\nStep 2: Checking Option D: 27×7 = 189, 189+5 = 194, 194-1 = 193. Matches!",
+      "explanation_hi": "चरण 1: संक्रियाएँ (×7, +5, -1) हैं: 39×7=273, +5=278, -1=277।\nचरण 2: विकल्प D में: 27×7 = 189, +5 = 194, -1 = 193। अतः विकल्प D सही है।",
+      "exam_name": "RRB ALP CBT 1",
+      "exam_year": "2026",
+      "exam_date": "03/11/2026",
+      "shift": "Shift 2 (12:30 PM - 1:30 PM)",
+      "question_type": "Number Set Analogy",
+      "difficulty": "Medium",
+      "source_page_en": 26,
+      "source_page_hi": 22
+    },
+    {
+      "id": "RRB_ALP_2026_S2_Q70",
+      "subject": "Reasoning",
+      "subject_hi": "तर्कशक्ति",
+      "question_en": "This question is based on the following words: OAK JOE FED IMP\nIn each of the words, each vowel is changed to the letter immediately following it in the English alphabetical order and each consonant is changed to the letter immediately preceding it in the English alphabetical order. In how many letter clusters thus formed, will no vowel appear?",
+      "question_hi": "यह प्रश्न निम्नलिखित शब्दों पर आधारित है: OAK JOE FED IMP\nप्रत्येक शब्द में, प्रत्येक स्वर को अंग्रेजी वर्णमाला क्रम में उसके ठीक बाद वाले अक्षर से बदल दिया जाता है और प्रत्येक व्यंजन को अंग्रेजी वर्णमाला क्रम में उसके ठीक पहले वाले अक्षर से बदल दिया जाता है। इस प्रकार बने कितने अक्षर-समूहों में, कोई स्वर नहीं आएगा?",
+      "options": {
+        "A": {
+          "en": "Three",
+          "hi": "तीन"
+        },
+        "B": {
+          "en": "Two",
+          "hi": "दो"
+        },
+        "C": {
+          "en": "One",
+          "hi": "एक"
+        },
+        "D": {
+          "en": "Four",
+          "hi": "चार"
+        }
+      },
+      "correct_option": "C",
+      "explanation_en": "Step 1: Apply vowel +1, consonant -1:\nOAK -> P B J (no vowel)\nJOE -> I P F (has vowel I)\nFED -> E F C (has vowel E)\nIMP -> J L O (has vowel O)\nStep 2: Only 1 cluster (PBJ) has no vowel.",
+      "explanation_hi": "चरण 1: स्वर में +1 और व्यंजन में -1 करने पर:\nOAK -> P B J (कोई स्वर नहीं)\nJOE -> I P F (स्वर I है)\nFED -> E F C (स्वर E है)\nIMP -> J L O (स्वर O है)\nचरण 2: केवल 1 अक्षर-समूह में कोई स्वर नहीं है।",
+      "exam_name": "RRB ALP CBT 1",
+      "exam_year": "2026",
+      "exam_date": "03/11/2026",
+      "shift": "Shift 2 (12:30 PM - 1:30 PM)",
+      "question_type": "Word Transformation",
+      "difficulty": "Medium",
+      "source_page_en": 26,
+      "source_page_hi": 25
+    },
+    {
+      "id": "RRB_ALP_2026_S2_Q71",
+      "subject": "Reasoning",
+      "subject_hi": "तर्कशक्ति",
+      "question_en": "Each letter in the word HARMFUL is arranged in the English alphabetical order. How many letters are there in the English alphabetical order between the letter which is third from the left and the one which is third from the right in the new letter cluster thus formed?",
+      "question_hi": "यदि शब्द HARMFUL के प्रत्येक अक्षर को अंग्रेजी वर्णमाला क्रम में व्यवस्थित किया जाए, तो इस प्रकार निर्मित नए अक्षर-समूह में बाएं से तीसरे अक्षर और दाएं से तीसरे अक्षर के बीच, अंग्रेजी वर्णमाला क्रम में कितने अक्षर होंगे?",
+      "options": {
+        "A": {
+          "en": "7",
+          "hi": "7"
+        },
+        "B": {
+          "en": "5",
+          "hi": "5"
+        },
+        "C": {
+          "en": "4",
+          "hi": "4"
+        },
+        "D": {
+          "en": "3",
+          "hi": "3"
+        }
+      },
+      "correct_option": "C",
+      "explanation_en": "Step 1: Alphabetical order of HARMFUL: A F H L M R U.\nStep 2: 3rd from left = H (8); 3rd from right = M (13).\nStep 3: Letters between H and M = I, J, K, L => 4 letters.",
+      "explanation_hi": "चरण 1: HARMFUL का वर्णमाला क्रम: A F H L M R U।\nचरण 2: बाएं से तीसरा अक्षर = H; दाएं से तीसरा अक्षर = M।\nचरण 3: H और M के बीच अक्षर = I, J, K, L => कुल 4 अक्षर।",
+      "exam_name": "RRB ALP CBT 1",
+      "exam_year": "2026",
+      "exam_date": "03/11/2026",
+      "shift": "Shift 2 (12:30 PM - 1:30 PM)",
+      "question_type": "Alphabetical Arrangement",
+      "difficulty": "Basic",
+      "source_page_en": 27,
+      "source_page_hi": 20
+    },
+    {
+      "id": "RRB_ALP_2026_S2_Q72",
+      "subject": "Mathematics",
+      "subject_hi": "गणित",
+      "question_en": "A person invested ₹56,500 at a rate of 6% per annum simple interest for 4 years. Find the amount (in ₹) he will receive after 4 years.",
+      "question_hi": "एक व्यक्ति ने 4 वर्षों के लिए 6% वार्षिक साधारण ब्याज की दर से ₹56,500 का निवेश किया। 4 वर्षों के बाद उसे प्राप्त होने वाली राशि (₹ में) ज्ञात कीजिए।",
+      "options": {
+        "A": {
+          "en": "70,060",
+          "hi": "70,060"
+        },
+        "B": {
+          "en": "72,060",
+          "hi": "72,060"
+        },
+        "C": {
+          "en": "72,600",
+          "hi": "72,600"
+        },
+        "D": {
+          "en": "70,600",
+          "hi": "70,600"
+        }
+      },
+      "correct_option": "A",
+      "explanation_en": "Step 1: SI = (P × R × T) / 100 = (56500 × 6 × 4) / 100 = 565 × 24 = ₹13,560.\nStep 2: Amount = 56,500 + 13,560 = ₹70,060.",
+      "explanation_hi": "चरण 1: साधारण ब्याज = (56500 × 6 × 4) / 100 = ₹13,560।\nचरण 2: कुल राशि (मिश्रधन) = 56,500 + 13,560 = ₹70,060।",
+      "exam_name": "RRB ALP CBT 1",
+      "exam_year": "2026",
+      "exam_date": "03/11/2026",
+      "shift": "Shift 2 (12:30 PM - 1:30 PM)",
+      "question_type": "Simple Interest",
+      "difficulty": "Basic",
+      "source_page_en": 27,
+      "source_page_hi": 18
+    },
+    {
+      "id": "RRB_ALP_2026_S2_Q73",
+      "subject": "Reasoning",
+      "subject_hi": "तर्कशक्ति",
+      "question_en": "In a certain code language, 'HVBN' is coded as '46' and 'LAQJ' is coded as '40'. What is the code for 'ITCR' in the given code language?",
+      "question_hi": "एक निश्चित कूट भाषा में, 'HVBN' को '46' के रूप में कूटबद्ध किया जाता है और 'LAQJ' को '40' के रूप में कूटबद्ध किया जाता है। दी गई कूट भाषा में 'ITCR' के लिए कूट क्या है?",
+      "options": {
+        "A": {
+          "en": "41",
+          "hi": "41"
+        },
+        "B": {
+          "en": "44",
+          "hi": "44"
+        },
+        "C": {
+          "en": "50",
+          "hi": "50"
+        },
+        "D": {
+          "en": "56",
+          "hi": "56"
+        }
+      },
+      "correct_option": "C",
+      "explanation_en": "Step 1: Sum of alphabetical positions:\nHVBN = 8 + 22 + 2 + 14 = 46.\nLAQJ = 12 + 1 + 17 + 10 = 40.\nStep 2: ITCR = 9 + 20 + 3 + 18 = 50.",
+      "explanation_hi": "चरण 1: अक्षरों के स्थानीय मानों का योग:\nHVBN = 8 + 22 + 2 + 14 = 46।\nLAQJ = 12 + 1 + 17 + 10 = 40।\nचरण 2: ITCR = 9 + 20 + 3 + 18 = 50।",
+      "exam_name": "RRB ALP CBT 1",
+      "exam_year": "2026",
+      "exam_date": "03/11/2026",
+      "shift": "Shift 2 (12:30 PM - 1:30 PM)",
+      "question_type": "Coding-Decoding",
+      "difficulty": "Basic",
+      "source_page_en": 27,
+      "source_page_hi": 21
+    },
+    {
+      "id": "RRB_ALP_2026_S2_Q74",
+      "subject": "Mathematics",
+      "subject_hi": "गणित",
+      "question_en": "Find the value of (3.8⁴ - 4.9⁴) / (3.8² + 4.9²).",
+      "question_hi": "(3.8⁴ - 4.9⁴) / (3.8² + 4.9²) का मान ज्ञात कीजिए।",
+      "options": {
+        "A": {
+          "en": "-7.56",
+          "hi": "-7.56"
+        },
+        "B": {
+          "en": "1.18",
+          "hi": "1.18"
+        },
+        "C": {
+          "en": "-9.57",
+          "hi": "-9.57"
+        },
+        "D": {
+          "en": "8.75",
+          "hi": "8.75"
+        }
+      },
+      "correct_option": "C",
+      "explanation_en": "Step 1: Use identity (a⁴ - b⁴) / (a² + b²) = a² - b² = (a - b)(a + b).\nStep 2: (3.8 - 4.9)(3.8 + 4.9) = (-1.1) × 8.7 = -9.57.",
+      "explanation_hi": "चरण 1: सूत्र (a⁴ - b⁴) / (a² + b²) = a² - b² = (a - b)(a + b)।\nचरण 2: (3.8 - 4.9)(3.8 + 4.9) = (-1.1) × 8.7 = -9.57।",
+      "exam_name": "RRB ALP CBT 1",
+      "exam_year": "2026",
+      "exam_date": "03/11/2026",
+      "shift": "Shift 2 (12:30 PM - 1:30 PM)",
+      "question_type": "Simplification & Identities",
+      "difficulty": "Basic",
+      "source_page_en": 27,
+      "source_page_hi": 22
+    },
+    {
+      "id": "RRB_ALP_2026_S2_Q75",
+      "subject": "Mathematics",
+      "subject_hi": "गणित",
+      "question_en": "A car's radiator should contain a solution of 62% antifreeze. A motorist has 13 litres of 33% antifreeze. How many litres (rounded off to 2 decimal places) of 97% antifreeze liquid should he add to his solution to produce a 62% antifreeze?",
+      "question_hi": "एक कार के रेडिएटर में 62% एंटीफ्रीज वाला विलयन होना चाहिए। एक मोटरचालक के पास 33% एंटीफ्रीज वाला 13 लीटर विलयन है। 62% एंटीफ्रीज वाला विलयन प्राप्त करने के लिए उसे अपने विलयन में 97% एंटीफ्रीज द्रव का कितना लीटर (दशमलव के 2 स्थानों तक पूर्णांकित) मिलाना चाहिए?",
+      "options": {
+        "A": {
+          "en": "7.76",
+          "hi": "7.76"
+        },
+        "B": {
+          "en": "14.64",
+          "hi": "14.64"
+        },
+        "C": {
+          "en": "13.29",
+          "hi": "13.29"
+        },
+        "D": {
+          "en": "10.77",
+          "hi": "10.77"
+        }
+      },
+      "correct_option": "D",
+      "explanation_en": "Step 1: By alligation: ratio of 33% solution to 97% liquid = (97 - 62) : (62 - 33) = 35 : 29.\nStep 2: 35 parts = 13 litres => 29 parts = (13 × 29) / 35 = 377 / 35 ≈ 10.77 litres.",
+      "explanation_hi": "चरण 1: मिश्रण नियम से: 33% और 97% विलयनों का अनुपात = (97 - 62) : (62 - 33) = 35 : 29।\nचरण 2: 35 भाग = 13 लीटर => 29 भाग = (13 × 29) / 35 = 377 / 35 ≈ 10.77 लीटर।",
+      "exam_name": "RRB ALP CBT 1",
+      "exam_year": "2026",
+      "exam_date": "03/11/2026",
+      "shift": "Shift 2 (12:30 PM - 1:30 PM)",
+      "question_type": "Mixture & Alligation",
+      "difficulty": "Medium",
+      "source_page_en": 27,
+      "source_page_hi": 16
+    }
+  ],
+  "coverage_summary": {
+    "total_sets": 1,
+    "total_questions": 75,
+    "subject_breakdown": {
+      "Reasoning": 40,
+      "General Science": 8,
+      "Mathematics": 25,
+      "General Awareness": 2
+    },
+    "types_covered": [
+      "Algebra - Linear Equations",
+      "Alphabet Test",
+      "Alphabetical Arrangement",
+      "Alphabetical Transformation",
+      "Alphanumeric Series",
+      "Alphanumeric-Symbol Series",
+      "Average",
+      "Biology - Ecology",
+      "Biology - Taxonomy",
+      "Biology - Tissues",
+      "Box Puzzle",
+      "Chemistry - Acids, Bases & Salts",
+      "Chemistry - Carbon Compounds",
+      "Circular Seating Arrangement",
+      "Classification - Letter Cluster",
+      "Coding-Decoding",
+      "Compound Interest",
+      "Current Affairs - Science & Tech",
+      "Data Sufficiency",
+      "Day-based Puzzle",
+      "Direction & Distance",
+      "Floor Puzzle",
+      "Geometry - Lines & Angles",
+      "Geometry - Triangles",
+      "Letter Analogy",
+      "Letter Pair Analogy",
+      "Letter Series Counting",
+      "Mathematical Operations",
+      "Mensuration 3D - Cube",
+      "Mensuration 3D - Cylinder",
+      "Mixture & Alligation",
+      "Number Analogy",
+      "Number Operations",
+      "Number Series",
+      "Number Series Operations",
+      "Number Set Analogy",
+      "Number System - Divisibility",
+      "Order & Ranking",
+      "Partnership",
+      "Percentage",
+      "Physics - Magnetism",
+      "Physics - Sound",
+      "Physics - Sound Waves",
+      "Pipes & Cisterns",
+      "Polity - Constitution",
+      "Problems on Ages",
+      "Profit & Loss",
+      "Profit, Loss & Discount",
+      "Ratio & Proportion",
+      "Simple & Compound Interest",
+      "Simple Interest",
+      "Simplification & Identities",
+      "Statistics - Median",
+      "Surds & Indices",
+      "Time, Speed & Distance",
+      "Trigonometry",
+      "Word Transformation"
+    ]
+  }
+}
