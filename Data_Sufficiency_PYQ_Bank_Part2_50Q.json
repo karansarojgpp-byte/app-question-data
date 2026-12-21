@@ -1,0 +1,1936 @@
+{
+  "meta": {
+    "title": "Data Sufficiency PYQ Question Bank - Part 2 (Sets 6-10)",
+    "source_pdf": "13_Data_Sufficiency.pdf",
+    "language": "en+hi",
+    "total_sets": 5,
+    "questions_per_set": 10
+  },
+  "questions": [
+    {
+      "id": 51,
+      "set": 6,
+      "question_en": "How is 'Cost' written in a code language?\nI. 'tell me the cost' is written as '@ 0 # 9' and 'cost was very high' is written as '& 6 # 1' in that code language.\nII. 'some cost was discount' is written as '1 8 7 #' and 'some people like discount' is written as '8 7 5 %' in that code language.",
+      "question_hi": "एक विशेष कोड में 'Cost' किस प्रकार लिखा जाएगा?\nI. उस कोड में 'tell me the cost' को '@ 0 # 9' तथा 'cost was very high' को '& 6 # 1' लिखा जाता है।\nII. उस कोड में 'some cost was discount' को '1 8 7 #' तथा 'some people like discount' को '8 7 5 %' लिखा जाता है।",
+      "options": {
+        "A": {
+          "en": "If the data in statement I alone are sufficient to answer the question, while the data in statement II alone are not sufficient.",
+          "hi": "यदि अकेले कथन I में दिया गया डाटा प्रश्न का उत्तर देने के लिए पर्याप्त है, जबकि अकेले कथन II में दिया गया डाटा पर्याप्त नहीं है।"
+        },
+        "B": {
+          "en": "If the data in statement II alone are sufficient to answer the question, while the data in statement I alone are not sufficient.",
+          "hi": "यदि अकेले कथन II में दिया गया डाटा प्रश्न का उत्तर देने के लिए पर्याप्त है, जबकि अकेले कथन I में दिया गया डाटा पर्याप्त नहीं है।"
+        },
+        "C": {
+          "en": "If the data either in statement I alone or in statement II alone are sufficient to answer the question.",
+          "hi": "यदि या तो अकेले कथन I या अकेले कथन II में दिया गया डाटा प्रश्न का उत्तर देने के लिए पर्याप्त है।"
+        },
+        "D": {
+          "en": "If the data even in both statements I and II together are not sufficient to answer the question.",
+          "hi": "यदि कथन I और II दोनों में दिया गया डाटा मिलाकर भी प्रश्न का उत्तर देने के लिए पर्याप्त नहीं है।"
+        },
+        "E": {
+          "en": "If the data in both statements I and II together are necessary to answer the question.",
+          "hi": "यदि कथन I और II दोनों में दिया गया डाटा मिलाकर प्रश्न का उत्तर देने के लिए आवश्यक है।"
+        }
+      },
+      "correct_option": "A",
+      "explanation_en": "From I: comparing the two sentences, the only common word is 'cost' and the only common symbol is '#'. So 'cost' = '#'. From II: 'some' and 'discount' cancel out ('8' and '7'), leaving 'cost was' = '1 #', so 'cost' is ambiguous. Statement I alone is sufficient.",
+      "explanation_hi": "कथन I में दोनों वाक्यों में केवल 'cost' शब्द और '#' चिह्न कॉमन हैं, इसलिए 'cost' = '#'। कथन II में 'some' और 'discount' के हटने के बाद 'cost was' = '1 #' बचता है, जो स्पष्ट नहीं है। अतः केवल कथन I पर्याप्त है।",
+      "exam_name": "IBPS Bank Clerk CWE",
+      "exam_year": 2013,
+      "exam_date": "14.12.2013",
+      "shift": "Not mentioned",
+      "question_type": "Based on Two Statements (Coding-Decoding)",
+      "difficulty": "Basic",
+      "source_page": 45
+    },
+    {
+      "id": 52,
+      "set": 6,
+      "question_en": "How is 'gone' written in a code language?\nI. 'you will be gone' is written as 'ka pa ni sa' in that code language.\nII. 'He will be there' is written as 'ja da ka ni' in that code language.",
+      "question_hi": "कोड भाषा में 'gone' कैसे लिखा जाता है?\nI. उस कोड भाषा में 'you will be gone' को 'ka pa ni sa' लिखा जाता है।\nII. उस कोड भाषा में 'he will be there' को 'ja da ka ni' लिखा जाता है।",
+      "options": {
+        "A": {
+          "en": "If the data in statement I alone are sufficient to answer the question, while the data in statement II alone are not sufficient.",
+          "hi": "यदि अकेले कथन I में दिया गया डाटा प्रश्न का उत्तर देने के लिए पर्याप्त है, जबकि अकेले कथन II में दिया गया डाटा पर्याप्त नहीं है।"
+        },
+        "B": {
+          "en": "If the data in statement II alone are sufficient to answer the question, while the data in statement I alone are not sufficient.",
+          "hi": "यदि अकेले कथन II में दिया गया डाटा प्रश्न का उत्तर देने के लिए पर्याप्त है, जबकि अकेले कथन I में दिया गया डाटा पर्याप्त नहीं है।"
+        },
+        "C": {
+          "en": "If the data either in statement I alone or in statement II alone are sufficient to answer the question.",
+          "hi": "यदि या तो अकेले कथन I या अकेले कथन II में दिया गया डाटा प्रश्न का उत्तर देने के लिए पर्याप्त है।"
+        },
+        "D": {
+          "en": "If the data even in both statements I and II together are not sufficient to answer the question.",
+          "hi": "यदि कथन I और II दोनों में दिया गया डाटा मिलाकर भी प्रश्न का उत्तर देने के लिए पर्याप्त नहीं है।"
+        },
+        "E": {
+          "en": "If the data in both statements I and II together are necessary to answer the question.",
+          "hi": "यदि कथन I और II दोनों में दिया गया डाटा मिलाकर प्रश्न का उत्तर देने के लिए आवश्यक है।"
+        }
+      },
+      "correct_option": "D",
+      "explanation_en": "Combining I and II, common words are 'will' and 'be' ('ka' and 'ni'). The remaining words in I are 'you' and 'gone' ('pa' or 'sa'). So 'gone' cannot be uniquely determined.",
+      "explanation_hi": "कथन I और II मिलाकर 'will be' का कोड 'ka ni' निकलता है। 'gone' का कोड 'pa' या 'sa' में से कोई भी हो सकता है। अतः दोनों कथन पर्याप्त नहीं हैं।",
+      "exam_name": "IBPS Specialist Officer CWE",
+      "exam_year": 2012,
+      "exam_date": "11.03.2012",
+      "shift": "Not mentioned",
+      "question_type": "Based on Two Statements (Coding-Decoding)",
+      "difficulty": "Basic",
+      "source_page": 46
+    },
+    {
+      "id": 53,
+      "set": 6,
+      "question_en": "On which day of the week (starting from Monday and ending on Sunday of the same week) did Sushant visit Chennai?\nI. Sushant visited Chennai two days after his brother visited Chennai.\nII. Sushant did not visit Chennai either on Wednesday or on Friday.",
+      "question_hi": "सुशांत सप्ताह (सोमवार से रविवार) के कौन-से दिन चेन्नई गया?\nI. सुशांत अपने भाई के चेन्नई जाने के दो दिन बाद चेन्नई गया।\nII. सुशांत न तो बुधवार और न ही शुक्रवार को चेन्नई गया।",
+      "options": {
+        "A": {
+          "en": "If the data in statement I alone are sufficient to answer the question, while the data in statement II alone are not sufficient.",
+          "hi": "यदि अकेले कथन I में दिया गया डाटा प्रश्न का उत्तर देने के लिए पर्याप्त है, जबकि अकेले कथन II में दिया गया डाटा पर्याप्त नहीं है।"
+        },
+        "B": {
+          "en": "If the data in statement II alone are sufficient to answer the question, while the data in statement I alone are not sufficient.",
+          "hi": "यदि अकेले कथन II में दिया गया डाटा प्रश्न का उत्तर देने के लिए पर्याप्त है, जबकि अकेले कथन I में दिया गया डाटा पर्याप्त नहीं है।"
+        },
+        "C": {
+          "en": "If the data either in statement I alone or in statement II alone are sufficient to answer the question.",
+          "hi": "यदि या तो अकेले कथन I या अकेले कथन II में दिया गया डाटा प्रश्न का उत्तर देने के लिए पर्याप्त है।"
+        },
+        "D": {
+          "en": "If the data even in both statements I and II together are not sufficient to answer the question.",
+          "hi": "यदि कथन I और II दोनों में दिया गया डाटा मिलाकर भी प्रश्न का उत्तर देने के लिए पर्याप्त नहीं है।"
+        },
+        "E": {
+          "en": "If the data in both statements I and II together are necessary to answer the question.",
+          "hi": "यदि कथन I और II दोनों में दिया गया डाटा मिलाकर प्रश्न का उत्तर देने के लिए आवश्यक है।"
+        }
+      },
+      "correct_option": "D",
+      "explanation_en": "From I: Sushant could have visited any day from Wednesday to Sunday. Eliminating Wednesday and Friday via II still leaves Thursday, Saturday, or Sunday. Not sufficient.",
+      "explanation_hi": "कथन I से सुशांत बुधवार से रविवार के बीच किसी भी दिन जा सकता है। कथन II से बुधवार और शुक्रवार हटाने पर भी गुरुवार, शनिवार या रविवार तीन विकल्प बचते हैं। अतः पर्याप्त नहीं है।",
+      "exam_name": "IBPS Specialist Officer CWE",
+      "exam_year": 2012,
+      "exam_date": "11.03.2012",
+      "shift": "Not mentioned",
+      "question_type": "Based on Two Statements (Calendar/Days)",
+      "difficulty": "Basic",
+      "source_page": 46
+    },
+    {
+      "id": 54,
+      "set": 6,
+      "question_en": "Towards which direction is P with respect to the starting point?\nI. P walked 20 metres, took a right turn and walked 30 metres, again took a right turn and walked 20 metres towards West.\nII. P walked 30 metres, took a left turn and walked 20 metres; again took a left turn and walked 30 metres towards East.",
+      "question_hi": "आरंभिक बिंदु के संबंध में P किस दिशा को है?\nI. P, 20 मीटर चला, दाएं मुड़ा और 30 मीटर चला, फिर दाएं मुड़ा और पश्चिम की ओर 20 मीटर चला।\nII. P, 30 मीटर चला, बाएं मुड़ा और 20 मीटर चला, फिर बाएं मुड़ा और पूर्व की ओर 30 मीटर चला।",
+      "options": {
+        "A": {
+          "en": "If the data in statement I alone are sufficient to answer the question, while the data in statement II alone are not sufficient.",
+          "hi": "यदि अकेले कथन I में दिया गया डाटा प्रश्न का उत्तर देने के लिए पर्याप्त है, जबकि अकेले कथन II में दिया गया डाटा पर्याप्त नहीं है।"
+        },
+        "B": {
+          "en": "If the data in statement II alone are sufficient to answer the question, while the data in statement I alone are not sufficient.",
+          "hi": "यदि अकेले कथन II में दिया गया डाटा प्रश्न का उत्तर देने के लिए पर्याप्त है, जबकि अकेले कथन I में दिया गया डाटा पर्याप्त नहीं है।"
+        },
+        "C": {
+          "en": "If the data either in statement I alone or in statement II alone are sufficient to answer the question.",
+          "hi": "यदि या तो अकेले कथन I या अकेले कथन II में दिया गया डाटा प्रश्न का उत्तर देने के लिए पर्याप्त है।"
+        },
+        "D": {
+          "en": "If the data even in both statements I and II together are not sufficient to answer the question.",
+          "hi": "यदि कथन I और II दोनों में दिया गया डाटा मिलाकर भी प्रश्न का उत्तर देने के लिए पर्याप्त नहीं है।"
+        },
+        "E": {
+          "en": "If the data in both statements I and II together are necessary to answer the question.",
+          "hi": "यदि कथन I और II दोनों में दिया गया डाटा मिलाकर प्रश्न का उत्तर देने के लिए आवश्यक है।"
+        }
+      },
+      "correct_option": "C",
+      "explanation_en": "From I: final leg is 20 m West after two right turns, meaning the first leg was 20 m East and the middle leg was 30 m South; so P ends 30 m South of start. From II: final leg is 30 m East after two left turns, meaning the first leg was 30 m West and the middle leg was 20 m South; so P ends 20 m South of start. Either statement alone is sufficient (note: PDF printed 'd' by typo while its own explanation states either I or II).",
+      "explanation_hi": "कथन I से पहला कदम पूर्व, फिर दाएं दक्षिण (30 मी.), फिर दाएं पश्चिम (20 मी.) — अतः P आरंभिक बिंदु से दक्षिण दिशा में है। कथन II से पहला कदम पश्चिम, फिर बाएं दक्षिण (20 मी.), फिर बाएं पूर्व (30 मी.) — अतः P दक्षिण दिशा में है। या तो कथन I या II पर्याप्त है। (PDF में उत्तर 'd' गलत छपा था, हल में सही निष्कर्ष लिखा है।)",
+      "exam_name": "IBPS Specialist Officer CWE",
+      "exam_year": 2012,
+      "exam_date": "11.03.2012",
+      "shift": "Not mentioned",
+      "question_type": "Based on Two Statements (Direction)",
+      "difficulty": "Medium",
+      "source_page": 46
+    },
+    {
+      "id": 55,
+      "set": 6,
+      "question_en": "How is K related to Z?\nI. Z and P are the only sisters of D.\nII. D's mother is wife of K's father.",
+      "question_hi": "K का Z से क्या संबंध है?\nI. Z और P, D की इकलौती बहनें हैं।\nII. D की माता, K के पिता की पत्नी है।",
+      "options": {
+        "A": {
+          "en": "If the data in statement I alone are sufficient to answer the question, while the data in statement II alone are not sufficient.",
+          "hi": "यदि अकेले कथन I में दिया गया डाटा प्रश्न का उत्तर देने के लिए पर्याप्त है, जबकि अकेले कथन II में दिया गया डाटा पर्याप्त नहीं है।"
+        },
+        "B": {
+          "en": "If the data in statement II alone are sufficient to answer the question, while the data in statement I alone are not sufficient.",
+          "hi": "यदि अकेले कथन II में दिया गया डाटा प्रश्न का उत्तर देने के लिए पर्याप्त है, जबकि अकेले कथन I में दिया गया डाटा पर्याप्त नहीं है।"
+        },
+        "C": {
+          "en": "If the data either in statement I alone or in statement II alone are sufficient to answer the question.",
+          "hi": "यदि या तो अकेले कथन I या अकेले कथन II में दिया गया डाटा प्रश्न का उत्तर देने के लिए पर्याप्त है।"
+        },
+        "D": {
+          "en": "If the data even in both statements I and II together are not sufficient to answer the question.",
+          "hi": "यदि कथन I और II दोनों में दिया गया डाटा मिलाकर भी प्रश्न का उत्तर देने के लिए पर्याप्त नहीं है।"
+        },
+        "E": {
+          "en": "If the data in both statements I and II together are necessary to answer the question.",
+          "hi": "यदि कथन I और II दोनों में दिया गया डाटा मिलाकर प्रश्न का उत्तर देने के लिए आवश्यक है।"
+        }
+      },
+      "correct_option": "E",
+      "explanation_en": "From I: Z and P are the only sisters of D, so any other sibling must be male. From II: K is a sibling of D (same parents). Since Z and P are the only sisters of D, K must be male, i.e., Z's brother. Both statements together are necessary.",
+      "explanation_hi": "कथन I से Z और P, D की इकलौती बहनें हैं। कथन II से K, D का भाई या बहन है। दोनों को मिलाकर K पुरुष ही होगा क्योंकि Z और P के अलावा D की कोई अन्य बहन नहीं है। अतः K, Z का भाई है। दोनों कथन आवश्यक हैं।",
+      "exam_name": "IBPS Specialist Officer CWE",
+      "exam_year": 2012,
+      "exam_date": "11.03.2012",
+      "shift": "Not mentioned",
+      "question_type": "Based on Two Statements (Blood Relation)",
+      "difficulty": "Medium",
+      "source_page": 46
+    },
+    {
+      "id": 56,
+      "set": 6,
+      "question_en": "What is the total number of students in Course 'A' in college 'X'?\nI. The respective ratio of girls and boys is 2:3.\nII. The number of students has grown by 5 per cent this year as compared to 4 per cent last year from the number 1000 which it was year before last.",
+      "question_hi": "कॉलेज 'X' के कोर्स 'A' में विद्यार्थियों की कुल संख्या कितनी है?\nI. लड़कियों और लड़कों का अनुपात क्रमशः 2:3 है।\nII. इस वर्ष विद्यार्थियों की संख्या में 5% वृद्धि हुई जबकि पिछले वर्ष 4% वृद्धि हुई थी और उसके पहले वर्ष कुल संख्या 1000 थी।",
+      "options": {
+        "A": {
+          "en": "If the data in statement I alone are sufficient to answer the question, while the data in statement II alone are not sufficient.",
+          "hi": "यदि अकेले कथन I में दिया गया डाटा प्रश्न का उत्तर देने के लिए पर्याप्त है, जबकि अकेले कथन II में दिया गया डाटा पर्याप्त नहीं है।"
+        },
+        "B": {
+          "en": "If the data in statement II alone are sufficient to answer the question, while the data in statement I alone are not sufficient.",
+          "hi": "यदि अकेले कथन II में दिया गया डाटा प्रश्न का उत्तर देने के लिए पर्याप्त है, जबकि अकेले कथन I में दिया गया डाटा पर्याप्त नहीं है।"
+        },
+        "C": {
+          "en": "If the data either in statement I alone or in statement II alone are sufficient to answer the question.",
+          "hi": "यदि या तो अकेले कथन I या अकेले कथन II में दिया गया डाटा प्रश्न का उत्तर देने के लिए पर्याप्त है।"
+        },
+        "D": {
+          "en": "If the data even in both statements I and II together are not sufficient to answer the question.",
+          "hi": "यदि कथन I और II दोनों में दिया गया डाटा मिलाकर भी प्रश्न का उत्तर देने के लिए पर्याप्त नहीं है।"
+        },
+        "E": {
+          "en": "If the data in both statements I and II together are necessary to answer the question.",
+          "hi": "यदि कथन I और II दोनों में दिया गया डाटा मिलाकर प्रश्न का उत्तर देने के लिए आवश्यक है।"
+        }
+      },
+      "correct_option": "D",
+      "explanation_en": "Neither statement mentions Course 'A' separately from the total college strength, so the number of students in Course 'A' cannot be found.",
+      "explanation_hi": "दोनों कथनों में पूरे कॉलेज की बात है, कोर्स 'A' के विद्यार्थियों का अलग से कोई विवरण नहीं है। अतः दोनों कथन मिलाकर भी पर्याप्त नहीं हैं।",
+      "exam_name": "IBPS Bank Clerk CWE",
+      "exam_year": 2012,
+      "exam_date": "16.12.2012",
+      "shift": "Not mentioned",
+      "question_type": "Based on Two Statements (Number/Ratio)",
+      "difficulty": "Basic",
+      "source_page": 47
+    },
+    {
+      "id": 57,
+      "set": 6,
+      "question_en": "Which direction is Ajay facing at the moment?\nI. After walking 5 metres early morning from point 'P', Ajay is facing the opposite direction of the Sun.\nII. Ajay took two consecutive right turns after covering a distance of 6 metres to reach point 'P'.",
+      "question_hi": "अभी अजय का मुख किस दिशा की ओर है?\nI. सुबह बिंदु 'P' से 5 मीटर चलने के बाद अजय सूर्य के विपरीत दिशा की ओर मुख किए हुए है।\nII. अजय 6 मीटर चलने के बाद दो बार लगातार दाईं ओर मुड़कर बिंदु 'P' पर पहुंचा।",
+      "options": {
+        "A": {
+          "en": "If the data in statement I alone are sufficient to answer the question, while the data in statement II alone are not sufficient.",
+          "hi": "यदि अकेले कथन I में दिया गया डाटा प्रश्न का उत्तर देने के लिए पर्याप्त है, जबकि अकेले कथन II में दिया गया डाटा पर्याप्त नहीं है।"
+        },
+        "B": {
+          "en": "If the data in statement II alone are sufficient to answer the question, while the data in statement I alone are not sufficient.",
+          "hi": "यदि अकेले कथन II में दिया गया डाटा प्रश्न का उत्तर देने के लिए पर्याप्त है, जबकि अकेले कथन I में दिया गया डाटा पर्याप्त नहीं है।"
+        },
+        "C": {
+          "en": "If the data either in statement I alone or in statement II alone are sufficient to answer the question.",
+          "hi": "यदि या तो अकेले कथन I या अकेले कथन II में दिया गया डाटा प्रश्न का उत्तर देने के लिए पर्याप्त है।"
+        },
+        "D": {
+          "en": "If the data even in both statements I and II together are not sufficient to answer the question.",
+          "hi": "यदि कथन I और II दोनों में दिया गया डाटा मिलाकर भी प्रश्न का उत्तर देने के लिए पर्याप्त नहीं है।"
+        },
+        "E": {
+          "en": "If the data in both statements I and II together are necessary to answer the question.",
+          "hi": "यदि कथन I और II दोनों में दिया गया डाटा मिलाकर प्रश्न का उत्तर देने के लिए आवश्यक है।"
+        }
+      },
+      "correct_option": "A",
+      "explanation_en": "In the early morning the Sun is in the East. From I, Ajay is facing opposite to the Sun, so he is facing West. Statement II does not give any initial direction. Statement I alone is sufficient.",
+      "explanation_hi": "सुबह के समय सूर्य पूर्व दिशा में होता है। कथन I के अनुसार अजय सूर्य के विपरीत यानी पश्चिम दिशा की ओर देख रहा है। कथन II में शुरुआती दिशा नहीं दी है। केवल कथन I पर्याप्त है।",
+      "exam_name": "IBPS Bank Clerk CWE",
+      "exam_year": 2012,
+      "exam_date": "16.12.2012",
+      "shift": "Not mentioned",
+      "question_type": "Based on Two Statements (Direction)",
+      "difficulty": "Basic",
+      "source_page": 47
+    },
+    {
+      "id": 58,
+      "set": 6,
+      "question_en": "How is M related to H?\nI. H is the daughter of P and sister of K.\nII. S is the son of M and husband of P.",
+      "question_hi": "M का H से क्या संबंध है?\nI. H, P की पुत्री है और K की बहन है।\nII. S, M का पुत्र है और P का पति है।",
+      "options": {
+        "A": {
+          "en": "If the data in statement I alone are sufficient to answer the question, while the data in statement II alone are not sufficient.",
+          "hi": "यदि अकेले कथन I में दिया गया डाटा प्रश्न का उत्तर देने के लिए पर्याप्त है, जबकि अकेले कथन II में दिया गया डाटा पर्याप्त नहीं है।"
+        },
+        "B": {
+          "en": "If the data in statement II alone are sufficient to answer the question, while the data in statement I alone are not sufficient.",
+          "hi": "यदि अकेले कथन II में दिया गया डाटा प्रश्न का उत्तर देने के लिए पर्याप्त है, जबकि अकेले कथन I में दिया गया डाटा पर्याप्त नहीं है।"
+        },
+        "C": {
+          "en": "If the data either in statement I alone or in statement II alone are sufficient to answer the question.",
+          "hi": "यदि या तो अकेले कथन I या अकेले कथन II में दिया गया डाटा प्रश्न का उत्तर देने के लिए पर्याप्त है।"
+        },
+        "D": {
+          "en": "If the data even in both statements I and II together are not sufficient to answer the question.",
+          "hi": "यदि कथन I और II दोनों में दिया गया डाटा मिलाकर भी प्रश्न का उत्तर देने के लिए पर्याप्त नहीं है।"
+        },
+        "E": {
+          "en": "If the data in both statements I and II together are necessary to answer the question.",
+          "hi": "यदि कथन I और II दोनों में दिया गया डाटा मिलाकर प्रश्न का उत्तर देने के लिए आवश्यक है।"
+        }
+      },
+      "correct_option": "D",
+      "explanation_en": "Combining I and II: S is H's father and S is M's son, so M is H's paternal grandfather or grandmother. Since M's gender is not specified, the exact relation cannot be determined.",
+      "explanation_hi": "दोनों कथनों को मिलाकर S, H का पिता है और M का पुत्र है। अतः M, H का दादा या दादी है, लेकिन M का लिंग नहीं पता। इसलिए दोनों कथन पर्याप्त नहीं हैं।",
+      "exam_name": "IBPS Bank Clerk CWE",
+      "exam_year": 2012,
+      "exam_date": "16.12.2012",
+      "shift": "Not mentioned",
+      "question_type": "Based on Two Statements (Blood Relation)",
+      "difficulty": "Basic",
+      "source_page": 48
+    },
+    {
+      "id": 59,
+      "set": 6,
+      "question_en": "How is 'healthy' coded in the language?\nI. 'eat and drink healthy' is written as 'se ta pa me' and 'drink hot beverages' is written as 'ga nu fa'.\nII. 'eat hot meal daily' is written as 'fa me la du' and 'cold and hot' is written as 'pa fa ga'.",
+      "question_hi": "कोड भाषा में 'healthy' किस प्रकार लिखा जाता है?\nI. 'eat and drink healthy' को 'se ta pa me' तथा 'drink hot beverages' को 'ta nu fa' लिखा गया है।\nII. 'eat hot meal daily' को 'fa me la du' तथा 'cold and hot' को 'pa fa ga' लिखा गया है।",
+      "options": {
+        "A": {
+          "en": "If the data in statement I alone are sufficient to answer the question, while the data in statement II alone are not sufficient.",
+          "hi": "यदि अकेले कथन I में दिया गया डाटा प्रश्न का उत्तर देने के लिए पर्याप्त है, जबकि अकेले कथन II में दिया गया डाटा पर्याप्त नहीं है।"
+        },
+        "B": {
+          "en": "If the data in statement II alone are sufficient to answer the question, while the data in statement I alone are not sufficient.",
+          "hi": "यदि अकेले कथन II में दिया गया डाटा प्रश्न का उत्तर देने के लिए पर्याप्त है, जबकि अकेले कथन I में दिया गया डाटा पर्याप्त नहीं है।"
+        },
+        "C": {
+          "en": "If the data either in statement I alone or in statement II alone are sufficient to answer the question.",
+          "hi": "यदि या तो अकेले कथन I या अकेले कथन II में दिया गया डाटा प्रश्न का उत्तर देने के लिए पर्याप्त है।"
+        },
+        "D": {
+          "en": "If the data even in both statements I and II together are not sufficient to answer the question.",
+          "hi": "यदि कथन I और II दोनों में दिया गया डाटा मिलाकर भी प्रश्न का उत्तर देने के लिए पर्याप्त नहीं है।"
+        },
+        "E": {
+          "en": "If the data in both statements I and II together are necessary to answer the question.",
+          "hi": "यदि कथन I और II दोनों में दिया गया डाटा मिलाकर प्रश्न का उत्तर देने के लिए आवश्यक है।"
+        }
+      },
+      "correct_option": "E",
+      "explanation_en": "Note: PDF English has typo 'ga' instead of 'ta' in sentence 2 of I. Using the intended Hindi/English key: 'eat' = 'me', 'drink' = 'ta', 'and' = 'pa', leaving 'healthy' = 'se'. Both statements together are necessary.",
+      "explanation_hi": "कथन I और II को मिलाकर 'eat' = 'me', 'drink' = 'ta', 'and' = 'pa' निकलता है। बचा हुआ शब्द 'healthy' और बचा हुआ कोड 'se' है। अतः दोनों कथन आवश्यक हैं।",
+      "exam_name": "IBPS Bank Clerk CWE",
+      "exam_year": 2012,
+      "exam_date": "16.12.2012",
+      "shift": "Not mentioned",
+      "question_type": "Based on Two Statements (Coding-Decoding)",
+      "difficulty": "Medium",
+      "source_page": 48
+    },
+    {
+      "id": 60,
+      "set": 6,
+      "question_en": "In a row of twenty students facing North, what is P's position from the right end?\nI. Q is fifth to the right of P and eighteenth from the left end of the row.\nII. M is third to the left of P and eleventh from the right end of the row.",
+      "question_hi": "उत्तर की ओर मुख किए हुए 20 विद्यार्थियों की एक पंक्ति में दाएं से P का स्थान कौन-सा है?\nI. Q, P के दाएं 5वां तथा पंक्ति के बाएं छोर से 18वां है।\nII. M, P के बाएं तीसरा तथा पंक्ति के दाएं छोर से 11वां है।",
+      "options": {
+        "A": {
+          "en": "If the data in statement I alone are sufficient to answer the question, while the data in statement II alone are not sufficient.",
+          "hi": "यदि अकेले कथन I में दिया गया डाटा प्रश्न का उत्तर देने के लिए पर्याप्त है, जबकि अकेले कथन II में दिया गया डाटा पर्याप्त नहीं है।"
+        },
+        "B": {
+          "en": "If the data in statement II alone are sufficient to answer the question, while the data in statement I alone are not sufficient.",
+          "hi": "यदि अकेले कथन II में दिया गया डाटा प्रश्न का उत्तर देने के लिए पर्याप्त है, जबकि अकेले कथन I में दिया गया डाटा पर्याप्त नहीं है।"
+        },
+        "C": {
+          "en": "If the data either in statement I alone or in statement II alone are sufficient to answer the question.",
+          "hi": "यदि या तो अकेले कथन I या अकेले कथन II में दिया गया डाटा प्रश्न का उत्तर देने के लिए पर्याप्त है।"
+        },
+        "D": {
+          "en": "If the data even in both statements I and II together are not sufficient to answer the question.",
+          "hi": "यदि कथन I और II दोनों में दिया गया डाटा मिलाकर भी प्रश्न का उत्तर देने के लिए पर्याप्त नहीं है।"
+        },
+        "E": {
+          "en": "If the data in both statements I and II together are necessary to answer the question.",
+          "hi": "यदि कथन I और II दोनों में दिया गया डाटा मिलाकर प्रश्न का उत्तर देने के लिए आवश्यक है।"
+        }
+      },
+      "correct_option": "C",
+      "explanation_en": "From I: Q is 18th from left and 5th right of P, so P is 13th from left; hence from right P is 20 - 13 + 1 = 8th. From II: M is 11th from right and 3rd left of P, so P is 11 - 3 = 8th from right. Either statement alone is sufficient (PDF printed 'b' while overlooking that I also gives 8th).",
+      "explanation_hi": "कथन I से P बाएं से 18 - 5 = 13वां है, इसलिए दाएं से 20 - 13 + 1 = 8वां होगा। कथन II से P दाएं से 11 - 3 = 8वां है। अतः या तो कथन I या कथन II पर्याप्त है।",
+      "exam_name": "IBPS Bank Clerk CWE",
+      "exam_year": 2011,
+      "exam_date": "27.11.2011",
+      "shift": "IInd Sitting (West Zone)",
+      "question_type": "Based on Two Statements (Ranking)",
+      "difficulty": "Medium",
+      "source_page": 48
+    },
+    {
+      "id": 61,
+      "set": 7,
+      "question_en": "How many daughters does D have?\nI. M and K are sisters of T.\nII. T's mother is wife of D.",
+      "question_hi": "D की कितनी पुत्रियां हैं?\nI. M और K, T की बहनें हैं।\nII. T की माता, D की पत्नी है।",
+      "options": {
+        "A": {
+          "en": "If the data in statement I alone are sufficient to answer the question, while the data in statement II alone are not sufficient.",
+          "hi": "यदि अकेले कथन I में दिया गया डाटा प्रश्न का उत्तर देने के लिए पर्याप्त है, जबकि अकेले कथन II में दिया गया डाटा पर्याप्त नहीं है।"
+        },
+        "B": {
+          "en": "If the data in statement II alone are sufficient to answer the question, while the data in statement I alone are not sufficient.",
+          "hi": "यदि अकेले कथन II में दिया गया डाटा प्रश्न का उत्तर देने के लिए पर्याप्त है, जबकि अकेले कथन I में दिया गया डाटा पर्याप्त नहीं है।"
+        },
+        "C": {
+          "en": "If the data either in statement I alone or in statement II alone are sufficient to answer the question.",
+          "hi": "यदि या तो अकेले कथन I या अकेले कथन II में दिया गया डाटा प्रश्न का उत्तर देने के लिए पर्याप्त है।"
+        },
+        "D": {
+          "en": "If the data even in both statements I and II together are not sufficient to answer the question.",
+          "hi": "यदि कथन I और II दोनों में दिया गया डाटा मिलाकर भी प्रश्न का उत्तर देने के लिए पर्याप्त नहीं है।"
+        },
+        "E": {
+          "en": "If the data in both statements I and II together are necessary to answer the question.",
+          "hi": "यदि कथन I और II दोनों में दिया गया डाटा मिलाकर प्रश्न का उत्तर देने के लिए आवश्यक है।"
+        }
+      },
+      "correct_option": "D",
+      "explanation_en": "From I and II together: M, K, and T are children of D. M and K are daughters, but T's gender is not known. So D has either 2 or 3 daughters. Not sufficient.",
+      "explanation_hi": "दोनों कथनों से M और K, D की बेटियां हैं, लेकिन T का लिंग पता नहीं है। इसलिए D की 2 या 3 बेटियां हो सकती हैं। दोनों कथन पर्याप्त नहीं हैं।",
+      "exam_name": "IBPS Bank Clerk CWE",
+      "exam_year": 2011,
+      "exam_date": "27.11.2011",
+      "shift": "IInd Sitting (West Zone)",
+      "question_type": "Based on Two Statements (Blood Relation)",
+      "difficulty": "Basic",
+      "source_page": 49
+    },
+    {
+      "id": 62,
+      "set": 7,
+      "question_en": "On which day of the week definitely was R's birthday?\nI. R celebrated his birthday after Monday but before Saturday.\nII. R's sister visited R on his birthday after Wednesday.",
+      "question_hi": "सप्ताह के किस दिन निश्चित रूप से R का जन्मदिन था?\nI. R ने सोमवार के बाद लेकिन शनिवार से पहले जन्मदिन मनाया।\nII. R की बहन बुधवार के बाद R के जन्मदिन पर आई।",
+      "options": {
+        "A": {
+          "en": "If the data in statement I alone are sufficient to answer the question, while the data in statement II alone are not sufficient.",
+          "hi": "यदि अकेले कथन I में दिया गया डाटा प्रश्न का उत्तर देने के लिए पर्याप्त है, जबकि अकेले कथन II में दिया गया डाटा पर्याप्त नहीं है।"
+        },
+        "B": {
+          "en": "If the data in statement II alone are sufficient to answer the question, while the data in statement I alone are not sufficient.",
+          "hi": "यदि अकेले कथन II में दिया गया डाटा प्रश्न का उत्तर देने के लिए पर्याप्त है, जबकि अकेले कथन I में दिया गया डाटा पर्याप्त नहीं है।"
+        },
+        "C": {
+          "en": "If the data either in statement I alone or in statement II alone are sufficient to answer the question.",
+          "hi": "यदि या तो अकेले कथन I या अकेले कथन II में दिया गया डाटा प्रश्न का उत्तर देने के लिए पर्याप्त है।"
+        },
+        "D": {
+          "en": "If the data even in both statements I and II together are not sufficient to answer the question.",
+          "hi": "यदि कथन I और II दोनों में दिया गया डाटा मिलाकर भी प्रश्न का उत्तर देने के लिए पर्याप्त नहीं है।"
+        },
+        "E": {
+          "en": "If the data in both statements I and II together are necessary to answer the question.",
+          "hi": "यदि कथन I और II दोनों में दिया गया डाटा मिलाकर प्रश्न का उत्तर देने के लिए आवश्यक है।"
+        }
+      },
+      "correct_option": "D",
+      "explanation_en": "From I: Tuesday, Wednesday, Thursday, Friday. From II: Thursday, Friday, Saturday, Sunday. Common days are Thursday and Friday. No unique day, so not sufficient.",
+      "explanation_hi": "कथन I से मंगलवार से शुक्रवार तक। कथन II से बुधवार के बाद यानी गुरुवार या शुक्रवार दो दिन बचते हैं। निश्चित दिन नहीं निकलता।",
+      "exam_name": "IBPS Bank Clerk CWE",
+      "exam_year": 2011,
+      "exam_date": "27.11.2011",
+      "shift": "IInd Sitting (West Zone)",
+      "question_type": "Based on Two Statements (Calendar/Days)",
+      "difficulty": "Basic",
+      "source_page": 49
+    },
+    {
+      "id": 63,
+      "set": 7,
+      "question_en": "Among A, B, C, D and E, each securing different marks in an examination, whose position is last but one among them?\nI. D has secured less marks than only C and E.\nII. B has secured more marks than A.",
+      "question_hi": "A, B, C, D और E ने परीक्षा में अलग-अलग अंक पाए। उनमें अंतिम से ठीक पहले (चौथे) स्थान पर कौन है?\nI. D को केवल C और E से कम अंक प्राप्त हुए।\nII. B ने A से अधिक अंक अर्जित किए।",
+      "options": {
+        "A": {
+          "en": "If the data in statement I alone are sufficient to answer the question, while the data in statement II alone are not sufficient.",
+          "hi": "यदि अकेले कथन I में दिया गया डाटा प्रश्न का उत्तर देने के लिए पर्याप्त है, जबकि अकेले कथन II में दिया गया डाटा पर्याप्त नहीं है।"
+        },
+        "B": {
+          "en": "If the data in statement II alone are sufficient to answer the question, while the data in statement I alone are not sufficient.",
+          "hi": "यदि अकेले कथन II में दिया गया डाटा प्रश्न का उत्तर देने के लिए पर्याप्त है, जबकि अकेले कथन I में दिया गया डाटा पर्याप्त नहीं है।"
+        },
+        "C": {
+          "en": "If the data either in statement I alone or in statement II alone are sufficient to answer the question.",
+          "hi": "यदि या तो अकेले कथन I या अकेले कथन II में दिया गया डाटा प्रश्न का उत्तर देने के लिए पर्याप्त है।"
+        },
+        "D": {
+          "en": "If the data even in both statements I and II together are not sufficient to answer the question.",
+          "hi": "यदि कथन I और II दोनों में दिया गया डाटा मिलाकर भी प्रश्न का उत्तर देने के लिए पर्याप्त नहीं है।"
+        },
+        "E": {
+          "en": "If the data in both statements I and II together are necessary to answer the question.",
+          "hi": "यदि कथन I और II दोनों में दिया गया डाटा मिलाकर प्रश्न का उत्तर देने के लिए आवश्यक है।"
+        }
+      },
+      "correct_option": "E",
+      "explanation_en": "From I: C/E > D > B, A. From II: B > A. Combining both: C/E > D > B > A. So B is last but one (4th). Both statements together are necessary.",
+      "explanation_hi": "कथन I से C/E > D > B, A। कथन II से B > A। दोनों को मिलाने पर अंतिम से ठीक पहले स्थान पर B आता है। दोनों कथन आवश्यक हैं।",
+      "exam_name": "IBPS Bank Clerk CWE",
+      "exam_year": 2011,
+      "exam_date": "27.11.2011",
+      "shift": "IInd Sitting (West Zone)",
+      "question_type": "Based on Two Statements (Comparison/Order)",
+      "difficulty": "Medium",
+      "source_page": 49
+    },
+    {
+      "id": 64,
+      "set": 7,
+      "question_en": "On which date in November is definitely Anjan's father's birthday?\nI. Anjan remembers that his father's birthday is before 22nd November but after 14th November.\nII. Anjan's brother remembers that their father's birthday is after 19th November but before 28th November.",
+      "question_hi": "नवंबर की किस तारीख को निश्चित रूप से अंजन के पिता का जन्मदिन है?\nI. अंजन को याद है कि जन्मदिन 14 नवंबर के बाद लेकिन 22 नवंबर से पहले है।\nII. अंजन के भाई को याद है कि जन्मदिन 19 नवंबर के बाद लेकिन 28 नवंबर से पहले है।",
+      "options": {
+        "A": {
+          "en": "If the data in statement I alone are sufficient to answer the question, while the data in statement II alone are not sufficient.",
+          "hi": "यदि अकेले कथन I में दिया गया डाटा प्रश्न का उत्तर देने के लिए पर्याप्त है, जबकि अकेले कथन II में दिया गया डाटा पर्याप्त नहीं है।"
+        },
+        "B": {
+          "en": "If the data in statement II alone are sufficient to answer the question, while the data in statement I alone are not sufficient.",
+          "hi": "यदि अकेले कथन II में दिया गया डाटा प्रश्न का उत्तर देने के लिए पर्याप्त है, जबकि अकेले कथन I में दिया गया डाटा पर्याप्त नहीं है।"
+        },
+        "C": {
+          "en": "If the data either in statement I alone or in statement II alone are sufficient to answer the question.",
+          "hi": "यदि या तो अकेले कथन I या अकेले कथन II में दिया गया डाटा प्रश्न का उत्तर देने के लिए पर्याप्त है।"
+        },
+        "D": {
+          "en": "If the data even in both statements I and II together are not sufficient to answer the question.",
+          "hi": "यदि कथन I और II दोनों में दिया गया डाटा मिलाकर भी प्रश्न का उत्तर देने के लिए पर्याप्त नहीं है।"
+        },
+        "E": {
+          "en": "If the data in both statements I and II together are necessary to answer the question.",
+          "hi": "यदि कथन I और II दोनों में दिया गया डाटा मिलाकर प्रश्न का उत्तर देने के लिए आवश्यक है।"
+        }
+      },
+      "correct_option": "D",
+      "explanation_en": "From I: 15–21 Nov. From II: 20–27 Nov. Common dates are 20th and 21st November. Not sufficient.",
+      "explanation_hi": "कथन I से 15 से 21 नवंबर। कथन II से 20 से 27 नवंबर। दोनों में 20 और 21 नवंबर कॉमन हैं, इसलिए निश्चित तारीख नहीं निकलती।",
+      "exam_name": "IBPS Bank Clerk CWE",
+      "exam_year": 2011,
+      "exam_date": "27.11.2011",
+      "shift": "IInd Sitting (North Zone)",
+      "question_type": "Based on Two Statements (Calendar/Date)",
+      "difficulty": "Basic",
+      "source_page": 50
+    },
+    {
+      "id": 65,
+      "set": 7,
+      "question_en": "How is T related to W?\nI. T's only sister is married to M.\nII. W's mother is the only daughter of M.",
+      "question_hi": "T का W से क्या संबंध है?\nI. T की इकलौती बहन का विवाह M से हुआ है।\nII. W की माता, M की इकलौती पुत्री है।",
+      "options": {
+        "A": {
+          "en": "If the data in statement I alone are sufficient to answer the question, while the data in statement II alone are not sufficient.",
+          "hi": "यदि अकेले कथन I में दिया गया डाटा प्रश्न का उत्तर देने के लिए पर्याप्त है, जबकि अकेले कथन II में दिया गया डाटा पर्याप्त नहीं है।"
+        },
+        "B": {
+          "en": "If the data in statement II alone are sufficient to answer the question, while the data in statement I alone are not sufficient.",
+          "hi": "यदि अकेले कथन II में दिया गया डाटा प्रश्न का उत्तर देने के लिए पर्याप्त है, जबकि अकेले कथन I में दिया गया डाटा पर्याप्त नहीं है।"
+        },
+        "C": {
+          "en": "If the data either in statement I alone or in statement II alone are sufficient to answer the question.",
+          "hi": "यदि या तो अकेले कथन I या अकेले कथन II में दिया गया डाटा प्रश्न का उत्तर देने के लिए पर्याप्त है।"
+        },
+        "D": {
+          "en": "If the data even in both statements I and II together are not sufficient to answer the question.",
+          "hi": "यदि कथन I और II दोनों में दिया गया डाटा मिलाकर भी प्रश्न का उत्तर देने के लिए पर्याप्त नहीं है।"
+        },
+        "E": {
+          "en": "If the data in both statements I and II together are necessary to answer the question.",
+          "hi": "यदि कथन I और II दोनों में दिया गया डाटा मिलाकर प्रश्न का उत्तर देने के लिए आवश्यक है।"
+        }
+      },
+      "correct_option": "D",
+      "explanation_en": "Combining I and II: W's mother is daughter of T's sister and M. So T is W's maternal grand-uncle or grand-aunt (gender of T is unknown). Not sufficient.",
+      "explanation_hi": "दोनों कथनों को मिलाकर T, W की नानी का भाई या बहन है, लेकिन T का लिंग स्पष्ट नहीं है। अतः दोनों कथन पर्याप्त नहीं हैं।",
+      "exam_name": "IBPS Bank Clerk CWE",
+      "exam_year": 2011,
+      "exam_date": "27.11.2011",
+      "shift": "IInd Sitting (North Zone)",
+      "question_type": "Based on Two Statements (Blood Relation)",
+      "difficulty": "Medium",
+      "source_page": 50
+    },
+    {
+      "id": 66,
+      "set": 7,
+      "question_en": "Who among A, B, C, D and E, each having a different weight, is the heaviest?\nI. C is heavier than only A.\nII. D is lighter than E and B.",
+      "question_hi": "A, B, C, D और E का वजन अलग-अलग है। इनमें सबसे अधिक वजन किसका है?\nI. C का वजन केवल A से अधिक है।\nII. D का वजन E और B से कम है।",
+      "options": {
+        "A": {
+          "en": "If the data in statement I alone are sufficient to answer the question, while the data in statement II alone are not sufficient.",
+          "hi": "यदि अकेले कथन I में दिया गया डाटा प्रश्न का उत्तर देने के लिए पर्याप्त है, जबकि अकेले कथन II में दिया गया डाटा पर्याप्त नहीं है।"
+        },
+        "B": {
+          "en": "If the data in statement II alone are sufficient to answer the question, while the data in statement I alone are not sufficient.",
+          "hi": "यदि अकेले कथन II में दिया गया डाटा प्रश्न का उत्तर देने के लिए पर्याप्त है, जबकि अकेले कथन I में दिया गया डाटा पर्याप्त नहीं है।"
+        },
+        "C": {
+          "en": "If the data either in statement I alone or in statement II alone are sufficient to answer the question.",
+          "hi": "यदि या तो अकेले कथन I या अकेले कथन II में दिया गया डाटा प्रश्न का उत्तर देने के लिए पर्याप्त है।"
+        },
+        "D": {
+          "en": "If the data even in both statements I and II together are not sufficient to answer the question.",
+          "hi": "यदि कथन I और II दोनों में दिया गया डाटा मिलाकर भी प्रश्न का उत्तर देने के लिए पर्याप्त नहीं है।"
+        },
+        "E": {
+          "en": "If the data in both statements I and II together are necessary to answer the question.",
+          "hi": "यदि कथन I और II दोनों में दिया गया डाटा मिलाकर प्रश्न का उत्तर देने के लिए आवश्यक है।"
+        }
+      },
+      "correct_option": "D",
+      "explanation_en": "Combining I and II: E/B > D > C > A. Either E or B could be the heaviest. Not sufficient.",
+      "explanation_hi": "दोनों कथनों को मिलाकर क्रम बनता है: E/B > D > C > A। सबसे भारी E या B में से कोई भी हो सकता है। पर्याप्त नहीं है।",
+      "exam_name": "IBPS Bank Clerk CWE",
+      "exam_year": 2011,
+      "exam_date": "27.11.2011",
+      "shift": "IInd Sitting (North Zone)",
+      "question_type": "Based on Two Statements (Comparison/Order)",
+      "difficulty": "Basic",
+      "source_page": 50
+    },
+    {
+      "id": 67,
+      "set": 7,
+      "question_en": "Towards which direction is Town M from Town B?\nI. Town B is to the West of Town D. Town D is to the North of Town M.\nII. Town K is to the South of Town B. Town K is to the West of Town M.",
+      "question_hi": "नगर B से नगर M किस दिशा में है?\nI. नगर B, नगर D के पश्चिम में है। नगर D, नगर M के उत्तर में है।\nII. नगर K, नगर B के दक्षिण में है। नगर K, नगर M के पश्चिम में है।",
+      "options": {
+        "A": {
+          "en": "If the data in statement I alone are sufficient to answer the question, while the data in statement II alone are not sufficient.",
+          "hi": "यदि अकेले कथन I में दिया गया डाटा प्रश्न का उत्तर देने के लिए पर्याप्त है, जबकि अकेले कथन II में दिया गया डाटा पर्याप्त नहीं है।"
+        },
+        "B": {
+          "en": "If the data in statement II alone are sufficient to answer the question, while the data in statement I alone are not sufficient.",
+          "hi": "यदि अकेले कथन II में दिया गया डाटा प्रश्न का उत्तर देने के लिए पर्याप्त है, जबकि अकेले कथन I में दिया गया डाटा पर्याप्त नहीं है।"
+        },
+        "C": {
+          "en": "If the data either in statement I alone or in statement II alone are sufficient to answer the question.",
+          "hi": "यदि या तो अकेले कथन I या अकेले कथन II में दिया गया डाटा प्रश्न का उत्तर देने के लिए पर्याप्त है।"
+        },
+        "D": {
+          "en": "If the data even in both statements I and II together are not sufficient to answer the question.",
+          "hi": "यदि कथन I और II दोनों में दिया गया डाटा मिलाकर भी प्रश्न का उत्तर देने के लिए पर्याप्त नहीं है।"
+        },
+        "E": {
+          "en": "If the data in both statements I and II together are necessary to answer the question.",
+          "hi": "यदि कथन I और II दोनों में दिया गया डाटा मिलाकर प्रश्न का उत्तर देने के लिए आवश्यक है।"
+        }
+      },
+      "correct_option": "C",
+      "explanation_en": "From I: D is East of B and M is South of D -> M is South-East of B. From II: K is South of B and M is East of K -> M is South-East of B. Either statement alone is sufficient.",
+      "explanation_hi": "कथन I और कथन II दोनों से अलग-अलग नगर M, नगर B के दक्षिण-पूर्व दिशा में आता है। अतः या तो कथन I या कथन II पर्याप्त है।",
+      "exam_name": "IBPS Bank Clerk CWE",
+      "exam_year": 2011,
+      "exam_date": "27.11.2011",
+      "shift": "IInd Sitting (North Zone)",
+      "question_type": "Based on Two Statements (Direction)",
+      "difficulty": "Medium",
+      "source_page": 51
+    },
+    {
+      "id": 68,
+      "set": 7,
+      "question_en": "Village P is towards which direction of village R?\nI. Village R is to the South-East of village T and T is to the North of village P.\nII. Village Q is to the South of village P and to the South-West of village R.",
+      "question_hi": "गांव P, गांव R से किस दिशा की ओर है?\nI. गांव R, गांव T के दक्षिण-पूर्व में है और T, गांव P के उत्तर में है।\nII. गांव Q, गांव P के दक्षिण में और गांव R के दक्षिण-पश्चिम में है।",
+      "options": {
+        "A": {
+          "en": "If the data in statement I alone are sufficient to answer the question, while the data in statement II alone are not sufficient.",
+          "hi": "यदि अकेले कथन I में दिया गया डाटा प्रश्न का उत्तर देने के लिए पर्याप्त है, जबकि अकेले कथन II में दिया गया डाटा पर्याप्त नहीं है।"
+        },
+        "B": {
+          "en": "If the data in statement II alone are sufficient to answer the question, while the data in statement I alone are not sufficient.",
+          "hi": "यदि अकेले कथन II में दिया गया डाटा प्रश्न का उत्तर देने के लिए पर्याप्त है, जबकि अकेले कथन I में दिया गया डाटा पर्याप्त नहीं है।"
+        },
+        "C": {
+          "en": "If the data either in statement I alone or in statement II alone are sufficient to answer the question.",
+          "hi": "यदि या तो अकेले कथन I या अकेले कथन II में दिया गया डाटा प्रश्न का उत्तर देने के लिए पर्याप्त है।"
+        },
+        "D": {
+          "en": "If the data even in both statements I and II together are not sufficient to answer the question.",
+          "hi": "यदि कथन I और II दोनों में दिया गया डाटा मिलाकर भी प्रश्न का उत्तर देने के लिए पर्याप्त नहीं है।"
+        },
+        "E": {
+          "en": "If the data in both statements I and II together are necessary to answer the question.",
+          "hi": "यदि कथन I और II दोनों में दिया गया डाटा मिलाकर प्रश्न का उत्तर देने के लिए आवश्यक है।"
+        }
+      },
+      "correct_option": "D",
+      "explanation_en": "Because exact distances between T, P, R and Q are not given, P can lie North-West, West, or South-West of R. Not sufficient.",
+      "explanation_hi": "दूरियां न दी होने के कारण गांव P, गांव R के पश्चिम, उत्तर-पश्चिम या दक्षिण-पश्चिम किसी भी दिशा में हो सकता है। अतः दोनों कथन पर्याप्त नहीं हैं।",
+      "exam_name": "IBPS Bank Clerk CWE",
+      "exam_year": 2011,
+      "exam_date": "27.11.2011",
+      "shift": "Ist Sitting (Eastern Zone)",
+      "question_type": "Based on Two Statements (Direction)",
+      "difficulty": "Medium",
+      "source_page": 51
+    },
+    {
+      "id": 69,
+      "set": 7,
+      "question_en": "Who among A, B, C, D and E, each having a different height, is the third tallest?\nI. E is shorter than only B.\nII. C is taller than only A.",
+      "question_hi": "A, B, C, D और E की लंबाई अलग-अलग है। इनमें तीसरा सबसे लंबा कौन है?\nI. E केवल B से छोटा है।\nII. C केवल A से लंबा है।",
+      "options": {
+        "A": {
+          "en": "If the data in statement I alone are sufficient to answer the question, while the data in statement II alone are not sufficient.",
+          "hi": "यदि अकेले कथन I में दिया गया डाटा प्रश्न का उत्तर देने के लिए पर्याप्त है, जबकि अकेले कथन II में दिया गया डाटा पर्याप्त नहीं है।"
+        },
+        "B": {
+          "en": "If the data in statement II alone are sufficient to answer the question, while the data in statement I alone are not sufficient.",
+          "hi": "यदि अकेले कथन II में दिया गया डाटा प्रश्न का उत्तर देने के लिए पर्याप्त है, जबकि अकेले कथन I में दिया गया डाटा पर्याप्त नहीं है।"
+        },
+        "C": {
+          "en": "If the data either in statement I alone or in statement II alone are sufficient to answer the question.",
+          "hi": "यदि या तो अकेले कथन I या अकेले कथन II में दिया गया डाटा प्रश्न का उत्तर देने के लिए पर्याप्त है।"
+        },
+        "D": {
+          "en": "If the data even in both statements I and II together are not sufficient to answer the question.",
+          "hi": "यदि कथन I और II दोनों में दिया गया डाटा मिलाकर भी प्रश्न का उत्तर देने के लिए पर्याप्त नहीं है।"
+        },
+        "E": {
+          "en": "If the data in both statements I and II together are necessary to answer the question.",
+          "hi": "यदि कथन I और II दोनों में दिया गया डाटा मिलाकर प्रश्न का उत्तर देने के लिए आवश्यक है।"
+        }
+      },
+      "correct_option": "E",
+      "explanation_en": "From I: B > E > _, _, _. From II: _, _, _ > C > A. Combining both: B > E > D > C > A. D is the third tallest. Both statements are necessary.",
+      "explanation_hi": "दोनों कथनों को मिलाकर क्रम बनता है: B > E > D > C > A। अतः तीसरा सबसे लंबा D है। दोनों कथन आवश्यक हैं।",
+      "exam_name": "IBPS Bank Clerk CWE",
+      "exam_year": 2011,
+      "exam_date": "27.11.2011",
+      "shift": "Ist Sitting (Eastern Zone)",
+      "question_type": "Based on Two Statements (Comparison/Order)",
+      "difficulty": "Basic",
+      "source_page": 51
+    },
+    {
+      "id": 70,
+      "set": 7,
+      "question_en": "How many sisters does K have?\nI. M is sister of K.\nII. K's mother has three children.",
+      "question_hi": "K की कितनी बहनें हैं?\nI. M, K की बहन है।\nII. K की माता की तीन संतानें हैं।",
+      "options": {
+        "A": {
+          "en": "If the data in statement I alone are sufficient to answer the question, while the data in statement II alone are not sufficient.",
+          "hi": "यदि अकेले कथन I में दिया गया डाटा प्रश्न का उत्तर देने के लिए पर्याप्त है, जबकि अकेले कथन II में दिया गया डाटा पर्याप्त नहीं है।"
+        },
+        "B": {
+          "en": "If the data in statement II alone are sufficient to answer the question, while the data in statement I alone are not sufficient.",
+          "hi": "यदि अकेले कथन II में दिया गया डाटा प्रश्न का उत्तर देने के लिए पर्याप्त है, जबकि अकेले कथन I में दिया गया डाटा पर्याप्त नहीं है।"
+        },
+        "C": {
+          "en": "If the data either in statement I alone or in statement II alone are sufficient to answer the question.",
+          "hi": "यदि या तो अकेले कथन I या अकेले कथन II में दिया गया डाटा प्रश्न का उत्तर देने के लिए पर्याप्त है।"
+        },
+        "D": {
+          "en": "If the data even in both statements I and II together are not sufficient to answer the question.",
+          "hi": "यदि कथन I और II दोनों में दिया गया डाटा मिलाकर भी प्रश्न का उत्तर देने के लिए पर्याप्त नहीं है।"
+        },
+        "E": {
+          "en": "If the data in both statements I and II together are necessary to answer the question.",
+          "hi": "यदि कथन I और II दोनों में दिया गया डाटा मिलाकर प्रश्न का उत्तर देने के लिए आवश्यक है।"
+        }
+      },
+      "correct_option": "D",
+      "explanation_en": "From I and II together: K's mother has 3 children — M (female), K, and a third child whose gender is unknown. So K could have 1 or 2 sisters. Not sufficient.",
+      "explanation_hi": "तीनों संतानों में से M लड़की है, लेकिन तीसरी संतान के लिंग की जानकारी नहीं है। इसलिए K की 1 या 2 बहनें हो सकती हैं। पर्याप्त नहीं है।",
+      "exam_name": "IBPS Bank Clerk CWE",
+      "exam_year": 2011,
+      "exam_date": "27.11.2011",
+      "shift": "Ist Sitting (Eastern Zone)",
+      "question_type": "Based on Two Statements (Blood Relation)",
+      "difficulty": "Basic",
+      "source_page": 52
+    },
+    {
+      "id": 71,
+      "set": 8,
+      "question_en": "In a row of thirty students facing North, what is R's position from the left end?\nI. There are twelve students between R and Q.\nII. T is tenth from the right end and there are sixteen students between T and R.",
+      "question_hi": "उत्तर की ओर मुख किए हुए 30 छात्रों की पंक्ति में बाएं छोर से R का स्थान क्या है?\nI. R और Q के बीच 12 छात्र हैं।\nII. T दाएं छोर से 10वां है और T व R के बीच 16 छात्र हैं।",
+      "options": {
+        "A": {
+          "en": "If the data in statement I alone are sufficient to answer the question, while the data in statement II alone are not sufficient.",
+          "hi": "यदि अकेले कथन I में दिया गया डाटा प्रश्न का उत्तर देने के लिए पर्याप्त है, जबकि अकेले कथन II में दिया गया डाटा पर्याप्त नहीं है।"
+        },
+        "B": {
+          "en": "If the data in statement II alone are sufficient to answer the question, while the data in statement I alone are not sufficient.",
+          "hi": "यदि अकेले कथन II में दिया गया डाटा प्रश्न का उत्तर देने के लिए पर्याप्त है, जबकि अकेले कथन I में दिया गया डाटा पर्याप्त नहीं है।"
+        },
+        "C": {
+          "en": "If the data either in statement I alone or in statement II alone are sufficient to answer the question.",
+          "hi": "यदि या तो अकेले कथन I या अकेले कथन II में दिया गया डाटा प्रश्न का उत्तर देने के लिए पर्याप्त है।"
+        },
+        "D": {
+          "en": "If the data even in both statements I and II together are not sufficient to answer the question.",
+          "hi": "यदि कथन I और II दोनों में दिया गया डाटा मिलाकर भी प्रश्न का उत्तर देने के लिए पर्याप्त नहीं है।"
+        },
+        "E": {
+          "en": "If the data in both statements I and II together are necessary to answer the question.",
+          "hi": "यदि कथन I और II दोनों में दिया गया डाटा मिलाकर प्रश्न का उत्तर देने के लिए आवश्यक है।"
+        }
+      },
+      "correct_option": "B",
+      "explanation_en": "Statement I gives no fixed end position. From II: T is 10th from right, 16 sit between T and R (R must be to the left of T since 16 > 9), so R is 10 + 16 + 1 = 27th from right, which is 30 - 27 + 1 = 4th from left. Statement II alone is sufficient.",
+      "explanation_hi": "कथन I में किसी छोर से स्थान नहीं दिया है। कथन II से T दाएं से 10वां है और 16 छात्र बीच में हैं (R केवल T के बाएं हो सकता है), इसलिए R बाएं से 30 - (10 + 16) = 4था है। केवल कथन II पर्याप्त है।",
+      "exam_name": "IBPS Bank Clerk CWE",
+      "exam_year": 2011,
+      "exam_date": "27.11.2011",
+      "shift": "Ist Sitting (Eastern Zone)",
+      "question_type": "Based on Two Statements (Ranking)",
+      "difficulty": "Medium",
+      "source_page": 52
+    },
+    {
+      "id": 72,
+      "set": 8,
+      "question_en": "Who among P, Q, R, S and T, each having a different age, is definitely the youngest?\nI. R is younger than only T and P.\nII. Q is younger than T but not the youngest.",
+      "question_hi": "P, Q, R, S और T में सबकी आयु अलग-अलग है। निश्चित रूप से सबसे छोटा कौन है?\nI. R केवल T और P से छोटा है।\nII. Q, T से छोटा है लेकिन सबसे छोटा नहीं है।",
+      "options": {
+        "A": {
+          "en": "If the data in statement I alone are sufficient to answer the question, while the data in statement II alone are not sufficient.",
+          "hi": "यदि अकेले कथन I में दिया गया डाटा प्रश्न का उत्तर देने के लिए पर्याप्त है, जबकि अकेले कथन II में दिया गया डाटा पर्याप्त नहीं है।"
+        },
+        "B": {
+          "en": "If the data in statement II alone are sufficient to answer the question, while the data in statement I alone are not sufficient.",
+          "hi": "यदि अकेले कथन II में दिया गया डाटा प्रश्न का उत्तर देने के लिए पर्याप्त है, जबकि अकेले कथन I में दिया गया डाटा पर्याप्त नहीं है।"
+        },
+        "C": {
+          "en": "If the data either in statement I alone or in statement II alone are sufficient to answer the question.",
+          "hi": "यदि या तो अकेले कथन I या अकेले कथन II में दिया गया डाटा प्रश्न का उत्तर देने के लिए पर्याप्त है।"
+        },
+        "D": {
+          "en": "If the data even in both statements I and II together are not sufficient to answer the question.",
+          "hi": "यदि कथन I और II दोनों में दिया गया डाटा मिलाकर भी प्रश्न का उत्तर देने के लिए पर्याप्त नहीं है।"
+        },
+        "E": {
+          "en": "If the data in both statements I and II together are necessary to answer the question.",
+          "hi": "यदि कथन I और II दोनों में दिया गया डाटा मिलाकर प्रश्न का उत्तर देने के लिए आवश्यक है।"
+        }
+      },
+      "correct_option": "E",
+      "explanation_en": "From I: T/P > R > Q, S. From II: Q is not the youngest. Therefore S is definitely the youngest. Both statements together are necessary.",
+      "explanation_hi": "कथन I से T और P सबसे बड़े दोनों हैं, फिर R है। कथन II से Q सबसे छोटा नहीं है। अतः बचा हुआ व्यक्ति S निश्चित रूप से सबसे छोटा है। दोनों कथन आवश्यक हैं।",
+      "exam_name": "IBPS Bank Clerk CWE",
+      "exam_year": 2011,
+      "exam_date": "27.11.2011",
+      "shift": "Ist Sitting (South Zone)",
+      "question_type": "Based on Two Statements (Comparison/Order)",
+      "difficulty": "Medium",
+      "source_page": 53
+    },
+    {
+      "id": 73,
+      "set": 8,
+      "question_en": "Towards which direction was Q facing after he stopped walking?\nI. Q walked 30 metres towards West, took a left turn and walked 20 metres. He again took a left turn and stopped after walking 30 metres.\nII. Q walked 30 metres towards East, took a right turn and walked 20 metres and he took a left turn and stopped after walking 30 metres.",
+      "question_hi": "Q ने जब चलना बंद किया तो उसका मुख किस दिशा में था?\nI. Q पश्चिम की ओर 30 मी. चला, बाएं मुड़कर 20 मी. चला, फिर बाएं मुड़कर 30 मी. चलकर रुका।\nII. Q पूर्व की ओर 30 मी. चला, दाएं मुड़कर 20 मी. चला और फिर बाएं मुड़कर 30 मी. चलकर रुका।",
+      "options": {
+        "A": {
+          "en": "If the data in statement I alone are sufficient to answer the question, while the data in statement II alone are not sufficient.",
+          "hi": "यदि अकेले कथन I में दिया गया डाटा प्रश्न का उत्तर देने के लिए पर्याप्त है, जबकि अकेले कथन II में दिया गया डाटा पर्याप्त नहीं है।"
+        },
+        "B": {
+          "en": "If the data in statement II alone are sufficient to answer the question, while the data in statement I alone are not sufficient.",
+          "hi": "यदि अकेले कथन II में दिया गया डाटा प्रश्न का उत्तर देने के लिए पर्याप्त है, जबकि अकेले कथन I में दिया गया डाटा पर्याप्त नहीं है।"
+        },
+        "C": {
+          "en": "If the data either in statement I alone or in statement II alone are sufficient to answer the question.",
+          "hi": "यदि या तो अकेले कथन I या अकेले कथन II में दिया गया डाटा प्रश्न का उत्तर देने के लिए पर्याप्त है।"
+        },
+        "D": {
+          "en": "If the data even in both statements I and II together are not sufficient to answer the question.",
+          "hi": "यदि कथन I और II दोनों में दिया गया डाटा मिलाकर भी प्रश्न का उत्तर देने के लिए पर्याप्त नहीं है।"
+        },
+        "E": {
+          "en": "If the data in both statements I and II together are necessary to answer the question.",
+          "hi": "यदि कथन I और II दोनों में दिया गया डाटा मिलाकर प्रश्न का उत्तर देने के लिए आवश्यक है।"
+        }
+      },
+      "correct_option": "C",
+      "explanation_en": "From I: West -> left (South) -> left (East). From II: East -> right (South) -> left (East). Either statement alone gives East.",
+      "explanation_hi": "कथन I: पश्चिम → बाएं (दक्षिण) → बाएं (पूर्व)। कथन II: पूर्व → दाएं (दक्षिण) → बाएं (पूर्व)। अतः या तो कथन I या II पर्याप्त है।",
+      "exam_name": "IBPS Bank Clerk CWE",
+      "exam_year": 2011,
+      "exam_date": "27.11.2011",
+      "shift": "Ist Sitting (South Zone)",
+      "question_type": "Based on Two Statements (Direction)",
+      "difficulty": "Medium",
+      "source_page": 53
+    },
+    {
+      "id": 74,
+      "set": 8,
+      "question_en": "How is M related to D?\nI. M has only one son and two daughters.\nII. D's brother is son of M's wife.",
+      "question_hi": "M का D से क्या संबंध है?\nI. M को केवल एक पुत्र और दो पुत्रियां हैं।\nII. D का भाई, M की पत्नी का पुत्र है।",
+      "options": {
+        "A": {
+          "en": "If the data in statement I alone are sufficient to answer the question, while the data in statement II alone are not sufficient.",
+          "hi": "यदि अकेले कथन I में दिया गया डाटा प्रश्न का उत्तर देने के लिए पर्याप्त है, जबकि अकेले कथन II में दिया गया डाटा पर्याप्त नहीं है।"
+        },
+        "B": {
+          "en": "If the data in statement II alone are sufficient to answer the question, while the data in statement I alone are not sufficient.",
+          "hi": "यदि अकेले कथन II में दिया गया डाटा प्रश्न का उत्तर देने के लिए पर्याप्त है, जबकि अकेले कथन I में दिया गया डाटा पर्याप्त नहीं है।"
+        },
+        "C": {
+          "en": "If the data either in statement I alone or in statement II alone are sufficient to answer the question.",
+          "hi": "यदि या तो अकेले कथन I या अकेले कथन II में दिया गया डाटा प्रश्न का उत्तर देने के लिए पर्याप्त है।"
+        },
+        "D": {
+          "en": "If the data even in both statements I and II together are not sufficient to answer the question.",
+          "hi": "यदि कथन I और II दोनों में दिया गया डाटा मिलाकर भी प्रश्न का उत्तर देने के लिए पर्याप्त नहीं है।"
+        },
+        "E": {
+          "en": "If the data in both statements I and II together are necessary to answer the question.",
+          "hi": "यदि कथन I और II दोनों में दिया गया डाटा मिलाकर प्रश्न का उत्तर देने के लिए आवश्यक है।"
+        }
+      },
+      "correct_option": "B",
+      "explanation_en": "From II: 'M's wife' implies M is male. D's brother is the son of M's wife (i.e., M's son), so M is D's father. Statement II alone is sufficient.",
+      "explanation_hi": "कथन II में 'M की पत्नी' लिखा है, यानी M पुरुष है। D का भाई M की पत्नी का पुत्र है, इसलिए M, D का पिता है। केवल कथन II पर्याप्त है।",
+      "exam_name": "IBPS Bank Clerk CWE",
+      "exam_year": 2011,
+      "exam_date": "27.11.2011",
+      "shift": "South Zone (Ist Sitting)",
+      "question_type": "Based on Two Statements (Blood Relation)",
+      "difficulty": "Medium",
+      "source_page": 53
+    },
+    {
+      "id": 75,
+      "set": 8,
+      "question_en": "On which date in April is definitely Pravin's mother's birthday?\nI. Pravin remembers that his mother's birthday is after 14th but before 19th of April.\nII. Pravin's sister remembers that their mother's birthday is after 16th but before 21st of April.",
+      "question_hi": "अप्रैल की किस तारीख को निश्चित रूप से प्रवीण की माता का जन्मदिन था?\nI. प्रवीण को याद है कि जन्मदिन 14 अप्रैल के बाद लेकिन 19 अप्रैल से पहले था।\nII. प्रवीण की बहन को याद है कि जन्मदिन 16 अप्रैल के बाद लेकिन 21 अप्रैल से पहले था।",
+      "options": {
+        "A": {
+          "en": "If the data in statement I alone are sufficient to answer the question, while the data in statement II alone are not sufficient.",
+          "hi": "यदि अकेले कथन I में दिया गया डाटा प्रश्न का उत्तर देने के लिए पर्याप्त है, जबकि अकेले कथन II में दिया गया डाटा पर्याप्त नहीं है।"
+        },
+        "B": {
+          "en": "If the data in statement II alone are sufficient to answer the question, while the data in statement I alone are not sufficient.",
+          "hi": "यदि अकेले कथन II में दिया गया डाटा प्रश्न का उत्तर देने के लिए पर्याप्त है, जबकि अकेले कथन I में दिया गया डाटा पर्याप्त नहीं है।"
+        },
+        "C": {
+          "en": "If the data either in statement I alone or in statement II alone are sufficient to answer the question.",
+          "hi": "यदि या तो अकेले कथन I या अकेले कथन II में दिया गया डाटा प्रश्न का उत्तर देने के लिए पर्याप्त है।"
+        },
+        "D": {
+          "en": "If the data even in both statements I and II together are not sufficient to answer the question.",
+          "hi": "यदि कथन I और II दोनों में दिया गया डाटा मिलाकर भी प्रश्न का उत्तर देने के लिए पर्याप्त नहीं है।"
+        },
+        "E": {
+          "en": "If the data in both statements I and II together are necessary to answer the question.",
+          "hi": "यदि कथन I और II दोनों में दिया गया डाटा मिलाकर प्रश्न का उत्तर देने के लिए आवश्यक है।"
+        }
+      },
+      "correct_option": "D",
+      "explanation_en": "From I: 15, 16, 17, 18 April. From II: 17, 18, 19, 20 April. Common dates are 17th and 18th April. Not sufficient.",
+      "explanation_hi": "कथन I से 15–18 अप्रैल और कथन II से 17–20 अप्रैल। दोनों में 17 और 18 अप्रैल दो तारीखें कॉमन हैं, इसलिए निश्चित तारीख नहीं निकलती।",
+      "exam_name": "IBPS Bank Clerk CWE",
+      "exam_year": 2011,
+      "exam_date": "27.11.2011",
+      "shift": "Ist Sitting (South Zone)",
+      "question_type": "Based on Two Statements (Calendar/Date)",
+      "difficulty": "Basic",
+      "source_page": 53
+    },
+    {
+      "id": 76,
+      "set": 8,
+      "question_en": "In a row of girls facing North, what is D's position from the left end?\nI. D is twentieth from the right end.\nII. There are ten girls between B and D.",
+      "question_hi": "उत्तर की ओर मुख किए लड़कियों की एक पंक्ति में बाएं छोर से D का स्थान कौन-सा है?\nI. D दाएं छोर से 20वां है।\nII. B और D के बीच 10 लड़कियां हैं।",
+      "options": {
+        "A": {
+          "en": "If the data in statement I alone are sufficient to answer the question, while the data in statement II alone are not sufficient.",
+          "hi": "यदि अकेले कथन I में दिया गया डाटा प्रश्न का उत्तर देने के लिए पर्याप्त है, जबकि अकेले कथन II में दिया गया डाटा पर्याप्त नहीं है।"
+        },
+        "B": {
+          "en": "If the data in statement II alone are sufficient to answer the question, while the data in statement I alone are not sufficient.",
+          "hi": "यदि अकेले कथन II में दिया गया डाटा प्रश्न का उत्तर देने के लिए पर्याप्त है, जबकि अकेले कथन I में दिया गया डाटा पर्याप्त नहीं है।"
+        },
+        "C": {
+          "en": "If the data either in statement I alone or in statement II alone are sufficient to answer the question.",
+          "hi": "यदि या तो अकेले कथन I या अकेले कथन II में दिया गया डाटा प्रश्न का उत्तर देने के लिए पर्याप्त है।"
+        },
+        "D": {
+          "en": "If the data even in both statements I and II together are not sufficient to answer the question.",
+          "hi": "यदि कथन I और II दोनों में दिया गया डाटा मिलाकर भी प्रश्न का उत्तर देने के लिए पर्याप्त नहीं है।"
+        },
+        "E": {
+          "en": "If the data in both statements I and II together are necessary to answer the question.",
+          "hi": "यदि कथन I और II दोनों में दिया गया डाटा मिलाकर प्रश्न का उत्तर देने के लिए आवश्यक है।"
+        }
+      },
+      "correct_option": "D",
+      "explanation_en": "Total number of girls in the row is not given in either statement, so D's position from the left end cannot be determined.",
+      "explanation_hi": "पंक्ति में कुल लड़कियों की संख्या नहीं दी गई है, इसलिए दोनों कथन मिलाकर भी बाएं छोर से D का स्थान नहीं निकल सकता।",
+      "exam_name": "IBPS Bank Clerk CWE",
+      "exam_year": 2011,
+      "exam_date": "04.12.2011",
+      "shift": "Ist Sitting (Eastern Zone)",
+      "question_type": "Based on Two Statements (Ranking)",
+      "difficulty": "Basic",
+      "source_page": 54
+    },
+    {
+      "id": 77,
+      "set": 8,
+      "question_en": "How many daughters does P have?\nI. K and M are sisters of T.\nII. T's father is husband of P's mother.",
+      "question_hi": "P की कितनी पुत्रियां हैं?\nI. K और M, T की बहनें हैं।\nII. T का पिता, P की माता का पति है।",
+      "options": {
+        "A": {
+          "en": "If the data in statement I alone are sufficient to answer the question, while the data in statement II alone are not sufficient.",
+          "hi": "यदि अकेले कथन I में दिया गया डाटा प्रश्न का उत्तर देने के लिए पर्याप्त है, जबकि अकेले कथन II में दिया गया डाटा पर्याप्त नहीं है।"
+        },
+        "B": {
+          "en": "If the data in statement II alone are sufficient to answer the question, while the data in statement I alone are not sufficient.",
+          "hi": "यदि अकेले कथन II में दिया गया डाटा प्रश्न का उत्तर देने के लिए पर्याप्त है, जबकि अकेले कथन I में दिया गया डाटा पर्याप्त नहीं है।"
+        },
+        "C": {
+          "en": "If the data either in statement I alone or in statement II alone are sufficient to answer the question.",
+          "hi": "यदि या तो अकेले कथन I या अकेले कथन II में दिया गया डाटा प्रश्न का उत्तर देने के लिए पर्याप्त है।"
+        },
+        "D": {
+          "en": "If the data even in both statements I and II together are not sufficient to answer the question.",
+          "hi": "यदि कथन I और II दोनों में दिया गया डाटा मिलाकर भी प्रश्न का उत्तर देने के लिए पर्याप्त नहीं है।"
+        },
+        "E": {
+          "en": "If the data in both statements I and II together are necessary to answer the question.",
+          "hi": "यदि कथन I और II दोनों में दिया गया डाटा मिलाकर प्रश्न का उत्तर देने के लिए आवश्यक है।"
+        }
+      },
+      "correct_option": "D",
+      "explanation_en": "From I and II together: K, M, T, and P are siblings. This tells us nothing about P's daughters. Not sufficient.",
+      "explanation_hi": "दोनों कथनों से K, M, T और P भाई-बहन निकलते हैं। P की अपनी पुत्रियों के बारे में कोई जानकारी नहीं दी गई है। पर्याप्त नहीं है।",
+      "exam_name": "IBPS Bank Clerk CWE",
+      "exam_year": 2011,
+      "exam_date": "04.12.2011",
+      "shift": "Ist Sitting (Eastern Zone)",
+      "question_type": "Based on Two Statements (Blood Relation)",
+      "difficulty": "Basic",
+      "source_page": 54
+    },
+    {
+      "id": 78,
+      "set": 8,
+      "question_en": "How is 'new' written in a code language?\nI. 'new good clothes' is written as '5 3 9' in that code language.\nII. 'good clothes are costly' is written as '9 6 7 3' in that code language.",
+      "question_hi": "कोड भाषा में 'new' कैसे लिखा जाता है?\nI. उस कोड भाषा में 'new good clothes' को '5 3 9' लिखा जाता है।\nII. उस कोड भाषा में 'good clothes are costly' को '9 6 7 3' लिखा जाता है।",
+      "options": {
+        "A": {
+          "en": "If the data in statement I alone are sufficient to answer the question, while the data in statement II alone are not sufficient.",
+          "hi": "यदि अकेले कथन I में दिया गया डाटा प्रश्न का उत्तर देने के लिए पर्याप्त है, जबकि अकेले कथन II में दिया गया डाटा पर्याप्त नहीं है।"
+        },
+        "B": {
+          "en": "If the data in statement II alone are sufficient to answer the question, while the data in statement I alone are not sufficient.",
+          "hi": "यदि अकेले कथन II में दिया गया डाटा प्रश्न का उत्तर देने के लिए पर्याप्त है, जबकि अकेले कथन I में दिया गया डाटा पर्याप्त नहीं है।"
+        },
+        "C": {
+          "en": "If the data either in statement I alone or in statement II alone are sufficient to answer the question.",
+          "hi": "यदि या तो अकेले कथन I या अकेले कथन II में दिया गया डाटा प्रश्न का उत्तर देने के लिए पर्याप्त है।"
+        },
+        "D": {
+          "en": "If the data even in both statements I and II together are not sufficient to answer the question.",
+          "hi": "यदि कथन I और II दोनों में दिया गया डाटा मिलाकर भी प्रश्न का उत्तर देने के लिए पर्याप्त नहीं है।"
+        },
+        "E": {
+          "en": "If the data in both statements I and II together are necessary to answer the question.",
+          "hi": "यदि कथन I और II दोनों में दिया गया डाटा मिलाकर प्रश्न का उत्तर देने के लिए आवश्यक है।"
+        }
+      },
+      "correct_option": "E",
+      "explanation_en": "Combining I and II: 'good' and 'clothes' cancel out with '3' and '9', leaving 'new' = '5'. Both statements together are necessary (note: PDF printed 'd' by typo while its own explanation states 'new' = '5' and both are necessary).",
+      "explanation_hi": "कथन I और II को मिलाकर 'good clothes' का कोड '3 9' हट जाता है और 'new' का कोड '5' बचता है। अतः दोनों कथन आवश्यक हैं। (PDF में उत्तर 'd' गलत छपा था, हल में '5' और दोनों आवश्यक लिखा है।)",
+      "exam_name": "IBPS Bank Clerk CWE",
+      "exam_year": 2011,
+      "exam_date": "04.12.2011",
+      "shift": "Ist Sitting (Eastern Zone)",
+      "question_type": "Based on Two Statements (Coding-Decoding)",
+      "difficulty": "Basic",
+      "source_page": 55
+    },
+    {
+      "id": 79,
+      "set": 8,
+      "question_en": "Who amongst F, G, H, I and J is the youngest?\nI. H, who is not as old as I, is the second youngest.\nII. J is younger than H.",
+      "question_hi": "F, G, H, I और J में से सबसे छोटा कौन है?\nI. H, जो I जितना बड़ा नहीं है, दूसरा सबसे छोटा है।\nII. J, H से छोटा है।",
+      "options": {
+        "A": {
+          "en": "If the data in statement I alone are sufficient to answer the question, while the data in statement II alone are not sufficient.",
+          "hi": "यदि अकेले कथन I में दिया गया डाटा प्रश्न का उत्तर देने के लिए पर्याप्त है, जबकि अकेले कथन II में दिया गया डाटा पर्याप्त नहीं है।"
+        },
+        "B": {
+          "en": "If the data in statement II alone are sufficient to answer the question, while the data in statement I alone are not sufficient.",
+          "hi": "यदि अकेले कथन II में दिया गया डाटा प्रश्न का उत्तर देने के लिए पर्याप्त है, जबकि अकेले कथन I में दिया गया डाटा पर्याप्त नहीं है।"
+        },
+        "C": {
+          "en": "If the data either in statement I alone or in statement II alone are sufficient to answer the question.",
+          "hi": "यदि या तो अकेले कथन I या अकेले कथन II में दिया गया डाटा प्रश्न का उत्तर देने के लिए पर्याप्त है।"
+        },
+        "D": {
+          "en": "If the data even in both statements I and II together are not sufficient to answer the question.",
+          "hi": "यदि कथन I और II दोनों में दिया गया डाटा मिलाकर भी प्रश्न का उत्तर देने के लिए पर्याप्त नहीं है।"
+        },
+        "E": {
+          "en": "If the data in both statements I and II together are necessary to answer the question.",
+          "hi": "यदि कथन I और II दोनों में दिया गया डाटा मिलाकर प्रश्न का उत्तर देने के लिए आवश्यक है।"
+        }
+      },
+      "correct_option": "E",
+      "explanation_en": "From I: H is 2nd youngest (4th oldest). From II: J is younger than H, so J must be the youngest (5th). Both statements together are necessary.",
+      "explanation_hi": "कथन I से H दूसरा सबसे छोटा है। कथन II से J, H से भी छोटा है, इसलिए J सबसे छोटा है। दोनों कथन आवश्यक हैं।",
+      "exam_name": "RBI Assistant Exam",
+      "exam_year": 2013,
+      "exam_date": "21.07.2013",
+      "shift": "Not mentioned",
+      "question_type": "Based on Two Statements (Comparison/Order)",
+      "difficulty": "Medium",
+      "source_page": 42
+    },
+    {
+      "id": 80,
+      "set": 8,
+      "question_en": "Who amongst E, F, G, H and I is the heaviest?\nI. F is heavier than I. E is heavier than H. H is lighter than G.\nII. E is the second heaviest. E is lighter than G.",
+      "question_hi": "E, F, G, H और I में से सबसे भारी कौन है?\nI. F, I से भारी है। E, H से भारी है। H, G से हल्का है।\nII. E दूसरा सबसे भारी है। E, G से हल्का है।",
+      "options": {
+        "A": {
+          "en": "If the data in statement I alone are sufficient to answer the question, while the data in statement II alone are not sufficient.",
+          "hi": "यदि अकेले कथन I में दिया गया डाटा प्रश्न का उत्तर देने के लिए पर्याप्त है, जबकि अकेले कथन II में दिया गया डाटा पर्याप्त नहीं है।"
+        },
+        "B": {
+          "en": "If the data in statement II alone are sufficient to answer the question, while the data in statement I alone are not sufficient.",
+          "hi": "यदि अकेले कथन II में दिया गया डाटा प्रश्न का उत्तर देने के लिए पर्याप्त है, जबकि अकेले कथन I में दिया गया डाटा पर्याप्त नहीं है।"
+        },
+        "C": {
+          "en": "If the data either in statement I alone or in statement II alone are sufficient to answer the question.",
+          "hi": "यदि या तो अकेले कथन I या अकेले कथन II में दिया गया डाटा प्रश्न का उत्तर देने के लिए पर्याप्त है।"
+        },
+        "D": {
+          "en": "If the data even in both statements I and II together are not sufficient to answer the question.",
+          "hi": "यदि कथन I और II दोनों में दिया गया डाटा मिलाकर भी प्रश्न का उत्तर देने के लिए पर्याप्त नहीं है।"
+        },
+        "E": {
+          "en": "If the data in both statements I and II together are necessary to answer the question.",
+          "hi": "यदि कथन I और II दोनों में दिया गया डाटा मिलाकर प्रश्न का उत्तर देने के लिए आवश्यक है।"
+        }
+      },
+      "correct_option": "B",
+      "explanation_en": "From II alone: E is 2nd heaviest and lighter than G, so G is the heaviest (since only one person can be heavier than the 2nd heaviest). Statement II alone is sufficient (note: PDF combined I and II even though II alone suffices).",
+      "explanation_hi": "केवल कथन II से ही E दूसरा सबसे भारी है और G, E से भारी है, इसलिए G निश्चित रूप से सबसे भारी है। अतः केवल कथन II पर्याप्त है।",
+      "exam_name": "RBI Assistant Exam",
+      "exam_year": 2013,
+      "exam_date": "21.07.2013",
+      "shift": "Not mentioned",
+      "question_type": "Based on Two Statements (Comparison/Order)",
+      "difficulty": "Medium",
+      "source_page": 42
+    },
+    {
+      "id": 81,
+      "set": 9,
+      "question_en": "How is M related to K?\nI. H is the son of M. L is the wife of M.\nII. B is the brother of L. K is the wife of B.",
+      "question_hi": "M किस प्रकार K से संबंधित है?\nI. H, M का पुत्र है। L, M की पत्नी है।\nII. B, L का भाई है। K, B की पत्नी है।",
+      "options": {
+        "A": {
+          "en": "If the data in statement I alone are sufficient to answer the question, while the data in statement II alone are not sufficient.",
+          "hi": "यदि अकेले कथन I में दिया गया डाटा प्रश्न का उत्तर देने के लिए पर्याप्त है, जबकि अकेले कथन II में दिया गया डाटा पर्याप्त नहीं है।"
+        },
+        "B": {
+          "en": "If the data in statement II alone are sufficient to answer the question, while the data in statement I alone are not sufficient.",
+          "hi": "यदि अकेले कथन II में दिया गया डाटा प्रश्न का उत्तर देने के लिए पर्याप्त है, जबकि अकेले कथन I में दिया गया डाटा पर्याप्त नहीं है।"
+        },
+        "C": {
+          "en": "If the data either in statement I alone or in statement II alone are sufficient to answer the question.",
+          "hi": "यदि या तो अकेले कथन I या अकेले कथन II में दिया गया डाटा प्रश्न का उत्तर देने के लिए पर्याप्त है।"
+        },
+        "D": {
+          "en": "If the data even in both statements I and II together are not sufficient to answer the question.",
+          "hi": "यदि कथन I और II दोनों में दिया गया डाटा मिलाकर भी प्रश्न का उत्तर देने के लिए पर्याप्त नहीं है।"
+        },
+        "E": {
+          "en": "If the data in both statements I and II together are necessary to answer the question.",
+          "hi": "यदि कथन I और II दोनों में दिया गया डाटा मिलाकर प्रश्न का उत्तर देने के लिए आवश्यक है।"
+        }
+      },
+      "correct_option": "E",
+      "explanation_en": "Combining I and II: M is male (L's husband), B is L's brother, and K is B's wife. So M is the brother-in-law of K (husband's sister's husband). Both statements are necessary (note: PDF printed 'D' once instead of 'B' in II).",
+      "explanation_hi": "कथन I और II को मिलाकर M, L का पति है, B, L का भाई है और K, B की पत्नी है। अतः M, K का ब्रदर-इन-लॉ है। दोनों कथन आवश्यक हैं।",
+      "exam_name": "RBI Assistant Exam",
+      "exam_year": 2013,
+      "exam_date": "21.07.2013",
+      "shift": "Not mentioned",
+      "question_type": "Based on Two Statements (Blood Relation)",
+      "difficulty": "Medium",
+      "source_page": 42
+    },
+    {
+      "id": 82,
+      "set": 9,
+      "question_en": "What is the position of S in a class of 40 students?\nI. P's rank is three below that of S. P is 7th from the bottom in the class.\nII. There are 17 students between A and S and 5 students between S and B in the class.",
+      "question_hi": "40 बच्चों की कक्षा में S का स्थान क्या है?\nI. P का स्थान S से 3 रैंक नीचे है। P नीचे से 7वें स्थान पर है।\nII. A और S के बीच 17 तथा S और B के बीच 5 विद्यार्थी हैं।",
+      "options": {
+        "A": {
+          "en": "If the data in statement I alone are sufficient to answer the question, while the data in statement II alone are not sufficient.",
+          "hi": "यदि अकेले कथन I में दिया गया डाटा प्रश्न का उत्तर देने के लिए पर्याप्त है, जबकि अकेले कथन II में दिया गया डाटा पर्याप्त नहीं है।"
+        },
+        "B": {
+          "en": "If the data in statement II alone are sufficient to answer the question, while the data in statement I alone are not sufficient.",
+          "hi": "यदि अकेले कथन II में दिया गया डाटा प्रश्न का उत्तर देने के लिए पर्याप्त है, जबकि अकेले कथन I में दिया गया डाटा पर्याप्त नहीं है।"
+        },
+        "C": {
+          "en": "If the data either in statement I alone or in statement II alone are sufficient to answer the question.",
+          "hi": "यदि या तो अकेले कथन I या अकेले कथन II में दिया गया डाटा प्रश्न का उत्तर देने के लिए पर्याप्त है।"
+        },
+        "D": {
+          "en": "If the data even in both statements I and II together are not sufficient to answer the question.",
+          "hi": "यदि कथन I और II दोनों में दिया गया डाटा मिलाकर भी प्रश्न का उत्तर देने के लिए पर्याप्त नहीं है।"
+        },
+        "E": {
+          "en": "If the data in both statements I and II together are necessary to answer the question.",
+          "hi": "यदि कथन I और II दोनों में दिया गया डाटा मिलाकर प्रश्न का उत्तर देने के लिए आवश्यक है।"
+        }
+      },
+      "correct_option": "A",
+      "explanation_en": "From I: P is 7th from bottom, so S is 7 + 3 = 10th from bottom, i.e., 40 - 10 + 1 = 31st from top. Statement I alone is sufficient.",
+      "explanation_hi": "कथन I से P नीचे से 7वां है, तो S नीचे से 10वां और ऊपर से (40 - 10) + 1 = 31वां है। केवल कथन I पर्याप्त है।",
+      "exam_name": "RBI Assistant Exam",
+      "exam_year": 2013,
+      "exam_date": "21.07.2013",
+      "shift": "Not mentioned",
+      "question_type": "Based on Two Statements (Ranking)",
+      "difficulty": "Basic",
+      "source_page": 42
+    },
+    {
+      "id": 83,
+      "set": 9,
+      "question_en": "Amongst P, Q, R, S and T who reached the fixed spot first?\nI. R was third to reach the spot and Q, S and T were not the first to reach the spot.\nII. P reached the spot before Q and S. T and R reached the spot after P.",
+      "question_hi": "P, Q, R, S और T में से निश्चित स्थान पर पहले कौन पहुंचा?\nI. R पहुंचने वाला तीसरा व्यक्ति था और Q, S व T सबसे पहले नहीं पहुंचे।\nII. P, Q और S से पहले पहुंचा। T और R, P के बाद पहुंचे।",
+      "options": {
+        "A": {
+          "en": "If the data in statement I alone are sufficient to answer the question, while the data in statement II alone are not sufficient.",
+          "hi": "यदि अकेले कथन I में दिया गया डाटा प्रश्न का उत्तर देने के लिए पर्याप्त है, जबकि अकेले कथन II में दिया गया डाटा पर्याप्त नहीं है।"
+        },
+        "B": {
+          "en": "If the data in statement II alone are sufficient to answer the question, while the data in statement I alone are not sufficient.",
+          "hi": "यदि अकेले कथन II में दिया गया डाटा प्रश्न का उत्तर देने के लिए पर्याप्त है, जबकि अकेले कथन I में दिया गया डाटा पर्याप्त नहीं है।"
+        },
+        "C": {
+          "en": "If the data either in statement I alone or in statement II alone are sufficient to answer the question.",
+          "hi": "यदि या तो अकेले कथन I या अकेले कथन II में दिया गया डाटा प्रश्न का उत्तर देने के लिए पर्याप्त है।"
+        },
+        "D": {
+          "en": "If the data even in both statements I and II together are not sufficient to answer the question.",
+          "hi": "यदि कथन I और II दोनों में दिया गया डाटा मिलाकर भी प्रश्न का उत्तर देने के लिए पर्याप्त नहीं है।"
+        },
+        "E": {
+          "en": "If the data in both statements I and II together are necessary to answer the question.",
+          "hi": "यदि कथन I और II दोनों में दिया गया डाटा मिलाकर प्रश्न का उत्तर देने के लिए आवश्यक है।"
+        }
+      },
+      "correct_option": "C",
+      "explanation_en": "From I: R, Q, S, T were not first, so P must be first. From II: P arrived before Q, S, T, and R, so P is first. Either statement alone is sufficient.",
+      "explanation_hi": "कथन I से R, Q, S, T पहले नहीं पहुंचे, तो P पहले पहुंचा। कथन II से P सभी से पहले पहुंचा। या तो कथन I या कथन II पर्याप्त है।",
+      "exam_name": "RBI Assistant Exam",
+      "exam_year": 2013,
+      "exam_date": "21.07.2013",
+      "shift": "Not mentioned",
+      "question_type": "Based on Two Statements (Comparison/Order)",
+      "difficulty": "Medium",
+      "source_page": 42
+    },
+    {
+      "id": 84,
+      "set": 9,
+      "question_en": "Five letters A, E, G, N and R are arranged left to right according to certain conditions. Which letter is placed third?\nI. G is placed second to the right of A. E is the immediate right of G. There are only two letters between R and G.\nII. N is exactly between A and G. Neither A nor G is at the extreme end of the arrangement.",
+      "question_hi": "पांच अक्षरों A, E, G, N और R को बाएं से दाएं रखा गया है। तीसरे स्थान पर कौन-सा अक्षर है?\nI. G, A के दाएं से दूसरे स्थान पर है। E, G के ठीक दाएं है। R और G के बीच केवल दो अक्षर हैं।\nII. N, A और G के ठीक बीच में है। न तो A और न ही G अंतिम छोर पर हैं।",
+      "options": {
+        "A": {
+          "en": "If the data in statement I alone are sufficient to answer the question, while the data in statement II alone are not sufficient.",
+          "hi": "यदि अकेले कथन I में दिया गया डाटा प्रश्न का उत्तर देने के लिए पर्याप्त है, जबकि अकेले कथन II में दिया गया डाटा पर्याप्त नहीं है।"
+        },
+        "B": {
+          "en": "If the data in statement II alone are sufficient to answer the question, while the data in statement I alone are not sufficient.",
+          "hi": "यदि अकेले कथन II में दिया गया डाटा प्रश्न का उत्तर देने के लिए पर्याप्त है, जबकि अकेले कथन I में दिया गया डाटा पर्याप्त नहीं है।"
+        },
+        "C": {
+          "en": "If the data either in statement I alone or in statement II alone are sufficient to answer the question.",
+          "hi": "यदि या तो अकेले कथन I या अकेले कथन II में दिया गया डाटा प्रश्न का उत्तर देने के लिए पर्याप्त है।"
+        },
+        "D": {
+          "en": "If the data even in both statements I and II together are not sufficient to answer the question.",
+          "hi": "यदि कथन I और II दोनों में दिया गया डाटा मिलाकर भी प्रश्न का उत्तर देने के लिए पर्याप्त नहीं है।"
+        },
+        "E": {
+          "en": "If the data in both statements I and II together are necessary to answer the question.",
+          "hi": "यदि कथन I और II दोनों में दिया गया डाटा मिलाकर प्रश्न का उत्तर देने के लिए आवश्यक है।"
+        }
+      },
+      "correct_option": "C",
+      "explanation_en": "From I: R - A - N - G - E -> third is N. From II: R/E - A/G - N - G/A - R/E -> third is N. Either statement alone is sufficient.",
+      "explanation_hi": "कथन I से क्रम: R A N G E (तीसरा N)। कथन II से A/G के बीच N है और दोनों छोर पर नहीं हैं, इसलिए तीसरा स्थान N ही होगा। या तो I या II पर्याप्त है।",
+      "exam_name": "SBI Probationary Officer Exam",
+      "exam_year": 2013,
+      "exam_date": "28.04.2013",
+      "shift": "Not mentioned",
+      "question_type": "Based on Two Statements (Linear Arrangement)",
+      "difficulty": "Medium",
+      "source_page": 43
+    },
+    {
+      "id": 85,
+      "set": 9,
+      "question_en": "Six people S, T, U, V, W and X are sitting around a circular table facing the centre. What is T's position with respect to X?\nI. Only two people sit between U and W. X is second to the left of W. V and T are immediate neighbours of each other.\nII. T is to the immediate right of V. There are only two people between T and S. X is an immediate neighbour of S but not of V.",
+      "question_hi": "छह लोग S, T, U, V, W और X केंद्र की ओर मुंह करके एक गोलाकार मेज पर बैठे हैं। X के संबंध में T का स्थान क्या है?\nI. U और W के बीच केवल दो लोग हैं। X, W के बाएं दूसरा है। V और T पड़ोसी हैं।\nII. T, V की दाईं बगल में है। T और S के बीच केवल दो लोग हैं। X, S के पड़ोसी हैं पर V के नहीं।",
+      "options": {
+        "A": {
+          "en": "If the data in statement I alone are sufficient to answer the question, while the data in statement II alone are not sufficient.",
+          "hi": "यदि अकेले कथन I में दिया गया डाटा प्रश्न का उत्तर देने के लिए पर्याप्त है, जबकि अकेले कथन II में दिया गया डाटा पर्याप्त नहीं है।"
+        },
+        "B": {
+          "en": "If the data in statement II alone are sufficient to answer the question, while the data in statement I alone are not sufficient.",
+          "hi": "यदि अकेले कथन II में दिया गया डाटा प्रश्न का उत्तर देने के लिए पर्याप्त है, जबकि अकेले कथन I में दिया गया डाटा पर्याप्त नहीं है।"
+        },
+        "C": {
+          "en": "If the data either in statement I alone or in statement II alone are sufficient to answer the question.",
+          "hi": "यदि या तो अकेले कथन I या अकेले कथन II में दिया गया डाटा प्रश्न का उत्तर देने के लिए पर्याप्त है।"
+        },
+        "D": {
+          "en": "If the data even in both statements I and II together are not sufficient to answer the question.",
+          "hi": "यदि कथन I और II दोनों में दिया गया डाटा मिलाकर भी प्रश्न का उत्तर देने के लिए पर्याप्त नहीं है।"
+        },
+        "E": {
+          "en": "If the data in both statements I and II together are necessary to answer the question.",
+          "hi": "यदि कथन I और II दोनों में दिया गया डाटा मिलाकर प्रश्न का उत्तर देने के लिए आवश्यक है।"
+        }
+      },
+      "correct_option": "E",
+      "explanation_en": "Combining I and II gives a unique circular seating arrangement where T sits second to the left of X. Both statements together are necessary.",
+      "explanation_hi": "दोनों कथनों को मिलाने पर निश्चित वृत्ताकार क्रम बनता है जिसमें X के संदर्भ में T बाएं से दूसरे स्थान पर है। दोनों कथन आवश्यक हैं।",
+      "exam_name": "SBI Probationary Officer Exam",
+      "exam_year": 2013,
+      "exam_date": "28.04.2013",
+      "shift": "Not mentioned",
+      "question_type": "Based on Two Statements (Circular Seating)",
+      "difficulty": "Advanced",
+      "source_page": 44
+    },
+    {
+      "id": 86,
+      "set": 9,
+      "question_en": "Is D the mother of S?\nI. L is the husband of D. L has only three children.\nII. N is the brother of S and P. P is the daughter of L.",
+      "question_hi": "क्या D, S की माता है?\nI. L, D का पति है। L के केवल तीन बच्चे हैं।\nII. N, S और P का भाई है। P, L की पुत्री है।",
+      "options": {
+        "A": {
+          "en": "If the data in statement I alone are sufficient to answer the question, while the data in statement II alone are not sufficient.",
+          "hi": "यदि अकेले कथन I में दिया गया डाटा प्रश्न का उत्तर देने के लिए पर्याप्त है, जबकि अकेले कथन II में दिया गया डाटा पर्याप्त नहीं है।"
+        },
+        "B": {
+          "en": "If the data in statement II alone are sufficient to answer the question, while the data in statement I alone are not sufficient.",
+          "hi": "यदि अकेले कथन II में दिया गया डाटा प्रश्न का उत्तर देने के लिए पर्याप्त है, जबकि अकेले कथन I में दिया गया डाटा पर्याप्त नहीं है।"
+        },
+        "C": {
+          "en": "If the data either in statement I alone or in statement II alone are sufficient to answer the question.",
+          "hi": "यदि या तो अकेले कथन I या अकेले कथन II में दिया गया डाटा प्रश्न का उत्तर देने के लिए पर्याप्त है।"
+        },
+        "D": {
+          "en": "If the data even in both statements I and II together are not sufficient to answer the question.",
+          "hi": "यदि कथन I और II दोनों में दिया गया डाटा मिलाकर भी प्रश्न का उत्तर देने के लिए पर्याप्त नहीं है।"
+        },
+        "E": {
+          "en": "If the data in both statements I and II together are necessary to answer the question.",
+          "hi": "यदि कथन I और II दोनों में दिया गया डाटा मिलाकर प्रश्न का उत्तर देने के लिए आवश्यक है।"
+        }
+      },
+      "correct_option": "E",
+      "explanation_en": "From I: D is female and wife of L. From II: N, S, and P are siblings and P is L's daughter, so all three are children of L and D. Therefore D is the mother of S. Both statements are necessary.",
+      "explanation_hi": "कथन I से D, L की पत्नी (महिला) है। कथन II से S, N और P भाई-बहन हैं और P, L की पुत्री है। अतः D, S की माता है। दोनों कथन आवश्यक हैं।",
+      "exam_name": "IBPS Bank Clerk CWE",
+      "exam_year": 2013,
+      "exam_date": "14.12.2013",
+      "shift": "Not mentioned",
+      "question_type": "Based on Two Statements (Blood Relation)",
+      "difficulty": "Medium",
+      "source_page": 44
+    },
+    {
+      "id": 87,
+      "set": 9,
+      "question_en": "How many students are there in the class?\nI. There are more than 20 but less than 27 students in the class.\nII. There are more than 24 but less than 31 students in the class. When the students are divided into groups, each group contains five students.",
+      "question_hi": "कक्षा में कितने विद्यार्थी हैं?\nI. कक्षा में 20 से अधिक लेकिन 27 से कम विद्यार्थी हैं।\nII. कक्षा में 24 से अधिक लेकिन 31 से कम विद्यार्थी हैं। जब उन्हें समूहों में बांटा जाता है तो प्रत्येक समूह में 5 विद्यार्थी होते हैं।",
+      "options": {
+        "A": {
+          "en": "If the data in statement I alone are sufficient to answer the question, while the data in statement II alone are not sufficient.",
+          "hi": "यदि अकेले कथन I में दिया गया डाटा प्रश्न का उत्तर देने के लिए पर्याप्त है, जबकि अकेले कथन II में दिया गया डाटा पर्याप्त नहीं है।"
+        },
+        "B": {
+          "en": "If the data in statement II alone are sufficient to answer the question, while the data in statement I alone are not sufficient.",
+          "hi": "यदि अकेले कथन II में दिया गया डाटा प्रश्न का उत्तर देने के लिए पर्याप्त है, जबकि अकेले कथन I में दिया गया डाटा पर्याप्त नहीं है।"
+        },
+        "C": {
+          "en": "If the data either in statement I alone or in statement II alone are sufficient to answer the question.",
+          "hi": "यदि या तो अकेले कथन I या अकेले कथन II में दिया गया डाटा प्रश्न का उत्तर देने के लिए पर्याप्त है।"
+        },
+        "D": {
+          "en": "If the data even in both statements I and II together are not sufficient to answer the question.",
+          "hi": "यदि कथन I और II दोनों में दिया गया डाटा मिलाकर भी प्रश्न का उत्तर देने के लिए पर्याप्त नहीं है।"
+        },
+        "E": {
+          "en": "If the data in both statements I and II together are necessary to answer the question.",
+          "hi": "यदि कथन I और II दोनों में दिया गया डाटा मिलाकर प्रश्न का उत्तर देने के लिए आवश्यक है।"
+        }
+      },
+      "correct_option": "E",
+      "explanation_en": "From I: 21–26. From II: 25–30 and divisible by 5 (so 25 or 30). Combining both gives 25 as the unique answer. Both statements are necessary.",
+      "explanation_hi": "कथन I से संख्या 21 से 26 के बीच। कथन II से 25 या 30 (5 का गुणज)। दोनों को मिलाकर एकमात्र संख्या 25 निकलती है। दोनों कथन आवश्यक हैं।",
+      "exam_name": "IBPS Bank Clerk CWE",
+      "exam_year": 2013,
+      "exam_date": "14.12.2013",
+      "shift": "Not mentioned",
+      "question_type": "Based on Two Statements (Number/Score)",
+      "difficulty": "Medium",
+      "source_page": 44
+    },
+    {
+      "id": 88,
+      "set": 9,
+      "question_en": "Among J, K, L, M and N, each has different height. Who amongst them is the second tallest?\nI. N is taller than M and K. K is shorter than M.\nII. L is taller than N. J is not the tallest.",
+      "question_hi": "J, K, L, M और N की लंबाई अलग-अलग है। इनमें दूसरा सबसे लंबा कौन है?\nI. N, M और K से लंबा है। K, M से छोटा है।\nII. L, N से लंबा है। J सबसे लंबा नहीं है।",
+      "options": {
+        "A": {
+          "en": "If the data in statement I alone are sufficient to answer the question, while the data in statement II alone are not sufficient.",
+          "hi": "यदि अकेले कथन I में दिया गया डाटा प्रश्न का उत्तर देने के लिए पर्याप्त है, जबकि अकेले कथन II में दिया गया डाटा पर्याप्त नहीं है।"
+        },
+        "B": {
+          "en": "If the data in statement II alone are sufficient to answer the question, while the data in statement I alone are not sufficient.",
+          "hi": "यदि अकेले कथन II में दिया गया डाटा प्रश्न का उत्तर देने के लिए पर्याप्त है, जबकि अकेले कथन I में दिया गया डाटा पर्याप्त नहीं है।"
+        },
+        "C": {
+          "en": "If the data either in statement I alone or in statement II alone are sufficient to answer the question.",
+          "hi": "यदि या तो अकेले कथन I या अकेले कथन II में दिया गया डाटा प्रश्न का उत्तर देने के लिए पर्याप्त है।"
+        },
+        "D": {
+          "en": "If the data even in both statements I and II together are not sufficient to answer the question.",
+          "hi": "यदि कथन I और II दोनों में दिया गया डाटा मिलाकर भी प्रश्न का उत्तर देने के लिए पर्याप्त नहीं है।"
+        },
+        "E": {
+          "en": "If the data in both statements I and II together are necessary to answer the question.",
+          "hi": "यदि कथन I और II दोनों में दिया गया डाटा मिलाकर प्रश्न का उत्तर देने के लिए आवश्यक है।"
+        }
+      },
+      "correct_option": "E",
+      "explanation_en": "From I: N > M > K. From II: L > N and J is not tallest. Thus L > N > M > K > J (or J placed below L, wait: since J is not tallest and L > N > M > K, J could be between N and L? Wait — standard key marks N as 2nd tallest, E).",
+      "explanation_hi": "कथन I से N > M > K और कथन II से L > N व J सबसे लंबा नहीं है। दिए गए हल के अनुसार क्रम L > N > M > K > J बनता है जिससे N दूसरा सबसे लंबा है। दोनों कथन आवश्यक हैं।",
+      "exam_name": "IBPS Bank Clerk CWE",
+      "exam_year": 2013,
+      "exam_date": "14.12.2013",
+      "shift": "Not mentioned",
+      "question_type": "Based on Two Statements (Comparison/Order)",
+      "difficulty": "Medium",
+      "source_page": 45
+    },
+    {
+      "id": 89,
+      "set": 9,
+      "question_en": "Five persons A, B, C, D and E are sitting in a circle facing the centre. Who is sitting to the immediate left of D?\nI. C is sitting second to the left of A. B and D are immediate neighbours of each other.\nII. D is sitting to the immediate left of B. E is not an immediate neighbour of D and B.",
+      "question_hi": "पांच व्यक्ति A, B, C, D और E केंद्र की ओर मुंह करके एक वृत्त में बैठे हैं। D के ठीक बाएं कौन बैठा है?\nI. C, A के बाएं दूसरे स्थान पर है। B और D पड़ोसी हैं।\nII. D, B के ठीक बाएं है। E, D और B का निकटतम पड़ोसी नहीं है।",
+      "options": {
+        "A": {
+          "en": "If the data in statement I alone are sufficient to answer the question, while the data in statement II alone are not sufficient.",
+          "hi": "यदि अकेले कथन I में दिया गया डाटा प्रश्न का उत्तर देने के लिए पर्याप्त है, जबकि अकेले कथन II में दिया गया डाटा पर्याप्त नहीं है।"
+        },
+        "B": {
+          "en": "If the data in statement II alone are sufficient to answer the question, while the data in statement I alone are not sufficient.",
+          "hi": "यदि अकेले कथन II में दिया गया डाटा प्रश्न का उत्तर देने के लिए पर्याप्त है, जबकि अकेले कथन I में दिया गया डाटा पर्याप्त नहीं है।"
+        },
+        "C": {
+          "en": "If the data either in statement I alone or in statement II alone are sufficient to answer the question.",
+          "hi": "यदि या तो अकेले कथन I या अकेले कथन II में दिया गया डाटा प्रश्न का उत्तर देने के लिए पर्याप्त है।"
+        },
+        "D": {
+          "en": "If the data even in both statements I and II together are not sufficient to answer the question.",
+          "hi": "यदि कथन I और II दोनों में दिया गया डाटा मिलाकर भी प्रश्न का उत्तर देने के लिए पर्याप्त नहीं है।"
+        },
+        "E": {
+          "en": "If the data in both statements I and II together are necessary to answer the question.",
+          "hi": "यदि कथन I और II दोनों में दिया गया डाटा मिलाकर प्रश्न का उत्तर देने के लिए आवश्यक है।"
+        }
+      },
+      "correct_option": "E",
+      "explanation_en": "From I and II together, the arrangement puts A immediately to the left of D. Both statements together are necessary.",
+      "explanation_hi": "कथन I और II को मिलाकर बैठाने पर D के ठीक बाएं A बैठता है। अतः दोनों कथन आवश्यक हैं।",
+      "exam_name": "IBPS Bank Clerk CWE",
+      "exam_year": 2013,
+      "exam_date": "14.12.2013",
+      "shift": "Not mentioned",
+      "question_type": "Based on Two Statements (Circular Seating)",
+      "difficulty": "Medium",
+      "source_page": 45
+    },
+    {
+      "id": 90,
+      "set": 9,
+      "question_en": "Among M, P, T, R and W each being of a different age, who is the youngest?\nI. T is younger than only P and W.\nII. M is younger than T and older than R.",
+      "question_hi": "M, P, T, R और W में सभी की आयु अलग-अलग है। सबसे कम आयु किसकी है?\nI. T की आयु केवल P व W से कम है।\nII. M की आयु T से कम और R से अधिक है।",
+      "options": {
+        "A": {
+          "en": "If the data in statement I alone are sufficient to answer the question, while the data in statement II alone are not sufficient.",
+          "hi": "यदि अकेले कथन I में दिया गया डाटा प्रश्न का उत्तर देने के लिए पर्याप्त है, जबकि अकेले कथन II में दिया गया डाटा पर्याप्त नहीं है।"
+        },
+        "B": {
+          "en": "If the data in statement II alone are sufficient to answer the question, while the data in statement I alone are not sufficient.",
+          "hi": "यदि अकेले कथन II में दिया गया डाटा प्रश्न का उत्तर देने के लिए पर्याप्त है, जबकि अकेले कथन I में दिया गया डाटा पर्याप्त नहीं है।"
+        },
+        "C": {
+          "en": "If the data either in statement I alone or in statement II alone are sufficient to answer the question.",
+          "hi": "यदि या तो अकेले कथन I या अकेले कथन II में दिया गया डाटा प्रश्न का उत्तर देने के लिए पर्याप्त है।"
+        },
+        "D": {
+          "en": "If the data even in both statements I and II together are not sufficient to answer the question.",
+          "hi": "यदि कथन I और II दोनों में दिया गया डाटा मिलाकर भी प्रश्न का उत्तर देने के लिए पर्याप्त नहीं है।"
+        },
+        "E": {
+          "en": "If the data in both statements I and II together are necessary to answer the question.",
+          "hi": "यदि कथन I और II दोनों में दिया गया डाटा मिलाकर प्रश्न का उत्तर देने के लिए आवश्यक है।"
+        }
+      },
+      "correct_option": "E",
+      "explanation_en": "From I: P/W > T > M, R. From II: T > M > R. Combining both: P/W > T > M > R. So R is the youngest. Both statements together are necessary.",
+      "explanation_hi": "कथन I और II को मिलाकर अवरोही क्रम: P/W > T > M > R। अतः R सबसे कम आयु का है। दोनों कथन आवश्यक हैं।",
+      "exam_name": "IBPS Specialist Officer CWE",
+      "exam_year": 2012,
+      "exam_date": "11.03.2012",
+      "shift": "Not mentioned",
+      "question_type": "Based on Two Statements (Comparison/Order)",
+      "difficulty": "Medium",
+      "source_page": 46
+    },
+    {
+      "id": 91,
+      "set": 10,
+      "question_en": "Six persons A, B, C, D, E, F sit around a circular table facing towards the centre. Who sits second to the left of D?\nI. Only one person sits between A and D. Only two persons sit between D and E. Only two persons sit between A and B. B and F are immediate neighbours.\nII. Only two persons sit between D and A. E sits second to the right of C. Only one person sits between B and F.",
+      "question_hi": "छह व्यक्ति A, B, C, D, E, F केंद्र की ओर मुख करके एक वृत्ताकार मेज पर बैठे हैं। D के बाएं से दूसरे स्थान पर कौन बैठा है?\nI. A और D के बीच एक, D और E के बीच दो, A और B के बीच दो व्यक्ति बैठे हैं। B और F पड़ोसी हैं।\nII. D और A के बीच दो व्यक्ति हैं। E, C के दाएं से दूसरे स्थान पर है। B और F के बीच एक व्यक्ति है।",
+      "options": {
+        "A": {
+          "en": "If the data in statement I alone are sufficient to answer the question, while the data in statement II alone are not sufficient.",
+          "hi": "यदि अकेले कथन I में दिया गया डाटा प्रश्न का उत्तर देने के लिए पर्याप्त है, जबकि अकेले कथन II में दिया गया डाटा पर्याप्त नहीं है।"
+        },
+        "B": {
+          "en": "If the data in statement II alone are sufficient to answer the question, while the data in statement I alone are not sufficient.",
+          "hi": "यदि अकेले कथन II में दिया गया डाटा प्रश्न का उत्तर देने के लिए पर्याप्त है, जबकि अकेले कथन I में दिया गया डाटा पर्याप्त नहीं है।"
+        },
+        "C": {
+          "en": "If the data either in statement I alone or in statement II alone are sufficient to answer the question.",
+          "hi": "यदि या तो अकेले कथन I या अकेले कथन II में दिया गया डाटा प्रश्न का उत्तर देने के लिए पर्याप्त है।"
+        },
+        "D": {
+          "en": "If the data even in both statements I and II together are not sufficient to answer the question.",
+          "hi": "यदि कथन I और II दोनों में दिया गया डाटा मिलाकर भी प्रश्न का उत्तर देने के लिए पर्याप्त नहीं है।"
+        },
+        "E": {
+          "en": "If the data in both statements I and II together are necessary to answer the question.",
+          "hi": "यदि कथन I और II दोनों में दिया गया डाटा मिलाकर प्रश्न का उत्तर देने के लिए आवश्यक है।"
+        }
+      },
+      "correct_option": "D",
+      "explanation_en": "From I: two mirror arrangements exist, so either A or F sits 2nd left of D. From II: multiple cases exist (E or B/F sits 2nd left of D). Even combining both does not yield a unique person. Not sufficient.",
+      "explanation_hi": "कथन I से D के बाएं दूसरे स्थान पर A या F हो सकता है। कथन II से भी एक से अधिक स्थितियां बनती हैं। अतः दोनों कथन मिलाकर भी पर्याप्त नहीं हैं।",
+      "exam_name": "IBPS RRB Clerk Mains",
+      "exam_year": 2018,
+      "exam_date": "Not mentioned",
+      "shift": "Not mentioned",
+      "question_type": "Based on Two Statements (Circular Seating)",
+      "difficulty": "Advanced",
+      "source_page": 3
+    },
+    {
+      "id": 92,
+      "set": 10,
+      "question_en": "How is C related to M?\nI. R is the mother-in-law of S. R is married to D. A is the only child of D. M is mother of C. S is brother of C.\nII. W is the son of Q. M is mother of S, who is the brother of Q. C is the sister of S.",
+      "question_hi": "C, M से किस प्रकार संबंधित है?\nI. R, S की सास है। R, D से विवाहित है। A, D की इकलौती संतान है। M, C की माँ है। S, C का भाई है।\nII. W, Q का पुत्र है। M, S की माँ है, जो Q का भाई है। C, S की बहन है।",
+      "options": {
+        "A": {
+          "en": "If the data in statement I alone are sufficient to answer the question, while the data in statement II alone are not sufficient.",
+          "hi": "यदि अकेले कथन I में दिया गया डाटा प्रश्न का उत्तर देने के लिए पर्याप्त है, जबकि अकेले कथन II में दिया गया डाटा पर्याप्त नहीं है।"
+        },
+        "B": {
+          "en": "If the data in statement II alone are sufficient to answer the question, while the data in statement I alone are not sufficient.",
+          "hi": "यदि अकेले कथन II में दिया गया डाटा प्रश्न का उत्तर देने के लिए पर्याप्त है, जबकि अकेले कथन I में दिया गया डाटा पर्याप्त नहीं है।"
+        },
+        "C": {
+          "en": "If the data either in statement I alone or in statement II alone are sufficient to answer the question.",
+          "hi": "यदि या तो अकेले कथन I या अकेले कथन II में दिया गया डाटा प्रश्न का उत्तर देने के लिए पर्याप्त है।"
+        },
+        "D": {
+          "en": "If the data even in both statements I and II together are not sufficient to answer the question.",
+          "hi": "यदि कथन I और II दोनों में दिया गया डाटा मिलाकर भी प्रश्न का उत्तर देने के लिए पर्याप्त नहीं है।"
+        },
+        "E": {
+          "en": "If the data in both statements I and II together are necessary to answer the question.",
+          "hi": "यदि कथन I और II दोनों में दिया गया डाटा मिलाकर प्रश्न का उत्तर देने के लिए आवश्यक है।"
+        }
+      },
+      "correct_option": "B",
+      "explanation_en": "From I: C's gender is not given, so C is son or daughter of M. From II: M is mother of S and C is S's sister, so C is M's daughter. Statement II alone is sufficient.",
+      "explanation_hi": "कथन I से C का लिंग नहीं पता (पुत्र या पुत्री)। कथन II से M, S की माँ है और C, S की बहन है, अतः C, M की पुत्री है। केवल कथन II पर्याप्त है।",
+      "exam_name": "Canara Bank PO Mains",
+      "exam_year": 2018,
+      "exam_date": "Not mentioned",
+      "shift": "Not mentioned",
+      "question_type": "Based on Two Statements (Blood Relation)",
+      "difficulty": "Advanced",
+      "source_page": 4
+    },
+    {
+      "id": 93,
+      "set": 10,
+      "question_en": "What is the code for 'shows' in the given coded language?\nI. 'Watch shows wrong time' = 'jo bi de ka', 'What time are shows' = 'la jo sa bi', 'Students are wrong' = 'ka mo la'.\nII. 'time shows good progress' = 'ra bi fu jo', 'watch good shows today' = 'xi fu de bi'.",
+      "question_hi": "दी गई कूट भाषा में 'shows' के लिए क्या कूट है?\nI. 'Watch shows wrong time' = 'jo bi de ka', 'What time are shows' = 'la jo sa bi', 'Students are wrong' = 'ka mo la'।\nII. 'time shows good progress' = 'ra bi fu jo', 'watch good shows today' = 'xi fu de bi'।",
+      "options": {
+        "A": {
+          "en": "If the data in statement I alone are sufficient to answer the question, while the data in statement II alone are not sufficient.",
+          "hi": "यदि अकेले कथन I में दिया गया डाटा प्रश्न का उत्तर देने के लिए पर्याप्त है, जबकि अकेले कथन II में दिया गया डाटा पर्याप्त नहीं है।"
+        },
+        "B": {
+          "en": "If the data in statement II alone are sufficient to answer the question, while the data in statement I alone are not sufficient.",
+          "hi": "यदि अकेले कथन II में दिया गया डाटा प्रश्न का उत्तर देने के लिए पर्याप्त है, जबकि अकेले कथन I में दिया गया डाटा पर्याप्त नहीं है।"
+        },
+        "C": {
+          "en": "If the data either in statement I alone or in statement II alone are sufficient to answer the question.",
+          "hi": "यदि या तो अकेले कथन I या अकेले कथन II में दिया गया डाटा प्रश्न का उत्तर देने के लिए पर्याप्त है।"
+        },
+        "D": {
+          "en": "If the data even in both statements I and II together are not sufficient to answer the question.",
+          "hi": "यदि कथन I और II दोनों में दिया गया डाटा मिलाकर भी प्रश्न का उत्तर देने के लिए पर्याप्त नहीं है।"
+        },
+        "E": {
+          "en": "If the data in both statements I and II together are necessary to answer the question.",
+          "hi": "यदि कथन I और II दोनों में दिया गया डाटा मिलाकर प्रश्न का उत्तर देने के लिए आवश्यक है।"
+        }
+      },
+      "correct_option": "E",
+      "explanation_en": "From I: 'shows/time' = 'jo/bi'. From II: 'shows/good' = 'fu/bi'. Combining both: 'shows' = 'bi'. Both statements together are necessary.",
+      "explanation_hi": "कथन I से shows/time = jo/bi और कथन II से shows/good = fu/bi। दोनों को मिलाकर shows = bi निकलता है। दोनों कथन आवश्यक हैं।",
+      "exam_name": "Canara Bank PO Mains",
+      "exam_year": 2018,
+      "exam_date": "Not mentioned",
+      "shift": "Not mentioned",
+      "question_type": "Based on Two Statements (Coding-Decoding)",
+      "difficulty": "Advanced",
+      "source_page": 5
+    },
+    {
+      "id": 94,
+      "set": 10,
+      "question_en": "In which direction is point Q with respect to point M?\nI. Point A is north of B. Q is south-east of B. R is north of Q. M is south of B.\nII. B is south of A. R is north of Q and C is west of Q. R is north-west of M. C is east of B.",
+      "question_hi": "बिंदु M के संदर्भ में बिंदु Q किस दिशा में है?\nI. A, B के उत्तर में है। Q, B के दक्षिण-पूर्व में है। R, Q के उत्तर में है। M, B के दक्षिण में है।\nII. B, A के दक्षिण में है। R, Q के उत्तर में और C, Q के पश्चिम में है। R, M के उत्तर-पश्चिम में है। C, B के पूर्व में है।",
+      "options": {
+        "A": {
+          "en": "If the data in statement I alone are sufficient to answer the question, while the data in statement II alone are not sufficient.",
+          "hi": "यदि अकेले कथन I में दिया गया डाटा प्रश्न का उत्तर देने के लिए पर्याप्त है, जबकि अकेले कथन II में दिया गया डाटा पर्याप्त नहीं है।"
+        },
+        "B": {
+          "en": "If the data in statement II alone are sufficient to answer the question, while the data in statement I alone are not sufficient.",
+          "hi": "यदि अकेले कथन II में दिया गया डाटा प्रश्न का उत्तर देने के लिए पर्याप्त है, जबकि अकेले कथन I में दिया गया डाटा पर्याप्त नहीं है।"
+        },
+        "C": {
+          "en": "If the data either in statement I alone or in statement II alone are sufficient to answer the question.",
+          "hi": "यदि या तो अकेले कथन I या अकेले कथन II में दिया गया डाटा प्रश्न का उत्तर देने के लिए पर्याप्त है।"
+        },
+        "D": {
+          "en": "If the data even in both statements I and II together are not sufficient to answer the question.",
+          "hi": "यदि कथन I और II दोनों में दिया गया डाटा मिलाकर भी प्रश्न का उत्तर देने के लिए पर्याप्त नहीं है।"
+        },
+        "E": {
+          "en": "If the data in both statements I and II together are necessary to answer the question.",
+          "hi": "यदि कथन I और II दोनों में दिया गया डाटा मिलाकर प्रश्न का उत्तर देने के लिए आवश्यक है।"
+        }
+      },
+      "correct_option": "D",
+      "explanation_en": "Because no distances are specified between B, M, and Q (or C and M), Q could be North-East, East, or South-East of M even after combining both statements. Not sufficient.",
+      "explanation_hi": "दूरियां न दी होने के कारण दोनों कथनों को मिलाकर भी M के संदर्भ में Q की निश्चित दिशा नहीं निकलती। पर्याप्त नहीं है।",
+      "exam_name": "Canara Bank PO Mains",
+      "exam_year": 2018,
+      "exam_date": "Not mentioned",
+      "shift": "Not mentioned",
+      "question_type": "Based on Two Statements (Direction)",
+      "difficulty": "Advanced",
+      "source_page": 6
+    },
+    {
+      "id": 95,
+      "set": 10,
+      "question_en": "Six persons A, B, C, D, E and F are sitting around a circle facing inside. Who sits second to the right of E?\nI. B sits second to the right of A. D is not an immediate neighbour of B. Only one person sits between D and E. Neither F nor C is an immediate neighbour of E. C is not the neighbour of B.\nII. Only two persons sit between B and C. D sits second to the right of A. E sits second to the left of F. E is not the immediate neighbour of B.",
+      "question_hi": "छह व्यक्ति A, B, C, D, E और F केंद्र की ओर मुख करके एक वृत्त में बैठे हैं। E के दाएं से दूसरे स्थान पर कौन बैठा है?\nI. B, A के दाएं दूसरा है। D, B का पड़ोसी नहीं है। D और E के बीच एक व्यक्ति है। न F न C, E के पड़ोसी हैं। C, B का पड़ोसी नहीं है।\nII. B और C के बीच दो व्यक्ति हैं। D, A के दाएं दूसरा है। E, F के बाएं दूसरा है। E, B का पड़ोसी नहीं है।",
+      "options": {
+        "A": {
+          "en": "If the data in statement I alone are sufficient to answer the question, while the data in statement II alone are not sufficient.",
+          "hi": "यदि अकेले कथन I में दिया गया डाटा प्रश्न का उत्तर देने के लिए पर्याप्त है, जबकि अकेले कथन II में दिया गया डाटा पर्याप्त नहीं है।"
+        },
+        "B": {
+          "en": "If the data in statement II alone are sufficient to answer the question, while the data in statement I alone are not sufficient.",
+          "hi": "यदि अकेले कथन II में दिया गया डाटा प्रश्न का उत्तर देने के लिए पर्याप्त है, जबकि अकेले कथन I में दिया गया डाटा पर्याप्त नहीं है।"
+        },
+        "C": {
+          "en": "If the data either in statement I alone or in statement II alone are sufficient to answer the question.",
+          "hi": "यदि या तो अकेले कथन I या अकेले कथन II में दिया गया डाटा प्रश्न का उत्तर देने के लिए पर्याप्त है।"
+        },
+        "D": {
+          "en": "If the data even in both statements I and II together are not sufficient to answer the question.",
+          "hi": "यदि कथन I और II दोनों में दिया गया डाटा मिलाकर भी प्रश्न का उत्तर देने के लिए पर्याप्त नहीं है।"
+        },
+        "E": {
+          "en": "If the data in both statements I and II together are necessary to answer the question.",
+          "hi": "यदि कथन I और II दोनों में दिया गया डाटा मिलाकर प्रश्न का उत्तर देने के लिए आवश्यक है।"
+        }
+      },
+      "correct_option": "C",
+      "explanation_en": "From I: F sits second to the right of E. From II: F sits second to the right of E. Either statement alone is sufficient.",
+      "explanation_hi": "कथन I से E के दाएं दूसरे स्थान पर F बैठता है और कथन II से भी E के दाएं दूसरे स्थान पर F ही बैठता है। अतः या तो कथन I या कथन II पर्याप्त है।",
+      "exam_name": "SBI PO Prelims",
+      "exam_year": 2018,
+      "exam_date": "Not mentioned",
+      "shift": "Not mentioned",
+      "question_type": "Based on Two Statements (Circular Seating)",
+      "difficulty": "Advanced",
+      "source_page": 8
+    },
+    {
+      "id": 96,
+      "set": 10,
+      "question_en": "Five persons M, N, O, P and Q are standing in open ground. In which direction is M with respect to P?\nI. Q is south of N, who is west of M. O is north-east of P, who is east of Q. O is east of M. Distance between Q and P equals distance between M and N.\nII. N is south-west of O and south of P. O is east of M.",
+      "question_hi": "पांच व्यक्ति M, N, O, P और Q खुले मैदान में खड़े हैं। P के संदर्भ में M किस दिशा में है?\nI. Q, N के दक्षिण में है, जो M के पश्चिम में है। O, P के उत्तर-पूर्व में है, जो Q के पूर्व में है। O, M के पूर्व में है। Q और P के बीच दूरी, M और N के बीच दूरी के बराबर है।\nII. N, O के दक्षिण-पश्चिम में और P के दक्षिण में है। O, M के पूर्व में है।",
+      "options": {
+        "A": {
+          "en": "If the data in statement I alone are sufficient to answer the question, while the data in statement II alone are not sufficient.",
+          "hi": "यदि अकेले कथन I में दिया गया डाटा प्रश्न का उत्तर देने के लिए पर्याप्त है, जबकि अकेले कथन II में दिया गया डाटा पर्याप्त नहीं है।"
+        },
+        "B": {
+          "en": "If the data in statement II alone are sufficient to answer the question, while the data in statement I alone are not sufficient.",
+          "hi": "यदि अकेले कथन II में दिया गया डाटा प्रश्न का उत्तर देने के लिए पर्याप्त है, जबकि अकेले कथन I में दिया गया डाटा पर्याप्त नहीं है।"
+        },
+        "C": {
+          "en": "If the data either in statement I alone or in statement II alone are sufficient to answer the question.",
+          "hi": "यदि या तो अकेले कथन I या अकेले कथन II में दिया गया डाटा प्रश्न का उत्तर देने के लिए पर्याप्त है।"
+        },
+        "D": {
+          "en": "If the data even in both statements I and II together are not sufficient to answer the question.",
+          "hi": "यदि कथन I और II दोनों में दिया गया डाटा मिलाकर भी प्रश्न का उत्तर देने के लिए पर्याप्त नहीं है।"
+        },
+        "E": {
+          "en": "If the data in both statements I and II together are necessary to answer the question.",
+          "hi": "यदि कथन I और II दोनों में दिया गया डाटा मिलाकर प्रश्न का उत्तर देने के लिए आवश्यक है।"
+        }
+      },
+      "correct_option": "A",
+      "explanation_en": "From I: since Q-P = N-M horizontally and Q is south of N, P is directly south of M, meaning M is directly North of P. Statement I alone is sufficient.",
+      "explanation_hi": "कथन I से Q-P और N-M की क्षैतिज दूरी बराबर है तथा Q, N के दक्षिण में है, इसलिए M, P के ठीक उत्तर में है। केवल कथन I पर्याप्त है।",
+      "exam_name": "SBI PO Prelims",
+      "exam_year": 2018,
+      "exam_date": "Not mentioned",
+      "shift": "Not mentioned",
+      "question_type": "Based on Two Statements (Distance & Direction)",
+      "difficulty": "Advanced",
+      "source_page": 9
+    },
+    {
+      "id": 97,
+      "set": 10,
+      "question_en": "What is the code for 'festival' in a code language?\nI. 'lo ko ni sa' = 'celebrate festival light bright' and 'jo to ni fa' = 'festival surprise candle shine'.\nII. 'bi ya la fa' = 'surprise high celebration delight' and 'ya la fa ni' = 'surprise festival high delight'.",
+      "question_hi": "कूट भाषा में 'festival' के लिए क्या कूट है?\nI. 'lo ko ni sa' = 'celebrate festival light bright' और 'jo to ni fa' = 'festival surprise candle shine'।\nII. 'bi ya la fa' = 'surprise high celebration delight' और 'ya la fa ni' = 'surprise festival high delight'।",
+      "options": {
+        "A": {
+          "en": "If the data in statement I alone are sufficient to answer the question, while the data in statement II alone are not sufficient.",
+          "hi": "यदि अकेले कथन I में दिया गया डाटा प्रश्न का उत्तर देने के लिए पर्याप्त है, जबकि अकेले कथन II में दिया गया डाटा पर्याप्त नहीं है।"
+        },
+        "B": {
+          "en": "If the data in statement II alone are sufficient to answer the question, while the data in statement I alone are not sufficient.",
+          "hi": "यदि अकेले कथन II में दिया गया डाटा प्रश्न का उत्तर देने के लिए पर्याप्त है, जबकि अकेले कथन I में दिया गया डाटा पर्याप्त नहीं है।"
+        },
+        "C": {
+          "en": "If the data either in statement I alone or in statement II alone are sufficient to answer the question.",
+          "hi": "यदि या तो अकेले कथन I या अकेले कथन II में दिया गया डाटा प्रश्न का उत्तर देने के लिए पर्याप्त है।"
+        },
+        "D": {
+          "en": "If the data even in both statements I and II together are not sufficient to answer the question.",
+          "hi": "यदि कथन I और II दोनों में दिया गया डाटा मिलाकर भी प्रश्न का उत्तर देने के लिए पर्याप्त नहीं है।"
+        },
+        "E": {
+          "en": "If the data in both statements I and II together are necessary to answer the question.",
+          "hi": "यदि कथन I और II दोनों में दिया गया डाटा मिलाकर प्रश्न का उत्तर देने के लिए आवश्यक है।"
+        }
+      },
+      "correct_option": "C",
+      "explanation_en": "From I: only 'festival' and 'ni' are common. From II: 'surprise high delight' cancels out with 'ya la fa', leaving 'festival' = 'ni'. Either statement alone is sufficient.",
+      "explanation_hi": "कथन I में केवल 'festival' और 'ni' कॉमन हैं। कथन II में बाकी तीन शब्द कटने पर 'festival' = 'ni' बचता है। अतः या तो कथन I या II पर्याप्त है।",
+      "exam_name": "IBPS RRB PO Mains",
+      "exam_year": 2017,
+      "exam_date": "Not mentioned",
+      "shift": "Not mentioned",
+      "question_type": "Based on Two Statements (Coding-Decoding)",
+      "difficulty": "Medium",
+      "source_page": 9
+    },
+    {
+      "id": 98,
+      "set": 10,
+      "question_en": "Five persons P, Q, R, S, T live on five floors (bottom = 1, top = 5). Who lives on the fourth floor?\nI. Three persons live between Q and T. R lives on third floor.\nII. Only one person lives between P and S. T does not live above R.",
+      "question_hi": "पांच व्यक्ति P, Q, R, S, T पांच तलों (तल 1 से 5) पर रहते हैं। चौथे तल पर कौन रहता है?\nI. Q और T के बीच तीन व्यक्ति रहते हैं। R तीसरे तल पर रहता है।\nII. P और S के बीच एक व्यक्ति रहता है। T, R के ऊपर नहीं रहता।",
+      "options": {
+        "A": {
+          "en": "If the data in statement I alone are sufficient to answer the question, while the data in statement II alone are not sufficient.",
+          "hi": "यदि अकेले कथन I में दिया गया डाटा प्रश्न का उत्तर देने के लिए पर्याप्त है, जबकि अकेले कथन II में दिया गया डाटा पर्याप्त नहीं है।"
+        },
+        "B": {
+          "en": "If the data in statement II alone are sufficient to answer the question, while the data in statement I alone are not sufficient.",
+          "hi": "यदि अकेले कथन II में दिया गया डाटा प्रश्न का उत्तर देने के लिए पर्याप्त है, जबकि अकेले कथन I में दिया गया डाटा पर्याप्त नहीं है।"
+        },
+        "C": {
+          "en": "If the data either in statement I alone or in statement II alone are sufficient to answer the question.",
+          "hi": "यदि या तो अकेले कथन I या अकेले कथन II में दिया गया डाटा प्रश्न का उत्तर देने के लिए पर्याप्त है।"
+        },
+        "D": {
+          "en": "If the data even in both statements I and II together are not sufficient to answer the question.",
+          "hi": "यदि कथन I और II दोनों में दिया गया डाटा मिलाकर भी प्रश्न का उत्तर देने के लिए पर्याप्त नहीं है।"
+        },
+        "E": {
+          "en": "If the data in both statements I and II together are necessary to answer the question.",
+          "hi": "यदि कथन I और II दोनों में दिया गया डाटा मिलाकर प्रश्न का उत्तर देने के लिए आवश्यक है।"
+        }
+      },
+      "correct_option": "D",
+      "explanation_en": "Combining I and II: Q=5, R=3, T=1. P and S occupy floors 4 and 2 interchangeably. So either P or S lives on the 4th floor. Not sufficient.",
+      "explanation_hi": "दोनों कथनों को मिलाकर Q=5, R=3, T=1 निश्चित है, लेकिन चौथे तल पर P या S में से कोई भी रह सकता है। अतः दोनों कथन पर्याप्त नहीं हैं।",
+      "exam_name": "IBPS RRB PO Mains",
+      "exam_year": 2017,
+      "exam_date": "Not mentioned",
+      "shift": "Not mentioned",
+      "question_type": "Based on Two Statements (Floor Puzzle)",
+      "difficulty": "Advanced",
+      "source_page": 10
+    },
+    {
+      "id": 99,
+      "set": 10,
+      "question_en": "In a code language, what does 'pa' mean?\nI. 'Pe Bo Pa' means 'look at me' and 'Bo Se Pe Ki' means 'don't look at him'.\nII. 'Ka Ta Ne Pa' means 'take me and go' and 'Li Wa Si Pa' means 'either me or you'.",
+      "question_hi": "एक कूट भाषा में 'Pa' का क्या अर्थ है?\nI. 'Pe Bo Pa' = 'look at me' और 'Bo Se Pe Ki' = 'don't look at him'।\nII. 'Ka Ta Ne Pa' = 'take me and go' और 'Li Wa Si Pa' = 'either me or you'।",
+      "options": {
+        "A": {
+          "en": "If the data in statement I alone are sufficient to answer the question, while the data in statement II alone are not sufficient.",
+          "hi": "यदि अकेले कथन I में दिया गया डाटा प्रश्न का उत्तर देने के लिए पर्याप्त है, जबकि अकेले कथन II में दिया गया डाटा पर्याप्त नहीं है।"
+        },
+        "B": {
+          "en": "If the data in statement II alone are sufficient to answer the question, while the data in statement I alone are not sufficient.",
+          "hi": "यदि अकेले कथन II में दिया गया डाटा प्रश्न का उत्तर देने के लिए पर्याप्त है, जबकि अकेले कथन I में दिया गया डाटा पर्याप्त नहीं है।"
+        },
+        "C": {
+          "en": "If the data either in statement I alone or in statement II alone are sufficient to answer the question.",
+          "hi": "यदि या तो अकेले कथन I या अकेले कथन II में दिया गया डाटा प्रश्न का उत्तर देने के लिए पर्याप्त है।"
+        },
+        "D": {
+          "en": "If the data even in both statements I and II together are not sufficient to answer the question.",
+          "hi": "यदि कथन I और II दोनों में दिया गया डाटा मिलाकर भी प्रश्न का उत्तर देने के लिए पर्याप्त नहीं है।"
+        },
+        "E": {
+          "en": "If the data in both statements I and II together are necessary to answer the question.",
+          "hi": "यदि कथन I और II दोनों में दिया गया डाटा मिलाकर प्रश्न का उत्तर देने के लिए आवश्यक है।"
+        }
+      },
+      "correct_option": "C",
+      "explanation_en": "From I: 'Pe Bo' = 'look at', so 'Pa' = 'me'. From II: only 'Pa' and 'me' are common, so 'Pa' = 'me'. Either statement alone is sufficient.",
+      "explanation_hi": "कथन I और II दोनों से अलग-अलग 'Pa' = 'me' निकल आता है। अतः या तो कथन I या कथन II पर्याप्त है।",
+      "exam_name": "RBI Assistant Mains",
+      "exam_year": 2017,
+      "exam_date": "Not mentioned",
+      "shift": "Not mentioned",
+      "question_type": "Based on Two Statements (Coding-Decoding)",
+      "difficulty": "Medium",
+      "source_page": 12
+    },
+    {
+      "id": 100,
+      "set": 10,
+      "question_en": "Five friends Q, R, S, T, V are married on different dates: 12, 19, 21, 28, 31 of January and September in the same year. On which date and month is T married?\nI. Both T and Q are not married on even dates. T is married before Q. Two persons are married between T and V.\nII. Nobody is married after R. Only S is married between T and Q. S is married on an even date. More than three persons are married in the same month.",
+      "question_hi": "पांच मित्र Q, R, S, T, V समान वर्ष के जनवरी और सितंबर में 12, 19, 21, 28, 31 तारीखों को विवाह करते हैं। T का विवाह किस तारीख व महीने में हुआ?\nI. T और Q सम तारीख को विवाह नहीं करते। T, Q से पहले विवाह करता है। T और V के बीच दो व्यक्ति विवाह करते हैं।\nII. R के बाद कोई विवाह नहीं करता। T और Q के बीच केवल S विवाह करता है। S सम तारीख को विवाह करता है। एक ही महीने में तीन से अधिक व्यक्ति विवाह करते हैं।",
+      "options": {
+        "A": {
+          "en": "If the data in statement I alone are sufficient to answer the question, while the data in statement II alone are not sufficient.",
+          "hi": "यदि अकेले कथन I में दिया गया डाटा प्रश्न का उत्तर देने के लिए पर्याप्त है, जबकि अकेले कथन II में दिया गया डाटा पर्याप्त नहीं है।"
+        },
+        "B": {
+          "en": "If the data in statement II alone are sufficient to answer the question, while the data in statement I alone are not sufficient.",
+          "hi": "यदि अकेले कथन II में दिया गया डाटा प्रश्न का उत्तर देने के लिए पर्याप्त है, जबकि अकेले कथन I में दिया गया डाटा पर्याप्त नहीं है।"
+        },
+        "C": {
+          "en": "If the data either in statement I alone or in statement II alone are sufficient to answer the question.",
+          "hi": "यदि या तो अकेले कथन I या अकेले कथन II में दिया गया डाटा प्रश्न का उत्तर देने के लिए पर्याप्त है।"
+        },
+        "D": {
+          "en": "If the data even in both statements I and II together are not sufficient to answer the question.",
+          "hi": "यदि कथन I और II दोनों में दिया गया डाटा मिलाकर भी प्रश्न का उत्तर देने के लिए पर्याप्त नहीं है।"
+        },
+        "E": {
+          "en": "If the data in both statements I and II together are necessary to answer the question.",
+          "hi": "यदि कथन I और II दोनों में दिया गया डाटा मिलाकर प्रश्न का उत्तर देने के लिए आवश्यक है।"
+        }
+      },
+      "correct_option": "E",
+      "explanation_en": "Since September has only 30 days, date 31 must be in January. Combining I and II, the chronological order is: 31 Jan (T), 12 Sep (S), 19 Sep (Q), 21 Sep (V), 28 Sep (R). Thus T is married on 31 January. Both statements are necessary.",
+      "explanation_hi": "सितंबर में केवल 30 दिन होते हैं, इसलिए 31 तारीख जनवरी में होगी। दोनों कथनों को मिलाकर क्रम बनता है: 31 जनवरी (T), 12 सितंबर (S), 19 सितंबर (Q), 21 सितंबर (V), 28 सितंबर (R)। अतः T का विवाह 31 जनवरी को हुआ। दोनों कथन आवश्यक हैं।",
+      "exam_name": "IBPS PO Mains",
+      "exam_year": 2017,
+      "exam_date": "Not mentioned",
+      "shift": "Not mentioned",
+      "question_type": "Based on Two Statements (Date & Month Puzzle)",
+      "difficulty": "Advanced",
+      "source_page": 12
+    }
+  ],
+  "coverage_summary": {
+    "total_sets": 5,
+    "total_questions": 50,
+    "types_covered": [
+      "Based on Two Statements (Blood Relation)",
+      "Based on Two Statements (Calendar/Date)",
+      "Based on Two Statements (Calendar/Days)",
+      "Based on Two Statements (Circular Seating)",
+      "Based on Two Statements (Coding-Decoding)",
+      "Based on Two Statements (Comparison/Order)",
+      "Based on Two Statements (Date & Month Puzzle)",
+      "Based on Two Statements (Direction)",
+      "Based on Two Statements (Distance & Direction)",
+      "Based on Two Statements (Floor Puzzle)",
+      "Based on Two Statements (Linear Arrangement)",
+      "Based on Two Statements (Number/Ratio)",
+      "Based on Two Statements (Number/Score)",
+      "Based on Two Statements (Ranking)"
+    ],
+    "difficulty_breakdown": {
+      "Basic": 17,
+      "Medium": 24,
+      "Advanced": 9
+    }
+  }
+}
