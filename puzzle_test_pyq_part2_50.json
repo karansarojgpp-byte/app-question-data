@@ -1,0 +1,1801 @@
+{
+  "title": "Reasoning PYQ Bank - Puzzle Test (Part 2: Sets 6–10, Questions 51–100)",
+  "source_pdf": "11_Puzzle_Test.pdf",
+  "sets": [
+    {
+      "set_number": 6,
+      "difficulty": "Basic",
+      "question_ids": [
+        51,
+        52,
+        53,
+        54,
+        55,
+        56,
+        57,
+        58,
+        59,
+        60
+      ]
+    },
+    {
+      "set_number": 7,
+      "difficulty": "Medium",
+      "question_ids": [
+        61,
+        62,
+        63,
+        64,
+        65,
+        66,
+        67,
+        68,
+        69,
+        70
+      ]
+    },
+    {
+      "set_number": 8,
+      "difficulty": "Medium",
+      "question_ids": [
+        71,
+        72,
+        73,
+        74,
+        75,
+        76,
+        77,
+        78,
+        79,
+        80
+      ]
+    },
+    {
+      "set_number": 9,
+      "difficulty": "Advanced",
+      "question_ids": [
+        81,
+        82,
+        83,
+        84,
+        85,
+        86,
+        87,
+        88,
+        89,
+        90
+      ]
+    },
+    {
+      "set_number": 10,
+      "difficulty": "Advanced",
+      "question_ids": [
+        91,
+        92,
+        93,
+        94,
+        95,
+        96,
+        97,
+        98,
+        99,
+        100
+      ]
+    }
+  ],
+  "questions": [
+    {
+      "id": 51,
+      "set_number": 6,
+      "question_en": "Nine persons J, K, L, M, N, O, P, Q and R work in three departments: Marketing, Finance and HR. At least two and at most four work in a single department. Only L works with M in the same department. N and K work in two different departments. O works in HR. R does not work in HR. Q does not work with P but works with J. K does not work with O and works in Finance. Only three people work in HR. Who among the following works in the Finance department?",
+      "question_hi": "नौ व्यक्ति J, K, L, M, N, O, P, Q और R तीन विभागों मार्केटिंग, फाइनेंस और एचआर में काम करते हैं। एक विभाग में कम से कम दो और चार से अधिक व्यक्ति नहीं हैं। केवल L, M के साथ समान विभाग में है। N और K अलग-अलग विभागों में हैं। O, एचआर में है। R, एचआर में नहीं है। Q, P के साथ नहीं लेकिन J के साथ है। K, O के साथ नहीं और फाइनेंस में है। एचआर में केवल तीन व्यक्ति हैं। निम्नलिखित में से कौन फाइनेंस विभाग में काम करता है?",
+      "options": {
+        "A": {
+          "en": "M",
+          "hi": "M"
+        },
+        "B": {
+          "en": "J",
+          "hi": "J"
+        },
+        "C": {
+          "en": "K",
+          "hi": "K"
+        },
+        "D": {
+          "en": "Both J and K",
+          "hi": "J और K दोनों"
+        }
+      },
+      "correct_option": "D",
+      "explanation_en": "Step 1: Only L works with M -> Marketing has 2 people (L, M). Step 2: HR has 3 people, so Finance has 4 people. Step 3: O and N work in HR (since N != K's dept, and K is in Finance). Step 4: R is not in HR, so R is in Finance. Step 5: Q works with J but not P -> J and Q are in Finance, and P is in HR. Final: Marketing (L, M), HR (O, N, P), Finance (J, K, Q, R). So both J and K work in Finance.",
+      "explanation_hi": "चरण 1: केवल L, M के साथ है -> मार्केटिंग में 2 लोग (L, M)। चरण 2: एचआर में 3 और फाइनेंस में 4 लोग। चरण 3: O, N एचआर में (क्योंकि N, K के विभाग में नहीं है और K फाइनेंस में है)। चरण 4: R एचआर में नहीं है, इसलिए फाइनेंस में है। चरण 5: Q, J के साथ लेकिन P के साथ नहीं -> J, Q फाइनेंस में और P एचआर में। अतः J और K दोनों फाइनेंस में काम करते हैं।",
+      "exam_name": "IBPS RRB PO Pre",
+      "exam_year": "2021",
+      "exam_date": "Not mentioned",
+      "shift": "Not mentioned",
+      "question_type": "Tabulation based puzzle",
+      "difficulty": "Basic",
+      "source_page": 1
+    },
+    {
+      "id": 52,
+      "set_number": 6,
+      "question_en": "From the same 9-person department puzzle (Marketing: L, M; HR: O, N, P; Finance: J, K, Q, R): Who among the following work together?",
+      "question_hi": "उसी 9-व्यक्ति विभाग पहेली के आधार पर: निम्नलिखित में से कौन एक साथ कार्य करते हैं?",
+      "options": {
+        "A": {
+          "en": "J and O",
+          "hi": "J और O"
+        },
+        "B": {
+          "en": "K and N",
+          "hi": "K और N"
+        },
+        "C": {
+          "en": "Q and R",
+          "hi": "Q और R"
+        },
+        "D": {
+          "en": "N and L",
+          "hi": "N और L"
+        }
+      },
+      "correct_option": "C",
+      "explanation_en": "Both Q and R work in the Finance department together.",
+      "explanation_hi": "Q और R दोनों एक साथ फाइनेंस विभाग में काम करते हैं।",
+      "exam_name": "IBPS RRB PO Pre",
+      "exam_year": "2021",
+      "exam_date": "Not mentioned",
+      "shift": "Not mentioned",
+      "question_type": "Tabulation based puzzle",
+      "difficulty": "Basic",
+      "source_page": 1
+    },
+    {
+      "id": 53,
+      "set_number": 6,
+      "question_en": "From the same 9-person department puzzle: Which combination works in the Marketing department?",
+      "question_hi": "उसी 9-व्यक्ति विभाग पहेली के आधार पर: निम्नलिखित में से कौन-सा संयोजन मार्केटिंग विभाग में कार्य करता है?",
+      "options": {
+        "A": {
+          "en": "J, K, Q",
+          "hi": "J, K, Q"
+        },
+        "B": {
+          "en": "M, L",
+          "hi": "M, L"
+        },
+        "C": {
+          "en": "P, Q, R",
+          "hi": "P, Q, R"
+        },
+        "D": {
+          "en": "O, P, N",
+          "hi": "O, P, N"
+        }
+      },
+      "correct_option": "B",
+      "explanation_en": "Only L works with M in the Marketing department.",
+      "explanation_hi": "मार्केटिंग विभाग में केवल M और L कार्य करते हैं।",
+      "exam_name": "IBPS RRB PO Pre",
+      "exam_year": "2021",
+      "exam_date": "Not mentioned",
+      "shift": "Not mentioned",
+      "question_type": "Tabulation based puzzle",
+      "difficulty": "Basic",
+      "source_page": 1
+    },
+    {
+      "id": 54,
+      "set_number": 6,
+      "question_en": "From the same 9-person department puzzle: Who among the following works with O?",
+      "question_hi": "उसी 9-व्यक्ति विभाग पहेली के आधार पर: निम्नलिखित में से कौन O के साथ कार्य करता है?",
+      "options": {
+        "A": {
+          "en": "R",
+          "hi": "R"
+        },
+        "B": {
+          "en": "K",
+          "hi": "K"
+        },
+        "C": {
+          "en": "N",
+          "hi": "N"
+        },
+        "D": {
+          "en": "Both N and P",
+          "hi": "N और P दोनों"
+        }
+      },
+      "correct_option": "D",
+      "explanation_en": "The HR department consists of O, N, and P. So both N and P work with O.",
+      "explanation_hi": "एचआर विभाग में O, N और P हैं। इसलिए N और P दोनों O के साथ कार्य करते हैं।",
+      "exam_name": "IBPS RRB PO Pre",
+      "exam_year": "2021",
+      "exam_date": "Not mentioned",
+      "shift": "Not mentioned",
+      "question_type": "Tabulation based puzzle",
+      "difficulty": "Basic",
+      "source_page": 1
+    },
+    {
+      "id": 55,
+      "set_number": 6,
+      "question_en": "Six friends L, M, N, O, P and Q work in Chennai, Pune and Nashik (not more than two per city) as banker, software engineer, lawyer, lecturer, doctor and psychologist. O works in Chennai and is not a lecturer. M is a banker and works in Pune with only Q, who is a software engineer. N works in Nashik and is not a lawyer. P is a doctor and does not work in Chennai. The only other person in Chennai is a lecturer. Which of the following is true for L?",
+      "question_hi": "छह मित्र L, M, N, O, P और Q चेन्नई, पुणे और नासिक में काम करते हैं (एक शहर में दो से अधिक नहीं)। उनके व्यवसाय बैंकर, सॉफ्टवेयर इंजीनियर, वकील, लेक्चरर, डॉक्टर और मनोविज्ञानी हैं। O चेन्नई में है और लेक्चरर नहीं है। M बैंकर है और पुणे में केवल Q के साथ है जो सॉफ्टवेयर इंजीनियर है। N नासिक में है और वकील नहीं है। P डॉक्टर है और चेन्नई में नहीं है। चेन्नई में दूसरा व्यक्ति लेक्चरर है। L के बारे में क्या सत्य है?",
+      "options": {
+        "A": {
+          "en": "L is a lecturer by profession",
+          "hi": "L व्यवसाय से लेक्चरर है"
+        },
+        "B": {
+          "en": "L works in the same place as N",
+          "hi": "L उसी स्थान में काम करता है जहां N काम करता है"
+        },
+        "C": {
+          "en": "L is neither a lecturer nor a lawyer",
+          "hi": "L न तो लेक्चरर है और न ही वकील"
+        },
+        "D": {
+          "en": "L works in Pune",
+          "hi": "L पुणे में काम करता है"
+        }
+      },
+      "correct_option": "A",
+      "explanation_en": "Step 1: Pune has M(Banker) and Q(Software Engineer). Step 2: Nashik has N and P(Doctor). Step 3: Chennai has O and L. Since O is not a lecturer, L is the lecturer and O is the lawyer. N is the psychologist.",
+      "explanation_hi": "चरण 1: पुणे में M(बैंकर) और Q(सॉफ्टवेयर इंजीनियर)। चरण 2: नासिक में N और P(डॉक्टर)। चरण 3: चेन्नई में O और L। O लेक्चरर नहीं है, इसलिए L लेक्चरर और O वकील है। N मनोविज्ञानी है।",
+      "exam_name": "SBI & SBI Associates Clerk Exam",
+      "exam_year": "2011",
+      "exam_date": "16.01.2011",
+      "shift": "2nd Sitting",
+      "question_type": "Tabulation based puzzle",
+      "difficulty": "Basic",
+      "source_page": 27
+    },
+    {
+      "id": 56,
+      "set_number": 6,
+      "question_en": "From the same 6-friend city & profession puzzle: Which two people work in Nashik?",
+      "question_hi": "उसी 6-मित्र शहर एवं व्यवसाय पहेली के आधार पर: नासिक में कौन दो लोग काम करते हैं?",
+      "options": {
+        "A": {
+          "en": "L and N",
+          "hi": "L और N"
+        },
+        "B": {
+          "en": "N and P",
+          "hi": "N और P"
+        },
+        "C": {
+          "en": "L and Q",
+          "hi": "L और Q"
+        },
+        "D": {
+          "en": "N and O",
+          "hi": "N और O"
+        }
+      },
+      "correct_option": "B",
+      "explanation_en": "M and Q are in Pune; O and L are in Chennai; therefore N and P work in Nashik.",
+      "explanation_hi": "M और Q पुणे में, O और L चेन्नई में हैं; इसलिए N और P नासिक में काम करते हैं।",
+      "exam_name": "SBI & SBI Associates Clerk Exam",
+      "exam_year": "2011",
+      "exam_date": "16.01.2011",
+      "shift": "2nd Sitting",
+      "question_type": "Tabulation based puzzle",
+      "difficulty": "Basic",
+      "source_page": 28
+    },
+    {
+      "id": 57,
+      "set_number": 6,
+      "question_en": "From the same 6-friend city & profession puzzle: What is the occupation of N?",
+      "question_hi": "उसी 6-मित्र शहर एवं व्यवसाय पहेली के आधार पर: N का व्यवसाय क्या है?",
+      "options": {
+        "A": {
+          "en": "Software engineer",
+          "hi": "सॉफ्टवेयर इंजीनियर"
+        },
+        "B": {
+          "en": "Psychologist",
+          "hi": "मनोविज्ञानी"
+        },
+        "C": {
+          "en": "Lecturer",
+          "hi": "लेक्चरर"
+        },
+        "D": {
+          "en": "Lawyer",
+          "hi": "वकील"
+        }
+      },
+      "correct_option": "B",
+      "explanation_en": "From the solved table (L-Lecturer, M-Banker, N-Psychologist, O-Lawyer, P-Doctor, Q-Software Engineer), N is a psychologist.",
+      "explanation_hi": "हल तालिका के अनुसार N व्यवसाय से मनोविज्ञानी है।",
+      "exam_name": "SBI & SBI Associates Clerk Exam",
+      "exam_year": "2011",
+      "exam_date": "16.01.2011",
+      "shift": "2nd Sitting",
+      "question_type": "Tabulation based puzzle",
+      "difficulty": "Basic",
+      "source_page": 28
+    },
+    {
+      "id": 58,
+      "set_number": 6,
+      "question_en": "Seven neighbours S, P, L, Q, R, M and I live on seven floors (first = 1, top = 7). Three persons live between I and M. M lives immediately above S, who does not live on an odd floor. P lives neither on an odd floor nor on the topmost floor. I does not live on the first floor. Two persons live between R and S. Q lives neither on the first nor on the fourth floor. Who lives just above M?",
+      "question_hi": "सात पड़ोसी S, P, L, Q, R, M और I सात मंजिलों पर रहते हैं (पहली = 1, शीर्ष = 7)। I और M के बीच तीन व्यक्ति हैं। M, S के ठीक ऊपर है, जो विषम मंजिल पर नहीं रहता। P न तो विषम और न ही सबसे ऊपरी मंजिल पर है। I पहली मंजिल पर नहीं है। R और S के बीच दो व्यक्ति हैं। Q न तो पहली और न ही चौथी मंजिल पर है। M से ठीक ऊपर कौन रहता है?",
+      "options": {
+        "A": {
+          "en": "L",
+          "hi": "L"
+        },
+        "B": {
+          "en": "P",
+          "hi": "P"
+        },
+        "C": {
+          "en": "Q",
+          "hi": "Q"
+        },
+        "D": {
+          "en": "R",
+          "hi": "R"
+        }
+      },
+      "correct_option": "B",
+      "explanation_en": "Final arrangement (7 to 1): 7-I, 6-Q, 5-R, 4-P, 3-M, 2-S, 1-L. Check: 3 between I(7) & M(3); M just above S(2, even); 2 between R(5) & S(2); P(4, even); Q(6). So P lives just above M.",
+      "explanation_hi": "अंतिम व्यवस्था (7 से 1): 7-I, 6-Q, 5-R, 4-P, 3-M, 2-S, 1-L। अतः M से ठीक ऊपर P रहता है।",
+      "exam_name": "SBI Clerk Prelims",
+      "exam_year": "2016",
+      "exam_date": "Not mentioned",
+      "shift": "Not mentioned",
+      "question_type": "Floor based puzzle",
+      "difficulty": "Basic",
+      "source_page": 48
+    },
+    {
+      "id": 59,
+      "set_number": 6,
+      "question_en": "From the same 7-neighbour floor puzzle (7:I, 6:Q, 5:R, 4:P, 3:M, 2:S, 1:L): How many persons live between L and P?",
+      "question_hi": "उसी 7-पड़ोसी मंजिल पहेली के आधार पर: L और P के बीच कितने व्यक्ति रहते हैं?",
+      "options": {
+        "A": {
+          "en": "None",
+          "hi": "कोई नहीं"
+        },
+        "B": {
+          "en": "One",
+          "hi": "एक"
+        },
+        "C": {
+          "en": "Two",
+          "hi": "दो"
+        },
+        "D": {
+          "en": "Three",
+          "hi": "तीन"
+        }
+      },
+      "correct_option": "C",
+      "explanation_en": "L is on floor 1 and P is on floor 4. S(2) and M(3) live between them — two persons.",
+      "explanation_hi": "L मंजिल 1 पर और P मंजिल 4 पर है। उनके बीच S(2) और M(3) अर्थात् दो व्यक्ति रहते हैं।",
+      "exam_name": "SBI Clerk Prelims",
+      "exam_year": "2016",
+      "exam_date": "Not mentioned",
+      "shift": "Not mentioned",
+      "question_type": "Floor based puzzle",
+      "difficulty": "Basic",
+      "source_page": 48
+    },
+    {
+      "id": 60,
+      "set_number": 6,
+      "question_en": "From the same 7-neighbour floor puzzle: Which pair lives on the first and topmost floors respectively?",
+      "question_hi": "उसी 7-पड़ोसी मंजिल पहेली के आधार पर: क्रमशः पहली और सबसे ऊपरी मंजिल पर कौन-सा युग्म रहता है?",
+      "options": {
+        "A": {
+          "en": "L, Q",
+          "hi": "L, Q"
+        },
+        "B": {
+          "en": "Q, P",
+          "hi": "Q, P"
+        },
+        "C": {
+          "en": "I, Q",
+          "hi": "I, Q"
+        },
+        "D": {
+          "en": "L, I",
+          "hi": "L, I"
+        }
+      },
+      "correct_option": "D",
+      "explanation_en": "L lives on floor 1 (first floor) and I lives on floor 7 (topmost floor).",
+      "explanation_hi": "L पहली मंजिल (1) पर और I सबसे ऊपरी मंजिल (7) पर रहता है।",
+      "exam_name": "SBI Clerk Prelims",
+      "exam_year": "2016",
+      "exam_date": "Not mentioned",
+      "shift": "Not mentioned",
+      "question_type": "Floor based puzzle",
+      "difficulty": "Basic",
+      "source_page": 48
+    },
+    {
+      "id": 61,
+      "set_number": 7,
+      "question_en": "Nine people J, K, L, M, N, O, P, Q and R work in HR, IT and Production (min 2, max 4 per dept). L is not in IT and works with Q. P works in IT. K works with R, but not with P or J. J and P work in different departments. M works with O, but not in IT. R and L work in different departments. L does not work in Production. Which one of the following is true?",
+      "question_hi": "नौ व्यक्ति J, K, L, M, N, O, P, Q और R तीन विभागों एचआर, आईटी और प्रोडक्शन में काम करते हैं (न्यूनतम 2, अधिकतम 4)। L आईटी में नहीं है और Q के साथ है। P आईटी में है। K, R के साथ है लेकिन P या J के साथ नहीं। J और P अलग विभागों में हैं। M, O के साथ है लेकिन आईटी में नहीं। R और L अलग विभागों में हैं। L प्रोडक्शन में नहीं है। कौन-सा सत्य है?",
+      "options": {
+        "A": {
+          "en": "M - Production",
+          "hi": "M - प्रोडक्शन"
+        },
+        "B": {
+          "en": "N - HR",
+          "hi": "N - एचआर"
+        },
+        "C": {
+          "en": "Q - IT",
+          "hi": "Q - आईटी"
+        },
+        "D": {
+          "en": "R - IT",
+          "hi": "R - आईटी"
+        }
+      },
+      "correct_option": "A",
+      "explanation_en": "Final grouping: HR (L, Q, J), IT (P, N), Production (K, R, M, O). Check: M and O cannot be in IT, and placing them in HR would exceed 4 if with L,Q,J or violate L != R. Thus M works in Production.",
+      "explanation_hi": "अंतिम समूह: एचआर (L, Q, J), आईटी (P, N), प्रोडक्शन (K, R, M, O)। अतः 'M - प्रोडक्शन' सत्य है।",
+      "exam_name": "SBI PO Pre",
+      "exam_year": "2020",
+      "exam_date": "Not mentioned",
+      "shift": "Not mentioned",
+      "question_type": "Tabulation based puzzle",
+      "difficulty": "Medium",
+      "source_page": 4
+    },
+    {
+      "id": 62,
+      "set_number": 7,
+      "question_en": "From the same 9-person HR/IT/Production puzzle: Which pair does not belong to the group (four are alike)?",
+      "question_hi": "उसी 9-व्यक्ति एचआर/आईटी/प्रोडक्शन पहेली के आधार पर: कौन-सा युग्म समूह से संबंधित नहीं है?",
+      "options": {
+        "A": {
+          "en": "L-R",
+          "hi": "L-R"
+        },
+        "B": {
+          "en": "P-Q",
+          "hi": "P-Q"
+        },
+        "C": {
+          "en": "K-N",
+          "hi": "K-N"
+        },
+        "D": {
+          "en": "M-K",
+          "hi": "M-K"
+        }
+      },
+      "correct_option": "D",
+      "explanation_en": "L-R (HR-Prod), P-Q (IT-HR), K-N (Prod-IT) work in different departments, while M-K both work in Production.",
+      "explanation_hi": "L-R, P-Q और K-N अलग-अलग विभागों में काम करते हैं, जबकि M और K दोनों प्रोडक्शन में एक साथ हैं।",
+      "exam_name": "SBI PO Pre",
+      "exam_year": "2020",
+      "exam_date": "Not mentioned",
+      "shift": "Not mentioned",
+      "question_type": "Tabulation based puzzle",
+      "difficulty": "Medium",
+      "source_page": 4
+    },
+    {
+      "id": 63,
+      "set_number": 7,
+      "question_en": "From the same 9-person HR/IT/Production puzzle: Which of the following works with N?",
+      "question_hi": "उसी 9-व्यक्ति एचआर/आईटी/प्रोडक्शन पहेली के आधार पर: निम्नलिखित में से कौन N के साथ काम करता है?",
+      "options": {
+        "A": {
+          "en": "Q",
+          "hi": "Q"
+        },
+        "B": {
+          "en": "M",
+          "hi": "M"
+        },
+        "C": {
+          "en": "P",
+          "hi": "P"
+        },
+        "D": {
+          "en": "L",
+          "hi": "L"
+        }
+      },
+      "correct_option": "C",
+      "explanation_en": "IT department has only two people: P and N. So P works with N.",
+      "explanation_hi": "आईटी विभाग में केवल दो लोग P और N काम करते हैं। अतः P, N के साथ है।",
+      "exam_name": "SBI PO Pre",
+      "exam_year": "2020",
+      "exam_date": "Not mentioned",
+      "shift": "Not mentioned",
+      "question_type": "Tabulation based puzzle",
+      "difficulty": "Medium",
+      "source_page": 5
+    },
+    {
+      "id": 64,
+      "set_number": 7,
+      "question_en": "From the same 9-person HR/IT/Production puzzle: Which group works in the HR department?",
+      "question_hi": "उसी 9-व्यक्ति एचआर/आईटी/प्रोडक्शन पहेली के आधार पर: कौन-सा समूह एचआर विभाग में काम करता है?",
+      "options": {
+        "A": {
+          "en": "R, M and N",
+          "hi": "R, M और N"
+        },
+        "B": {
+          "en": "L and N",
+          "hi": "L और N"
+        },
+        "C": {
+          "en": "L, Q and J",
+          "hi": "L, Q और J"
+        },
+        "D": {
+          "en": "J, L, M and O",
+          "hi": "J, L, M और O"
+        }
+      },
+      "correct_option": "C",
+      "explanation_en": "L, Q, and J work together in the HR department.",
+      "explanation_hi": "L, Q और J तीनों एचआर विभाग में काम करते हैं।",
+      "exam_name": "SBI PO Pre",
+      "exam_year": "2020",
+      "exam_date": "Not mentioned",
+      "shift": "Not mentioned",
+      "question_type": "Tabulation based puzzle",
+      "difficulty": "Medium",
+      "source_page": 5
+    },
+    {
+      "id": 65,
+      "set_number": 7,
+      "question_en": "Seven persons W, X, Y, Z, M, N and O go to malls GIP, DLF and SRS (at least 2 per mall) and like Green, Blue, Red, White, Black, Violet and Purple. X goes to DLF with M (Purple). Those going to GIP do not like Green or White. Blue goes only with O in SRS. Black does not go with M or O. W does not go to DLF and likes Violet. Z and N go to the same mall; N does not like Red. White does not go to DLF. W, Z and N go to which mall?",
+      "question_hi": "सात व्यक्ति W, X, Y, Z, M, N और O तीन मॉल GIP, DLF और SRS (प्रत्येक में कम से कम 2) जाते हैं और उन्हें हरा, नीला, लाल, सफेद, काला, बैंगनी और जामुनी पसंद हैं। X, M (जामुनी) के साथ DLF जाता है। GIP वाले हरा या सफेद पसंद नहीं करते। नीला केवल O के साथ SRS में जाता है। काला, M या O के साथ नहीं जाता। W, DLF नहीं जाता और बैंगनी पसंद करता है। Z और N समान मॉल जाते हैं; N को लाल पसंद नहीं। सफेद DLF नहीं जाता। W, Z और N किस मॉल में जाते हैं?",
+      "options": {
+        "A": {
+          "en": "Cannot be determined",
+          "hi": "निर्धारित नहीं किया जा सकता"
+        },
+        "B": {
+          "en": "GIP",
+          "hi": "GIP"
+        },
+        "C": {
+          "en": "DLF",
+          "hi": "DLF"
+        },
+        "D": {
+          "en": "SRS",
+          "hi": "SRS"
+        }
+      },
+      "correct_option": "B",
+      "explanation_en": "Final table: GIP: W(Violet), Z(Red), N(Black); DLF: X(Green), M(Purple); SRS: Y(Blue), O(White). So W, Z and N go to GIP mall.",
+      "explanation_hi": "अंतिम तालिका: GIP: W(बैंगनी), Z(लाल), N(काला); DLF: X(हरा), M(जामुनी); SRS: Y(नीला), O(सफेद)। अतः W, Z और N, GIP मॉल जाते हैं।",
+      "exam_name": "IBPS RRB Clerk Mains",
+      "exam_year": "2017",
+      "exam_date": "Not mentioned",
+      "shift": "Not mentioned",
+      "question_type": "Tabulation based puzzle",
+      "difficulty": "Medium",
+      "source_page": 12
+    },
+    {
+      "id": 66,
+      "set_number": 7,
+      "question_en": "From the same 7-person mall & colour puzzle: Which combination is true?",
+      "question_hi": "उसी 7-व्यक्ति मॉल एवं रंग पहेली के आधार पर: कौन-सा संयोजन सत्य है?",
+      "options": {
+        "A": {
+          "en": "W-SRS-Blue",
+          "hi": "W-SRS-नीला"
+        },
+        "B": {
+          "en": "O-GIP-Black",
+          "hi": "O-GIP-काला"
+        },
+        "C": {
+          "en": "N-SRS-White",
+          "hi": "N-SRS-सफेद"
+        },
+        "D": {
+          "en": "Z-GIP-Red",
+          "hi": "Z-GIP-लाल"
+        }
+      },
+      "correct_option": "D",
+      "explanation_en": "In GIP mall, N does not like Red and W likes Violet, so Z likes Red. Thus Z-GIP-Red is true.",
+      "explanation_hi": "GIP मॉल में W को बैंगनी और N को लाल पसंद नहीं (काला पसंद), इसलिए Z-GIP-लाल सही संयोजन है।",
+      "exam_name": "IBPS RRB Clerk Mains",
+      "exam_year": "2017",
+      "exam_date": "Not mentioned",
+      "shift": "Not mentioned",
+      "question_type": "Tabulation based puzzle",
+      "difficulty": "Medium",
+      "source_page": 12
+    },
+    {
+      "id": 67,
+      "set_number": 7,
+      "question_en": "From the same 7-person mall & colour puzzle: Whose favourite colour is White?",
+      "question_hi": "उसी 7-व्यक्ति मॉल एवं रंग पहेली के आधार पर: किसका पसंदीदा रंग सफेद है?",
+      "options": {
+        "A": {
+          "en": "X",
+          "hi": "X"
+        },
+        "B": {
+          "en": "W",
+          "hi": "W"
+        },
+        "C": {
+          "en": "O",
+          "hi": "O"
+        },
+        "D": {
+          "en": "Z",
+          "hi": "Z"
+        }
+      },
+      "correct_option": "C",
+      "explanation_en": "White does not go to GIP or DLF, so White is in SRS. Since Y likes Blue in SRS, O likes White.",
+      "explanation_hi": "सफेद न GIP न DLF में है, इसलिए SRS में है। Y को नीला पसंद है, अतः O को सफेद पसंद है।",
+      "exam_name": "IBPS RRB Clerk Mains",
+      "exam_year": "2017",
+      "exam_date": "Not mentioned",
+      "shift": "Not mentioned",
+      "question_type": "Tabulation based puzzle",
+      "difficulty": "Medium",
+      "source_page": 12
+    },
+    {
+      "id": 68,
+      "set_number": 7,
+      "question_en": "Nine persons P, Q, R, S, T, U, V, W and X live on 9 floors (ground = 1, top = 9). Only two persons live below V. Only one person lives between V and P. W lives on an odd floor but not floor 7. Only two persons live between W and Q. X does not live on the topmost floor. P does not live on the lowermost floor. S lives immediately below R (R not topmost). Neither R nor T lives on floor 6. U lives immediately above P. How many persons live between P and S?",
+      "question_hi": "नौ व्यक्ति P, Q, R, S, T, U, V, W और X एक 9 मंजिला इमारत (निचली = 1, ऊपरी = 9) में रहते हैं। V के नीचे केवल दो व्यक्ति हैं। V और P के बीच एक व्यक्ति है। W विषम मंजिल पर है लेकिन 7 पर नहीं। W और Q के बीच दो व्यक्ति हैं। X सबसे ऊपर नहीं है। P सबसे नीचे नहीं है। S, R के ठीक नीचे है (R सबसे ऊपर नहीं)। न तो R और न T मंजिल 6 पर हैं। U, P के ठीक ऊपर है। P और S के बीच कितने व्यक्ति रहते हैं?",
+      "options": {
+        "A": {
+          "en": "Three",
+          "hi": "तीन"
+        },
+        "B": {
+          "en": "None",
+          "hi": "कोई नहीं"
+        },
+        "C": {
+          "en": "Two",
+          "hi": "दो"
+        },
+        "D": {
+          "en": "One",
+          "hi": "एक"
+        }
+      },
+      "correct_option": "D",
+      "explanation_en": "Final order (9 to 1): 9-T, 8-R, 7-S, 6-U, 5-P, 4-Q, 3-V, 2-X, 1-W. Between P(5) and S(7) lives only U(6), so 1 person.",
+      "explanation_hi": "अंतिम क्रम (9 से 1): 9-T, 8-R, 7-S, 6-U, 5-P, 4-Q, 3-V, 2-X, 1-W। P(5) और S(7) के बीच केवल U(6) अर्थात् 1 व्यक्ति रहता है।",
+      "exam_name": "IBPS RRB PO Prelims",
+      "exam_year": "2016",
+      "exam_date": "Not mentioned",
+      "shift": "Not mentioned",
+      "question_type": "Floor based puzzle",
+      "difficulty": "Medium",
+      "source_page": 50
+    },
+    {
+      "id": 69,
+      "set_number": 7,
+      "question_en": "From the same 9-floor puzzle (9:T, 8:R, 7:S, 6:U, 5:P, 4:Q, 3:V, 2:X, 1:W): Who lives immediately below V?",
+      "question_hi": "उसी 9-मंजिला पहेली के आधार पर: V के ठीक नीचे कौन रहता है?",
+      "options": {
+        "A": {
+          "en": "U",
+          "hi": "U"
+        },
+        "B": {
+          "en": "T",
+          "hi": "T"
+        },
+        "C": {
+          "en": "Q",
+          "hi": "Q"
+        },
+        "D": {
+          "en": "X",
+          "hi": "X"
+        }
+      },
+      "correct_option": "D",
+      "explanation_en": "V lives on floor 3 and X lives immediately below him on floor 2.",
+      "explanation_hi": "V मंजिल 3 पर और उसके ठीक नीचे मंजिल 2 पर X रहता है।",
+      "exam_name": "IBPS RRB PO Prelims",
+      "exam_year": "2016",
+      "exam_date": "Not mentioned",
+      "shift": "Not mentioned",
+      "question_type": "Floor based puzzle",
+      "difficulty": "Medium",
+      "source_page": 50
+    },
+    {
+      "id": 70,
+      "set_number": 7,
+      "question_en": "From the same 9-floor puzzle (9:T, 8:R, 7:S, 6:U, 5:P, 4:Q, 3:V, 2:X, 1:W): Who lives on floor number 5?",
+      "question_hi": "उसी 9-मंजिला पहेली के आधार पर: मंजिल संख्या 5 पर कौन रहता है?",
+      "options": {
+        "A": {
+          "en": "U",
+          "hi": "U"
+        },
+        "B": {
+          "en": "Q",
+          "hi": "Q"
+        },
+        "C": {
+          "en": "S",
+          "hi": "S"
+        },
+        "D": {
+          "en": "P",
+          "hi": "P"
+        }
+      },
+      "correct_option": "D",
+      "explanation_en": "P is placed on floor 5 (with one person Q between P and V on floor 3).",
+      "explanation_hi": "मंजिल संख्या 5 पर P रहता है (P और V के बीच Q है)।",
+      "exam_name": "IBPS RRB PO Prelims",
+      "exam_year": "2016",
+      "exam_date": "Not mentioned",
+      "shift": "Not mentioned",
+      "question_type": "Floor based puzzle",
+      "difficulty": "Medium",
+      "source_page": 51
+    },
+    {
+      "id": 71,
+      "set_number": 8,
+      "question_en": "Seven persons A, B, C, D, E, F and G belong to Production, Marketing and HR (min 2 per dept) and cities Patna, Chandigarh, Kolkata, Delhi, Jaipur, Ranchi and Mumbai. B works in Marketing with E (Mumbai). Production does not have Patna or Delhi. Chandigarh works only with G in HR. Jaipur does not work with E or G. A is not in Marketing and belongs to Ranchi. D and F work in the same department. F is not from Kolkata. Delhi is not in Marketing. In which department do A, D and F work?",
+      "question_hi": "सात व्यक्ति A, B, C, D, E, F और G उत्पादन, विपणन और एचआर विभाग (प्रत्येक में कम से कम 2) तथा पटना, चंडीगढ़, कोलकाता, दिल्ली, जयपुर, रांची और मुंबई से संबंधित हैं। B, E (मुंबई) के साथ विपणन में है। उत्पादन में पटना व दिल्ली नहीं हैं। चंडीगढ़ केवल G के साथ एचआर में है। जयपुर, E या G के साथ नहीं है। A विपणन में नहीं है और रांची से है। D और F समान विभाग में हैं। F कोलकाता से नहीं है। दिल्ली विपणन में नहीं है। A, D और F किस विभाग में कार्य करते हैं?",
+      "options": {
+        "A": {
+          "en": "Cannot be determined",
+          "hi": "निर्धारित नहीं किया जा सकता"
+        },
+        "B": {
+          "en": "Production",
+          "hi": "उत्पादन"
+        },
+        "C": {
+          "en": "Marketing",
+          "hi": "विपणन"
+        },
+        "D": {
+          "en": "HR",
+          "hi": "एचआर"
+        }
+      },
+      "correct_option": "B",
+      "explanation_en": "Final table: HR: C(Chandigarh), G(Delhi); Marketing: B(Patna), E(Mumbai); Production: A(Ranchi), D(Kolkata), F(Jaipur). Thus A, D, and F work in Production.",
+      "explanation_hi": "अंतिम तालिका: एचआर: C(चंडीगढ़), G(दिल्ली); विपणन: B(पटना), E(मुंबई); उत्पादन: A(रांची), D(कोलकाता), F(जयपुर)। अतः A, D और F उत्पादन विभाग में हैं।",
+      "exam_name": "IBPS RRB PO Mains",
+      "exam_year": "2016",
+      "exam_date": "Not mentioned",
+      "shift": "Not mentioned",
+      "question_type": "Tabulation based puzzle",
+      "difficulty": "Medium",
+      "source_page": 19
+    },
+    {
+      "id": 72,
+      "set_number": 8,
+      "question_en": "From the same 7-person department & city puzzle: Who belongs to Patna?",
+      "question_hi": "उसी 7-व्यक्ति विभाग एवं शहर पहेली के आधार पर: पटना से कौन संबंधित है?",
+      "options": {
+        "A": {
+          "en": "B",
+          "hi": "B"
+        },
+        "B": {
+          "en": "A",
+          "hi": "A"
+        },
+        "C": {
+          "en": "C",
+          "hi": "C"
+        },
+        "D": {
+          "en": "D",
+          "hi": "D"
+        }
+      },
+      "correct_option": "A",
+      "explanation_en": "Patna cannot be in Production or HR (C-Chandigarh, G-Delhi), so B in Marketing belongs to Patna.",
+      "explanation_hi": "पटना उत्पादन या एचआर में नहीं हो सकता, इसलिए विपणन विभाग का B पटना से संबंधित है।",
+      "exam_name": "IBPS RRB PO Mains",
+      "exam_year": "2016",
+      "exam_date": "Not mentioned",
+      "shift": "Not mentioned",
+      "question_type": "Tabulation based puzzle",
+      "difficulty": "Medium",
+      "source_page": 19
+    },
+    {
+      "id": 73,
+      "set_number": 8,
+      "question_en": "From the same 7-person department & city puzzle: F belongs to which city?",
+      "question_hi": "उसी 7-व्यक्ति विभाग एवं शहर पहेली के आधार पर: F किस शहर से संबंधित है?",
+      "options": {
+        "A": {
+          "en": "Ranchi",
+          "hi": "रांची"
+        },
+        "B": {
+          "en": "Delhi",
+          "hi": "दिल्ली"
+        },
+        "C": {
+          "en": "Mumbai",
+          "hi": "मुंबई"
+        },
+        "D": {
+          "en": "Jaipur",
+          "hi": "जयपुर"
+        }
+      },
+      "correct_option": "D",
+      "explanation_en": "Jaipur is in Production. Since A is from Ranchi and F is not from Kolkata, F belongs to Jaipur and D to Kolkata.",
+      "explanation_hi": "जयपुर उत्पादन विभाग में है। A रांची से है और F कोलकाता से नहीं है, इसलिए F जयपुर से संबंधित है।",
+      "exam_name": "IBPS RRB PO Mains",
+      "exam_year": "2016",
+      "exam_date": "Not mentioned",
+      "shift": "Not mentioned",
+      "question_type": "Tabulation based puzzle",
+      "difficulty": "Medium",
+      "source_page": 19
+    },
+    {
+      "id": 74,
+      "set_number": 8,
+      "question_en": "From the same 7-person department & city puzzle: Which combination is right?",
+      "question_hi": "उसी 7-व्यक्ति विभाग एवं शहर पहेली के आधार पर: कौन-सा संयोजन सही है?",
+      "options": {
+        "A": {
+          "en": "A-HR: Chandigarh",
+          "hi": "A-एचआर: चंडीगढ़"
+        },
+        "B": {
+          "en": "G-Production: Jaipur",
+          "hi": "G-उत्पादन: जयपुर"
+        },
+        "C": {
+          "en": "F-HR: Delhi",
+          "hi": "F-एचआर: दिल्ली"
+        },
+        "D": {
+          "en": "D-Production: Kolkata",
+          "hi": "D-उत्पादन: कोलकाता"
+        }
+      },
+      "correct_option": "D",
+      "explanation_en": "From the solved table, D works in Production and belongs to Kolkata.",
+      "explanation_hi": "हल तालिका के अनुसार D उत्पादन विभाग में है और कोलकाता से संबंधित है।",
+      "exam_name": "IBPS RRB PO Mains",
+      "exam_year": "2016",
+      "exam_date": "Not mentioned",
+      "shift": "Not mentioned",
+      "question_type": "Tabulation based puzzle",
+      "difficulty": "Medium",
+      "source_page": 19
+    },
+    {
+      "id": 75,
+      "set_number": 8,
+      "question_en": "Seven friends L, Z, N, O, P, Q and T like Blue, Yellow, Green, Violet, Maroon, Black and Red, and aspire to be Lawyer, Doctor, Engineer, Actor, Pilot, Army chief and Cricketer. P likes Violet (Doctor). N likes Yellow (Cricketer). T does not like Black and does not want to be Engineer or Actor. Maroon wants to be Actor; Pilot likes Blue. L likes Red. Q does not like Green or Black and does not want to be Actor. O wants to be Lawyer. Z does not want to be Engineer or Army chief. Who wants to become an Army chief?",
+      "question_hi": "सात मित्र L, Z, N, O, P, Q और T को नीला, पीला, हरा, बैंगनी, मरून, काला और लाल रंग पसंद हैं और वे वकील, डॉक्टर, इंजीनियर, अभिनेता, पायलट, सेना प्रमुख और क्रिकेटर बनना चाहते हैं। P को बैंगनी (डॉक्टर) पसंद है। N को पीला (क्रिकेटर)। T को काला पसंद नहीं और इंजीनियर/अभिनेता नहीं बनना चाहता। मरून वाला अभिनेता और पायलट नीला पसंद करता है। L को लाल पसंद है। Q हरा/काला पसंद नहीं करता और अभिनेता नहीं बनना चाहता। O वकील बनना चाहता है। Z इंजीनियर या सेना प्रमुख नहीं बनना चाहता। कौन सेना प्रमुख बनना चाहता है?",
+      "options": {
+        "A": {
+          "en": "Q",
+          "hi": "Q"
+        },
+        "B": {
+          "en": "T",
+          "hi": "T"
+        },
+        "C": {
+          "en": "L",
+          "hi": "L"
+        },
+        "D": {
+          "en": "O",
+          "hi": "O"
+        }
+      },
+      "correct_option": "B",
+      "explanation_en": "Final table: L(Red, Engineer), Z(Maroon, Actor), N(Yellow, Cricketer), O(Black, Lawyer), P(Violet, Doctor), Q(Blue, Pilot), T(Green, Army chief). Thus T wants to become an Army chief.",
+      "explanation_hi": "अंतिम तालिका: L(लाल, इंजीनियर), Z(मरून, अभिनेता), N(पीला, क्रिकेटर), O(काला, वकील), P(बैंगनी, डॉक्टर), Q(नीला, पायलट), T(हरा, सेना प्रमुख)। अतः T सेना प्रमुख बनना चाहता है।",
+      "exam_name": "RBI Assistant Mains",
+      "exam_year": "2016",
+      "exam_date": "Not mentioned",
+      "shift": "Not mentioned",
+      "question_type": "Tabulation based puzzle",
+      "difficulty": "Medium",
+      "source_page": 23
+    },
+    {
+      "id": 76,
+      "set_number": 8,
+      "question_en": "From the same 7-friend colour & aspiration puzzle: Who likes Maroon colour?",
+      "question_hi": "उसी 7-मित्र रंग एवं पेशा पहेली के आधार पर: मरून रंग किसे पसंद है?",
+      "options": {
+        "A": {
+          "en": "Z",
+          "hi": "Z"
+        },
+        "B": {
+          "en": "Q",
+          "hi": "Q"
+        },
+        "C": {
+          "en": "T",
+          "hi": "T"
+        },
+        "D": {
+          "en": "L",
+          "hi": "L"
+        }
+      },
+      "correct_option": "A",
+      "explanation_en": "Z aspires to be an Actor, and the one who likes Maroon wants to be an Actor. Hence Z likes Maroon.",
+      "explanation_hi": "Z अभिनेता बनना चाहता है और अभिनेता मरून रंग पसंद करता है। अतः Z को मरून पसंद है।",
+      "exam_name": "RBI Assistant Mains",
+      "exam_year": "2016",
+      "exam_date": "Not mentioned",
+      "shift": "Not mentioned",
+      "question_type": "Tabulation based puzzle",
+      "difficulty": "Medium",
+      "source_page": 23
+    },
+    {
+      "id": 77,
+      "set_number": 8,
+      "question_en": "From the same 7-friend colour & aspiration puzzle: Which combination of Person-Colour-Profession is correct?",
+      "question_hi": "उसी 7-मित्र रंग एवं पेशा पहेली के आधार पर: व्यक्ति-रंग-पेशे का कौन-सा संयोजन सही है?",
+      "options": {
+        "A": {
+          "en": "O-Blue-Lawyer",
+          "hi": "O-नीला-वकील"
+        },
+        "B": {
+          "en": "L-Red-Cricketer",
+          "hi": "L-लाल-क्रिकेटर"
+        },
+        "C": {
+          "en": "Q-Blue-Pilot",
+          "hi": "Q-नीला-पायलट"
+        },
+        "D": {
+          "en": "Z-Green-Actor",
+          "hi": "Z-हरा-अभिनेता"
+        }
+      },
+      "correct_option": "C",
+      "explanation_en": "From the solved table, Q likes Blue and wants to be a Pilot.",
+      "explanation_hi": "हल तालिका के अनुसार Q-नीला-पायलट सही संयोजन है।",
+      "exam_name": "RBI Assistant Mains",
+      "exam_year": "2016",
+      "exam_date": "Not mentioned",
+      "shift": "Not mentioned",
+      "question_type": "Tabulation based puzzle",
+      "difficulty": "Medium",
+      "source_page": 23
+    },
+    {
+      "id": 78,
+      "set_number": 8,
+      "question_en": "Eight persons S, T, U, V, W, X, Y and Z live on eight floors (ground = 1, top = 8). X lives on an odd floor but not floor 3. Z lives immediately below X. More than two persons live between Z and Y. Six persons live between S and Y. V lives immediately above W but below T. U does not live above X. W does not live immediately above Y. Who lives on floor number 5?",
+      "question_hi": "आठ व्यक्ति S, T, U, V, W, X, Y और Z आठ अलग-अलग मंजिलों पर रहते हैं (भूतल = 1, शीर्ष = 8)। X विषम मंजिल पर है लेकिन तीसरी पर नहीं। Z, X के ठीक नीचे है। Z और Y के बीच दो से अधिक व्यक्ति हैं। S और Y के बीच छह व्यक्ति हैं। V, W के ठीक ऊपर लेकिन T के नीचे है। U, X के ऊपर नहीं है। W, Y के ठीक ऊपर नहीं है। मंजिल संख्या 5 पर कौन रहता है?",
+      "options": {
+        "A": {
+          "en": "U",
+          "hi": "U"
+        },
+        "B": {
+          "en": "S",
+          "hi": "S"
+        },
+        "C": {
+          "en": "Z",
+          "hi": "Z"
+        },
+        "D": {
+          "en": "T",
+          "hi": "T"
+        }
+      },
+      "correct_option": "D",
+      "explanation_en": "Final arrangement (8 to 1): 8-S, 7-X, 6-Z, 5-T, 4-V, 3-W, 2-U, 1-Y. Thus T lives on floor 5.",
+      "explanation_hi": "अंतिम व्यवस्था (8 से 1): 8-S, 7-X, 6-Z, 5-T, 4-V, 3-W, 2-U, 1-Y। अतः तल संख्या 5 पर T रहता है।",
+      "exam_name": "IBPS Clerk Prelims",
+      "exam_year": "2017",
+      "exam_date": "Not mentioned",
+      "shift": "Not mentioned",
+      "question_type": "Floor based puzzle",
+      "difficulty": "Medium",
+      "source_page": 43
+    },
+    {
+      "id": 79,
+      "set_number": 8,
+      "question_en": "From the same 8-floor puzzle (8:S, 7:X, 6:Z, 5:T, 4:V, 3:W, 2:U, 1:Y): How many persons live between W and X?",
+      "question_hi": "उसी 8-मंजिला पहेली के आधार पर: W और X के बीच कितने व्यक्ति रहते हैं?",
+      "options": {
+        "A": {
+          "en": "One",
+          "hi": "एक"
+        },
+        "B": {
+          "en": "Three",
+          "hi": "तीन"
+        },
+        "C": {
+          "en": "Five",
+          "hi": "पाँच"
+        },
+        "D": {
+          "en": "Two",
+          "hi": "दो"
+        }
+      },
+      "correct_option": "B",
+      "explanation_en": "X lives on floor 7 and W lives on floor 3. Z(6), T(5), and V(4) live between them — three persons.",
+      "explanation_hi": "X तल 7 पर और W तल 3 पर है। उनके बीच Z(6), T(5) और V(4) अर्थात् तीन व्यक्ति रहते हैं।",
+      "exam_name": "IBPS Clerk Prelims",
+      "exam_year": "2017",
+      "exam_date": "Not mentioned",
+      "shift": "Not mentioned",
+      "question_type": "Floor based puzzle",
+      "difficulty": "Medium",
+      "source_page": 43
+    },
+    {
+      "id": 80,
+      "set_number": 8,
+      "question_en": "From the same 8-floor puzzle (8:S, 7:X, 6:Z, 5:T, 4:V, 3:W, 2:U, 1:Y): Who lives on the 2nd floor?",
+      "question_hi": "उसी 8-मंजिला पहेली के आधार पर: दूसरे तल पर कौन रहता है?",
+      "options": {
+        "A": {
+          "en": "X",
+          "hi": "X"
+        },
+        "B": {
+          "en": "S",
+          "hi": "S"
+        },
+        "C": {
+          "en": "U",
+          "hi": "U"
+        },
+        "D": {
+          "en": "Z",
+          "hi": "Z"
+        }
+      },
+      "correct_option": "C",
+      "explanation_en": "From the solved table, U lives on floor 2.",
+      "explanation_hi": "अंतिम व्यवस्था के अनुसार दूसरे तल पर U रहता है।",
+      "exam_name": "IBPS Clerk Prelims",
+      "exam_year": "2017",
+      "exam_date": "Not mentioned",
+      "shift": "Not mentioned",
+      "question_type": "Floor based puzzle",
+      "difficulty": "Medium",
+      "source_page": 43
+    },
+    {
+      "id": 81,
+      "set_number": 9,
+      "question_en": "Six employees A, B, C, D, E, F hold designations CMD (senior-most), MD, CEO, COO, SE, JE (junior-most) and like different fruits. Only two are senior to A. MD likes Litchi. Mango is senior to B. F likes Guava and is junior to B. B does not like Litchi. C is senior to Kiwi (Kiwi is not JE). JE neither likes Banana nor Grapes. D does not like Litchi and is not SE. E does not like Kiwi, is junior to C and senior to F. D is junior to Banana. C is not junior to Grapes. Kiwi is just junior to D. A does not like Banana. Grapes is senior to Mango. Who is the JE?",
+      "question_hi": "छह कर्मचारी A, B, C, D, E, F अलग-अलग पदों सीएमडी (वरिष्ठतम), एमडी, सीईओ, सीओओ, एसई, जेई (कनिष्ठतम) पर हैं और अलग फल पसंद करते हैं। A से केवल दो वरिष्ठ हैं। एमडी को लीची पसंद है। आम वाला B से वरिष्ठ है। F को अमरूद पसंद है और B से कनिष्ठ है। B को लीची पसंद नहीं। C कीवी से वरिष्ठ है (कीवी जेई नहीं)। जेई को केला/अंगूर पसंद नहीं। D को लीची पसंद नहीं और एसई नहीं है। E को कीवी पसंद नहीं, C से छोटा व F से बड़ा है। D केले से छोटा है। C अंगूर से छोटा नहीं। कीवी D से ठीक छोटा है। A को केला पसंद नहीं। अंगूर आम से बड़ा है। कंपनी का जेई कौन है?",
+      "options": {
+        "A": {
+          "en": "C",
+          "hi": "C"
+        },
+        "B": {
+          "en": "A",
+          "hi": "A"
+        },
+        "C": {
+          "en": "B",
+          "hi": "B"
+        },
+        "D": {
+          "en": "F",
+          "hi": "F"
+        }
+      },
+      "correct_option": "D",
+      "explanation_en": "Senior to junior: CMD-C(Banana), MD-E(Litchi), CEO-A(Grapes), COO-D(Mango), SE-B(Kiwi), JE-F(Guava). So F is the JE.",
+      "explanation_hi": "वरिष्ठ से कनिष्ठ: CMD-C(केला), MD-E(लीची), CEO-A(अंगूर), COO-D(आम), SE-B(कीवी), JE-F(अमरूद)। अतः F कंपनी का जेई है।",
+      "exam_name": "SBI PO Mains",
+      "exam_year": "2018",
+      "exam_date": "Not mentioned",
+      "shift": "Not mentioned",
+      "question_type": "Tabulation based puzzle",
+      "difficulty": "Advanced",
+      "source_page": 7
+    },
+    {
+      "id": 82,
+      "set_number": 9,
+      "question_en": "From the same 6-employee designation & fruit puzzle: Who likes Grapes?",
+      "question_hi": "उसी 6-कर्मचारी पद एवं फल पहेली के आधार पर: अंगूर किसे पसंद है?",
+      "options": {
+        "A": {
+          "en": "E",
+          "hi": "E"
+        },
+        "B": {
+          "en": "C",
+          "hi": "C"
+        },
+        "C": {
+          "en": "A",
+          "hi": "A"
+        },
+        "D": {
+          "en": "B",
+          "hi": "B"
+        }
+      },
+      "correct_option": "C",
+      "explanation_en": "A (CEO) is senior to D (COO, Mango), so A likes Grapes.",
+      "explanation_hi": "हल तालिका के अनुसार A (सीईओ) को अंगूर पसंद है।",
+      "exam_name": "SBI PO Mains",
+      "exam_year": "2018",
+      "exam_date": "Not mentioned",
+      "shift": "Not mentioned",
+      "question_type": "Tabulation based puzzle",
+      "difficulty": "Advanced",
+      "source_page": 8
+    },
+    {
+      "id": 83,
+      "set_number": 9,
+      "question_en": "From the same 6-employee designation & fruit puzzle: How many persons are junior to B?",
+      "question_hi": "उसी 6-कर्मचारी पद एवं फल पहेली के आधार पर: B से छोटे पद पर कितने व्यक्ति हैं?",
+      "options": {
+        "A": {
+          "en": "One",
+          "hi": "एक"
+        },
+        "B": {
+          "en": "Two",
+          "hi": "दो"
+        },
+        "C": {
+          "en": "Three",
+          "hi": "तीन"
+        },
+        "D": {
+          "en": "More than three",
+          "hi": "तीन से अधिक"
+        }
+      },
+      "correct_option": "A",
+      "explanation_en": "B is SE. Only F (JE) is junior to B, so 1 person.",
+      "explanation_hi": "B एसई है। उससे छोटे पद पर केवल एक व्यक्ति F (जेई) है।",
+      "exam_name": "SBI PO Mains",
+      "exam_year": "2018",
+      "exam_date": "Not mentioned",
+      "shift": "Not mentioned",
+      "question_type": "Tabulation based puzzle",
+      "difficulty": "Advanced",
+      "source_page": 8
+    },
+    {
+      "id": 84,
+      "set_number": 9,
+      "question_en": "From the same 6-employee designation & fruit puzzle: Who is just junior to A?",
+      "question_hi": "उसी 6-कर्मचारी पद एवं फल पहेली के आधार पर: A से ठीक छोटे पद पर कौन है?",
+      "options": {
+        "A": {
+          "en": "E",
+          "hi": "E"
+        },
+        "B": {
+          "en": "C",
+          "hi": "C"
+        },
+        "C": {
+          "en": "F",
+          "hi": "F"
+        },
+        "D": {
+          "en": "D",
+          "hi": "D"
+        }
+      },
+      "correct_option": "D",
+      "explanation_en": "A is CEO and D (COO) is immediately junior to A.",
+      "explanation_hi": "A सीईओ है और उससे ठीक छोटे पद (सीओओ) पर D है।",
+      "exam_name": "SBI PO Mains",
+      "exam_year": "2018",
+      "exam_date": "Not mentioned",
+      "shift": "Not mentioned",
+      "question_type": "Tabulation based puzzle",
+      "difficulty": "Advanced",
+      "source_page": 8
+    },
+    {
+      "id": 85,
+      "set_number": 9,
+      "question_en": "Seven institutes 24X, 7VB, 365ON, ALL, D&N, 30DC and MK100 coach Maths, English, Social Science, Life Science, Economics, Ethics and Sanskrit, with unique weekly offs (Mon–Sun). 365ON teaches English and is not closed on Fri or Wed. ALL teaches Maths (Thu off). D&N and 30DC do not teach Economics and are not off on Wed. 7VB teaches Life Science (Sun off). Ethics is off on Tue. MK100 teaches Sanskrit (Mon off). D&N does not teach Social Science. Which day is 365ON closed?",
+      "question_hi": "सात संस्थान 24X, 7VB, 365ON, ALL, D&N, 30DC और MK100 गणित, अंग्रेजी, सामाजिक विज्ञान, जीवन विज्ञान, अर्थशास्त्र, नीतिशास्त्र और संस्कृत की कोचिंग देते हैं और सोमवार से रविवार अलग-अलग दिन बंद रहते हैं। 365ON अंग्रेजी (शुक्र/बुध बंद नहीं)। ALL गणित (गुरुवार)। D&N व 30DC अर्थशास्त्र नहीं (बुधवार बंद नहीं)। 7VB जीवन विज्ञान (रविवार)। नीतिशास्त्र (मंगलवार)। MK100 संस्कृत (सोमवार)। D&N सामाजिक विज्ञान नहीं। 365ON किस दिन बंद रहता है?",
+      "options": {
+        "A": {
+          "en": "Sunday",
+          "hi": "रविवार"
+        },
+        "B": {
+          "en": "Monday",
+          "hi": "सोमवार"
+        },
+        "C": {
+          "en": "Tuesday",
+          "hi": "मंगलवार"
+        },
+        "D": {
+          "en": "Saturday",
+          "hi": "शनिवार"
+        }
+      },
+      "correct_option": "D",
+      "explanation_en": "Schedule: ALL(Maths, Thu), D&N(Ethics, Tue), 365ON(English, Sat), 30DC(Social Science, Fri), 7VB(Life Science, Sun), MK100(Sanskrit, Mon), 24X(Economics, Wed). So 365ON is closed on Saturday.",
+      "explanation_hi": "तालिका: ALL(गणित, गुरु), D&N(नीतिशास्त्र, मंगल), 365ON(अंग्रेजी, शनि), 30DC(सामाजिक विज्ञान, शुक्र), 7VB(जीवन विज्ञान, रवि), MK100(संस्कृत, सोम), 24X(अर्थशास्त्र, बुध)। अतः 365ON शनिवार को बंद रहता है।",
+      "exam_name": "RBI Grade-B Prelims",
+      "exam_year": "2016",
+      "exam_date": "Not mentioned",
+      "shift": "Not mentioned",
+      "question_type": "Tabulation based puzzle",
+      "difficulty": "Advanced",
+      "source_page": 22
+    },
+    {
+      "id": 86,
+      "set_number": 9,
+      "question_en": "From the same 7-institute coaching puzzle: Which institute coaches Economics?",
+      "question_hi": "उसी 7-संस्थान कोचिंग पहेली के आधार पर: कौन-सा संस्थान अर्थशास्त्र की कोचिंग प्रदान करता है?",
+      "options": {
+        "A": {
+          "en": "24X",
+          "hi": "24X"
+        },
+        "B": {
+          "en": "D&N",
+          "hi": "D&N"
+        },
+        "C": {
+          "en": "30DC",
+          "hi": "30DC"
+        },
+        "D": {
+          "en": "ALL",
+          "hi": "ALL"
+        }
+      },
+      "correct_option": "A",
+      "explanation_en": "D&N and 30DC do not teach Economics; the remaining unassigned institute is 24X (Wed off).",
+      "explanation_hi": "D&N और 30DC अर्थशास्त्र नहीं पढ़ाते, इसलिए बचा हुआ संस्थान 24X अर्थशास्त्र की कोचिंग देता है।",
+      "exam_name": "RBI Grade-B Prelims",
+      "exam_year": "2016",
+      "exam_date": "Not mentioned",
+      "shift": "Not mentioned",
+      "question_type": "Tabulation based puzzle",
+      "difficulty": "Advanced",
+      "source_page": 22
+    },
+    {
+      "id": 87,
+      "set_number": 9,
+      "question_en": "From the same 7-institute coaching puzzle: Which institute coaches Ethics?",
+      "question_hi": "उसी 7-संस्थान कोचिंग पहेली के आधार पर: कौन-सा संस्थान नीतिशास्त्र की कोचिंग प्रदान करता है?",
+      "options": {
+        "A": {
+          "en": "24X",
+          "hi": "24X"
+        },
+        "B": {
+          "en": "30DC",
+          "hi": "30DC"
+        },
+        "C": {
+          "en": "D&N",
+          "hi": "D&N"
+        },
+        "D": {
+          "en": "ALL",
+          "hi": "ALL"
+        }
+      },
+      "correct_option": "C",
+      "explanation_en": "D&N teaches neither Economics nor Social Science, so it teaches Ethics (Tuesday off).",
+      "explanation_hi": "D&N न अर्थशास्त्र और न सामाजिक विज्ञान पढ़ाता है, इसलिए वह नीतिशास्त्र (मंगलवार अवकाश) पढ़ाता है।",
+      "exam_name": "RBI Grade-B Prelims",
+      "exam_year": "2016",
+      "exam_date": "Not mentioned",
+      "shift": "Not mentioned",
+      "question_type": "Tabulation based puzzle",
+      "difficulty": "Advanced",
+      "source_page": 22
+    },
+    {
+      "id": 88,
+      "set_number": 9,
+      "question_en": "Eight persons O to V live on floors 1 to 8 and like Bowling, Polo, Chess, Tennis, Cricket, Carrom, Snooker, Football. U is on floor 6. One person between U and Cricket. Two between Cricket and Polo (Polo below Cricket). Three between T and S (Snooker), S above T. P immediately above R. People between V and T equal people between Tennis and Carrom. Two between V and Tennis. T is not on floor 1. Q is above S and does not like Cricket. Neither P nor R likes Tennis. V does not like Football or Chess. T does not like Chess. Which game does Q like?",
+      "question_hi": "आठ व्यक्ति O से V तक तल 1 से 8 पर रहते हैं और बॉलिंग, पोलो, शतरंज, टेनिस, क्रिकेट, कैरम, स्नूकर, फुटबॉल पसंद करते हैं। U तल 6 पर है। U व क्रिकेट के बीच 1 व्यक्ति। क्रिकेट व पोलो के बीच 2 (पोलो नीचे)। T व S (स्नूकर) के बीच 3 (S ऊपर)। P, R के ठीक ऊपर। V व T के बीच व्यक्ति = टेनिस व कैरम के बीच। V व टेनिस के बीच 2। T तल 1 पर नहीं। Q, S के ऊपर और क्रिकेट पसंद नहीं। P व R टेनिस पसंद नहीं। V फुटबॉल/शतरंज नहीं। T शतरंज नहीं। Q कौन-सा खेल पसंद करता है?",
+      "options": {
+        "A": {
+          "en": "Cricket",
+          "hi": "क्रिकेट"
+        },
+        "B": {
+          "en": "Chess",
+          "hi": "शतरंज"
+        },
+        "C": {
+          "en": "Football",
+          "hi": "फुटबॉल"
+        },
+        "D": {
+          "en": "Tennis",
+          "hi": "टेनिस"
+        }
+      },
+      "correct_option": "D",
+      "explanation_en": "Final table (8 to 1): 8-Q(Tennis), 7-S(Snooker), 6-U(Carrom), 5-V(Bowling), 4-O(Cricket), 3-T(Football), 2-P(Chess), 1-R(Polo). So Q likes Tennis.",
+      "explanation_hi": "अंतिम तालिका (8 से 1): 8-Q(टेनिस), 7-S(स्नूकर), 6-U(कैरम), 5-V(बॉलिंग), 4-O(क्रिकेट), 3-T(फुटबॉल), 2-P(शतरंज), 1-R(पोलो)। अतः Q को टेनिस पसंद है।",
+      "exam_name": "Canara Bank PO Mains",
+      "exam_year": "2018",
+      "exam_date": "Not mentioned",
+      "shift": "Not mentioned",
+      "question_type": "Floor based puzzle",
+      "difficulty": "Advanced",
+      "source_page": 38
+    },
+    {
+      "id": 89,
+      "set_number": 9,
+      "question_en": "From the same 8-floor game puzzle: Who likes Bowling?",
+      "question_hi": "उसी 8-मंजिला खेल पहेली के आधार पर: बॉलिंग किसे पसंद है?",
+      "options": {
+        "A": {
+          "en": "P",
+          "hi": "P"
+        },
+        "B": {
+          "en": "Q",
+          "hi": "Q"
+        },
+        "C": {
+          "en": "O",
+          "hi": "O"
+        },
+        "D": {
+          "en": "V",
+          "hi": "V"
+        }
+      },
+      "correct_option": "D",
+      "explanation_en": "V (floor 5) does not like Football or Chess, so V likes Bowling.",
+      "explanation_hi": "तल 5 पर रहने वाले V को फुटबॉल या शतरंज पसंद नहीं, इसलिए V को बॉलिंग पसंद है।",
+      "exam_name": "Canara Bank PO Mains",
+      "exam_year": "2018",
+      "exam_date": "Not mentioned",
+      "shift": "Not mentioned",
+      "question_type": "Floor based puzzle",
+      "difficulty": "Advanced",
+      "source_page": 38
+    },
+    {
+      "id": 90,
+      "set_number": 9,
+      "question_en": "From the same 8-floor game puzzle: How many persons live between S and O?",
+      "question_hi": "उसी 8-मंजिला खेल पहेली के आधार पर: S और O के बीच कितने व्यक्ति रहते हैं?",
+      "options": {
+        "A": {
+          "en": "Four",
+          "hi": "चार"
+        },
+        "B": {
+          "en": "Three",
+          "hi": "तीन"
+        },
+        "C": {
+          "en": "Two",
+          "hi": "दो"
+        },
+        "D": {
+          "en": "One",
+          "hi": "एक"
+        }
+      },
+      "correct_option": "C",
+      "explanation_en": "S is on floor 7 and O is on floor 4. U(6) and V(5) live between them — two persons.",
+      "explanation_hi": "S तल 7 पर और O तल 4 पर है। उनके बीच U(6) और V(5) अर्थात् दो व्यक्ति रहते हैं।",
+      "exam_name": "Canara Bank PO Mains",
+      "exam_year": "2018",
+      "exam_date": "Not mentioned",
+      "shift": "Not mentioned",
+      "question_type": "Floor based puzzle",
+      "difficulty": "Advanced",
+      "source_page": 38
+    },
+    {
+      "id": 91,
+      "set_number": 10,
+      "question_en": "Eight friends L, M, N, O, P, Q, R and T travel to Great Barrier Reef, Sydney, Bora Bora, Fiji, Queenstown, Tahiti, Gold Coast and Melbourne using Mountain, Hybrid, BMX, Folding, Recumbent, Tandem, City and Cruiser bikes. N (Tahiti) has neither Recumbent nor City bike. M has Hybrid bike and goes to Melbourne. Folding bike goes to Great Barrier Reef. Mountain bike goes to Fiji. Sydney has BMX bike; T did not go to Great Barrier Reef. Bora Bora has Cruiser bike. Q and R went to Gold Coast and Fiji respectively. P went to Sydney; O (neither Recumbent nor Tandem) went to Queenstown. Who owns the Cruiser bike?",
+      "question_hi": "आठ मित्र L, M, N, O, P, Q, R और T अलग-अलग स्थानों ग्रेट बैरियर रीफ, सिडनी, बोरा-बोरा, फिजी, क्वीन्सटाउन, ताहिती, गोल्ड कोस्ट और मेलबर्न अलग-अलग बाइकों माउंटेन, हाइब्रिड, बीएमएक्स, फोल्डिंग, रेकमबैंट, टैंडेम, सिटी व क्रूजर से जाते हैं। N (ताहिती) के पास रेकमबैंट/सिटी नहीं। M (हाइब्रिड, मेलबर्न)। फोल्डिंग=ग्रेट बैरियर रीफ। माउंटेन=फिजी। सिडनी=बीएमएक्स; T ग्रेट बैरियर रीफ नहीं गया। बोरा-बोरा=क्रूजर। Q गोल्ड कोस्ट व R फिजी गए। P सिडनी; O (रेकमबैंट/टैंडेम नहीं) क्वीन्सटाउन गया। क्रूजर बाइक किसके पास है?",
+      "options": {
+        "A": {
+          "en": "O",
+          "hi": "O"
+        },
+        "B": {
+          "en": "T",
+          "hi": "T"
+        },
+        "C": {
+          "en": "L",
+          "hi": "L"
+        },
+        "D": {
+          "en": "Data inadequate",
+          "hi": "आंकड़े अपर्याप्त"
+        }
+      },
+      "correct_option": "B",
+      "explanation_en": "Final table: L(Great Barrier Reef, Folding), M(Melbourne, Hybrid), N(Tahiti, Tandem), O(Queenstown, City), P(Sydney, BMX), Q(Gold Coast, Recumbent), R(Fiji, Mountain), T(Bora Bora, Cruiser). Thus T owns the Cruiser bike.",
+      "explanation_hi": "अंतिम तालिका: L(ग्रेट बैरियर रीफ, फोल्डिंग), M(मेलबर्न, हाइब्रिड), N(ताहिती, टैंडेम), O(क्वीन्सटाउन, सिटी), P(सिडनी, बीएमएक्स), Q(गोल्ड कोस्ट, रेकमबैंट), R(फिजी, माउंटेन), T(बोरा-बोरा, क्रूजर)। अतः क्रूजर बाइक T के पास है।",
+      "exam_name": "RBI Grade-B Prelims",
+      "exam_year": "2016",
+      "exam_date": "Not mentioned",
+      "shift": "Not mentioned",
+      "question_type": "Tabulation based puzzle",
+      "difficulty": "Advanced",
+      "source_page": 21
+    },
+    {
+      "id": 92,
+      "set_number": 10,
+      "question_en": "From the same 8-friend Australia trip puzzle: L left for his destination by which bike?",
+      "question_hi": "उसी 8-मित्र ऑस्ट्रेलिया यात्रा पहेली के आधार पर: L अपने गंतव्य के लिए कौन-सी बाइक से गया?",
+      "options": {
+        "A": {
+          "en": "Cruiser",
+          "hi": "क्रूजर"
+        },
+        "B": {
+          "en": "Folding",
+          "hi": "फोल्डिंग"
+        },
+        "C": {
+          "en": "City",
+          "hi": "सिटी"
+        },
+        "D": {
+          "en": "Recumbent",
+          "hi": "रेकमबैंट"
+        }
+      },
+      "correct_option": "B",
+      "explanation_en": "Since T did not go to Great Barrier Reef, L went to Great Barrier Reef using the Folding bike.",
+      "explanation_hi": "T ग्रेट बैरियर रीफ नहीं गया, इसलिए L फोल्डिंग बाइक से ग्रेट बैरियर रीफ गया।",
+      "exam_name": "RBI Grade-B Prelims",
+      "exam_year": "2016",
+      "exam_date": "Not mentioned",
+      "shift": "Not mentioned",
+      "question_type": "Tabulation based puzzle",
+      "difficulty": "Advanced",
+      "source_page": 21
+    },
+    {
+      "id": 93,
+      "set_number": 10,
+      "question_en": "From the same 8-friend Australia trip puzzle: Who owns the Hybrid bike?",
+      "question_hi": "उसी 8-मित्र ऑस्ट्रेलिया यात्रा पहेली के आधार पर: हाइब्रिड बाइक किसके पास है?",
+      "options": {
+        "A": {
+          "en": "The one who left for Tahiti",
+          "hi": "ताहिती जाने वाला व्यक्ति"
+        },
+        "B": {
+          "en": "The one who left for Melbourne",
+          "hi": "मेलबर्न जाने वाला व्यक्ति"
+        },
+        "C": {
+          "en": "The one who left for Queenstown",
+          "hi": "क्वीन्सटाउन जाने वाला व्यक्ति"
+        },
+        "D": {
+          "en": "The one who left for Bora Bora",
+          "hi": "बोरा-बोरा जाने वाला व्यक्ति"
+        }
+      },
+      "correct_option": "B",
+      "explanation_en": "M owns the Hybrid bike and left for Melbourne.",
+      "explanation_hi": "हाइब्रिड बाइक M के पास है, जो मेलबर्न के लिए गया।",
+      "exam_name": "RBI Grade-B Prelims",
+      "exam_year": "2016",
+      "exam_date": "Not mentioned",
+      "shift": "Not mentioned",
+      "question_type": "Tabulation based puzzle",
+      "difficulty": "Advanced",
+      "source_page": 21
+    },
+    {
+      "id": 94,
+      "set_number": 10,
+      "question_en": "From the same 8-friend Australia trip puzzle: Which bike did the person going to Tahiti use?",
+      "question_hi": "उसी 8-मित्र ऑस्ट्रेलिया यात्रा पहेली के आधार पर: ताहिती जाने वाला व्यक्ति किस बाइक से गया?",
+      "options": {
+        "A": {
+          "en": "Cruiser",
+          "hi": "क्रूजर"
+        },
+        "B": {
+          "en": "Hybrid",
+          "hi": "हाइब्रिड"
+        },
+        "C": {
+          "en": "Recumbent",
+          "hi": "रेकमबैंट"
+        },
+        "D": {
+          "en": "None of these",
+          "hi": "इनमें से कोई नहीं"
+        }
+      },
+      "correct_option": "D",
+      "explanation_en": "N went to Tahiti on a Tandem bike, which is not listed in options A–C.",
+      "explanation_hi": "ताहिती जाने वाला व्यक्ति (N) टैंडेम बाइक पर गया था, अतः 'इनमें से कोई नहीं' सही है।",
+      "exam_name": "RBI Grade-B Prelims",
+      "exam_year": "2016",
+      "exam_date": "Not mentioned",
+      "shift": "Not mentioned",
+      "question_type": "Tabulation based puzzle",
+      "difficulty": "Advanced",
+      "source_page": 21
+    },
+    {
+      "id": 95,
+      "set_number": 10,
+      "question_en": "Eight persons D, E, F, G, H, I, J and K live on 8 floors (1 to 8) and specialize in Chemical, Instrumentation, Software, Aeronautical, Mechanical, Electrical, Automobile and Civil engineering. Floor 4 is Mechanical. D is on an odd floor above 3. Persons between D and Electrical equal persons between D and I. Instrumentation is on floor 1. K (even floor) is Automobile. Two floors between E (Aeronautical, odd floor) and H (E above H). J is just above Aeronautical. Two floors between Aeronautical and Mechanical. Civil is on an odd floor. Four floors between Chemical and J. Floors between Civil and F equal floors between F and G. I lives below D. How many persons live between Chemical and Electrical?",
+      "question_hi": "आठ व्यक्ति D, E, F, G, H, I, J और K आठ मंजिलों (1 से 8) पर रहते हैं और केमिकल, इंस्ट्रुमेंटेशन, सॉफ्टवेयर, एयरोनॉटिकल, मैकेनिकल, इलेक्ट्रिकल, ऑटोमोबाइल व सिविल इंजीनियरिंग में विशेषज्ञ हैं। चौथी मंजिल मैकेनिकल है। D तीसरी के ऊपर विषम मंजिल पर है। D व इलेक्ट्रिकल के बीच व्यक्ति = D व I के बीच। इंस्ट्रुमेंटेशन सबसे नीचे। K (सम मंजिल) ऑटोमोबाइल। E (एयरोनॉटिकल, विषम) व H के बीच 2 मंजिल (E ऊपर)। J एयरोनॉटिकल से ठीक ऊपर। एयरोनॉटिकल व मैकेनिकल के बीच 2 मंजिल। सिविल विषम मंजिल पर। केमिकल व J के बीच 4 मंजिल। सिविल व F के बीच मंजिल = F व G के बीच। I, D के नीचे रहता है। केमिकल और इलेक्ट्रिकल के बीच कितने व्यक्ति हैं?",
+      "options": {
+        "A": {
+          "en": "Six",
+          "hi": "छह"
+        },
+        "B": {
+          "en": "One",
+          "hi": "एक"
+        },
+        "C": {
+          "en": "Four",
+          "hi": "चार"
+        },
+        "D": {
+          "en": "Two",
+          "hi": "दो"
+        }
+      },
+      "correct_option": "C",
+      "explanation_en": "Final table (8 to 1): 8-J(Electrical), 7-E(Aeronautical), 6-K(Automobile), 5-D(Civil), 4-H(Mechanical), 3-F(Chemical), 2-I(Software), 1-G(Instrumentation). Between Chemical(3) and Electrical(8) live H, D, K, E — four persons.",
+      "explanation_hi": "अंतिम तालिका (8 से 1): 8-J(इलेक्ट्रिकल), 7-E(एयरोनॉटिकल), 6-K(ऑटोमोबाइल), 5-D(सिविल), 4-H(मैकेनिकल), 3-F(केमिकल), 2-I(सॉफ्टवेयर), 1-G(इंस्ट्रुमेंटेशन)। केमिकल(3) व इलेक्ट्रिकल(8) के बीच 4 व्यक्ति रहते हैं।",
+      "exam_name": "SBI PO Prelims",
+      "exam_year": "2017",
+      "exam_date": "Not mentioned",
+      "shift": "Not mentioned",
+      "question_type": "Floor based puzzle",
+      "difficulty": "Advanced",
+      "source_page": 44
+    },
+    {
+      "id": 96,
+      "set_number": 10,
+      "question_en": "From the same 8-floor engineering puzzle: J is specialized in which stream?",
+      "question_hi": "उसी 8-मंजिला इंजीनियरिंग पहेली के आधार पर: J किस स्ट्रीम में विशेषज्ञ है?",
+      "options": {
+        "A": {
+          "en": "Aeronautical Engineering",
+          "hi": "एयरोनॉटिकल इंजीनियरिंग"
+        },
+        "B": {
+          "en": "Electrical Engineering",
+          "hi": "इलेक्ट्रिकल इंजीनियरिंग"
+        },
+        "C": {
+          "en": "Civil Engineering",
+          "hi": "सिविल इंजीनियरिंग"
+        },
+        "D": {
+          "en": "Instrumentation Engineering",
+          "hi": "इंस्ट्रुमेंटेशन इंजीनियरिंग"
+        }
+      },
+      "correct_option": "B",
+      "explanation_en": "J lives on floor 8 and specializes in Electrical Engineering.",
+      "explanation_hi": "J मंजिल 8 पर रहता है और इलेक्ट्रिकल इंजीनियरिंग में विशेषज्ञ है।",
+      "exam_name": "SBI PO Prelims",
+      "exam_year": "2017",
+      "exam_date": "Not mentioned",
+      "shift": "Not mentioned",
+      "question_type": "Floor based puzzle",
+      "difficulty": "Advanced",
+      "source_page": 44
+    },
+    {
+      "id": 97,
+      "set_number": 10,
+      "question_en": "From the same 8-floor engineering puzzle: D lives on which floor?",
+      "question_hi": "उसी 8-मंजिला इंजीनियरिंग पहेली के आधार पर: D किस मंजिल पर रहता है?",
+      "options": {
+        "A": {
+          "en": "1",
+          "hi": "1"
+        },
+        "B": {
+          "en": "3",
+          "hi": "3"
+        },
+        "C": {
+          "en": "4",
+          "hi": "4"
+        },
+        "D": {
+          "en": "5",
+          "hi": "5"
+        }
+      },
+      "correct_option": "D",
+      "explanation_en": "D (Civil Engineering) lives on floor 5.",
+      "explanation_hi": "D (सिविल इंजीनियरिंग) 5वीं मंजिल पर रहता है।",
+      "exam_name": "SBI PO Prelims",
+      "exam_year": "2017",
+      "exam_date": "Not mentioned",
+      "shift": "Not mentioned",
+      "question_type": "Floor based puzzle",
+      "difficulty": "Advanced",
+      "source_page": 44
+    },
+    {
+      "id": 98,
+      "set_number": 10,
+      "question_en": "Nine persons P, Q, R, S, T, U, V, W and Z stay on 9 floors (1 to 9) and like Max, Puma, Lifestyle, Woodland, Adidas, Pantaloons, Diesel, Van Heusen and Lee. U (Adidas) is on an odd floor. P is on an even floor below W (even floor). S is on floor 2 (Woodland). Puma is on floor 4. P does not like Diesel. Two floors between Adidas and Van Heusen. Three between R (Lifestyle) and U. T is immediately above Z (Lee). One floor between U and V. U does not like Lee. Max is on floor 9. V is not on floor 1. T is on floor 4. Q is immediately above W. Van Heusen is immediately above V. Who likes Van Heusen?",
+      "question_hi": "नौ व्यक्ति P, Q, R, S, T, U, V, W और Z नौ मंजिलों (1 से 9) पर रहते हैं और मैक्स, प्यूमा, लाइफस्टाइल, वुडलैंड, एडीडास, पेंटालून, डीजल, वन ह्यूसेन व ली पसंद करते हैं। U (एडीडास) विषम मंजिल पर। P सम मंजिल पर W (सम) के नीचे। S मंजिल 2 (वुडलैंड)। प्यूमा मंजिल 4। P डीजल पसंद नहीं। एडीडास व वन ह्यूसेन के बीच 2 मंजिल। R (लाइफस्टाइल) व U के बीच 3 मंजिल। T, Z (ली) के ठीक ऊपर। U व V के बीच 1 मंजिल। मैक्स मंजिल 9। V मंजिल 1 नहीं। T मंजिल 4। Q, W के ठीक ऊपर। वन ह्यूसेन, V के ठीक ऊपर। वन ह्यूसेन किसे पसंद है?",
+      "options": {
+        "A": {
+          "en": "Q",
+          "hi": "Q"
+        },
+        "B": {
+          "en": "U",
+          "hi": "U"
+        },
+        "C": {
+          "en": "Z",
+          "hi": "Z"
+        },
+        "D": {
+          "en": "W",
+          "hi": "W"
+        }
+      },
+      "correct_option": "D",
+      "explanation_en": "Final table (9 to 1): 9-Q(Max), 8-W(Van Heusen), 7-V(Diesel), 6-P(Pantaloons), 5-U(Adidas), 4-T(Puma), 3-Z(Lee), 2-S(Woodland), 1-R(Lifestyle). So W likes Van Heusen.",
+      "explanation_hi": "अंतिम तालिका (9 से 1): 9-Q(मैक्स), 8-W(वन ह्यूसेन), 7-V(डीजल), 6-P(पेंटालून), 5-U(एडीडास), 4-T(प्यूमा), 3-Z(ली), 2-S(वुडलैंड), 1-R(लाइफस्टाइल)। अतः W को वन ह्यूसेन पसंद है।",
+      "exam_name": "RBI Assistant Mains",
+      "exam_year": "2017",
+      "exam_date": "Not mentioned",
+      "shift": "Not mentioned",
+      "question_type": "Floor based puzzle",
+      "difficulty": "Advanced",
+      "source_page": 47
+    },
+    {
+      "id": 99,
+      "set_number": 10,
+      "question_en": "From the same 9-floor clothing brand puzzle: P likes which brand?",
+      "question_hi": "उसी 9-मंजिला कपड़े ब्रांड पहेली के आधार पर: P को कौन-सा ब्रांड पसंद है?",
+      "options": {
+        "A": {
+          "en": "Lee",
+          "hi": "ली"
+        },
+        "B": {
+          "en": "Puma",
+          "hi": "प्यूमा"
+        },
+        "C": {
+          "en": "Diesel",
+          "hi": "डीजल"
+        },
+        "D": {
+          "en": "Pantaloons",
+          "hi": "पेंटालून"
+        }
+      },
+      "correct_option": "D",
+      "explanation_en": "P lives on floor 6 and does not like Diesel, so P likes Pantaloons.",
+      "explanation_hi": "P छठी मंजिल पर रहता है और उसे डीजल पसंद नहीं, इसलिए P को पेंटालून पसंद है।",
+      "exam_name": "RBI Assistant Mains",
+      "exam_year": "2017",
+      "exam_date": "Not mentioned",
+      "shift": "Not mentioned",
+      "question_type": "Floor based puzzle",
+      "difficulty": "Advanced",
+      "source_page": 47
+    },
+    {
+      "id": 100,
+      "set_number": 10,
+      "question_en": "From the same 9-floor clothing brand puzzle: How many floors are between the floors on which W and U stay?",
+      "question_hi": "उसी 9-मंजिला कपड़े ब्रांड पहेली के आधार पर: W और U की मंजिलों के मध्य कितनी मंजिलें हैं?",
+      "options": {
+        "A": {
+          "en": "One",
+          "hi": "एक"
+        },
+        "B": {
+          "en": "Two",
+          "hi": "दो"
+        },
+        "C": {
+          "en": "Three",
+          "hi": "तीन"
+        },
+        "D": {
+          "en": "Four",
+          "hi": "चार"
+        }
+      },
+      "correct_option": "B",
+      "explanation_en": "W is on floor 8 and U is on floor 5. Floors 7(V) and 6(P) lie between them — two floors.",
+      "explanation_hi": "W मंजिल 8 पर और U मंजिल 5 पर रहता है। उनके बीच 7(V) और 6(P) अर्थात् दो मंजिलें हैं।",
+      "exam_name": "RBI Assistant Mains",
+      "exam_year": "2017",
+      "exam_date": "Not mentioned",
+      "shift": "Not mentioned",
+      "question_type": "Floor based puzzle",
+      "difficulty": "Advanced",
+      "source_page": 47
+    }
+  ],
+  "coverage_summary": {
+    "total_sets": 5,
+    "total_questions": 50,
+    "types_covered": [
+      "Floor based puzzle",
+      "Tabulation based puzzle"
+    ],
+    "difficulty_breakdown": {
+      "Basic": 10,
+      "Medium": 20,
+      "Advanced": 20
+    }
+  }
+}
